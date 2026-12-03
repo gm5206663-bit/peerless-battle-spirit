@@ -21,6 +21,7 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 | Holder | Qin Yan 秦衍 | USER | O014 |
 | What it is | fundamentally himself: the martial manifestation of his own existence | USER | O008, O009 |
 | Form | human-shaped, resembling him | USER | O009 |
+| Size and look at awakening | a figure of yellow light in his own shape, with his face, roughly tied hair and practice-tied sleeves, standing among seven separate yellow lights; much bigger than he is, so that he looks small sitting under it, as Changkong does under his tiger (manhua ch1 p8: PBS draws souls far larger than their owners, V-004, V-015). No height in numbers: no source gives one | WORKING (design under delegation, O018; recorded message 27) | V-018 |
 | Weapon | the Scarlet Flame Saber 绯焰刀, part of the martial soul | USER | O008, O015 |
 | Grade at awakening | Yellow seventh 品 (黄级七品) | USER | O009 |
 | Rays at awakening | seven yellow rays | USER | O009 |
@@ -49,6 +50,10 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 - **WORKING, on how it is drawn:** at awakening the saber appears in the spirit's hand. Bringing it into his own physical hand, as a blade of soul-flame, is an early technique to earn, not a gift on day one (`TECHNIQUES.md`, mastery "glimpsed").
 - **Why it is earned for him when Qin Nan's was not:** Qin Nan takes 赤焰刀 into his hand on its first night (ch.2, C086), because that soul *is* the blade. Qin Yan's soul is the man; the saber is in the man's hand (§2). Moving it from the spirit's hand to his own is a step the self-form adds, so it is earned.
 - **Canon precedent (C078):** 黄阙 takes his 残剑 weapon soul into his hand and fights with it at 人器合一 圆满 ("剑在我手，人剑合一", ch.158). Qin Nan's 赤焰刀 floats behind him and is drawn back into his body at will (ch.1). So a soul weapon in the hand is canon; what it costs Qin Yan to earn it is ours.
+
+### 3.2 How the saber looks (WORKING; recorded message 27, rule 52)
+
+At awakening, the saber is **single-edged, scarlet, and wrapped in flame**, held in the figure's right hand. Nothing else is fixed yet: its length, guard and hilt are not designed, and the chapter does not give them. The look is kept apart from the Red Flame Blade's (dark red, curved, gold ring pommel, gold cloud guard, yellow flame: manhua ch1 p27, ch2 p41) so the two are never mixed up on the page. Derivation: 绯 (scarlet) is in its name (O015); "flame" is in its name. Row: V-018.
 
 ### 3.1 The name: RULED 绯焰刀 (O015)
 

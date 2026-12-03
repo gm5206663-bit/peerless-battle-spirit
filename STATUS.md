@@ -10,7 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
-- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rebuilt in full (message 24): six titled scenes, the whole of novel ch.1–2 on the page, Qin Nan's night as a borrowed canon panel; canon style, canon opening; 5,592 words, every place, person and soul described from the manhua and donghua (message 26) (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
+- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rebuilt in full (message 24): six titled scenes, the whole of novel ch.1–2 on the page, Qin Nan's night as a borrowed canon panel; canon style, canon opening; 5,278 words; every look traced to the novel, a manhua page, a donghua row or a design file (messages 26–27) (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 

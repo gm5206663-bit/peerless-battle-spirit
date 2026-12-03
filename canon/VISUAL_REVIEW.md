@@ -22,7 +22,7 @@
 | V-015 | The awakening as the manhua draws it: the platform, the light, Changkong's white tiger, 赤焰刀 | manhua_panel | The Qin hall: a multi-tier red-and-gold palace with a dark green tiled roof and a plaque 秦府, pagoda towers behind. The youth sits cross-legged on the circular stone platform; golden light gathers in his cupped hands; a pillar of light shoots up over the hall roofs. Changkong's soul: a white tiger with green eyes in gold rings of light. Qin Nan's soul: a dark-red single-edged curved saber with a gold ring pommel and gold guard, wrapped in yellow flame and rune-script, above his head. The crowd stands round the platform on cracked stone paving. | the donghua's ceremony; the novel's 'black altar' colour against this grey stone platform |
 | V-016 | Qin Nan, 3D donghua still: seated with a sheathed saber | donghua_still | Realistic 3D render. Black hair in a high ponytail held by a small silver crown piece set with blue; slim, fair, handsome face; white inner robe with a crossed collar, dark navy armoured outer robe with blue edging, one shoulder guard, black bracers and trousers; a long sheathed saber held upright; a golden light behind him. A second still (bilibili 4K ep 166 thumbnail): same silver crown piece and high ponytail, dark armoured robe with a yellow lining. | the episode; his look in episode 1; whether the crown piece is worn at the ceremony |
 | V-017 | Qin Yan, the OC, as he looks at the ceremony (original design) | original_au | Tall and broad for sixteen; sun-browned, handsome, straight dark brows, a small bump on the nose, a crooked grin; black hair tied high with a plain cloth tie, strands loose; disciple blue robe washed to grey-blue, brown leather belt, no gold, no crown piece. Drawn to sit beside the manhua youths (V-013) and the donghua Qin Nan (V-006, V-014, V-016). | — |
-| V-018 | The True Self Martial Spirit and the Scarlet Flame Saber at awakening (original design) | original_au | A human figure of yellow light with Qin Yan's own face, hair and tied-back sleeves, as large as the souls PBS draws (V-004, V-015), standing inside seven separate yellow rings; in its right hand a slim single-edged saber, scarlet at the back, orange at the edge, flame along the blade. It moves when he moves. | — |
+| V-018 | The True Self Martial Spirit and the Scarlet Flame Saber at awakening (original design) | original_au | A figure of yellow light in Qin Yan's own shape, with his face, roughly tied hair and practice-tied sleeves, among seven separate yellow lights; much bigger than he is, so that he looks small sitting under it. In its right hand, the Scarlet Flame Saber: single-edged, scarlet, wrapped in flame (MARTIAL_SOUL §1, §3.2). Length, guard and hilt not designed. | — |
 | V-019 | Linshui's street and teahouse, where the news spreads (manhua) | manhua_panel | A city street with a hanging 茶 banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first. | the donghua's street; the time of day |
 | V-020 | Qin Nan's sacrifice of the Red Flame Blade (manhua) | manhua_panel | He cultivates seated in a paved courtyard with the flame blade above him (red blade, gold ring pommel, gold guard with cloud scroll); then summons it, it shatters into flaming pieces, blue rune-script floats around him, a purple-white flash at his lower belly; he ends exhausted and sweating. The red thunder in the dantian and the God of War Soul are drawn at p31–32. | the donghua's version; the novel sets it by night (C042) |
 
@@ -30,22 +30,22 @@
 
 | Chapter | Quote | Ref | Verdict |
 |---|---|---|---|
-| Chapter_01_Thirty_Seven_to_Nothing.md | Its main hall was three storeys of red pillars and gold-painted beams under a dark green tiled roof | V-015 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | It was a round platform of black stone, about ten paces across | V-012 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | the boys in pale blue robes with black sashes and their hair tied up with cloth ribbons | V-013 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | had long white hair and a long white beard, and wore a white robe with gold scrollwork at the edges | V-013 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | with fair skin, purple eyes and long purple-black hair hanging down his back | V-008 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | Its white fur was crossed with black stripes, its eyes were green | V-015 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | tall hall of several storeys, red and gold, with a dark green tiled roof | V-015 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | In the middle of the square stood a pitch-black altar | V-012 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | The youths wore pale blue robes with black sashes | V-013 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | long white hair and a long white beard, and wore a white robe trimmed with gold | V-013 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | He had long purple hair and purple eyes | V-008 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | Its fur was white with black stripes, and its eyes were green | V-015 | met |
 | Chapter_01_Thirty_Seven_to_Nothing.md | His black hair was tied up high with a plain cloth tie | V-017 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | His long black hair was tied up high and held by a small silver crown piece | V-016 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | long black hair was tied up high with a small silver crown piece | V-016 | met |
 | Chapter_01_Thirty_Seven_to_Nothing.md | cupped his hands in front of his belly and closed his eyes | V-015 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | It was a broad, single-edged blade of dark red steel | V-015 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | A pillar of light shot straight up from the altar, higher than the roofs of the hall | V-015 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | A bald, heavy youth in a black robe | V-013 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | a broad, curved, single-edged blade of dark red, with a gold ring at the end of its hilt and a gold guard worked with clouds | V-015 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | a pillar of light went straight up over the roofs of the hall into the red clouds | V-015 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | bald, heavy youth in a black robe over white | V-013 | met |
 | Chapter_01_Thirty_Seven_to_Nothing.md | It had his face. | V-018 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | The back of the blade was deep scarlet and the edge was bright orange | V-018 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | It was a square yard paved with grey stone, with one old tree in the middle and red-pillared rooms on three sides | V-012 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | Lines of pale blue script appeared in the air around him | V-020 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | There was a flash of purple-white light at his belly | V-020 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | under the hanging tea banners and strings of red lanterns | V-019 | met |
-| Chapter_01_Thirty_Seven_to_Nothing.md | the gatehouse with its painted beam and red pillars stood dark | V-012 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | The blade was scarlet and wrapped in flame | V-018 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | courtyard paved with grey brick | V-020 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | Lines of blue script appeared in the air around him | V-020 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | a flash of purple-white light at his belly | V-020 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | a banner with the character 茶 hung outside a teahouse under a string of red lanterns | V-019 | met |
+| Chapter_01_Thirty_Seven_to_Nothing.md | Qin Nan's gatehouse had a painted beam and red pillars | V-012 | met |

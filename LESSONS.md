@@ -144,6 +144,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F23 | A chapter carries its whole canon span on the page: every canon beat it covers is lived, and the canon protagonist's own scenes are staged from his panel when the OC is not there. Do not summarise canon away, and do not leave the designed life in the files | PBS M-17 (message 24: "it too much lacking") | `coverage_check.py` ONPAGE; `RULES.md` gate 28 |
 | F24 | The chapter file is for the reader. Every workshop mark (comment, tag, card, footer, row ID) lives in a separate notes file, even when a renderer would hide it. He reads raw files | PBS M-18 (message 25) | `claim_gate.py` CLEAN / NOTES / ANCHOR; `RULES.md` gate 29 |
 | F25 | Plain is not bare. Canon-plain prose still shows every place, person and soul: size, shape, colour, clothes, what it does to the watchers. Take the look from the donghua, then the manhua, and keep the novel's own pictures | PBS M-19 (message 26) | `visual_desk.py` SEEN; `RULES.md` gate 30 |
+| F26 | Describe what is. "Describe fully" never means "invent detail". Every look comes from a page (the novel's words, a manhua page, a donghua row) or a design file, and it is listed with that source before the chapter ships. If no source shows it, leave it out | PBS M-20 (message 27) | `visual_desk.py` TRACE; `RULES.md` gate 31 |
 
 ## G · State, sync and records
 

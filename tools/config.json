@@ -251,7 +251,56 @@
   "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
   "figurative_per_1000_fail": 3.0,
   "canon_style_note": "Rule 47 (message 21): canon style of 绝世战魂, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (如同/仿佛/犹如/好像/宛如/似乎/一般/像是) per 1000 Chinese characters, an over-count, since 一般 is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
-  "opening_oc_free_words": 60
+  "opening_oc_free_words": 60,
+  "look_words": [
+   "red",
+   "gold",
+   "golden",
+   "green",
+   "black",
+   "white",
+   "grey",
+   "gray",
+   "blue",
+   "purple",
+   "pink",
+   "lilac",
+   "yellow",
+   "scarlet",
+   "orange",
+   "silver",
+   "brown",
+   "plum",
+   "jade",
+   "khaki",
+   "pale",
+   "pitch-black",
+   "huge",
+   "giant",
+   "enormous",
+   "tall",
+   "taller",
+   "height",
+   "paces",
+   "storeys",
+   "big",
+   "bigger",
+   "small",
+   "thin",
+   "broad",
+   "old",
+   "worn",
+   "smooth",
+   "cracked",
+   "carved",
+   "ancient",
+   "faded",
+   "polished",
+   "rough",
+   "scarred",
+   "generations"
+  ],
+  "look_note": "Rule 52 (message 27, M-20: \"describe what is\"): any sentence holding one of these words must be covered by a line in the chapter notes' '## Looks' that names its source (novel ch.N, manhua chN pM, V-###, foundation/<FILE>.md, or reaction). visual_desk.py TRACE."
  },
  "thresholds": {
   "world": {
@@ -435,7 +484,7 @@
    "name": "Qin Nan's courtyard and gate",
    "probes": [
     "his own courtyard",
-    "young master's lit gate"
+    "gatehouse"
    ],
    "refs": [
     "V-012"

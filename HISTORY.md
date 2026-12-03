@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-03 — Describe what is: every look traced to a source (Sara; message 27, M-20, rule 52)
+
+**Why:** his words: "worn smooth by generations of feet? What the hell , you completely makeing yourself, use canon style, describe what is".
+
+**Done:**
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` re-cut against novel ch.1–2 and manhua ch.1–2: every unsourced look removed, the canon's own pictures restored, Changkong fixed to the manhua; 5,278 words.
+- `chapters/notes/…notes.md` `## Looks`: 89 lines, each with its source.
+- `tools/visual_desk.py` TRACE; `tools/config.json` `style.look_words`; `tools/selftest.py` +6 (104 mutations, 0 problems).
+- `foundation/MARTIAL_SOUL.md` §1 (size) and §3.2 (saber look); `foundation/CAST.md` §9.4 (hammer and brush looks); `canon/visual_registry.json` V-018 and the 19 reviews re-quoted; `canon/VISUAL_REVIEW.md` regenerated.
+- `RULES.md` gate 31; `WRITING.md` §1. M-20; LESSONS F26; floors 192/20/21.
+
+---
+
 ## 2026-12-03 — Everything described from its source look (Sara; message 26, M-19, rule 51)
 
 **Why:** his words: "Suddenly a tiger's roar came out of him? … how i know how Big and others All things, you should use manuha donghua about this both, I want you to properly describe naturally everything".

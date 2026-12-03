@@ -16,6 +16,13 @@ Registry: canon/visual_registry.json
           prose) has at least one 'met' review for that chapter citing one of the subject's
           V-rows: the place, person or soul is described from its source look, not named
           bare (rule 51, M-19: "Suddenly a tiger's roar came out of him?")
+  TRACE   "describe what is" (rule 52, M-20): every prose sentence holding a look word
+          (config style.look_words: colours and sizes) contains a phrase listed in the
+          chapter notes' '## Looks', each listed phrase stands verbatim in the prose, and
+          each names a real source: 'novel ch.N <the novel's words>', 'manhua chN pM' (a
+          page recorded in canon/MANHUA_COVERAGE_CH1-5.md), a V-### row that exists, a
+          foundation/<FILE>.md that exists, or 'reaction' (a face, eyes or ears changing
+          colour with feeling). A look nobody can source is invention, and fails.
   MEDIA   no image/video files anywhere in the project tree (references are text only;
           pictures live on Drive, never in the workshop: USER rule 36, M-13)
 Also writes canon/VISUAL_REVIEW.md with --write.
@@ -23,6 +30,7 @@ Also writes canon/VISUAL_REVIEW.md with --write.
 Usage: python3 tools/visual_desk.py [--quiet] [--write]
 """
 import json
+import re
 import sys
 import pathlib
 
@@ -80,10 +88,98 @@ def run():
                     rep.bad(f"SEEN {ch.name} shows {sj.get('name')} but no 'met' review ties its description to {', '.join(sj.get('refs', []))} (rule 51)")
                 else:
                     rep.ok(f"SEEN {ch.name}: {sj.get('name')}")
+    trace(rep, ids)
     for p in C.root().rglob("*"):
         if p.suffix.lower() in MEDIA and ".git" not in p.parts:
             rep.bad(f"MEDIA {p.relative_to(C.root())} — references are text; delete media after inspection")
     return rep
+
+
+LOOK_LINE = re.compile(r'^- "(.+?)" · (.+)$')
+
+
+def manhua_pages():
+    p = C.root() / "canon" / "MANHUA_COVERAGE_CH1-5.md"
+    pages, ch = set(), None
+    if not p.exists():
+        return pages
+    for line in p.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"## Ch(\d+)", line)
+        if m:
+            ch = int(m.group(1))
+            continue
+        m = re.match(r"- p(\d+)(?:[–-](\d+))?", line)
+        if m and ch:
+            a = int(m.group(1)); b = int(m.group(2) or a)
+            for n in range(a, b + 1):
+                pages.add((ch, n))
+    return pages
+
+
+def source_ok(src, ids, pages):
+    """Every cited part of a source line must be real; at least one part must be given."""
+    found = False
+    for m in re.finditer(r"manhua ch(\d+) p(\d+)(?:[–-](\d+))?((?:[,;] ?(?:ch\d+ )?p\d+(?:[–-]\d+)?)*)", src):
+        found = True
+        ch = int(m.group(1))
+        spans = [(int(m.group(2)), int(m.group(3) or m.group(2)))]
+        for extra in re.finditer(r"(?:ch(\d+) )?p(\d+)(?:[–-](\d+))?", m.group(4) or ""):
+            if extra.group(1):
+                ch = int(extra.group(1))
+            spans.append((int(extra.group(2)), int(extra.group(3) or extra.group(2))))
+            spans[-1] = spans[-1] + (ch,)
+        for sp in spans:
+            c = sp[2] if len(sp) == 3 else int(m.group(1))
+            for n in range(sp[0], sp[1] + 1):
+                if (c, n) not in pages:
+                    return False, f"manhua ch{c} p{n} is not a recorded page"
+    for m in re.finditer(r"\bV-\d{3}\b", src):
+        found = True
+        if m.group(0) not in ids:
+            return False, f"{m.group(0)} is not a visual row"
+    for m in re.finditer(r"foundation/([A-Za-z_]+\.md)", src):
+        found = True
+        if not (C.root() / "foundation" / m.group(1)).exists():
+            return False, f"foundation/{m.group(1)} does not exist"
+    if re.search(r"novel ch\.\d+ \S", src):
+        found = True
+    if src.strip() == "reaction":
+        found = True
+    return found, "" if found else "no recognised source"
+
+
+def trace(rep, ids):
+    words = C.config().get("style", {}).get("look_words", [])
+    if not words:
+        return
+    rx = re.compile(r"\b(" + "|".join(re.escape(w) for w in words) + r")\b")
+    pages = manhua_pages()
+    for ch in C.chapters(include_skeletons=False):
+        sec = re.search(r"^## Looks\s*\n(.*?)(?=^## |\Z)", ch.meta, re.S | re.M)
+        lines = []
+        for line in (sec.group(1).splitlines() if sec else []):
+            m = LOOK_LINE.match(line.strip())
+            if m:
+                lines.append((m.group(1), m.group(2)))
+        bad = 0
+        for phrase, src in lines:
+            if phrase not in ch.prose:
+                rep.bad(f"TRACE {ch.name}: Looks phrase not in the prose: \"{phrase[:50]}\"")
+                bad += 1
+            ok, why = source_ok(src, ids, pages)
+            if not ok:
+                rep.bad(f"TRACE {ch.name}: \"{phrase[:40]}\" has a bad source ({why})")
+                bad += 1
+            if src.strip() == "reaction" and not re.search(r"\b(face|eyes|ears|cheeks)\b", phrase):
+                rep.bad(f"TRACE {ch.name}: 'reaction' is only for a face, eyes or ears changing colour: \"{phrase[:40]}\"")
+                bad += 1
+        phrases = [p for p, _ in lines]
+        for sent in C.sentences(ch.prose):
+            if rx.search(sent) and not any(p in sent for p in phrases):
+                rep.bad(f"TRACE {ch.name}: unsourced look (rule 52, \"describe what is\"): \"{sent.strip()[:90]}\"")
+                bad += 1
+        if not bad:
+            rep.ok(f"TRACE {ch.name}: {len(lines)} looks, every one sourced")
 
 
 def write_review():

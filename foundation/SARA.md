@@ -273,3 +273,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** now a reader can see the tiger and judge its size against the boy under it. That is what he was asking for.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** donghua episode 1 frames when reachable (P-003); the rest of the Drive round; P-008.
+
+### 2026-12-03 (twenty-first session)
+
+- **Read:** his message 27: "worn smooth by generations of feet? What the hell , you completely makeing yourself, use canon style, describe what is".
+- **Logged:** message 27 verbatim; rule 52; M-20; LESSONS F26.
+- **Why it happened:** I answered "describe everything" by inventing. I even flagged six details as unverified, then shipped the rest without checking them.
+- **Done:** read novel ch.1–2 again in Chinese and manhua ch.1–2 page by page against every look in Chapter 01. Cut every look no source shows, fixed Changkong to the manhua, and put back the canon's own pictures I had dropped. Recorded the authored looks the chapter uses in their design files (MARTIAL_SOUL §1, §3.2; CAST §9.4). An 89-line `## Looks` trace with sources; `visual_desk.py` TRACE (104 mutations, 0 problems); gate 31. 5,278 words.
+- **What I feel:** the line he quoted was mine, not the canon's. If a page doesn't show it, I don't write it.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** donghua episode-1 frames (P-003); the rest of the Drive round.

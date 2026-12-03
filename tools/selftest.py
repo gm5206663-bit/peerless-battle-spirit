@@ -78,6 +78,12 @@ CLAIMS = """
 ## Claims
 
 - U1 · fact=C001 technique=Frost_Palm row=O001 · "set his palm on the frozen post"
+
+## Looks
+
+- "Frost lay white on the clan courtyard" · V-001
+- "a ring of white spread under his heel" · V-001
+- "Night came down wet and grey" · V-001
 """
 
 CARD = """# Chapter 01 — Test · notes
@@ -137,7 +143,7 @@ CONFIG = {
     "sentient_subjects_forbidden": ["God of War Soul"],
     "locks": [{"pattern": "everything was about to change", "reason": "banned cliff"}],
     "confession_patterns": ["nobody noticed (him|her)"],
-    "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15},
+    "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
     "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
     "thresholds": {"world": {"near": 6}},
     "visual_subjects": [{"name": "the frozen post", "probes": ["frozen post"], "refs": ["V-001"]}],
@@ -292,6 +298,12 @@ MUTATIONS = [
     ("claim cites ghost fact", "claim_gate", sub(CH, "fact=C001", "fact=C777"), "C777", True),
     ("original with url", "visual_desk", jset("canon/visual_registry.json", lambda x: x["references"].append({"id": "V-002", "subject": "s", "kind": "original_au", "url": "https://example.com/y", "observed": "o"})), "original design", True),
     ("review quote stale", "visual_desk", sub(CH, "set his palm on the frozen post", "laid his palm on the frozen post"), "REVIEW", True),
+    ("look with no source (rule 52)", "visual_desk", sub(CH, "Make him cut first.", "Make him cut first. The tiles were grey."), "unsourced look", True),
+    ("looks phrase not in prose", "visual_desk", sub(NOTES, '"Night came down wet and grey"', '"Night came down black"'), "not in the prose", True),
+    ("look cites a missing row", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · V-999'), "bad source", True),
+    ("look cites an unrecorded manhua page", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · manhua ch1 p3'), "bad source", True),
+    ("look cites nothing", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · it felt right'), "bad source", True),
+    ("reaction used for scenery", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · reaction'), "only for a face", True),
     ("subject shown with no source look", "visual_desk", jset("canon/visual_registry.json", lambda x: x.update(reviews=[])), "SEEN", True),
     ("subject review not met", "visual_desk", jset("canon/visual_registry.json", lambda x: x["reviews"][0].update(verdict="pending")), "SEEN", True),
     ("media kept", "visual_desk", write("canon/still.png", "x"), "MEDIA", True),

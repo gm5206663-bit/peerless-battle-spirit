@@ -255,7 +255,7 @@ The §8 table says who Qin Yan's people are. These cards design what the tables 
 |---|---|---|
 | Age | 16 | 16 |
 | Family | Son of **Qin Gang** (§9.12), branch smith; the branch forge by the north gate | Daughter of the widow **Lady Qin Hua** (§9.13), copyist for the family school; her father, a guard, died on a Longhu escort when she was six |
-| Soul at the ceremony (designed now, not left to the page) | **Iron Hammer 铁锤, Yellow third 品**, his father's kind and grade. Enough for the guard he wants | **Ink Brush 墨笔, Yellow second 品**, a tool soul. Exactly the clerk's soul she feared. It is the first grief of the morning that is not Qin Nan's |
+| Soul at the ceremony (designed now, not left to the page) | **Iron Hammer 铁锤, Yellow third 品**, his father's kind and grade. Enough for the guard he wants. **Look (WORKING, message 27):** a square-headed iron hammer as long as he is tall, floating behind him | **Ink Brush 墨笔, Yellow second 品**, a tool soul. **Look (WORKING, message 27):** a long writing brush with a black tip. Exactly the clerk's soul she feared. It is the first grief of the morning that is not Qin Nan's |
 | Realm after | 淬体零重; one pill a month (C026) | the same |
 | Income | a forge apprentice's half-silver a month from his father; 1 silver disciple allowance after awakening (LINSHUI §1.6) | copy pay from the school, about 1 silver; the same allowance after |
 | Residence | the yard next to the Shou yard, sharing the well | the widows' row behind the family school |
