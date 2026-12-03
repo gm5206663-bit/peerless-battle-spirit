@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-03 — The chapter file is the reader's text only (Sara; message 25, M-18, rule 50)
+
+**Why:** his words: "How can even put this type of thing's in chapter", quoting an inline claim tag.
+
+**Done:**
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`: now only the title and six titled scenes. The 13 claim comments, the card and the footer are gone; the prose words are unchanged.
+- New `chapters/notes/Chapter_01_Thirty_Seven_to_Nothing.notes.md`: the card, `## Claims` (13 lines, each tied to its exact words in its scene) and `## Footer`.
+- `tools/_common.py` reads a chapter as two files; `tools/claim_gate.py` CLEAN / NOTES / ANCHOR; `tools/coverage_check.py` reads claims from the notes; `tools/selftest.py` +6 mutations (96, 0 problems).
+- `RULES.md` §6 and gate 29; `WRITING.md` §1; `README.md`; `HANDOFF.md`. M-18; LESSONS F24; floors 190/18/19.
+
+---
+
 ## 2026-12-03 — Chapter 01 rebuilt in full (Sara; message 24, M-17)
 
 **Why:** his words: "No,it too much lacking you need work lot in this chapter, do everything you need to take".

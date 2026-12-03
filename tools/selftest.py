@@ -30,7 +30,7 @@ DATE = "2026-01-01"
 PROSE = """
 ## The Frozen Post
 
-Frost lay white on the clan courtyard before the bell, and the old post by the gate was frozen hard. Mo Han crossed the courtyard and set his palm on the frozen post. Frost Palm answered; a ring of white spread under his heel. <!-- CLAIM: fact=C001 technique=Frost_Palm row=O001 -->
+Frost lay white on the clan courtyard before the bell, and the old post by the gate was frozen hard. Mo Han crossed the courtyard and set his palm on the frozen post. Frost Palm answered; a ring of white spread under his heel.
 
 "You came early," Elder Wu said from the gate.
 
@@ -72,7 +72,15 @@ SPENT: token | ALIVE: the bout | RESTED: —
 SPECTATOR TEST: PASS
 """
 
-CARD = """# Chapter 01 — Test
+TITLE = "# Chapter 01 — Test\n"
+
+CLAIMS = """
+## Claims
+
+- U1 · fact=C001 technique=Frost_Palm row=O001 · "set his palm on the frozen post"
+"""
+
+CARD = """# Chapter 01 — Test · notes
 ```card
 STATUS: draft
 CANON BASE: ep 1; novel ch.1
@@ -116,7 +124,8 @@ FILES = {
     "canon/visual_registry.json": json.dumps({"references": [{"id": "V-001", "subject": "courtyard", "kind": "donghua_still", "url": "https://example.com/x", "locator": "ep 1 01:02", "observed": "grey stone", "not_established": "season"}],
                                               "reviews": [{"chapter": "Chapter_01_Test.md", "quote": "set his palm on the frozen post", "ref": "V-001", "verdict": "met"}]}),
     "chapters/ACCEPTED.json": "{}",
-    "chapters/Chapter_01_Test.md": CARD + PROSE + FOOTER,
+    "chapters/Chapter_01_Test.md": TITLE + PROSE,
+    "chapters/notes/Chapter_01_Test.notes.md": CARD + CLAIMS + FOOTER,
 }
 
 CONFIG = {
@@ -152,6 +161,9 @@ def sub(rel, old, new, count=1):
     def f(d):
         p = d / rel
         t = p.read_text(encoding="utf-8")
+        if old not in t and rel == CH:
+            p = d / NOTES
+            t = p.read_text(encoding="utf-8")
         if old not in t:
             raise AssertionError(f"mutation anchor not found in {rel}: {old[:40]}")
         p.write_text(t.replace(old, new, count), encoding="utf-8")
@@ -183,6 +195,7 @@ def chain(*fs):
 
 
 CH = "chapters/Chapter_01_Test.md"
+NOTES = "chapters/notes/Chapter_01_Test.notes.md"
 
 
 def accept_then_edit(d):
@@ -198,6 +211,8 @@ def second_chapter(stage):
     def f(d):
         t = (d / CH).read_text().replace("Chapter 01", "Chapter 02").replace("- Stage: 3", f"- Stage: {stage}")
         (d / "chapters" / "Chapter_02_Test.md").write_text(t)
+        n = (d / NOTES).read_text().replace("Chapter 01", "Chapter 02").replace("- Stage: 3", f"- Stage: {stage}")
+        (d / "chapters" / "notes" / "Chapter_02_Test.notes.md").write_text(n)
         sub("STATUS.md", "- Chapter_01_Test.md", "- Chapter_01_Test.md\n- Chapter_02_Test.md")(d)
         sub("STATUS.md", "Chapter 01 -->", "Chapter 02 -->")(d)
         sub("foundation/TIMELINE.md", "Chapter 01 -->", "Chapter 02 -->")(d)
@@ -267,6 +282,12 @@ MUTATIONS = [
     ("email in tree", "publish_check", write("leak.txt", "write to someone" + "@" + "mail.com"), "EMAILS", True),
     ("episode number in prose", "claim_gate", sub(CH, "Night came down", "In Episode 3 night came down"), "EPISODE", True),
     ("screen word in prose", "claim_gate", sub(CH, "Night came down", "A chibi night came down"), "META", True),
+    ("workshop comment in the reader's text", "claim_gate", sub(CH, "Night came down", "<!-- CLAIM: fact=C001 --> Night came down"), "CLEAN", True),
+    ("row ID in the reader's text", "claim_gate", sub(CH, "Make him cut first.", "Make him cut first. (O001)"), "CLEAN", True),
+    ("card back in the chapter file", "claim_gate", sub(CH, "## The Frozen Post", "```card\nSTATUS: draft\n```\n\n## The Frozen Post"), "CLEAN", True),
+    ("notes file missing", "claim_gate", lambda d: (d / NOTES).unlink(), "NOTES", True),
+    ("claim words not in the scene", "claim_gate", sub(NOTES, '"set his palm on the frozen post"', '"laid his hand on the iron post"'), "ANCHOR", True),
+    ("claim names the wrong scene", "claim_gate", sub(NOTES, "- U1 · fact=C001", "- U3 · fact=C001"), "ANCHOR", True),
     ("claim cites ghost fact", "claim_gate", sub(CH, "fact=C001", "fact=C777"), "C777", True),
     ("original with url", "visual_desk", jset("canon/visual_registry.json", lambda x: x["references"].append({"id": "V-002", "subject": "s", "kind": "original_au", "url": "https://example.com/y", "observed": "o"})), "original design", True),
     ("review quote stale", "visual_desk", sub(CH, "set his palm on the frozen post", "laid his palm on the frozen post"), "REVIEW", True),

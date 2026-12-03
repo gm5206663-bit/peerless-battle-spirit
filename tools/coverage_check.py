@@ -51,7 +51,7 @@ def run():
         if inv is None:
             rep.bad(f"{f} has no '## Source inventory' table")
             continue
-        claimed = set(re.findall(r"CLAIM:[^>]*?fact=(C\d{3})", ch.text))
+        claimed = {cl["kv"].get("fact") for cl in ch.claims()}
         for r in inv:
             if len(r) < 5:
                 rep.bad(f"{f} malformed row: {' | '.join(r)}")

@@ -38,6 +38,7 @@ A chapter is never "done" because a tool printed green. Green is a claim about t
 | 26 | **Canon style (rule 47, M-15):** the prose is written in the style of 绝世战魂, "simple, clean and clear and readable and understandable". Plain statement, feelings named with their cause, stakes explained, no poetic narration; similes at most 3 per 1000 narration words (`STYLE_GOLD.md` §0, `WRITING.md` §1) | `lint_prose.py` (POETIC, FIGURATIVE) |
 | 27 | **Canon opening (rule 49, M-16):** a chapter opens the way the canon opens (world rule, place, time, or the canon event and cast); Qin Yan enters inside the scene and is never named in the first 60 words. **Scene titles (rule 48):** every scene opens with a `## ` title | `lint_prose.py` (OPENING), `pov_check.py` (TITLE) |
 | 28 | **The whole canon span on the page (M-17):** every `retained` canon beat in the chapter's coverage file is lived in the chapter (one of its C### rows is CLAIMed; never "off the page"). The canon protagonist's own beats are staged in borrowed canon panels when Qin Yan is not there (WRITING §6.3). The chapter's designed life (history, family, the Tally) is used, not left in the files | `coverage_check.py` (ONPAGE) |
+| 29 | **The chapter file is the reader's text only (rule 50, M-18):** title and titled scenes. No `<!-- -->` comment, card, footer, row ID or SPECTATOR line. The card, the claims (each anchored to its exact words in its scene) and the footer live in `chapters/notes/<stem>.notes.md` | `claim_gate.py` (CLEAN, NOTES, ANCHOR) |
 
 ## 2 · The pass (one chapter)
 
@@ -85,10 +86,22 @@ A clean audit is not coverage: the exclusions are part of the result.
 
 ## 6 · Chapter file format
 
-File: `chapters/Chapter_NN_Short_Title.md`
+A chapter is **two files** (rule 50, M-18). The chapter file is what he reads: the title and the titled scenes, nothing else. No comment, no card, no ID, no footer. Everything the workshop needs lives in the notes file beside it. The tools read the two as one chapter; `claim_gate.py` CLEAN fails any workshop mark in the reader's text.
+
+**1. The reader's text:** `chapters/Chapter_NN_Short_Title.md`
 
 ````
 # Chapter NN — Title
+
+## <Scene title>
+
+<prose: every scene opens with a '## ' title (rule 48). Titles are plain and clear, in the canon style (rule 47). No '---' or '* * *' breaks. No <!-- --> comments, no C###/O###/D## or other IDs>
+````
+
+**2. The workshop notes:** `chapters/notes/Chapter_NN_Short_Title.notes.md`
+
+````
+# Chapter NN — Title · workshop notes
 ```card
 STATUS: skeleton | draft | unaccepted | accepted
 CANON BASE: donghua ep 1–3; novel ch.1–4
@@ -98,9 +111,8 @@ STAGING: none | O012 (WORKING), V-004
 OC PRESENT: yes | no — <cause>
 ```
 
-## <Scene title>
-
-<prose: every scene opens with a '## ' title (rule 48). Titles are plain and clear, in the canon style (rule 47). No '---' or '* * *' breaks>
+## Claims
+- U1 · fact=C003 · "<the exact words in scene 1 that spend the fact>"
 
 ## Footer
 ### State
@@ -141,7 +153,7 @@ SPECTATOR TEST: PASS
 | 14 | `pov_check.py` | one mind per unit, panels sourced |
 | 15 | `coherence_check.py` | the files as one system |
 | 16 | `publish_check.py` | public safety |
-| 17 | `claim_gate.py` | screen hygiene and inline claims |
+| 17 | `claim_gate.py` | screen hygiene; the reader's text clean of workshop marks (CLEAN); notes file present (NOTES); claims anchored to their words (ANCHOR) |
 | 18 | `visual_desk.py` | visual references, no media |
 | 19 | `index_eps.py` | episode index |
 | 20 | `check_revision.py` | revision records |

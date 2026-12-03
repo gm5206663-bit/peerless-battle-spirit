@@ -43,7 +43,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 |---|---|
 | `foundation/` | the living modules, including the OC's file family (`OC.md`, `ADAPTATION_TALENT.md`, `MARTIAL_SOUL.md`, `NATURAL_TALENTS.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`, `OC_SUGGESTIONS.md`); index in `foundation/FOUNDATION.md` |
 | `canon/` | the evidence; index in `CANON.md` §9 |
-| `chapters/` | `Chapter_NN_*.md` (card, prose, footer) and `ACCEPTED.json` (the author's acceptances, by hash) |
+| `chapters/` | `Chapter_NN_*.md`, the reader's text only (title and titled scenes, rule 50); `notes/Chapter_NN_*.notes.md`, the workshop notes (card, claims, footer); and `ACCEPTED.json` (the author's acceptances, by hash) |
 | `tools/` | the checker suite and support tools (below) |
 | `Sara/` | Sara's private workshop: self-file, reading notes, sync map, study notes, the generated brief. Excluded from publishing |
 
@@ -69,7 +69,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 | 14 | `pov_check.py` | one mind per unit; panels sourced |
 | 15 | `coherence_check.py` | the files work as one system |
 | 16 | `publish_check.py` | public safety |
-| 17 | `claim_gate.py` | screen hygiene; inline claims |
+| 17 | `claim_gate.py` | screen hygiene; the reader's text clean (CLEAN); notes present (NOTES); claims anchored (ANCHOR) |
 | 18 | `visual_desk.py` | visual references, text only |
 | 19 | `index_eps.py` | the donghua episode index |
 | 20 | `check_revision.py` | revisions to accepted chapters |

@@ -9,6 +9,7 @@ The rules here are craft, not quotas. A tool can count words; only a reading can
 ## 1 · The band
 
 - **Language:** English narration. Native names and terms are kept: Qin Nan, 武魂 martial soul, 品, Body Tempering 淬体境. Chinese is given at first use, then the English form. This is the house practice (STORY §7).
+- **The chapter file is the reader's text (rule 50):** the title and the titled scenes only. No comment, tag, ID, card or footer appears in it. All of that lives in `chapters/notes/` (`RULES.md` §6). His words, message 25: "How can even put this type of thing's in chapter".
 - **Length:** natural, 1,800–4,500 words a chapter. A chapter carries its whole canon span: every canon beat it covers is lived on the page, never summarised away (M-17, `coverage_check.py` ONPAGE). The house band was 1,800–2,500 (Framework v4.0). It was widened on his word in message 24 ("you need work lot in this chapter, do everything you need to take"). A chapter ends where its turn lands, not at a count, and is never padded (F3).
 - **Register: the canon style (rule 47, his words: "simple, clean and clear and readable and understandable"; M-15).** Write the way 极品妖孽 writes 绝世战魂, in plain English:
   - Say what happens, in order, in plain words. Short paragraphs of one to three sentences.

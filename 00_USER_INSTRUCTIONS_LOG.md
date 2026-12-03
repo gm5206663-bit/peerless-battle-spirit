@@ -370,3 +370,17 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Done:** Chapter 01 rebuilt in six titled scenes, 4,186 words. The canon's ch.1–2 beats are all on the page. Qin Nan's night is a borrowed canon panel (U4). Qin Yan's history with Qin Nan, his father's fear and his own choice are lived. `coverage_check.py` ONPAGE guards it.
 
 **Rule (USER), by his word:** chapters run 1,800–4,500 words and carry their whole canon span (`STORY.md` §7, `WRITING.md` §1).
+
+---
+
+## 2026-12-03 — message 25
+
+> "<!-- CLAIM: fact=C003 -->
+>
+> How can even put this type of thing's in chapter"
+
+**Sara's reading:** the workshop's machine tags (here the inline claim comment) must never appear in a chapter. The chapter is for reading. "This type of things" covers every workshop mark in the chapter file: claim comments, the card, the footer, row IDs.
+
+**Rule 50 (USER):** the chapter file holds the reader's text only: the title and the titled scenes. The card, the claims and the footer live in `chapters/notes/<stem>.notes.md`. Enforced by `claim_gate.py` CLEAN, NOTES and ANCHOR; `RULES.md` gate 29; `WRITING.md` §1.
+
+**Done:** all 13 claim comments and the card and footer removed from `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`. They now sit in `chapters/notes/Chapter_01_Thirty_Seven_to_Nothing.notes.md`, each claim tied to its exact words in its scene. The prose words are unchanged.

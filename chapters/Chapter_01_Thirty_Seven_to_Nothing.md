@@ -1,23 +1,14 @@
 # Chapter 01 — Thirty-Seven to Nothing
 
-```card
-STATUS: draft
-CANON BASE: novel ch.1–2 (read in full); manhua ch.1 staging (C053); donghua ep.1 recaps only (W-09)
-EVIDENCE: I
-WITNESS: W-01, W-10
-STAGING: O009, O010, O016, O018, O019, O020, O021, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md); U4 a borrowed canon panel, Qin Nan's courtyard (novel ch.2, WRITING §6.3)
-OC PRESENT: yes (Qin Yan)
-```
-
 ## The Awakening Ceremony
 
-On the Canglan continent, a person who wanted to become a martial artist had to awaken a martial soul first. Only with a martial soul could a person draw in the spiritual energy of heaven and earth and cultivate. <!-- CLAIM: fact=C003 -->
+On the Canglan continent, a person who wanted to become a martial artist had to awaken a martial soul first. Only with a martial soul could a person draw in the spiritual energy of heaven and earth and cultivate.
 
 Martial souls were graded Heaven, Earth, Mystic and Yellow, and each grade had ten 品. The higher the grade, the faster a person cultivated, and the greater his future.
 
-On this day, in Linshui City of the Luohe Kingdom, the Qin family was holding its martial soul awakening ceremony. <!-- CLAIM: fact=C004 -->
+On this day, in Linshui City of the Luohe Kingdom, the Qin family was holding its martial soul awakening ceremony.
 
-A round black altar stood in the great courtyard in front of the ancestral hall. The elders sat in carved chairs under the eaves. The main line stood at the front in silk, the branch families behind them, and the clerks and stewards along the back wall. The Second Elder, white-bearded, in a white robe trimmed with gold, was presiding. Anyone who disturbed an awakening would be punished by house law. <!-- CLAIM: fact=C053 -->
+A round black altar stood in the great courtyard in front of the ancestral hall. The elders sat in carved chairs under the eaves. The main line stood at the front in silk, the branch families behind them, and the clerks and stewards along the back wall. The Second Elder, white-bearded, in a white robe trimmed with gold, was presiding. Anyone who disturbed an awakening would be punished by house law.
 
 "Qin Changkong!"
 
@@ -29,7 +20,7 @@ Suddenly a tiger's roar came out of him.
 
 Behind him, yellow lights appeared one after another. One, two, three, four, five. Then a huge white tiger rose out of the five lights, and a heavy pressure swept across the whole courtyard.
 
-"Five yellow lights!" the Second Elder shouted, his face full of excitement. "Five! This is a Yellow fifth 品 martial soul! A Yellow fifth beast soul!" <!-- CLAIM: fact=C005 -->
+"Five yellow lights!" the Second Elder shouted, his face full of excitement. "Five! This is a Yellow fifth 品 martial soul! A Yellow fifth beast soul!"
 
 The courtyard exploded.
 
@@ -77,9 +68,9 @@ Every head turned at once. The hope in their eyes was even stronger than it had 
 
 Qin Nan was not only famous in the Qin family. In Linshui City he was a legend.
 
-He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts. At eleven he killed a tiger with his bare hands. At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill. <!-- CLAIM: fact=C007 -->
+He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts. At eleven he killed a tiger with his bare hands. At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill.
 
-A powerful 武王 had once heard of him and said that this boy would awaken a Yellow fifth at the very least. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened. <!-- CLAIM: fact=C011 -->
+A powerful 武王 had once heard of him and said that this boy would awaken a Yellow fifth at the very least. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
 
 Now he walked to the altar in a black robe. He was plain-faced, thin and a little pale, as if he had just recovered from an illness. With every eye on him, his face stayed calm.
 
@@ -125,7 +116,7 @@ Boom! One yellow light shot up.
 
 Then it stopped.
 
-A great saber wrapped in flame slowly appeared inside the light. The Red Flame Blade. <!-- CLAIM: fact=C009 -->
+A great saber wrapped in flame slowly appeared inside the light. The Red Flame Blade.
 
 In that moment, the whole courtyard froze.
 
@@ -141,7 +132,7 @@ The courtyard stayed silent for several breaths.
 
 Changkong was the first to react. He burst out laughing. "Ha ha ha! Qin Nan, a Yellow first! What genius? You're trash now, complete trash, and I am the first genius of the Qin family, the first genius of Linshui City!"
 
-A Yellow first was the lowest grade of all, and people called it a waste soul. Even in the Qin family, very few people awakened one. Most people got a Yellow second or higher. <!-- CLAIM: fact=C040 -->
+A Yellow first was the lowest grade of all, and people called it a waste soul. Even in the Qin family, very few people awakened one. Most people got a Yellow second or higher.
 
 Changkong's laugh woke everyone up. The way they looked at Qin Nan changed at once. Their respect and hope turned into disappointment and contempt.
 
@@ -269,7 +260,7 @@ Changkong's face had gone white. For years he had used Qin Yan as a measuring st
 
 Someone in the branch rows laughed out loud and quickly covered his mouth.
 
-At the front, the Great Elder Qin Tiebao had turned in his chair. He was a big man with a heavy face, and he looked at Qin Yan for a long time without any expression. <!-- CLAIM: fact=C027 -->
+At the front, the Great Elder Qin Tiebao had turned in his chair. He was a big man with a heavy face, and he looked at Qin Yan for a long time without any expression.
 
 Beside him stood his steward, Qin Lu, in plum silk. Three years ago, Qin Lu was the man who had stood over Qin Shou while he bowed. Now Qin Lu looked down the courtyard, found Qin Shou at the back wall, and bowed his head to him.
 
@@ -291,7 +282,7 @@ His face had stayed calm the whole way, and he felt no anger. This was the way o
 
 He sat cross-legged in the middle of his courtyard. The Red Flame Blade rose slowly behind him, giving off a faint heat, and began to draw spiritual energy out of the air.
 
-The first realm of cultivation was the Body Tempering realm, 淬体境, which had ten levels. As the name said, it meant drawing in spiritual energy to temper the body: skin and flesh first, then sinew and bone, then the organs, then the blood. <!-- CLAIM: fact=C033 -->
+The first realm of cultivation was the Body Tempering realm, 淬体境, which had ten levels. As the name said, it meant drawing in spiritual energy to temper the body: skin and flesh first, then sinew and bone, then the organs, then the blood.
 
 Time passed slowly. Only after three hours did Qin Nan open his eyes. A row of fine sweat stood on his forehead.
 
@@ -307,7 +298,7 @@ He turned his mind inward, to his dantian.
 
 There, a ball of red thunder the size of a fist floated up and down. It gave off an ancient, terrifying aura.
 
-This was Qin Nan's biggest secret. Even his father did not know it. <!-- CLAIM: fact=C024 -->
+This was Qin Nan's biggest secret. Even his father did not know it.
 
 When he was fourteen, he had gone out to train and been caught in a thunderstorm. While he ran for shelter, a red lightning struck him. Everyone in Linshui City knew about the lightning. What nobody knew was that afterwards a piece of memory had appeared in his head, and a ball of red thunder had appeared in his body.
 
@@ -323,7 +314,7 @@ He stopped smiling. He held the Red Flame Blade in his hand and took a deep brea
 
 "Now. I'll use this blade as the sacrifice."
 
-His face became grave, and he began to chant an old incantation. It was called the Soul Offering Art, 献魂术, and it had appeared in his head on the day of the lightning. As the name said, it was an art for sacrificing your own martial soul. It needed no spiritual energy and asked no price. <!-- CLAIM: fact=C023 -->
+His face became grave, and he began to chant an old incantation. It was called the Soul Offering Art, 献魂术, and it had appeared in his head on the day of the lightning. As the name said, it was an art for sacrificing your own martial soul. It needed no spiritual energy and asked no price.
 
 Black light came up on his palm and thickened into something like black water.
 
@@ -331,7 +322,7 @@ His eyes went sharp, and he clenched his hand hard around the Red Flame Blade.
 
 The whole blade began to shake and ring. Then it burst apart into a sky full of red sparks.
 
-Qin Nan's face went white at once. In the moment the blade broke, he felt as if his soul were being pulled out of him, and he almost could not breathe. A martial soul was born together with its owner. To break it was the same as breaking your own body. <!-- CLAIM: fact=C086 -->
+Qin Nan's face went white at once. In the moment the blade broke, he felt as if his soul were being pulled out of him, and he almost could not breathe. A martial soul was born together with its owner. To break it was the same as breaking your own body.
 
 He gritted his teeth, reached into the air and grabbed. The black water on his palm pulled every red spark back into him, down into his dantian.
 
@@ -418,28 +409,3 @@ There was no sound behind the gate. Not a footstep, not a lamp, not a voice.
 "Sleep, then," Qin Yan said quietly. "Thirty-eight is still owed."
 
 Then he walked home and did not look back.
-
-## Footer
-### State
-- Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
-- Time: day 0, the awakening ceremony, morning to late night
-- Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the 献魂术, woke the God of War Soul and lies unconscious in his courtyard)
-- Qin Yan realm: 0 (awakened, no 重 yet)
-- Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
-- Wounds: none
-### Butterflies shown
-- B1 Qin Yan calls the Tally aloud as Qin Nan walks out alone -> the court hears one voice that is neither sycophant nor scorner; Qin Nan's step hitches; Changkong marks him by name [D01]
-- B2 seven yellow lights from a branch boy after Qin Nan's one -> the court's verdict flips; Changkong is no longer the day's peak; Qin Lu bows to Qin Shou [D02]
-- B3 Lin Su's tea for "the boy who got my grade" -> a jar on Qin Nan's step on the night of his sacrifice [D03]
-### Wires
-SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK, W-SABER-HAND
-### Panels
-- U1 Qin Yan — home | canon: novel ch.1 / C003, C004, C005, C053
-- U2 Qin Yan — home | canon: novel ch.1–2 / C007, C009, C011, C040
-- U3 Qin Yan — home | AU: O009, O016 / D02
-- U4 Qin Nan — canon: novel ch.2 / C023, C024, C033, C086
-- U5 Qin Yan — home | AU: O021 / D02
-- U6 Qin Yan — home | AU: O025 / D03
-### Discoveries
-- S-07 Qin Yan -> cracks (KNOWN PARTLY): the court turns on Qin Nan in a breath and nobody follows him out; "everything" was a crowd
-SPECTATOR TEST: PASS

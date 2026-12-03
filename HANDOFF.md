@@ -26,7 +26,7 @@ Learned from the Soul Land handoff and the DBZ lessons-and-handoff: a new sessio
 1. `python3 tools/brief.py` (the cockpit).
 2. The prewrite board (`tools/prewrite_board.py` for the wire count).
 3. Fetch the canon for the span as raw material (`canon/CANON_ACCESS.md`); fill the beats file; write the continuity header (`foundation/CONTINUITY_NOTES.md`).
-4. Write: card, then units, then the full footer (`RULES.md` §6).
+4. Write: the card in `chapters/notes/<stem>.notes.md`, then the titled scenes in the chapter file (the reader's text only, rule 50), then the claims and the full footer back in the notes file (`RULES.md` §6).
 5. Voice pass (`tools/voice_check.py`, `tools/lint_prose.py`).
 6. `python3 tools/state.py`, then `python3 tools/run_all.py`.
 7. The sync ritual (`RULES.md` §5): every file the chapter moved, in the same pass.

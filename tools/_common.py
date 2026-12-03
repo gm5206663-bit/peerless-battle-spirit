@@ -122,13 +122,22 @@ def witnesses():
 
 
 class Chapter:
+    """A chapter is two files (rule 50, M-18):
+    chapters/Chapter_NN_*.md              the reader's text only: '# Chapter NN — Title' and titled scenes
+    chapters/notes/Chapter_NN_*.notes.md  the workshop's notes: the card, '## Claims', '## Footer'
+    A chapter with no notes file is read the old way (card and footer inline) so claim_gate can flag it."""
+
     def __init__(self, path):
         self.path = path
         self.name = path.name
         m = re.search(r"Chapter_(\d+)", path.name)
         self.num = int(m.group(1)) if m else 0
-        self.text = path.read_text(encoding="utf-8")
-        cm = re.search(r"```card\s*\n(.*?)```", self.text, re.S)
+        self.notes_path = path.parent / "notes" / (path.stem + ".notes.md")
+        self.raw = path.read_text(encoding="utf-8")
+        self.meta = self.notes_path.read_text(encoding="utf-8") if self.notes_path.exists() else ""
+        self.text = self.raw + ("\n" + self.meta if self.meta else "")
+        src = self.meta or self.raw
+        cm = re.search(r"```card\s*\n(.*?)```", src, re.S)
         self.card_text = cm.group(1) if cm else ""
         self.card = {}
         for line in self.card_text.splitlines():
@@ -136,12 +145,36 @@ class Chapter:
                 k, v = line.split(":", 1)
                 self.card[k.strip().upper()] = v.strip()
         self.status = self.card.get("STATUS", "draft").split()[0].lower() if self.card.get("STATUS") else "draft"
-        body = self.text[cm.end():] if cm else self.text
-        cut = body.find("## Footer")
-        self.prose = body[:cut] if cut != -1 else body
-        self.footer = body[cut:] if cut != -1 else ""
+        if self.meta:
+            body = self.raw
+            fcut = self.meta.find("## Footer")
+            self.footer = self.meta[fcut:] if fcut != -1 else ""
+            cut = body.find("## Footer")
+            self.prose = body[:cut] if cut != -1 else body
+        else:
+            body = self.raw[cm.end():] if cm else self.raw
+            cut = body.find("## Footer")
+            self.prose = body[:cut] if cut != -1 else body
+            self.footer = body[cut:] if cut != -1 else ""
+        self.reader_text = re.sub(r"\A\s*# Chapter[^\n]*\n", "", self.raw)
         self.prose = strip_comments(self.prose)
         self.prose = re.sub(r"\A\s*# Chapter[^\n]*\n", "", self.prose)
+
+    def claims(self):
+        """[{unit, kv, anchor}] from the notes' '## Claims' list:
+        - U1 · fact=C003 · "had to awaken a martial soul first"
+        Legacy inline <!-- CLAIM: ... --> comments are returned with unit 0 and no anchor."""
+        out = []
+        m = re.search(r"(?ms)^## Claims\s*\n(.*?)(?=^## |\Z)", self.meta)
+        for line in (m.group(1).splitlines() if m else []):
+            lm = re.match(r"\s*-\s*U(\d+)\s*·\s*(.+?)\s*·\s*\"(.+)\"\s*$", line)
+            if lm:
+                out.append({"unit": int(lm.group(1)), "kv": dict(re.findall(r"(\w+)=([^\s;·]+)", lm.group(2))), "anchor": lm.group(3), "line": line.strip()})
+            elif line.strip().startswith("-"):
+                out.append({"unit": -1, "kv": {}, "anchor": "", "line": line.strip()})
+        for raw in re.findall(r"<!--\s*CLAIM:\s*([^>]+?)\s*-->", self.raw):
+            out.append({"unit": 0, "kv": dict(re.findall(r"(\w+)=([^\s;]+)", raw)), "anchor": "", "line": raw})
+        return out
 
     @property
     def is_skeleton(self):

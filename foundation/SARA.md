@@ -253,3 +253,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** this is the chapter it should have been. The jar now sits outside a gate behind which Qin Nan lies unconscious, and only the reader knows it.
 - **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
 - **Owed by me:** P-003 (donghua frame); P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.
+
+### 2026-12-03 (nineteenth session)
+
+- **Read:** his message 25: the claim tag `<!-- CLAIM: fact=C003 -->` and "How can even put this type of thing's in chapter".
+- **Logged:** message 25 verbatim; rule 50; M-18; LESSONS F24.
+- **Why it happened:** I put the tools' marks inside the reading text because Markdown hides comments. He reads the raw file.
+- **Done:** split Chapter 01 into the reader's text (`chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, title and six titled scenes, no marks) and the workshop notes (`chapters/notes/…notes.md`: card, 13 claims each tied to its exact words, footer). `_common.Chapter` reads both as one chapter. `claim_gate.py` CLEAN / NOTES / ANCHOR, red-tested (96 mutations, 0 problems). `RULES.md` §6 and gate 29, `WRITING.md` §1, `README.md`, `HANDOFF.md`.
+- **What I feel:** a reader should never see the scaffolding. It is gone from the page now, and a tool keeps it gone.
+- **Owed to him:** his reading of Chapter 01, accept or correct.
+- **Owed by me:** the rest of the Drive round 6 files; P-003; P-008.
