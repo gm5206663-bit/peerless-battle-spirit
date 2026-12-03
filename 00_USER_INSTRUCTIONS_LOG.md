@@ -367,6 +367,6 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 2. The designed life was left in the files: the Tally's history, the draw cut, the father's fear after Qin Lu's bow.
 3. "Do everything you need to take": take the work and the length the chapter needs. The band is widened to 1,800–4,500 words so a chapter can carry its whole canon span.
 
-**Done:** Chapter 01 rebuilt in six titled scenes, 4,182 words. The canon's ch.1–2 beats are all on the page. Qin Nan's night is a borrowed canon panel (U4). Qin Yan's history with Qin Nan, his father's fear and his own choice are lived. `coverage_check.py` ONPAGE guards it.
+**Done:** Chapter 01 rebuilt in six titled scenes, 4,186 words. The canon's ch.1–2 beats are all on the page. Qin Nan's night is a borrowed canon panel (U4). Qin Yan's history with Qin Nan, his father's fear and his own choice are lived. `coverage_check.py` ONPAGE guards it.
 
 **Rule (USER), by his word:** chapters run 1,800–4,500 words and carry their whole canon span (`STORY.md` §7, `WRITING.md` §1).

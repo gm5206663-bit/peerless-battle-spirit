@@ -9,7 +9,7 @@
 **Why:** his words: "No,it too much lacking you need work lot in this chapter, do everything you need to take".
 
 **Done:**
-- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, six titled scenes, 4,182 words, U1–U6. Added on the page: the crowd's hopes and Changkong's cold words; Qin Nan's full record (C007); the Tally's first bout and bout 37; the scorn with its reason; the sycophants' chorus; the Great Elder Qin Tiebao (C027); **"The Red Flame Blade"**, Qin Nan's night from his own panel (C023, C024, C033, C086); the news spreading; **"Father and Son"** after Qin Lu's bow. "Ten-minute walk" (a modern unit) removed.
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, six titled scenes, 4,186 words, U1–U6. Added on the page: the crowd's hopes and Changkong's cold words; Qin Nan's full record (C007); the Tally's first bout and bout 37; the scorn with its reason; the sycophants' chorus; the Great Elder Qin Tiebao (C027); **"The Red Flame Blade"**, Qin Nan's night from his own panel (C023, C024, C033, C086); the news spreading; **"Father and Son"** after Qin Lu's bow. "Ten-minute walk" (a modern unit) removed.
 - `tools/coverage_check.py` ONPAGE; `selftest.py` +2 mutations (90, 0 problems). `RULES.md` gate 28; LESSONS F23; M-17.
 - Band widened to 1,800–4,500 on his word (`tools/config.json`, `WRITING.md` §1, `STORY.md` §7, `README.md`).
 - Synced: `canon/SCENE_COVERAGE_001.md`, `foundation/ARC_01.md`, `foundation/MARTIAL_SOUL.md` §7.1, `STATUS.md`, `Sara/BRIEF_NEXT.md`. `PROBLEMS.md`: P-005 and P-006 closed.
