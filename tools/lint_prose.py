@@ -21,7 +21,7 @@ FAIL
   HOUSE       config "house_words" in config "canon_terms_files": the OC design files speak only the
               canon's words; no Orders, tiers, 0-10 states, "substrate", "Maturity", and no withdrawn
               non-canon gift (rule 54, message 29: "use canon accordingly"). Blockquotes (his words)
-              and lines that record a withdrawal are skipped.
+              and lines that record a withdrawal or a rejected wording (M-22, M-24) are skipped.
   CHINESE     no Chinese character in any project file (.md, .json, .py, .html): every term, name
               and quote is written in English (rule 55, message 30: "translate them all into English").
   MODERN      config "modern_words": modern words, units, clock time and idioms the canon world
@@ -170,7 +170,7 @@ def run():
         except Exception:
             continue
         for n, line in enumerate(text.split("\n"), 1):
-            if line.lstrip().startswith(">") or re.search(r"withdrawn|M-22|removed", line, re.I):
+            if line.lstrip().startswith(">") or re.search(r"withdrawn|M-22|M-24|removed", line, re.I):
                 continue
             for rx, why in house:
                 m = rx.search(line)

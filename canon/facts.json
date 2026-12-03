@@ -556,7 +556,7 @@
       "status": "authored",
       "authority": "WORKING",
       "ruling": "OPEN-14 (delegated 2026-12-03 message 6: \"you degine this after checking, understanding and others All things properly\")",
-      "note": "Withdrawn 2026-12-03 message 29 (M-22): none of the four is a gift the novel names; 'fire energy' does not exist in this world and contradicted O009. Replaced by O029."
+      "note": "Withdrawn 2026-12-03 message 29 (M-22): none of the four is a gift the novel names; 'fire energy' does not exist in this world and contradicted O009. Replaced by O029. Corrected message 31: fire affinity itself was not rejected, only its description; it returns as O030 (USER)."
     },
     {
       "id": "O013",
@@ -914,7 +914,19 @@
       "owner": "foundation/NATURAL_TALENTS.md",
       "status": "authored",
       "authority": "WORKING",
-      "ruling": "OPEN-14 (delegated message 6); redesigned 2026-12-03 message 29: \"Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense\" · \"use canon accordingly\""
+      "ruling": "OPEN-14 (delegated message 6); redesigned 2026-12-03 message 29: \"Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense\" · \"use canon accordingly\"",
+      "note": "Message 31: fire affinity was never rejected, only its description; it is restored as O030 (USER). The other three gifts here stand."
+    },
+    {
+      "id": "O030",
+      "claim": "Qin Yan has a natural gift of fire affinity: the flame on his martial soul's Scarlet Flame Saber grows with the strength he puts into a cut and sinks when he holds back, and fire-natured martial skills (ch.194) reach entry sooner and strike harder in his hands. It is not 'fire energy' (spiritual energy has no kinds), not a fixed element of the martial soul (O009), and no protection from fire. It woke with his martial soul (O028). Described in the novel's own way of writing fire: 'a big saber wrapped in flame' (ch.1), 'giving off a faint heat' (ch.2) (foundation/NATURAL_TALENTS.md §3a).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/NATURAL_TALENTS.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-03 message 31: \"About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that\""
     },
     {
       "id": "C055",

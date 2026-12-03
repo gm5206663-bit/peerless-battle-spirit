@@ -146,7 +146,7 @@ CONFIG = {
     "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
     "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
     "modern_words": [{"pattern": r"\b(minutes?|okay|half a beat)\b", "reason": "modern word (rule 53)"}],
-    "house_words": [{"pattern": r"\bOrders? (I|II|III)\b|\bsupernatural\b|\bfire affinity\b", "reason": "house word (rule 54)"}],
+    "house_words": [{"pattern": r"\bOrders? (I|II|III)\b|\bsupernatural\b|\bfire energy\b", "reason": "house word (rule 54)"}],
     "canon_terms_files": ["foundation/OC.md"],
     "thresholds": {"world": {"near": 6}},
     "visual_subjects": [{"name": "the frozen post", "probes": ["frozen post"], "refs": ["V-001"]}],

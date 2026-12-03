@@ -34,7 +34,7 @@
 
 ## Gifts, martial skill and what he knows
 
-15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a).
+15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a); fire affinity (USER, O030): the Scarlet Flame Saber's flame answers his strength, and fire-natured martial skills come to him sooner (§3a).
 16. **Martial skill:** Wood-Cleaving Saber and Drifting Step, both low-grade first-floor martial skill, both at great success; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). From day 1, floor two of the pavilion is open to him (C029, C048) (O024, `TECHNIQUES.md`).
 17. **Other learning:** herb knowledge from his mother and grandfather; reads ledgers; knows Linshui on foot (`OC_HISTORY.md` §4).
 18. **Pressure he has stood under:** the white tiger's sense of pressure, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.

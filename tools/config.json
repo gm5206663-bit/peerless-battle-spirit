@@ -544,8 +544,8 @@
    "reason": "house measuring words: say what changed, in plain words"
   },
   {
-   "pattern": "\\bfire affinity\\b|\\bbone root\\b|\\bsaber sense\\b|\\bcombat instinct\\b|\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
-   "reason": "withdrawn non-canon gift or invented term (M-22): his gifts are physique, a talent for the saber and comprehension"
+   "pattern": "\\bbone root\\b|\\bsaber sense\\b|\\bcombat instinct\\b|\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
+   "reason": "withdrawn non-canon gift or invented term (M-22): his gifts are physique, a talent for the saber, comprehension and fire affinity (message 31); there is no fire energy"
   }
  ],
  "canon_terms_files": [

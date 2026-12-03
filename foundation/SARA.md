@@ -313,3 +313,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** he could not read half of what I wrote for him. Now every line is in his language.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.
+
+### 2026-12-03 (twenty-fifth session)
+
+- **Read:** his message 31: "About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that".
+- **Logged:** message 31 verbatim; O030; M-24; LESSONS F30.
+- **Why it happened:** he criticised a description and I removed the gift with it. I fixed more than he asked.
+- **Done:** fire affinity is back as his fourth gift, described the way the novel writes fire: a saber wrapped in flame, the flame grows and sinks, a fire-natured skill strikes. No "fire energy". Five design files, the panel and the fact rows updated; the check that banned the word now bans only "fire energy".
+- **Asked him:** whether bone root, saber sense and combat instinct, removed at the same time, should come back too.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.

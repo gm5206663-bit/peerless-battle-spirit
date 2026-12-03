@@ -148,6 +148,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F26 | Describe what is. "Describe fully" never means "invent detail". Every look comes from a page (the novel's words, a manhua page, a donghua row) or a design file, and it is listed with that source before the chapter ships. If no source shows it, leave it out | PBS M-20 (message 27) | `visual_desk.py` TRACE; `RULES.md` gate 31 |
 | F28 | A gift, a term or a property is canon only if the novel uses it that way. Before naming anything about the OC, grep the novel for the word: talent, comprehension, physique are canon; bone root as a gift, "fire energy", Orders and tiers are not. Never keep a house word "as a mapping"; say it in the canon's words or not at all | PBS M-22 (message 29) | `foundation/NATURAL_TALENTS.md` §2; `lint_prose.py` HOUSE |
 | F29 | Write for the reader you have. He reads English, so every canon term, rank, realm, name, unit and quoted line is in English, from one glossary so it is always the same word. "Canon terms" means the canon's ideas, not its script | PBS M-23 (message 30) | `GLOSSARY.md`; `lint_prose.py` CHINESE |
+| F30 | When he calls something wrong, find exactly what he pointed at: the thing, or the words used for it. Fix that and only that. If a correction could reach further, ask before cutting what he did not name | PBS M-24 (message 31) | `NATURAL_TALENTS.md` §3a; O030 |
 
 ## G · State, sync and records
 

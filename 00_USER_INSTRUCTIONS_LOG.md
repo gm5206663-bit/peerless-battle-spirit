@@ -469,3 +469,15 @@ I want you to translate them all into English"
 **Rule 55 (USER):** no Chinese characters anywhere in the project (chapters, design, canon records, logs, tools). Every term has one English name, kept in `GLOSSARY.md`; every quoted line of the novel or manhua is given in English with its chapter. `lint_prose.py` CHINESE over every file; `RULES.md` gate 34.
 
 **Done:** 3,152 Chinese words in 72 files translated to English through one glossary, so each word is always the same English (martial soul, spiritual energy, Body Tempering level one, Yellow seventh rank; mastery: entry, small success, great success, perfection, subtle mastery). Doubled glosses cleaned. `GLOSSARY.md` written. The technique check uses the English mastery stages. Chapter 01 now reads "the first level of Body Tempering", "Qin Manor", "Martial King", "double-hours" and "the word Tea".
+
+## 2026-12-03 — message 31 (verbatim)
+
+"About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that"
+
+**Sara's reading:** a correction (USER). In message 29 he called "Fire affinity: fire energy comes to him most easily" nonsense. He meant the description and its style, not the gift. I removed the gift itself, which he never asked for (M-24). Fire affinity is a gift of Qin Yan's, and that is his ruling.
+
+**O030 (USER):** Qin Yan has fire affinity. The flame on his Scarlet Flame Saber grows when he puts strength into a cut and sinks when he holds back; fire-natured martial skills (ch.194) come to entry sooner and strike harder in his hands. No "fire energy" (spiritual energy has no kinds), not a fixed element of his martial soul (O009), no protection from fire. It woke with his martial soul (O028). Written only the way the novel writes fire: "a big saber wrapped in flame" (ch.1), "giving off a faint heat" (ch.2).
+
+**Correction to my message-29 reading, point 1:** "fire affinity" should not have been listed among the words removed. Only its description was wrong. Bone root, saber sense and combat instinct stay withdrawn until he says otherwise.
+
+**Done:** `foundation/NATURAL_TALENTS.md` (four gifts; new §3a on fire affinity: what it is, what it does on the page, what it is not, how it is written; before and at the awakening rows); `MARTIAL_SOUL.md` §3; `QIN_YAN_COMPLETE_DESIGN.md`; `OC_FOUNDATIONS.md`; `OC_STATUS_PANEL.md`; `TECHNIQUES.md` (Prairie Fire Saber); `OPEN.md`; `RULES.md` gate 33; `WRITING.md`; `canon/facts.json` (O030; notes on O029 and O012); the HOUSE check no longer bans "fire affinity" and still bans "fire energy".

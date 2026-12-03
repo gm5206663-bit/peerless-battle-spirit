@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-03 — Fire affinity restored (Sara; message 31, M-24, O030)
+
+**Why:** his words: "About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that".
+
+**Done:** fire affinity is Qin Yan's fourth natural gift (O030, USER). `NATURAL_TALENTS.md` §3a describes it in the novel's own way of writing fire; `MARTIAL_SOUL.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `TECHNIQUES.md`, `OPEN.md`, `RULES.md`, `WRITING.md` and `canon/facts.json` follow. The HOUSE check bans "fire energy", no longer "fire affinity". M-24; LESSONS F30; floors 196/24/25.
+
+---
+
 ## 2026-12-03 — Everything in English (Sara; message 30, M-23, rule 55)
 
 **Why:** his words: "Don't use Chinese word's like this … i don't know to read or understood. I want you to translate them all into English".

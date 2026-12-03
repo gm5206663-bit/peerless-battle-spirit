@@ -12,7 +12,7 @@ House law, carried from ATG's Jiang Yuan: *the foundations are separate, influen
 |---|---|---|---|
 | Adaptation Talent | present from before birth; no voice and no will; always working; never named in the world. **Changed with the awakening: from then on it works on his martial soul and spiritual energy too; the martial soul drew spiritual energy at once and he broke through to Body Tempering level one on the altar (`ADAPTATION_TALENT.md` §2.7)** | USER + WORKING | O001, O004, O005, O028 |
 | Natural body | sixteen; male; Qin branch-line stock; sound and quick-healing (the Talent's sixteen years); tall, broad, dense (`OC.md`) | USER | O001, O003, O007, O017 |
-| Natural gifts | physique · talent for the saber · comprehension: only gifts the novel names; comprehension raised one step at the awakening (`NATURAL_TALENTS.md` §3, §5a) | WORKING | O029 |
+| Natural gifts | physique · talent for the saber · comprehension · fire affinity; comprehension raised one step at the awakening; fire affinity woke with the martial soul (`NATURAL_TALENTS.md` §3, §3a, §5a) | WORKING; fire affinity USER | O029, O030 |
 | Bloodline / constitution | none special (★ accepted) | USER | O017 |
 | Martial soul | the True Self Martial Spirit: himself in martial form, armed with the Scarlet Flame Saber (part of the soul); Yellow seventh rank; no fixed element; resonance. Awakens at the ceremony (`MARTIAL_SOUL.md`) | USER | O008, O009 |
 | Learned martial skill and knowledge | martial skills learned before the awakening, as any Linshui youth (C007 shows the custom); Sara's design: the Qin family's basic fist and stance drills, practice-saber forms from the branch yard, and herb knowledge from his mother; no named canon technique | WORKING (delegated) | O018 |
@@ -39,7 +39,7 @@ House law, carried from ATG's Jiang Yuan: *the foundations are separate, influen
 
 ## 3a. How the parts fit together
 
-The full map is in `MARTIAL_SOUL.md` §6. In one line: **the Talent makes everything count for more; the martial soul is him; his gifts are physique, talent for the saber and comprehension; his voice decides how all of it fights.** Nothing doubles, nothing merges, and every part has one owner file.
+The full map is in `MARTIAL_SOUL.md` §6. In one line: **the Talent makes everything count for more; the martial soul is him; his gifts are physique, talent for the saber, comprehension and fire affinity; his voice decides how all of it fights.** Nothing doubles, nothing merges, and every part has one owner file.
 
 ## 4. Change rule
 

@@ -46,7 +46,7 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 ## 3. The Scarlet Flame Saber (part of the soul, O008)
 
 - **USER:** the spirit is armed with the Scarlet Flame Saber, and the saber is *part of the martial soul*, not a separate weapon or treasure.
-- **WORKING, to keep "no fixed element" and "Scarlet Flame" both true:** the flame belongs to the **saber**. The martial soul as a whole has no fixed element (O009). In this world spiritual energy has no kinds; only martial soul and martial skill carry a nature (a fire-natured martial skill, ch.194). So the Scarlet Flame Saber's flame suits a fire-natured martial skill when he has one, and nothing else about him is fire.
+- **WORKING, to keep "no fixed element" and "Scarlet Flame" both true:** the flame belongs to the **saber**. The martial soul as a whole has no fixed element (O009). In this world spiritual energy has no kinds; only martial soul and martial skill carry a nature (a fire-natured martial skill, ch.194). The flame is there because of his own gift, **fire affinity** (USER, message 31, O030; `NATURAL_TALENTS.md` §3a): the flame grows when he puts strength into a cut and sinks when he holds back, and it suits a fire-natured martial skill when he has one. Spiritual energy stays without kinds; there is no "fire energy" (M-24).
 - **WORKING, on how it is drawn:** at awakening the saber appears in the spirit's hand. Bringing it into his own hand is an early step to earn, not a gift on day one (`TECHNIQUES.md`, mastery not yet entered).
 - **Why it is earned for him when Qin Nan's was not:** Qin Nan takes Red Flame Blade into his hand on its first night (ch.2, C086), because that soul *is* the blade. Qin Yan's soul is the man; the saber is in the man's hand (§2). Moving it from the spirit's hand to his own is a step the self-form adds, so it is earned.
 - **Canon precedent (C078):** Huang Que takes his Broken Sword weapon soul into his hand and fights with it at man and weapon as one perfection ("The sword in my hand: man and sword as one", ch.158). Qin Nan's Red Flame Blade floats behind him and is drawn back into his body at will (ch.1). So a soul weapon in the hand is canon; what it costs Qin Yan to earn it is ours.
@@ -98,7 +98,7 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 | True Self Martial Spirit with the Scarlet Flame Saber | draws the spiritual energy at a Yellow seventh's speed; fights as he fights |
 | His voice (O010) | how all of it fights: a grin and a risk at first; cold and without waste once he is truly pushed |
 
-The natural gifts are in `NATURAL_TALENTS.md` (O029). Nothing doubles, nothing merges, and every part has one home file.
+The natural gifts are in `NATURAL_TALENTS.md` (O029; fire affinity O030). Nothing doubles, nothing merges, and every part has one home file.
 
 ## 7. The ceremony: what seven rays do (butterflies; WORKING analysis, nothing staged yet)
 
