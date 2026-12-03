@@ -1,6 +1,6 @@
 # CANON LEARNING DOSSIER — what the source has taught, and what it changes
 
-**Owns: the mechanics learned from reading 绝世战魂 itself, each pulled from a held source with its row, and what each one changes in how this book is written. Nothing here is inferred; inference goes to `foundation/KNOWLEDGE.md` or OPEN.**
+**Owns: the mechanics learned from reading Peerless Battle Spirit itself, each pulled from a held source with its row, and what each one changes in how this book is written. Nothing here is inferred; inference goes to `foundation/KNOWLEDGE.md` or OPEN.**
 
 Why: in the Soul Land project almost every failure was a mechanic asserted instead of looked up. This is the lookup, kept as small as what has actually been read.
 
@@ -16,7 +16,7 @@ The Great Elder's son outranks the family head's son at the altar, and the Great
 
 ## 3 · Prophecy is a social fact (C011)
 
-A 武王 cultivator's forecast made Qin Nan "the first genius" of Linshui before he awakened. **What it changes:** the fall after the ceremony is measured against the forecast, not against zero. Reactions should carry that height.
+A Martial King cultivator's forecast made Qin Nan "the first genius" of Linshui before he awakened. **What it changes:** the fall after the ceremony is measured against the forecast, not against zero. Reactions should carry that height.
 
 ## 4 · The lowest soul is not the end of training (C007, C009)
 

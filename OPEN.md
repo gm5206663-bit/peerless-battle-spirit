@@ -8,15 +8,15 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 
 **Message 5 (2026-12-03):** "OPEN-01 to OPEN-10, starting with your character (OPEN-01). Give me suggestions and others All things." Every entry below now carries a ★ pick with its reason. OPEN-11 to OPEN-14 are new questions his message raised.
 
-**Message 7 (2026-12-03):** he named the OC (Qin Yan 秦衍), named the saber (绯焰刀), set the awakening after Qin Nan, accepted every ★ pick for family, bloodline, appearance, wants and pairing, and delegated the rest of the design. Every design entry is now resolved. OPEN-06 stays with him: it concerns his own accounts and visibility.
+**Message 7 (2026-12-03):** he named the OC (Qin Yan), named the saber (Scarlet Flame Saber), set the awakening after Qin Nan, accepted every ★ pick for family, bloodline, appearance, wants and pairing, and delegated the rest of the design. Every design entry is now resolved. OPEN-06 stays with him: it concerns his own accounts and visibility.
 
 ---
 
 ### OPEN-01 — The OC brief [RESOLVED 2026-12-03]
 
 **He said (message 7):**
-- name: selected "秦衍 Qin Yan";
-- saber: selected "绯焰刀";
+- name: selected "Qin Yan";
+- saber: selected "Scarlet Flame Saber";
 - order: "After Qian Nan";
 - ★ picks: selected "Yes, all ★ picks";
 - "Sara you degine properly everything accordingly to everything (canon,my fen fictions, experience and others All things possible) … others you need to yourself."
@@ -31,9 +31,9 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 **He said (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 
 **The brief (USER):**
-- **Qin Yan 秦衍** (O014): male, carries the Adaptation Talent (O001), Qin Nan's age, sixteen at the ceremony (O002, O003);
+- **Qin Yan** (O014): male, carries the Adaptation Talent (O001), Qin Nan's age, sixteen at the ceremony (O002, O003);
 - a Qin branch line (O007);
-- the True Self Martial Spirit with **the Scarlet Flame Saber 绯焰刀**, Yellow seventh 品, seven rays (O008, O009, O015);
+- the True Self Martial Spirit with **the Scarlet Flame Saber**, Yellow seventh rank, seven rays (O008, O009, O015);
 - voice (O010);
 - standing natural (O011);
 - awakens after Qin Nan (O016);
@@ -42,7 +42,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 **Designed by Sara under delegation (WORKING):**
 - natural talents (O029);
 - the resonance law (O013);
-- the family's given names, father Qin Shou 秦守 and mother Lin Su 林素 (O018).
+- the family's given names, father Qin Shou and mother Lin Su (O018).
 
 **Changed by it:** `foundation/OC.md`, `MARTIAL_SOUL.md`, `OC_SUGGESTIONS.md`, `CAST.md`, `RELATIONSHIPS.md`, `tools/config.json` (`oc.names`, `appearance`).
 
@@ -138,11 +138,11 @@ He can lock any destination he already sees.
 
 ### OPEN-10 — Name forms [RESOLVED 2026-12-03]
 
-**Resolved by Sara under his delegation (message 7), WORKING, his to override:** pinyin with the characters at first use: Qin Yan 秦衍, the Scarlet Flame Saber 绯焰刀.
+**Resolved by Sara under his delegation (message 7), WORKING, his to override:** pinyin with the characters at first use: Qin Yan, the Scarlet Flame Saber.
 
 **Earlier record:**
-**Sara suggests (WORKING):** pinyin names in the established English form (Qin Nan, Xiao Qingxue, Ouyang Jun). Realm and soul terms are given in English with the Chinese at first use (Body Tempering 淬体境, Red Flame Blade 赤焰刀). The town is **Linshui City** from the novel (C004) until the donghua is viewed and the contest ruled.
-**★ Sara's pick (message 5 pass):** unchanged. The OC's name follows the same form: pinyin with the characters at first use (Qin Yan 秦衍, if he takes it).
+**Sara suggests (WORKING):** pinyin names in the established English form (Qin Nan, Xiao Qingxue, Ouyang Jun). Realm and soul terms are given in English with the Chinese at first use (Body Tempering realm, Red Flame Blade. The town is **Linshui City** from the novel (C004) until the donghua is viewed and the contest ruled.
+**★ Sara's pick (message 5 pass):** unchanged. The OC's name follows the same form: pinyin with the characters at first use (Qin Yan, if he takes it).
 
 ### OPEN-11 — Which Talent doctrine governs when the house texts disagree [RESOLVED 2026-12-03]
 
@@ -181,7 +181,7 @@ He can lock any destination he already sees.
 
 ### OPEN-14 — The OC's natural talents [RESOLVED 2026-12-03]
 
-**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: 体魄, 刀法天赋, 悟性, only gifts the novel names (O029, WORKING; `foundation/NATURAL_TALENTS.md` §3). The first set (bone root, saber sense, fire affinity, combat instinct; O012) was withdrawn in message 29 as not canon (M-22). He can override any gift.
+**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: physique, talent for the saber, comprehension, only gifts the novel names (O029, WORKING; `foundation/NATURAL_TALENTS.md` §3). The first set (bone root, saber sense, fire affinity, combat instinct; O012) was withdrawn in message 29 as not canon (M-22). He can override any gift.
 
 **Earlier record:**
 **He asked for the file (message 5):** `foundation/NATURAL_TALENTS.md` holds the menu of twelve.
@@ -191,7 +191,7 @@ Not suggested: blade sense (crowds Qin Nan), scholar's memory (Qin Nan's), and c
 
 ### OPEN-15 — The soul's Chinese name [RESOLVED 2026-12-03]
 
-**He asked (messages 11 and 13):** "What is name of martial soul". Sara answered: True Self Martial Spirit, Chinese **真我武魂**, and asked whether to lock it in. **He answered (message 14):** "Continue", with no objection.
+**He asked (messages 11 and 13):** "What is name of martial soul". Sara answered: True Self Martial Spirit, Chinese **True Self Martial Spirit**, and asked whether to lock it in. **He answered (message 14):** "Continue", with no objection.
 
-**Ruled (WORKING, under the standing delegation O018):** 真我武魂 (Zhēnwǒ Wǔhún). It follows the novel's own naming, "<what it is> + 武魂" (绿藤武魂, 棋盘武魂, 噬心武魂, 残剑武魂; C078–C081), and says what the soul is: his true self in martial form (O009). His to override with one word (O027).
+**Ruled (WORKING, under the standing delegation O018):** True Self Martial Spirit (Zhēnwǒ Wǔhún). It follows the novel's own naming, "<what it is> + martial soul" (Green Vine martial soul, Chessboard martial soul, Heart-Devourer martial soul, Broken Sword martial soul; C078–C081), and says what the soul is: his true self in martial form (O009). His to override with one word (O027).
 

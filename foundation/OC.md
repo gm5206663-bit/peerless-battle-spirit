@@ -1,4 +1,4 @@
-# OC — Qin Yan 秦衍
+# OC — Qin Yan
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
@@ -8,30 +8,30 @@
 >
 > **The author (message 6):** origin "Qin family branch line" · "His Martial Spirit is fundamentally himself, armed with his Scarlet Flame Saber., it's part of martial soul" · "Completely not watcher not even once, Playful,bold, ruthless (when you know angery and push), adaptive, extremely loyal" · "No fix like this, things go naturally"
 >
-> **The author (message 7):** selected "秦衍 Qin Yan" · selected "绯焰刀" · "After Qian Nan" · selected "Yes, all ★ picks" · "Sara you degine properly everything accordingly to everything (canon,my fen fictions, experience and others All things possible) … others you need to yourself."
+> **The author (message 7):** selected "Qin Yan" · selected "Scarlet Flame Saber" · "After Qian Nan" · selected "Yes, all ★ picks" · "Sara you degine properly everything accordingly to everything (canon,my fen fictions, experience and others All things possible) … others you need to yourself."
 
 ## Profile
 
 | Line | Value | Label | Row |
 |---|---|---|---|
-| Name | **Qin Yan 秦衍** (衍: to unfold, to evolve) | USER | O014 |
+| Name | **Qin Yan** (Yan: to unfold, to evolve) | USER | O014 |
 | Sex | male | USER | O001 |
 | Age at entry | sixteen at the awakening ceremony, the same age as Qin Nan | USER + INFERENCE | O002, O003 |
 | Origin | a branch line of the Qin family, Linshui City | USER | O007 |
-| Father | **Qin Shou 秦守**, branch-line steward, alive: under-steward (管事) of the outer accounts, below the council's 执事 (C076; CAST §9.1). He keeps the family's outer accounts, is squeezed by the Great Elder's line (C019), and bows when he must. That bow is his son's wound | USER (★) + WORKING (name) | O017, O018 |
-| Mother | **Lin Su 林素**, a herbalist's daughter, alive. The house smells of medicine, and Qin Yan grew up knowing herbs by smell | USER (★) + WORKING (name, alive) | O017, O018 |
+| Father | **Qin Shou**, branch-line steward, alive: under-steward of the outer accounts, below the council stewards (C076; CAST §9.1). He keeps the family's outer accounts, is squeezed by the Great Elder's line (C019), and bows when he must. That bow is his son's wound | USER (★) + WORKING (name) | O017, O018 |
+| Mother | **Lin Su**, a herbalist's daughter, alive. The house smells of medicine, and Qin Yan grew up knowing herbs by smell | USER (★) + WORKING (name, alive) | O017, O018 |
 | Bloodline / constitution | none special; Qin stock | USER (★) | O017 |
 | Adaptation Talent | innate from conception; non-sentient; never named in-world | USER + WORKING | O001, O004, O005 |
-| Martial soul | **True Self Martial Spirit**: himself in martial form, human-shaped, armed with **the Scarlet Flame Saber 绯焰刀**, which is part of the soul (`MARTIAL_SOUL.md`) | USER | O008, O009, O015 |
-| Soul grade | Yellow seventh 品; seven yellow rays | USER | O009 |
+| Martial soul | **True Self Martial Spirit**: himself in martial form, human-shaped, armed with **the Scarlet Flame Saber**, which is part of the soul (`MARTIAL_SOUL.md`) | USER | O008, O009, O015 |
+| Soul grade | Yellow seventh rank; seven yellow rays | USER | O009 |
 | Element | none fixed; the saber carries the scarlet flame | USER + WORKING | O009, O013 |
-| Natural talents | 体魄 · 刀法天赋 · 悟性 (only gifts the novel names; 悟性 raised one step at the awakening) | WORKING (delegated) | O029, O028 |
+| Natural talents | physique · talent for the saber · comprehension (only gifts the novel names; comprehension raised one step at the awakening) | WORKING (delegated) | O029, O028 |
 | Entry | native, no foreknowledge. The ceremony morning; he awakens **after Qin Nan** | USER + WORKING | O016, OPEN-04 |
 | Power law | house law: no ceiling, nothing absolute, both ways | WORKING (delegated) | OPEN-05 |
 | Standing beside Qin Nan | no fixed rule: "things go naturally" | USER | O011 |
 | Pairing | none in Arc 1; grows from the page | USER (★) | O017 |
 | Sixteen years | born in the Shou branch yard, a few months after Qin Nan; the Tally with Qin Nan (0–37); the Ledger Winter; the red lightning seen from afar; a demon wolf at fifteen. Full life in `OC_HISTORY.md` (card green) | WORKING | O019–O023 |
-| Skills at entry | no realm until the altar, then 淬体一重 (O028); Wood-Cleaving Saber and Drifting Step (low-grade, 大成); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
+| Skills at entry | no realm until the altar, then Body Tempering level one (O028); Wood-Cleaving Saber and Drifting Step (low-grade, great success); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
 | Reputation at entry | loud branch brawler who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; nobody expected more than Yellow second or third | WORKING | O026 |
 
 ## Appearance (★ accepted, O017; each feature derived from a cause, E11)
@@ -40,11 +40,11 @@ Complete design, including his look in PBS's own visual style: `QIN_YAN_COMPLETE
 
 | Feature | Value | Derived from |
 |---|---|---|
-| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | 体魄, a natural gift (O029); saber work; the Talent's sixteen years |
+| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | physique, a natural gift (O029); saber work; the Talent's sixteen years |
 | Face | strikingly handsome: his mother's strong cheekbones and straight brows, sun-browned, a small bump on the nose from a wooden saber at nine; a quick crooked grin that arrives before his words; when he stops joking, the face goes still and flat. **Full design and what it makes people do: `QIN_YAN_COMPLETE_DESIGN.md` §14.1 (DF-20)** | Lin Su's face (CAST §9.2); his voice: playful, then ruthless |
 | Eyes | dark | Qin family stock (O007) |
 | Hair | black, tied back high and roughly with a plain cloth tie, strands escaping | a branch-line boy who trains more than he grooms; the young master wears a crown piece (V-006), he does not |
-| Hands | saber calluses on the right palm, a lighter set on the left | eight years of saber (刀法天赋, O029) |
+| Hands | saber calluses on the right palm, a lighter set on the left | eight years of saber (talent for the saber, O029) |
 | Skin | sun-browned; old cuts healed to thin pale lines | dawn training outdoors; the Talent's clean healing (never instant) |
 | Dress | plain cloth robe with a crossed collar, sleeves tied back for practice; no crown piece, no silver. **Colour WORKING: disciple blue washed to grey-blue, brown leather belt, no gold**, anchored on the manhua youths (V-013) until a donghua frame of branch dress is seen (`canon/VISUAL_STYLE.md` §5.1) | his standing |
 | Presence | loud and cheerful in a yard; quiet and cold when he is pushed | his voice (O010) |
@@ -87,13 +87,13 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-Live from Chapter 01 (draft): realm 0, awakened, no 重; True Self Martial Spirit 黄七 read in public; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
+Live from Chapter 01 (draft): realm 0, awakened, no level; True Self Martial Spirit Yellow seventh rank read in public; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
 
 ## Placed OCs
 
 | OC | Name | Entry | Voice law | Source |
 |---|---|---|---|---|
-| OC-01 | Qin Yan 秦衍 | the Qin awakening ceremony, after Qin Nan (O016) | playful, bold, ruthless when pushed, adaptive, extremely loyal (O010) | his messages 5–7 (O001–O017); Sara's design (O012, O013, O018) |
+| OC-01 | Qin Yan | the Qin awakening ceremony, after Qin Nan (O016) | playful, bold, ruthless when pushed, adaptive, extremely loyal (O010) | his messages 5–7 (O001–O017); Sara's design (O012, O013, O018) |
 
 ## The OC's file family
 

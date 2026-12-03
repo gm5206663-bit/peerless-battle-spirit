@@ -32,5 +32,5 @@ A source counts as read only when it was read on the page or viewed on screen. A
 
 ## Search notes
 
-- Novel: Qidian mobile book page `m.qidian.com/book/1024404668`; Shuqi carries the same text. Distributor: 掌阅 / 咪咕 per Baike.
+- Novel: Qidian mobile book page `m.qidian.com/book/1024404668`; Shuqi carries the same text. Distributor: Zhangyue / Migu per Baike.
 - Donghua: iQIYI. Studios per listings: Sanjie Donghua, Zhonghui Donghua. Roughly 8–10 minutes an episode.

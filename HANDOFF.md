@@ -49,7 +49,7 @@ Learned from the Soul Land handoff and the DBZ lessons-and-handoff: a new sessio
 
 ## 6 · Where things stand
 
-Read `STATUS.md` for the position and `OPEN.md` for what awaits the author. At this handoff's writing (message 7): no chapter drafted; the OC is Qin Yan 秦衍 and his brief is settled; every design OPEN is resolved (his word or his delegation); OPEN-06 (visibility) is his.
+Read `STATUS.md` for the position and `OPEN.md` for what awaits the author. At this handoff's writing (message 7): no chapter drafted; the OC is Qin Yan and his brief is settled; every design OPEN is resolved (his word or his delegation); OPEN-06 (visibility) is his.
 
 ## 7 · Owed (read debts and build debts)
 

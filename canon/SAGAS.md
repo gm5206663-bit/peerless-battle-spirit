@@ -1,4 +1,4 @@
-# SAGAS — the arc map of 绝世战魂
+# SAGAS — the arc map of Peerless Battle Spirit
 
 **Owns: arc navigation for the donghua and the novel, the research scope behind it, and the question each arc asks of a divergence. Evidence lives in `canon/RESEARCH.md` and `canon/facts.json`; this file is the map, not the proof.**
 

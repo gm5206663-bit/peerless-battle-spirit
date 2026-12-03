@@ -24,9 +24,9 @@ Learned from the Soul Land manifest: a chapter goes wrong when its writer starts
 
 ## 2 · The OC
 
-**Qin Yan 秦衍** (`foundation/OC.md`): sixteen, Qin branch line, male.
+**Qin Yan** (`foundation/OC.md`): sixteen, Qin branch line, male.
 - **Voice:** playful · bold · ruthless when angered and pushed · adaptive · extremely loyal. Never a watcher.
-- **Kit:** the True Self Martial Spirit (Yellow seventh 品, seven rays), the Scarlet Flame Saber 绯焰刀 as part of it, and the Talent, unnamed. Gifts: 体魄, 刀法天赋, 悟性 (O029).
+- **Kit:** the True Self Martial Spirit (Yellow seventh rank, seven rays), the Scarlet Flame Saber as part of it, and the Talent, unnamed. Gifts: physique, talent for the saber, comprehension (O029).
 - **Pushes:** anyone who bends his father or touches his people.
 - **Want:** Xuanling, then up. **Wound:** his father's bow. **Flaw:** doesn't stop at enough.
 
@@ -37,11 +37,11 @@ A wire is a planted thread the story owes a payoff: a hidden joy, a grudge, a pr
 | Wire | Status | Planted | Last used | Note |
 |---|---|---|---|---|
 | W-QN-JOY · Qin Nan's hidden joy at a "trash" soul | ALIVE | canon Ch.1 (C009) | Ch01 | who could notice it: `foundation/KNOWLEDGE.md` S-01 |
-| W-FORECAST · the 武王 forecast against the reading | ALIVE | canon (C011) | Ch01 | the height of his fall |
+| W-FORECAST · the Martial King forecast against the reading | ALIVE | canon (C011) | Ch01 | the height of his fall |
 | W-SECT-CLOCK · the Xuanling selection | RESTED | canon (C012) | — | Arc 1's outside deadline |
 | W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | Ch01 | — |
 | W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | design (O017) | Ch01 | Qin Yan's wound; the push |
-| W-SEVEN-RAYS · what a branch-line seventh 品 does to the family | ALIVE | design (O009, `MARTIAL_SOUL.md` §7) | Ch01 | both lines court him |
+| W-SEVEN-RAYS · what a branch-line seventh rank does to the family | ALIVE | design (O009, `MARTIAL_SOUL.md` §7) | Ch01 | both lines court him |
 | W-SABER-HAND · drawing the Scarlet Flame Saber into his own hand | RESTED | design (O008, `TECHNIQUES.md`) | — | an early technique to earn |
 | W-TALLY-38 · bout thirty-eight, owed since the ceremony ("Thirty-eight is still owed") | ALIVE | Ch01 (D01) | Ch01 | Qin Nan now fights with a changed soul; Qin Yan's body notices before his mind (PB-10) |
 | W-TEA-JAR · Lin Su's jar on Qin Nan's step | ALIVE | Ch01 (D03) | Ch01 | found in the morning (registry A2) |

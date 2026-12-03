@@ -23,7 +23,7 @@
 
 | ID | Source | Class | Consulted | Good for |
 |---|---|---|---|---|
-| W-01 | 绝世战魂 novel by 极品妖孽 (Qidian, Shuqi) | P | Ch.1 opening read on the page, 2026-12-03 (partial) | everything on the page |
+| W-01 | Peerless Battle Spirit novel by Jipin Yaonie (Qidian, Shuqi) | P | Ch.1 opening read on the page, 2026-12-03 (partial) | everything on the page |
 | W-02 | Baidu Baike entry | E | read 2026-12-03 | publication data; provisional character data |
 | W-03 | QQ Reading encyclopaedia | S | read 2026-12-03 | world tiers, realm list, factions, beat order |
 | W-04 | the donghua (iQIYI; Sanjie Donghua, Zhonghui Donghua) | M | **not yet viewed** | staging, faces, costume, movement; donghua-span events once viewed |
@@ -38,13 +38,13 @@ Do not claim a witness that was never consulted. When a source is read, its row 
 
 | Contest | Witnesses | Ruling |
 |---|---|---|
-| The town's name | W-01 临水城 Linshui City (C004) vs W-05 "Shuicheng" in the selection beat. W-05 itself says "Linshui City" for the Beihai siege | **Linshui City** provisionally (novel text; the blurb is self-inconsistent). Re-rule when W-04 is viewed (OPEN-02, OPEN-10) |
-| Qin Nan's age at the lightning strike | W-01 Ch.1 十四岁 (fourteen) vs W-02 Baike 十岁 (ten) | **Fourteen.** The novel's own text governs (C008; C15) |
-| How the God of War Soul wakes | W-02: he sacrifices his own soul at the ceremony. W-03: hidden in him, grows by devouring pills. W-01 ch.2–3 (read in full): that night, alone in his courtyard, he sacrifices the Red Flame Blade with the 献魂术; next morning the soul is Yellow sixth and it devours pills to Yellow seventh. W-09 (ep.1 recap): 是夜, the same night | **Ruled: the novel (C023, C025).** Baike compresses; QQ's "devours pills" is true and comes after the waking (C010 stands, its mechanism now read) |
+| The town's name | W-01 Linshui City (C004) vs W-05 "Shuicheng" in the selection beat. W-05 itself says "Linshui City" for the Beihai siege | **Linshui City** provisionally (novel text; the blurb is self-inconsistent). Re-rule when W-04 is viewed (OPEN-02, OPEN-10) |
+| Qin Nan's age at the lightning strike | W-01 Ch.1 fourteen vs W-02 Baike ten years old (ten) | **Fourteen.** The novel's own text governs (C008; C15) |
+| How the God of War Soul wakes | W-02: he sacrifices his own soul at the ceremony. W-03: hidden in him, grows by devouring pills. W-01 ch.2–3 (read in full): that night, alone in his courtyard, he sacrifices the Red Flame Blade with the Soul Offering Art; next morning the soul is Yellow sixth and it devours pills to Yellow seventh. W-09 (ep.1 recap): That night, the same night | **Ruled: the novel (C023, C025).** Baike compresses; QQ's "devours pills" is true and comes after the waking (C010 stands, its mechanism now read) |
 | The ceremony age | W-02 Baike: eighteen. W-01 ch.1: his years listed to sixteen, then the ceremony. W-09: the soul lodged "two years before" a strike at fourteen | **Sixteen** (C039, O003) |
-| Qin Nan's self-made saber technique | W-01 ch.1: 中品. W-01 ch.5: power only 低级 | **Not ruled; a contest inside the novel** (C031). The page says "a saber technique of his own" |
+| Qin Nan's self-made saber technique | W-01 ch.1: middle-grade. W-01 ch.5: power only low-grade | **Not ruled; a contest inside the novel** (C031). The page says "a saber technique of his own" |
 | How Qin Tian pays for the 500 pills | W-01 ch.6: gives up his own monthly allotment for good. W-09 ep.4: trades his past merit | **The novel for the mechanism** (C028); both recorded |
-| Qin Nan's maid or friend | W-09: Xiaoqin 小琴 (maid). W-02: Xiaoqing 小晴 (friend) | **Not merged** (C038) |
+| Qin Nan's maid or friend | W-09: Xiao Qin (maid). W-02: Xiao Qing (friend) | **Not merged** (C038) |
 | Original publisher | W-02 Zhangyue/Migu vs W-03 Qidian (and a Qidian page exists) | Not a story contest; both recorded (C001) |
 | Donghua season boundary | W-06 mirrors: "season 1, 180 episodes"; ep 181 airs 2026-06-09 | Provisional: season 2 starts at 181 (C018); confirm on iQIYI (P-003) |
 

@@ -27,7 +27,7 @@ ACTIVE CHARACTER STATE (entering):
 - Qin Nan: no soul yet; years of training (C007); struck by lightning at fourteen (C008); forecast Yellow fifth or higher (C011)
 - Qin Changkong: about to awaken (C005)
 - Qin Tian: family head (C019)
-- OC: Qin Yan 秦衍 (O014); unawakened; 0–37 on the Tally
+- OC: Qin Yan (O014); unawakened; 0–37 on the Tally
 CARRIED FROM LAST FOOTER: none (first chapter)
-LEAVING (for Chapter 02): day 0 late night. Qin Nan 黄一 by the hall, the sacrifice done that night in his courtyard (Ch01 U4; private in the world), he lies unconscious behind a shut gate; the jar on his step (D03). Qin Yan 黄七, realm 0, unhurt; Changkong marked him (D01); Qin Lu bowed to Qin Shou (D02). Qin Shi 黄三, Qin Wan 黄二. Wires alive: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW. Debts owed: registry A1–A4. Day 1 is resource day (C026) and Qin Xiao's gate (C030).
+LEAVING (for Chapter 02): day 0 late night. Qin Nan Yellow first rank by the hall, the sacrifice done that night in his courtyard (Ch01 U4; private in the world), he lies unconscious behind a shut gate; the jar on his step (D03). Qin Yan Yellow seventh rank, realm 0, unhurt; Changkong marked him (D01); Qin Lu bowed to Qin Shou (D02). Qin Shi Yellow third rank, Qin Wan Yellow second rank. Wires alive: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW. Debts owed: registry A1–A4. Day 1 is resource day (C026) and Qin Xiao's gate (C030).
 ```

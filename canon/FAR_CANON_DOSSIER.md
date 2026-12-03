@@ -11,14 +11,14 @@ The Soul Land kit kept a dossier like this for canon chapters it had only skimme
 | Topic | Summary claim | Witness | Row |
 |---|---|---|---|
 | World tiers | Canglan → Lower Domain → Central Province → Upper Domain → Nine Heavens Immortal Domain → Great Upper Realm → Qingqiong | W-03 (S) | C015 |
-| Realms | up to the immortal stages and 仙帝 | W-03 (S) | C006 |
+| Realms | up to the immortal stages and Immortal Emperor | W-03 (S) | C006 |
 | Factions | Qin and Jiang families, Xuanling Sect, Heavenly Blade Sect, Dragon Emperor Academy | W-03 (S) | C016 |
 | Gong Yang | sworn brother; inherits the Nine-Character Mantra | W-02 (E) | C017 |
 | Length | complete, about 6.43 million characters | W-02 (E) | C001 |
 
 ## Named in summaries but with no row yet
 
-- 反天盟 (an anti-heaven alliance) and the final enemy 季苍 were noted from summary reading on 2026-12-03 and have **no facts row**. They are research leads only. Rows will be written when a source is read on the page.
+- Anti-Heaven Alliance (an anti-heaven alliance) and the final enemy Ji Cang were noted from summary reading on 2026-12-03 and have **no facts row**. They are research leads only. Rows will be written when a source is read on the page.
 
 ## Rule
 

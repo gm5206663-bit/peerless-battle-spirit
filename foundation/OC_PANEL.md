@@ -10,13 +10,13 @@ The design state below comes from `foundation/OC.md`. Live fields fill from the 
 
 | Field | Value | Home |
 |---|---|---|
-| Name | Qin Yan 秦衍 | `foundation/OC.md` |
+| Name | Qin Yan | `foundation/OC.md` |
 | Station (where, when) | the Qin compound, Linshui City; day 0, the ceremony night (Ch01) | last footer State |
-| Martial soul (public reading) | read in the altar court (Ch01): a figure with his own face, Yellow seventh 品, seven yellow lights, a scarlet saber in its hand | `canon/REALM_READINGS.md` |
-| Martial soul (truth) | the True Self Martial Spirit, himself in martial form, with the Scarlet Flame Saber 绯焰刀; it does more than its 品 suggests because it is himself and because of the Talent (S-02) | `foundation/MARTIAL_SOUL.md`, `foundation/KNOWLEDGE.md` |
-| Realm | 1: 淬体一重, broken through on the altar the moment his soul awoke (O028) | last footer State |
+| Martial soul (public reading) | read in the altar court (Ch01): a figure with his own face, Yellow seventh rank, seven yellow lights, a scarlet saber in its hand | `canon/REALM_READINGS.md` |
+| Martial soul (truth) | the True Self Martial Spirit, himself in martial form, with the Scarlet Flame Saber; it does more than its rank suggests because it is himself and because of the Talent (S-02) | `foundation/MARTIAL_SOUL.md`, `foundation/KNOWLEDGE.md` |
+| Realm | 1: Body Tempering level one, broken through on the altar the moment his soul awoke (O028) | last footer State |
 | Body / wounds | sound; no wounds. Very hungry, aching all over and tired after the breakthrough on the altar | last footer State |
-| Techniques | Wood-Cleaving Saber and Drifting Step (大成); 真我武魂 (入门); the 绯焰刀 in his own hand (未入门) | `foundation/TECHNIQUES.md` |
+| Techniques | Wood-Cleaving Saber and Drifting Step (great success); True Self Martial Spirit (entry); the Scarlet Flame Saber in his own hand (not yet entered) | `foundation/TECHNIQUES.md` |
 | Resources held | Old Notch (iron saber, notched); the wooden saber; Lin Su's pouch; no pills yet (resource day is day 1, C026) | `foundation/WORLD_STATE.md` |
 | Knows / doesn't know | knows: his own reading, Qin Lu's bow was a payment, the red lightning's colour (S-03). Doesn't know: S-01, S-02. S-07 cracked (KNOWN PARTLY) | `foundation/KNOWLEDGE.md` |
 | Relationships that moved last chapter | Qin Nan (the Tally called aloud; the jar); Changkong ("Count slower"); Qin Lu → Qin Shou (the bow); Lin Su → Qin Nan (the tea) | `foundation/RELATIONSHIPS.md` |

@@ -8,36 +8,36 @@
 
 ## Who and where
 
-1. **Who:** Qin Yan 秦衍 (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
+1. **Who:** Qin Yan (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
 2. **When:** end of Chapter 01, day 0, late night, walking home from Qin Nan's dark gate after leaving the tea jar (D03). He awakened after Qin Nan (USER, O016).
 3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
 
 ## Cultivation
 
-4. **Realm:** **淬体一重**, reached on the altar the moment his 武魂 woke (USER, O028). 皮肉 tempered; 筋骨, 内脏 and 血液 not yet (C033).
-5. **武魂:** 真我武魂, a figure with his own face holding the 绯焰刀; Yellow seventh 品, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
-6. **灵气:** drawn through his 武魂 at a Yellow seventh's speed (C078). More of it stays in his body than in other people's (the Talent; `ADAPTATION_TALENT.md` §2.7.3). At 淬体境 the 灵气 goes into tempering his body; 真气 comes only at 先天境 (ch.13).
-7. **Standing in Linshui:** the highest grade of the day, and the only youth at 淬体一重 on day 0.
+4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered; sinew and bone, internal organs and blood not yet (C033).
+5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
+6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). More of it stays in his body than in other people's (the Talent; `ADAPTATION_TALENT.md` §2.7.3). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
+7. **Standing in Linshui:** the highest grade of the day, and the only youth at Body Tempering level one on day 0.
 
 ## The Talent
 
-8. **What it works on now:** his body, his mind, and since the altar his 武魂, the 灵气 it draws, each 重 of 淬体, pills and 武技 (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
-9. **What it leans toward now (unknown to him):** 淬体二重 (筋骨) through cultivation and 淬体丹; the 绯焰刀 toward his own hand (WORKING).
+8. **What it works on now:** his body, his mind, and since the altar his martial soul, the spiritual energy it draws, each level of Body Tempering, pills and martial skill (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
+9. **What it leans toward now (unknown to him):** Body Tempering level two (sinew and bone) through cultivation and Body Tempering Pill; the Scarlet Flame Saber toward his own hand (WORKING).
 
 ## Body
 
-10. **体魄:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); 淬体一重 since the altar.
+10. **Physique:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); Body Tempering level one since the altar.
 11. **Now:** healthy; very hungry after four bowls of rice; aching all over; tired (the breakthrough's cost, `ADAPTATION_TALENT.md` §2.7.5).
 12. **Wounds:** none open. The demon-wolf bite on the left forearm healed in nine days at fifteen (S-05); thin pale lines remain (OC_HISTORY §5–§6).
 13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
 14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
 
-## Gifts, 武技 and what he knows
+## Gifts, martial skill and what he knows
 
-15. **Natural gifts (WORKING, O029):** 体魄; 刀法天赋 (a gift for saber 武技); 悟性, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a).
-16. **武技:** Wood-Cleaving Saber 断木刀法 and Drifting Step 游身步, both low-grade first-floor 武技, both at 大成; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). From day 1, floor two of the pavilion is open to him (C029, C048) (O024, `TECHNIQUES.md`).
+15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a).
+16. **Martial skill:** Wood-Cleaving Saber and Drifting Step, both low-grade first-floor martial skill, both at great success; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). From day 1, floor two of the pavilion is open to him (C029, C048) (O024, `TECHNIQUES.md`).
 17. **Other learning:** herb knowledge from his mother and grandfather; reads ledgers; knows Linshui on foot (`OC_HISTORY.md` §4).
-18. **Pressure he has stood under:** the white tiger's 压迫感, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.
+18. **Pressure he has stood under:** the white tiger's sense of pressure, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.
 
 ## Things, money, debts
 
@@ -55,11 +55,11 @@
 
 ## Dangers and growth
 
-27. **Weak points and threats:** sixteen, at 淬体一重, with no pills and a household paid a third short; a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
-28. **What changed today, and why:** the awakening, the Talent's change and 淬体一重 on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
+27. **Weak points and threats:** sixteen, at Body Tempering level one, with no pills and a household paid a third short; a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
+28. **What changed today, and why:** the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
 29. **What is his, what is not yet:**
-    - His: the Talent (USER); 真我武魂 and the 绯焰刀 in its hand; 淬体一重.
-    - Not yet: the 绯焰刀 in his own hand; 人魂合一 (owner and 武魂 striking as one, C079); 刀意; a floor-two 武技.
+    - His: the Talent (USER); True Self Martial Spirit and the Scarlet Flame Saber in its hand; Body Tempering level one.
+    - Not yet: the Scarlet Flame Saber in his own hand; owner and soul as one (owner and martial soul striking as one, C079); saber intent; a floor-two martial skill.
     - Never: the God of War Soul; a voice or screen inside him.
-30. **Against the last panel (before the ceremony):** realm none → 淬体一重; 武魂 none → 真我武魂, Yellow seventh 品; 灵气 none → drawn at a Yellow seventh's speed; 悟性 good → one step higher; pressure never met → met once.
+30. **Against the last panel (before the ceremony):** realm none → Body Tempering level one; martial soul none → True Self Martial Spirit, Yellow seventh rank; spiritual energy none → drawn at a Yellow seventh's speed; comprehension good → one step higher; pressure never met → met once.
 31. **Locks:** the eight locks of `ADAPTATION_TALENT.md` §12.

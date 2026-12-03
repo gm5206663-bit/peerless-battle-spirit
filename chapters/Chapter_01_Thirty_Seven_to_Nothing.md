@@ -4,11 +4,11 @@
 
 On the Canglan continent, a person who wanted to become a martial artist had to awaken a martial soul first. Only with a martial soul could a person draw in the spiritual energy of heaven and earth and cultivate.
 
-There were countless kinds of martial souls: beasts, weapons, plants, fire, even stranger things. All of them were graded Heaven, Earth, Mystic and Yellow, and each grade had ten 品. The higher the grade, the faster a person cultivated, the stronger he became, and the greater his future.
+There were countless kinds of martial souls: beasts, weapons, plants, fire, even stranger things. All of them were graded Heaven, Earth, Mystic and Yellow, and each grade had ten ranks. The higher the grade, the faster a person cultivated, the stronger he became, and the greater his future.
 
 On this day, in Linshui City of the Luohe Kingdom, the Qin family was holding its martial soul awakening ceremony.
 
-The Qin family's main hall was a tall hall of several storeys, red and gold, with a dark green tiled roof. A plaque over its doors read 秦府. Pagoda towers stood behind it.
+The Qin family's main hall was a tall hall of several storeys, red and gold, with a dark green tiled roof. A plaque over its doors read "Qin Manor". Pagoda towers stood behind it.
 
 In front of the hall was a square paved with stone, cracked in places. In the middle of the square stood a pitch-black altar. It was round. Steps went up to it on all four sides, its top was divided into segments around the centre, and a ring of light ran around it.
 
@@ -36,7 +36,7 @@ It was a phantom of light, fierce and savage. Its fur was white with black strip
 
 At that moment, every elder and disciple there felt a huge pressure.
 
-"This is…" The Second Elder froze for a moment. Then his face filled with excitement and he shouted, "Five yellow lights! Five! This is a Yellow fifth 品 martial soul! A Yellow fifth beast soul!"
+"This is…" The Second Elder froze for a moment. Then his face filled with excitement and he shouted, "Five yellow lights! Five! This is a Yellow fifth rank martial soul! A Yellow fifth beast soul!"
 
 The square exploded.
 
@@ -88,7 +88,7 @@ Qin Nan was not only famous in the Qin family. In Linshui City he was a legend.
 
 He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts, and at ten he began to train his fists. At eleven he killed a tiger with his bare hands. At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill.
 
-A powerful 武王 had once heard of him and said that this boy would awaken a Yellow fifth at the very least. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
+A powerful Martial King had once heard of him and said that this boy would awaken a Yellow fifth at the very least. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
 
 Now he walked out of the front rows toward the altar.
 
@@ -104,7 +104,7 @@ He got up from the dirt and said, "That's one."
 
 From then on, whenever Qin Nan was on the practice ground, Qin Yan was there too, with a wooden saber, and later with a plain iron one. Thirty-seven fights in eight years. Thirty-seven losses. The main-line youths laughed and called him "the young master's whetstone". The last fight was a month ago. Qin Nan used his new saber technique for the first time, and Qin Yan still lost. But for the first time in eight years, he made Qin Nan take one step back.
 
-Qin Yan had always believed that Qin Nan had everything: talent, fame, pills whenever he wanted them, a 武王's forecast, and a father who never had to bow to anyone.
+Qin Yan had always believed that Qin Nan had everything: talent, fame, pills whenever he wanted them, a Martial King's forecast, and a father who never had to bow to anyone.
 
 Wisps of white light floated up from under the altar and went into Qin Nan's body. Golden light began to gather in his cupped hands. At once the crowd began to buzz.
 
@@ -148,7 +148,7 @@ Even Changkong, who had been cursing him a moment ago, stood with his mouth open
 
 Qin Nan opened his eyes and looked at the stunned faces around him, one by one.
 
-"The Red Flame Blade. A Yellow first 品 martial soul…" he thought. "As expected."
+"The Red Flame Blade. A Yellow first rank martial soul…" he thought. "As expected."
 
 He took the blade back into his body. There was no despair on his face at all. For an instant something like joy flashed at the corner of his eyes, and then it was gone. He looked calm, and his shoulders did not drop.
 
@@ -266,7 +266,7 @@ In its right hand it held a single-edged saber, the Scarlet Flame Saber. The bla
 
 He lifted his right hand. The figure behind him lifted its right hand. He grinned, and the figure grinned the same crooked grin.
 
-"Seven yellow lights," the Second Elder said, stunned. "A Yellow seventh 品… and in the shape of a man…"
+"Seven yellow lights," the Second Elder said, stunned. "A Yellow seventh rank… and in the shape of a man…"
 
 "It has his face!" someone shouted. "It has his face!"
 
@@ -280,7 +280,7 @@ In the time it takes to drink a cup of tea, the rushing stopped. Then a string o
 
 The Second Elder's mouth fell open. He could feel the boy's breath change.
 
-"淬体一重…" he said. "He has broken through to 淬体一重. On the altar!"
+"The first level of Body Tempering…" he said. "He has broken through to the first level of Body Tempering. On the altar!"
 
 The square exploded again, louder than for the tiger.
 
@@ -332,15 +332,15 @@ He sat cross-legged in the courtyard. The Red Flame Blade rose slowly from behin
 
 As the energy entered his body, he shook slightly. His pale face turned red, like the face of a man who had drunk wine.
 
-The first realm of cultivation was the Body Tempering realm, 淬体境, which had ten levels. As the name said, it meant drawing in spiritual energy to temper the body: skin and flesh first, then sinew and bone, then the organs, then the blood.
+The first realm of cultivation was the Body Tempering realm, which had ten levels. As the name said, it meant drawing in spiritual energy to temper the body: skin and flesh first, then sinew and bone, then the organs, then the blood.
 
-Time passed slowly. Only after more than three 时辰 did Qin Nan open his eyes. A row of fine sweat stood on his forehead.
+Time passed slowly. Only after more than three double-hours did Qin Nan open his eyes. A row of fine sweat stood on his forehead.
 
 "So the grade of a martial soul really does matter…"
 
 He took the Red Flame Blade into his hand and looked at it, and smiled bitterly.
 
-Three 时辰, and he had gained nothing at all. In three 时辰, Changkong might already break through to the first level of Body Tempering.
+Three double-hours, and he had gained nothing at all. In three double-hours, Changkong might already break through to the first level of Body Tempering.
 
 Then the bitter smile turned into a real one.
 
@@ -366,7 +366,7 @@ He stopped smiling. He held the Red Flame Blade in his hand and took a deep brea
 
 "Now. I'll use this blade as the sacrifice."
 
-His face became grave, and he began to chant an old incantation. It was called the Soul Offering Art, 献魂术, and it had appeared in his head on the day of the lightning. As the name said, it was an art for sacrificing your own martial soul. It needed no spiritual energy and asked no price.
+His face became grave, and he began to chant an old incantation. It was called the Soul Offering Art, and it had appeared in his head on the day of the lightning. As the name said, it was an art for sacrificing your own martial soul. It needed no spiritual energy and asked no price.
 
 Black light slowly came up on his palm. Then it turned thick and sticky, like a pool of black water pressing in on itself. Lines of blue script appeared in the air around him.
 
@@ -394,11 +394,11 @@ His eyes went wide and filled with red veins. He could not even say the word "pa
 
 Not long after, what had happened at the ceremony spread through the whole Qin family and out across Linshui City.
 
-On the street, a banner with the character 茶 hung outside a teahouse under a string of red lanterns. Inside, men in plain blue and khaki robes sat round a table with their teacups and talked of nothing else.
+On the street, a banner with the word "Tea" hung outside a teahouse under a string of red lanterns. Inside, men in plain blue and khaki robes sat round a table with their teacups and talked of nothing else.
 
 "Linshui's first genius, Qin Nan, awakened a Yellow first martial soul!"
 
-"Qin Nan was the boy a 武王-level expert said was a genius! How is that possible?"
+"Qin Nan was the boy a Martial King-level expert said was a genius! How is that possible?"
 
 "Nothing is impossible! Has Linshui seen too few geniuses fall?"
 
@@ -424,7 +424,7 @@ When the last visitor had gone, Qin Shou shut the gate and sat down at the table
 
 "That they want something."
 
-"They want you." His father looked up. "A Yellow seventh in a branch house, at 淬体一重 before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up."
+"They want you." His father looked up. "A Yellow seventh in a branch house, at the first level of Body Tempering before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up."
 
 Qin Yan sat down across from him.
 

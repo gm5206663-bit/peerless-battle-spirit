@@ -23,7 +23,7 @@ Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with 
 | 13 | ten martial skills | the Ledger Winter: his father's bow | C007, O021 |
 | 14 | struck by a red lightning while sheltering from rain in the Longhu Mountains, unhurt; the God of War Soul lodges in him | sees the red lightning from the near slopes; breaks Qin Xiao's nose; Drifting Step | C008, C024, C052, O023 |
 | 15 | — | kills a demon wolf alone; Old Notch | O019 |
-| 16 | a saber technique of his own (grade contested); a 武王's forecast names him Linshui's first genius | Tally 37: Qin Nan steps back once | C007, C011, C031, O022 |
+| 16 | a saber technique of his own (grade contested); a Martial King's forecast names him Linshui's first genius | Tally 37: Qin Nan steps back once | C007, C011, C031, O022 |
 
 ## The ceremony day and the days after (novel order, read)
 
@@ -31,18 +31,18 @@ Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with 
 |---|---|---|
 | Day 0, the hall | Changkong: five rays, white tiger. Qin Nan: one ray, Red Flame Blade; the hall turns; he walks out alone | C005, C009, C023 |
 | Day 0, that night | Qin Nan, alone in his courtyard, sacrifices the Red Flame Blade and wakes the God of War Soul; faints | C023 |
-| Day 0 in our story (Ch01, draft) | the same hall, plus: Qin Yan calls the Tally aloud (D01); Qin Shi 黄三, Qin Wan 黄二; seven yellow lights for Qin Yan (D02); his soul draws energy at once and he breaks through to 淬体一重 on the altar (D04, O028); Qin Lu bows to Qin Shou; that night Lin Su's tea jar is left on Qin Nan's step (D03) | D01–D04, O009, O016, O028 |
-| Day 1 | the soul reads Yellow sixth; 淬体一重; resource day: ten pills, Yellow seventh; Qin Xiao smashes the gate | C025, C026, C030 |
+| Day 0 in our story (Ch01, draft) | the same hall, plus: Qin Yan calls the Tally aloud (D01); Qin Shi Yellow third rank, Qin Wan Yellow second rank; seven yellow lights for Qin Yan (D02); his soul draws energy at once and he breaks through to Body Tempering level one on the altar (D04, O028); Qin Lu bows to Qin Shou; that night Lin Su's tea jar is left on Qin Nan's step (D03) | D01–D04, O009, O016, O028 |
+| Day 1 | the soul reads Yellow sixth; Body Tempering level one; resource day: ten pills, Yellow seventh; Qin Xiao smashes the gate | C025, C026, C030 |
 | Day 1–2 | the pavilion; Qin Yu; the Thunder Saber manual; Qin Tian at the repaired gate; the 500-pill ask | C029, C030 |
-| Days 2–8 | 淬体二重, 三重; the meeting: 1000 asked, 500 settled, the head's allotment given up | C028, C033 |
-| Days 8–13 | the Longhu Mountains, five days: the saber manual takes; the 斑斓虎 (三阶, C077) and the demon ape; the spirit pool; 淬体四重; kills Qin Xiao and Qin Yu (ch.8); kills Fang Xue, the Fang head's youngest daughter (ch.11); a 武王's palm print gives first 人刀合一 (ch.11) | C032, C033, C035, C049, C059, C077 |
-| ~day 15 ("half a month" after the awakening, ch.14) | the monthly meeting: Changkong announced 内定 for Xuanling, the sect due in five days (C060); the impeachment motion; Qin Nan breaks the door at 淬体四重 and breaks Changkong with one cut; Tie San's resentment, then his apology (ch.12–18). Qin Tian's tenure: five years by his word, ten-odd by the narration, never averaged (C057) | C027, C028, C034, C057, C060 |
-| ~day 15–18 | three days and nights of cultivation; the soul reads 黄八; 淬体五重; Tie San's notes, 刀意 (ch.19–20). Bai Heng in fact comes in three days, not five, which only the Fang know (C060) | C060 |
+| Days 2–8 | Body Tempering level two, level three; the meeting: 1000 asked, 500 settled, the head's allotment given up | C028, C033 |
+| Days 8–13 | the Longhu Mountains, five days: the saber manual takes; the Striped Tiger (third-tier, C077) and the demon ape; the spirit pool; Body Tempering level four; kills Qin Xiao and Qin Yu (ch.8); kills Fang Xue, the Fang head's youngest daughter (ch.11); a Martial King's palm print gives first man and saber as one (ch.11) | C032, C033, C035, C049, C059, C077 |
+| ~day 15 ("half a month" after the awakening, ch.14) | the monthly meeting: Changkong announced chosen in advance for Xuanling, the sect due in five days (C060); the impeachment motion; Qin Nan breaks the door at Body Tempering level four and breaks Changkong with one cut; Tie San's resentment, then his apology (ch.12–18). Qin Tian's tenure: five years by his word, ten-odd by the narration, never averaged (C057) | C027, C028, C034, C057, C060 |
+| ~day 15–18 | three days and nights of cultivation; the soul reads Yellow eighth rank; Body Tempering level five; Tie San's notes, saber intent (ch.19–20). Bai Heng in fact comes in three days, not five, which only the Fang know (C060) | C060 |
 | ~day 18 | the selection at the Fang compound, thirty a side, lots, no rule against killing (C065); Qin Hai forfeits (C061); Qin Li crippled (C066); the Fang geniuses killed; Changkong kneels (C067); every elder and steward defects (C068); eight lights; the verdict and exile (C069) | C036, C061, C065–C069 |
 | ~day 19 | Qin Nan leaves for the sect with Xiao Qingxue and Bai Heng (ch.33) | C036 |
-| + three months | Qin Nan returns at 先天六重; the Qin have swallowed the Fang; 秦城 (C070) | C070 |
+| + three months | Qin Nan returns at Innate level six; the Qin have swallowed the Fang; Qin Cheng (C070) | C070 |
 
-Manhua staging of the night: the sacrifice in his paved courtyard under a daylight sky (C042); three 时辰 of cultivation before it and three hours to 淬体一重 after (C043). The ten pills: "only my father could have" (manhua), "the head forced them through" (Qin Yu), "from Qin Tian's own stipend" (donghua recap): never averaged (C045).
+Manhua staging of the night: the sacrifice in his paved courtyard under a daylight sky (C042); three double-hours of cultivation before it and three hours to Body Tempering level one after (C043). The ten pills: "only my father could have" (manhua), "the head forced them through" (Qin Yu), "from Qin Tian's own stipend" (donghua recap): never averaged (C045).
 
 Day counts are approximate from the chapters' own "three days", "two days", "half a month" (INFERENCE from ch.3–33, read in full). Qin Yan enters on day 0 after Qin Nan (O016, O020).
 

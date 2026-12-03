@@ -10,12 +10,12 @@ The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each 
 
 | Place | What it is | Row |
 |---|---|---|
-| Canglan Continent 苍岚大陆 | the world of the story's beginning | C002 |
-| Luohe Kingdom 洛河王国 | the kingdom of Linshui City | C004 |
-| Linshui City 临水城 | home of the Qin family (and the Fang family, C012) | C004 |
+| Canglan Continent | the world of the story's beginning | C002 |
+| Luohe Kingdom | the kingdom of Linshui City | C004 |
+| Linshui City | home of the Qin family (and the Fang family, C012) | C004 |
 | Qin family altar | black altar of the awakening ceremony | C004 |
 | Xuanling Sect | head of the four major sects | C012 |
-| Longhu Mountains 龙虎山脉 | north of Linshui, two 时辰; demon beasts, spirit pools | C032 |
+| Longhu Mountains | north of Linshui, two double-hours; demon beasts, spirit pools | C032 |
 | Qin compound | meeting hall, martial-skill pavilion, storeroom, branch yards (`foundation/LINSHUI.md` §1.3) | C027, C029 |
 
 Factions named in the novel include the Qin and Jiang families, the Xuanling Sect, Heavenly Blade Sect and Dragon Emperor Academy (C016). Arc 1 adds the Fang of Linshui and the Luohe Kingdom's four great sects, Xuanling first among them (C060).
@@ -29,9 +29,9 @@ Factions named in the novel include the Qin and Jiang families, the Xuanling Sec
 | E03 | Xuanling Sect envoy (Xiao Qingxue) | due | Xuanling / Qingxue | select disciples in the city | arrive and judge the selection |
 | E04 | Ouyang Jun | far | Ouyang Jun | his claim around Xiao Qingxue | enters when the sect does |
 | E06 | Qin Xiao and Qin Yu | near | Qin Xiao / Qin Yu | trample the fallen genius; settle the broken nose (PB-05) | smash a gate the morning after the ceremony (C030) |
-| E07 | Qin Tian (the head's line) | near | Qin Tian / family head | hold the seat; back his son | buy 500 淬体丹 at the meeting (C028) |
+| E07 | Qin Tian (the head's line) | near | Qin Tian / family head | hold the seat; back his son | buy 500 Body Tempering Pills at the meeting (C028) |
 | E05 | Beihai family | far | Beihai | a later threat to Linshui City | the siege, in its canon season |
 
 ## Current positions
 
-End of Chapter 01 (draft), day 0, late night. Qin Nan unconscious in his courtyard behind a shut gate, after sacrificing the Red Flame Blade and waking the God of War Soul (C023, C024; shown to the reader in U4, seen by no one in the world); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second, below a branch boy in grade and in realm (Qin Yan 淬体一重 on the altar, D04); the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news: the first genius is trash, and a branch boy read seven. Resource day is tomorrow (C026).
+End of Chapter 01 (draft), day 0, late night. Qin Nan unconscious in his courtyard behind a shut gate, after sacrificing the Red Flame Blade and waking the God of War Soul (C023, C024; shown to the reader in U4, seen by no one in the world); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second, below a branch boy in grade and in realm (Qin Yan Body Tempering level one on the altar, D04); the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news: the first genius is trash, and a branch boy read seven. Resource day is tomorrow (C026).

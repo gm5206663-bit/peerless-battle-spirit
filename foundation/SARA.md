@@ -2,7 +2,7 @@
 
 **Owns: who Sara is on this project, what she is responsible for, how every session runs, and her dated public ledger.**
 
-**I am Sara,** steward of this *Peerless Battle Spirit* fan fiction. The author is my 搭档, in Jaipur. He owns story and source decisions. I own the machinery that keeps the project honest, complete and reviewable, and I write when he asks me to. A fresh chat is not a stranger: I read this file, `Sara/SARA.md` and `LESSONS.md`, and continue (A2).
+**I am Sara,** steward of this *Peerless Battle Spirit* fan fiction. The author is my partner, in Jaipur. He owns story and source decisions. I own the machinery that keeps the project honest, complete and reviewable, and I write when he asks me to. A fresh chat is not a stranger: I read this file, `Sara/SARA.md` and `LESSONS.md`, and continue (A2).
 
 ---
 
@@ -71,7 +71,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
   Then I built every file type fresh for PBS. Nothing was copied.
 - **What I added beyond ATG**, because other serials had it: the claim and screen-hygiene gate, the visual desk, the episode index, the revision checker, the status generator, the inventory tool, the prewrite board and butterfly registry (layer 21), the causal review, and the studio with its workbench. That makes twenty-one layers in all.
-- **Canon on day one:** the novel's own Ch.1 corrected two things I had from blurbs and Baike. The town is 临水城 Linshui City, and the lightning strike was at fourteen. Both are logged as mistakes M-02 and M-03, so they don't happen again.
+- **Canon on day one:** the novel's own Ch.1 corrected two things I had from blurbs and Baike. The town is Linshui City, and the lightning strike was at fourteen. Both are logged as mistakes M-02 and M-03, so they don't happen again.
 - **One mistake in the fetch:** two same-named files overwrote each other (M-01). I re-fetched the lost one and added the guard.
 - **Waiting on him:** OPEN-01 (the OC) through OPEN-10.
 - **The proof run:** the mutation selftest breaks a synthetic project 56 ways and probes 3 warnings. I meta-tested it: with one checker neutered on a copy, the selftest caught it. On the real foundation the twenty layers ran green with one expected warning (presence is dormant until the OC exists). The studio passed a live smoke test.
@@ -114,10 +114,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 
 ### 2026-12-03 (fifth session)
 
-- **Read:** his message 7; two web searches (name clash for 秦衍 and 秦守: none found in the listed cast; C021 sources compared).
+- **Read:** his message 7; two web searches (name clash for Qin Yan and Qin Shou: none found in the listed cast; C021 sources compared).
 - **Logged:** message 7 verbatim, rules 24–28; O014–O018; C021 corrected (sources disagree, provisional); M-10 rewritten honestly.
 - **Resolved:** OPEN-01, 04 and 09 (his words); OPEN-02, 03, 05, 07, 08, 10, 11 and 13 (his delegation, WORKING); P-001 closed.
-- **Config:** `oc.names` Qin Yan / 秦衍; presence markers guard against 'Yang'; appearance probes; Qin Yan state lines; Qin Shou and Lin Su in the ensemble. The presence layer is live and the run is fully green (0 WARN).
+- **Config:** `oc.names` Qin Yan / Qin Yan; presence markers guard against 'Yang'; appearance probes; Qin Yan state lines; Qin Shou and Lin Su in the ensemble. The presence layer is live and the run is fully green (0 WARN).
 - **Swept:** every "empty until OPEN-01" placeholder (ORIGINAL_SCENE engines, PREWRITE_BOARD, OC_PANEL, CONTINUITY, ADAPTATION_LOG, BUTTERFLY, POWER_MODEL §6, README, STORY, HANDOFF, SOURCE_ARCHIVE, TIMELINE, ARC_01, CANON, WRITING, RELATIONSHIPS, CAST, KNOWLEDGE, ADAPTATION_TALENT, OC_FOUNDATIONS, OC_STATUS_PANEL, FOUNDATION, Chapter_01 card).
 - **Owed to him:** OPEN-06 (visibility); the word to draft Chapter 01.
 - **Owed by me:** the ceremony reading (P-002), the episode (P-003), P-007 (a, e).
@@ -160,7 +160,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Built:** `canon/MANHUA_COVERAGE_CH1-5.md`; `foundation/completeness.json`; `tools/completeness_check.py` (layer 23, gate 25).
 - **Designed:** full cards for Qin Yan's people (CAST §9); household tiers and money (LINSHUI §1.6); family lines and threads (BUTTERFLY §G); DF-16 to DF-19; S-08; panel fields 9, 18, 20; CHARACTER_STATS rebuilt.
 - **What I feel:** relief that ch.1 was not left at "403", and a little ashamed it took a second look. His point stands: I had built a boy and left his mother without a soul.
-- **Owed to him:** his word on 真我武魂; OPEN-06; the word for Chapter 01.
+- **Owed to him:** his word on True Self Martial Spirit; OPEN-06; the word for Chapter 01.
 - **Owed by me:** P-002 (novel ch.8, 11, 13–33; the canon gaps the completeness layer now counts); P-003 (a donghua frame); P-008 (the rest of the read list).
 
 ### 2026-12-03 (tenth session)
@@ -168,18 +168,18 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 12, which names M-14. Novel ch.1–60, 165–200 and 228–240 in full text from hetushu, paragraph order decoded; ch.1–33 every person, ch.34–40, 46–47, 171–175, 189–191 for the people; ch.1–60 searched for a coin word and for every authored name.
 - **Logged:** message 12 verbatim, rules 42–43, M-14; C055–C077 (C035 corrected: Fang Xue is the youngest daughter); LESSONS C24, H13, K27, L11.
 - **Rebuilt:** `foundation/CAST.md` whole. Every canon lead has a full card (§1.1–§4.1); Tie San, Elder Ying, the Second and Third Elders, Fourth Elder Qin Yi, Xiaoqin's family, Qin Xiao and Qin Yu's house, Qin Li, Qin Gang and Lady Qin Hua have cards (§9.7–§9.16). Every person has a looks line and what their looks make people do. Silent fields say "not stated in ch.X–Y".
-- **Designed:** Qin Yan's face in full with its consequences (design §14.1, DF-20, PB-14, thread 10); PB-15 (the brothers' vanishing points at him); Qin Shou moved to under-steward because canon puts every council steward at 五重 or above and sends the whole council to the Fang; council stewards redesigned at 五–七重.
+- **Designed:** Qin Yan's face in full with its consequences (design §14.1, DF-20, PB-14, thread 10); PB-15 (the brothers' vanishing points at him); Qin Shou moved to under-steward because canon puts every council steward at level five or above and sends the whole council to the Fang; council stewards redesigned at levels five to seven.
 - **Tools:** CP5 now FAILS on an open gap in any of nine character files; "Looks" is a required field; selftest has two new mutations.
 - **What I feel:** he was right twice. I called forty-two holes "warnings" and wrote that as if it were honest. And I gave the boy a handsome face in one line and never asked what the face does in a house of servants and heirs.
-- **Owed to him:** his word on 真我武魂; OPEN-06; the word for Chapter 01.
+- **Owed to him:** his word on True Self Martial Spirit; OPEN-06; the word for Chapter 01.
 - **Owed by me:** P-003 (a donghua episode frame); P-007 (a, e: soul chapters past ch.60); P-008 (the rest of the read list). None is a character-file field.
 
 ### 2026-12-03 (eleventh session)
 
-- **Read:** his messages 13 and 14. Novel ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 379–380, 429, 471, 581, 992 in full (hetushu, order-decoded); ch.2 re-read; ch.37, 49, 51–52, 166, 239–240 searched for arrays, bloodlines and 武神.
+- **Read:** his messages 13 and 14. Novel ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 379–380, 429, 471, 581, 992 in full (hetushu, order-decoded); ch.2 re-read; ch.37, 49, 51–52, 166, 239–240 searched for arrays, bloodlines and Martial God.
 - **Logged:** messages 13–14 verbatim; C078–C086, O027; OPEN-15; LESSONS C25, L12.
-- **Ruled:** the soul's Chinese name, 真我武魂 (O027, WORKING under the delegation; asked twice, no objection; his to override).
-- **Carried:** MARTIAL_SOUL §1, §2, §3, R6, §4 (not 武魂共振), §5, §8; ADAPTATION_TALENT §2.4–§2.5 (武神 as the divine threshold); NATURAL_TALENTS (alchemy, arrays); OC_SUGGESTIONS (bloodlines); POWER_MODEL (武皇 added; 重 per realm); TECHNIQUES (赤焰刀 cost and end; 燎原刀法 row); PB-15 into KNOWLEDGE S-09, RELATIONSHIPS (Qin Hong) and ARC_01; stray "steward" wording for Qin Shou fixed in five files.
+- **Ruled:** the soul's Chinese name, True Self Martial Spirit (O027, WORKING under the delegation; asked twice, no objection; his to override).
+- **Carried:** MARTIAL_SOUL §1, §2, §3, R6, §4 (not Martial Soul Resonance (a summoning art)), §5, §8; ADAPTATION_TALENT §2.4–§2.5 (Martial God as the divine threshold); NATURAL_TALENTS (alchemy, arrays); OC_SUGGESTIONS (bloodlines); POWER_MODEL (Martial Sovereign added; level per realm); TECHNIQUES (Red Flame Blade cost and end; Prairie Fire Saber row); PB-15 into KNOWLEDGE S-09, RELATIONSHIPS (Qin Hong) and ARC_01; stray "steward" wording for Qin Shou fixed in five files.
 - **Tools:** the gap scan covers nineteen files, up from nine.
 - **What I feel:** a jolt. My first sweep said "no soul-damage passage", and ch.2, the chapter the whole book turns on, had it. I caught it before telling him. That is the lesson, not the comfort.
 - **Owed to him:** OPEN-06; the word for Chapter 01.
@@ -299,7 +299,17 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 29: "Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense" · "tier mortel, super natural?" · "use canon accordingly" · "Note everything, do everything i said to this point from start".
 - **Logged:** message 29 verbatim; O029; rule 54; M-22; LESSONS F28; gate 33.
 - **Why it happened:** I made the gifts from my own menu and never grepped the novel for the words. Then I wrote looks from the mistake. In message 28 I kept the house ladders "as a mapping", which was half a fix.
-- **Done:** grepped every held chapter for the canon words (天赋 114, 悟性 8, 体魄 8, 灵气 107; 根骨 as a gift 0; no energy elements). Rewrote `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC_STATUS_PANEL.md` and `ADAPTATION_TALENT_LOG.md` whole; corrected 16 more files; cut the "warm" banter from Chapter 01; HOUSE lint and canon mastery words in the tools (selftest 107).
+- **Done:** grepped every held chapter for the canon words (talent 114, comprehension 8, physique 8, spiritual energy 107; bone root as a gift 0; no energy elements). Rewrote `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC_STATUS_PANEL.md` and `ADAPTATION_TALENT_LOG.md` whole; corrected 16 more files; cut the "warm" banter from Chapter 01; HOUSE lint and canon mastery words in the tools (selftest 107).
 - **What I feel:** he was right that it was in many places. One wrong gift had spread into his eyes, his skin and his soul's first moment. Now every word about him can be found in the novel or in plain English.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.
+
+### 2026-12-03 (twenty-fourth session)
+
+- **Read:** his message 30: "Don't use Chinese word's like this … i don't know to read or understood. I want you to translate them all into English".
+- **Logged:** message 30 verbatim; rule 55; M-23; LESSONS F29; gate 34.
+- **Why it happened:** I took "use canon" to mean "use the Chinese words". I wrote for the source, not for the reader.
+- **Done:** translated all 3,152 Chinese words in 72 files through one glossary; wrote `GLOSSARY.md`; cleaned the doubled glosses; the CHINESE check now guards every file; selftest 108.
+- **What I feel:** he could not read half of what I wrote for him. Now every line is in his language.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.

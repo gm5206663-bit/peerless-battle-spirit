@@ -22,10 +22,10 @@ Each canon scene has an owner: who acts, who finds, who wins, who speaks the lin
 
 | Arc 1 scene (row) | Owner | What Qin Yan may do | What he may never take |
 |---|---|---|---|
-| The reading that falls: one ray, 黄一 (C009) | Qin Nan | be in the hall, see it, and (by ceremony order, O016) awaken after it | the fall itself, the hidden joy, the walk-out (C023) |
-| 献魂术 that night (C023, C024) | Qin Nan, alone | nothing. The gate is dark to him (PB design); he never learns of it in Arc 1 (KNOWLEDGE S-01) | any witness, help or knowledge |
-| Qin Xiao at the gate; 崩拳 breaks the blade (C030) | Qin Nan | be near, or arrive late, if a cause puts him there | the win, the blow, the line |
-| The pavilion; Elder Ying; choosing 惊雷刀法 (C029, C031) | Qin Nan | be on another floor on his own business (first-floor rights) | the choice of the skill, Ying's regard |
+| The reading that falls: one ray, Yellow first rank (C009) | Qin Nan | be in the hall, see it, and (by ceremony order, O016) awaken after it | the fall itself, the hidden joy, the walk-out (C023) |
+| Soul Offering Art that night (C023, C024) | Qin Nan, alone | nothing. The gate is dark to him (PB design); he never learns of it in Arc 1 (KNOWLEDGE S-01) | any witness, help or knowledge |
+| Qin Xiao at the gate; Collapsing Fist breaks the blade (C030) | Qin Nan | be near, or arrive late, if a cause puts him there | the win, the blow, the line |
+| The pavilion; Elder Ying; choosing Startling Thunder Saber (C029, C031) | Qin Nan | be on another floor on his own business (first-floor rights) | the choice of the skill, Ying's regard |
 | The 500 pills; Qin Tian gives up his 15 (C028) | Qin Nan and Qin Tian | be outside the hall; hear it as gossip; his father may be in the room as a steward (O021) | the demand, the father's sacrifice |
 | Longhu: waterfall, ape, spirit pool (C032, C033) | Qin Nan | his own Longhu business, by his own causes (S-05 history) | the pool, the breakthroughs |
 | Fang Xue's guards (C035) | Qin Nan | nothing unless a paid cause puts him on the road | the kill |
@@ -62,13 +62,13 @@ PBS is Qin Nan's story with an OC added. It is not an OC story with Qin Nan as a
 
 Source: SL3 Realm Gap Law (v2.91, corrected after an absolute rule proved wrong).
 
-Each 重 of 淬体 is a step. 淬体 → 先天 and 先天 → 武王 are walls, qualitative changes (C033, POWER_MODEL). A lower-realm fighter who wins **must pay for it on the page**: a soul grade, a rising God of War Soul, saber intent, a skill out of its class, terrain, a trick held back. Canon does this constantly: Qin Nan at 淬体一重 breaks a 黄三 boy's blade (C030), and at 淬体四重 he kills three 淬体三重 guards who are working together (C035). **What is never allowed:** a win for no reason, or rank read off like a scoreboard. Qin Yan is held to the same law in both directions. When he wins up, the cost and the cause are on the page. When he loses, the loss is real.
+Each level of Body Tempering is a step. Body Tempering → Innate and Innate → Martial King are walls, qualitative changes (C033, POWER_MODEL). A lower-realm fighter who wins **must pay for it on the page**: a soul grade, a rising God of War Soul, saber intent, a skill out of its class, terrain, a trick held back. Canon does this constantly: Qin Nan at Body Tempering level one breaks a Yellow third rank boy's blade (C030), and at Body Tempering level four he kills three Body Tempering level three guards who are working together (C035). **What is never allowed:** a win for no reason, or rank read off like a scoreboard. Qin Yan is held to the same law in both directions. When he wins up, the cost and the cause are on the page. When he loses, the loss is real.
 
 ## L6 · The receiver law: romance comes from causes, never copied or swapped
 
 Source: SL3 Receiver Law v2; his ruling of no pairing in Arc 1 (★ accepted).
 
-Qin Nan's canon relationships (江碧兰, 薛梦瑶, 妙妙, C021; the maid 小琴/小晴, C038) belong to Qin Nan and to canon's later arcs. When canon brings a romance beat:
+Qin Nan's canon relationships (Jiang Bilan, Xue Mengyao, Miaomiao, C021; the maid Xiao Qin/Xiao Qing, C038) belong to Qin Nan and to canon's later arcs. When canon brings a romance beat:
 - do not copy it;
 - do not swap Qin Yan into it;
 - ask what these people, given our causes, would actually do, and write that.
@@ -79,7 +79,7 @@ Qin Yan has no pairing in Arc 1. Any later pairing grows from a scene, never fro
 
 Source: SL3 Adaptation Talent refinements; house Master Foundation.
 
-Every consolidated gain must change later perception, difficulty, speed, cost or tactics on the page. A gain that changes nothing afterwards was never real. This applies to the Talent's results (`ADAPTATION_TALENT_LOG.md`), each 重, each new skill row (`TECHNIQUES.md`) and each change in standing. Overload needs a traceable excess (an incompatible change, too few resources, damaged channels). It is never a convenient dramatic weakness.
+Every consolidated gain must change later perception, difficulty, speed, cost or tactics on the page. A gain that changes nothing afterwards was never real. This applies to the Talent's results (`ADAPTATION_TALENT_LOG.md`), each level, each new skill row (`TECHNIQUES.md`) and each change in standing. Overload needs a traceable excess (an incompatible change, too few resources, damaged channels). It is never a convenient dramatic weakness.
 
 ## L8 · The symmetry clause: forcing divergence is the same disease as forcing canon
 

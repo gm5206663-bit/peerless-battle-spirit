@@ -17,21 +17,21 @@ His words: "you should write in canon style (style) simple, clean and clear and 
 | Paragraph length | 39–44 characters on average (about 60–70 paragraphs a chapter) | one to three short sentences a paragraph |
 | Sentence length | 32–36 characters | plain sentences, about 10–16 words |
 | Dialogue share | 12–29% of the text | talk carries much of each chapter |
-| Figurative markers (如同 / 仿佛 / 犹如 / 好像 / 宛如 / 似乎 / 一般 / 像是) | 1.6–3.4 per 1000 characters, an over-count, since 一般 is often literal | at most 3 similes or impressions per 1000 narration words (`lint_prose.py` FIGURATIVE) |
+| Figurative markers ("like" / "as though" / "like" / "as if" / "as if" / "seemed" / ordinary / "as if") | 1.6–3.4 per 1000 characters, an over-count, since ordinary is often literal | at most 3 similes or impressions per 1000 narration words (`lint_prose.py` FIGURATIVE) |
 
 **How the canon writes (each seen in ch.1–2):**
-1. **States the scene:** 只见到… ("He saw…" / "There, on the altar…"). Who is there, and what they are, in one plain line: 这名弟子，名为秦长空，乃秦家大长老之子 ("This disciple was Qin Changkong, the son of the Great Elder").
-2. **Names the feeling on the face:** 脸上露出了抹狂喜之色 ("his face showed wild joy"); 脸色极其难看 ("his face looked terrible").
-3. **Explains the stakes in narration:** 要知道黄级五品的武魂…三年难得出现一次 ("You had to know: a Yellow fifth appeared once in three years"). 毕竟… ("After all…").
-4. **Crowd lines stacked, then "…":** "什么？黄级五品的武魂？" / "天啊…" / "……".
-5. **Shock as plain questions:** 一道黄光？黄级一品的武魂？这怎么可能？ ("One yellow light? A Yellow first? How was that possible?").
-6. **Thoughts in plain words:** 秦南心中暗道 ("Qin Nan thought to himself"), then the thought.
-7. **Stock comparisons only, and rarely:** 就好像是一枚惊雷一般 ("like a thunderclap").
+1. **States the scene:** only saw… ("He saw…" / "There, on the altar…"). Who is there, and what they are, in one plain line: This disciple, named Qin Changkong, is the son of the Qin family's Great Elder ("This disciple was Qin Changkong, the son of the Great Elder").
+2. **Names the feeling on the face:** a look of wild joy showed on his face ("his face showed wild joy"); "his face looked terrible".
+3. **Explains the stakes in narration:** You must know, a Yellow fifth rank martial soul…seen hardly once in three years ("You had to know: a Yellow fifth appeared once in three years"). after all… ("After all…").
+4. **Crowd lines stacked, then "…":** "What? A Yellow fifth rank martial soul?" / "Heavens…" / "…".
+5. **Shock as plain questions:** One yellow light? A Yellow first rank martial soul? How is that possible? ("One yellow light? A Yellow first? How was that possible?").
+6. **Thoughts in plain words:** Qin Nan said to himself ("Qin Nan thought to himself"), then the thought.
+7. **Stock comparisons only, and rarely:** just like a clap of thunder ("like a thunderclap").
 
 **How the canon opens a chapter (rule 49, message 23):**
-- ch.1: a world rule (在苍岚大陆，若想要成为武者…), then the place and the event (此时，洛河王国，临水城，秦家，正在举行着武魂觉醒仪式), then the people on the altar.
-- ch.2: straight on from the event (全场沉默了数个呼吸时间).
-- ch.3 and ch.6: a time marker (翌日，清晨…; 接下来的几天…).
+- ch.1: a world rule (On the Canglan Continent, to become a martial artist…), then the place and the event (At this time, in the Luohe Kingdom, in Linshui City, the Qin family was holding its martial soul awakening ceremony), then the people on the altar.
+- ch.2: straight on from the event (The whole hall was silent for several breaths).
+- ch.3 and ch.6: a time marker (The next day, early morning…; In the next few days…).
 - ch.4, ch.5 and ch.7: the protagonist's situation, carried on from the last chapter.
 
 For us: the world, the place, the time or the canon event comes first. Qin Yan enters inside it, never in the first line (`lint_prose.py` OPENING).

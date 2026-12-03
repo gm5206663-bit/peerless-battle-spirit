@@ -12,12 +12,12 @@
 |---|---|---|
 | `ARC_01.md` | the arc plan: canon span → our chapters, bends, panels | each chapter card |
 | `CAST.md` | the canon people of arc 1: who they are, what they want, their voice and panels | `WRITING.md` §3, §6; the cold read |
-| `OC.md` | the OC, Qin Yan 秦衍: profile, appearance, wants, voice law, never-list (O001–O018) | presence, voice, label checks |
+| `OC.md` | the OC, Qin Yan: profile, appearance, wants, voice law, never-list (O001–O018) | presence, voice, label checks |
 | `OC_HISTORY.md` | Qin Yan's sixteen years before page one: year by year against Qin Nan's canon years, home, routine, skills, body, possessions, knowledge, secrets, reputation, expectations, the morning state, and the §0 completeness card (O019–O026; M-11) | `RELATIONSHIPS.md`, `KNOWLEDGE.md`, `BUTTERFLY_REGISTRY.md` §P, `MARTIAL_SOUL.md` §7.1; `tools/coherence_check.py` OCCARD |
 | `LINSHUI.md` | the home ground of Arc 1: Qin family ranks, places, rules, calendar and pill economy; branch lines; Linshui City; the Longhu Mountains; the Fang family | `OC_HISTORY.md`, `WORLD_STATE.md`, `ARC_01.md` |
 | `ADAPTATION_TALENT.md` | the OC's Adaptation Talent in its PBS-world version: translation law, mechanics, limits, personality tie, growth, page rules, God of War Soul locks | every OC scene; `TECHNIQUES.md`; `KNOWLEDGE.md` S-02 |
 | `ADAPTATION_TALENT_LOG.md` | the Talent's milestone ledger (house §70 eight-part entries) and per-chapter Status Deltas | `OC_STATUS_PANEL.md` |
-| `NATURAL_TALENTS.md` | the OC's innate gifts, separate from the Talent: the gifts the novel names and his three (体魄, 刀法天赋, 悟性), delegated to Sara (O029) | `OC_FOUNDATIONS.md` |
+| `NATURAL_TALENTS.md` | the OC's innate gifts, separate from the Talent: the gifts the novel names and his three (physique, talent for the saber, comprehension), delegated to Sara (O029) | `OC_FOUNDATIONS.md` |
 | `MARTIAL_SOUL.md` | the OC's martial soul: True Self Martial Spirit with the Scarlet Flame Saber; the resonance law; grade; synergy map; ceremony butterflies | `OC_FOUNDATIONS.md` |
 | `OC_FOUNDATIONS.md` | the nine-way separation of the OC's foundations, how they influence one another, and which canon powers stay canon's | `OC.md`, `OC_STATUS_PANEL.md` |
 | `OC_STATUS_PANEL.md` | the full 34-row status panel (house §69) at each major checkpoint | `OC_PANEL.md` (the one-screen view) |

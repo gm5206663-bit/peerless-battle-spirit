@@ -22,6 +22,8 @@ FAIL
               canon's words; no Orders, tiers, 0-10 states, "substrate", "Maturity", and no withdrawn
               non-canon gift (rule 54, message 29: "use canon accordingly"). Blockquotes (his words)
               and lines that record a withdrawal are skipped.
+  CHINESE     no Chinese character in any project file (.md, .json, .py, .html): every term, name
+              and quote is written in English (rule 55, message 30: "translate them all into English").
   MODERN      config "modern_words": modern words, units, clock time and idioms the canon world
               does not have, in narration and dialogue alike (rule 53, message 28: "don't use
               morden style or anything, use canon style")
@@ -144,6 +146,23 @@ def run():
             if n > style.get("attribution_repeat_warn", 8):
                 rep.warn(f"ATTRIB {ch.name}: '{who} {verb}' ×{n} (F10)")
         rep.ok(f"{ch.name} linted")
+    han = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]+")
+    root = C.root() if hasattr(C, "root") else C.ROOT
+    for f in sorted(root.rglob("*")):
+        if not f.is_file() or f.suffix not in (".md", ".json", ".py", ".html", ".txt") or "__pycache__" in f.parts:
+            continue
+        try:
+            text = f.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        verbatim = f.name == "00_USER_INSTRUCTIONS_LOG.md"
+        for n, line in enumerate(text.split("\n"), 1):
+            if verbatim and line.startswith('"'):
+                continue  # his own words, kept exactly (rule: note every user word verbatim)
+            m = han.search(line)
+            if m:
+                rep.bad(f"CHINESE {f.relative_to(root)}:{n}: '{m.group(0)}' — write it in English (rule 55)")
+                break
     house = [(re.compile(l["pattern"], re.I), l["reason"]) for l in cfg.get("house_words", [])]
     for f in cfg.get("canon_terms_files", []):
         try:

@@ -1,6 +1,6 @@
-# ADAPTATION_TALENT — Qin Yan's Adaptation Talent, in the world of 绝世战魂
+# ADAPTATION_TALENT — Qin Yan's Adaptation Talent, in the world of Peerless Battle Spirit
 
-**Owns: what the Adaptation Talent is in the world of 绝世战魂, what it does to Qin Yan's body, soul, 灵气, pills and 武技, what it cannot do, what it costs, how it changed at his awakening, how it grows with his realm, and how it reaches the page. His natural gifts live in `NATURAL_TALENTS.md`; the list of everything he is built from lives in `OC_FOUNDATIONS.md`; his state now lives in `OC_STATUS_PANEL.md`; dated changes live in `ADAPTATION_TALENT_LOG.md`.**
+**Owns: what the Adaptation Talent is in the world of Peerless Battle Spirit, what it does to Qin Yan's body, soul, spiritual energy, pills and martial skill, what it cannot do, what it costs, how it changed at his awakening, how it grows with his realm, and how it reaches the page. His natural gifts live in `NATURAL_TALENTS.md`; the list of everything he is built from lives in `OC_FOUNDATIONS.md`; his state now lives in `OC_STATUS_PANEL.md`; dated changes live in `ADAPTATION_TALENT_LOG.md`.**
 
 <!-- SYNC: Chapter 01 -->
 
@@ -10,83 +10,83 @@
 >
 > **The author, 2026-12-03 (message 29):** "Second adaption telent tier mortel, super natural? what the hell going on" · "I clearly said you to don't use morden thing's here,use canon accordingly"
 
-**Labels.** USER: he is male and carries the Talent (O001); he is Qin Nan's age (O002); the Talent changes at his awakening, everything he has changes with it, and his soul draws 灵气 at once and he breaks through (O028). INFERENCE: sixteen at the ceremony (O003). WORKING: everything else here, designed by Sara under his delegation (O018), his to override.
+**Labels.** USER: he is male and carries the Talent (O001); he is Qin Nan's age (O002); the Talent changes at his awakening, everything he has changes with it, and his soul draws spiritual energy at once and he breaks through (O028). INFERENCE: sixteen at the ceremony (O003). WORKING: everything else here, designed by Sara under his delegation (O018), his to override.
 
-**How this file is written (rule 53, rule 54).** Only the words and things the world of 绝世战魂 has: 武魂, 品, 灵气, 真气, 淬体境 and its 重, 先天境 and the realms above, 体魄, 皮肉, 筋骨, 内脏, 血液, 丹田, 武技, 入门 · 小成 · 大成 · 圆满 · 入微, 刀意, 气势, 威压, 淬体丹, 炼化, 悟性, 天赋. No ladders, tiers, levels or numbers for the Talent itself. It has no stages with names. It is described by what it does to him, in the canon's words.
+**How this file is written (rule 53, rule 54).** Only the words and things the world of Peerless Battle Spirit has: martial soul, rank, spiritual energy, true energy, Body Tempering realm and its levels, Innate realm and the realms above, physique, skin and flesh, sinew and bone, internal organs, blood, dantian, martial skill, entry · small success · great success · perfection · subtle mastery, saber intent, momentum, pressure, Body Tempering Pill, refining, comprehension, talent. No ladders, tiers, levels or numbers for the Talent itself. It has no stages with names. It is described by what it does to him, in the canon's words.
 
 ---
 
 ## 0. The Talent in one paragraph
 
-On the Canglan Continent, a person becomes a cultivator by awakening a 武魂, and through it draws in the 灵气 of heaven and earth (C002). The world believes the 武魂's grade is fate: 天地玄黄, ten 品 each, and the higher the grade, the faster the cultivation and the greater the future (C003). Qin Yan carries something nobody in this world has a name for. Since before he was born, it has worked on him without a voice and without a will: his body, his mind and, from the ceremony on, his 武魂 and his cultivation. It does not give him a 武魂, a grade, a realm or a pill. **It makes everything he has and everything he does count for more, and it never stops.** In a world that believes the 武魂 decides everything, that is the whole story.
+On the Canglan Continent, a person becomes a cultivator by awakening a martial soul, and through it draws in the spiritual energy of heaven and earth (C002). The world believes the martial soul's grade is fate: Heaven, Earth, Mystic and Yellow, ten ranks each, and the higher the grade, the faster the cultivation and the greater the future (C003). Qin Yan carries something nobody in this world has a name for. Since before he was born, it has worked on him without a voice and without a will: his body, his mind and, from the ceremony on, his martial soul and his cultivation. It does not give him a martial soul, a grade, a realm or a pill. **It makes everything he has and everything he does count for more, and it never stops.** In a world that believes the martial soul decides everything, that is the whole story.
 
 ## 1. Identity
 
 | Line | Record | Label | Row |
 |---|---|---|---|
-| Holder | Qin Yan 秦衍, a Qin branch-line youth | USER | O001, O007, O014 |
+| Holder | Qin Yan, a Qin branch-line youth | USER | O001, O007, O014 |
 | Sex | male | USER | O001 |
 | Age | Qin Nan's age: sixteen at the Qin family awakening ceremony | USER + INFERENCE | O002, O003 |
 | World | Canglan Continent, Luohe Kingdom, Linshui City, the Qin family | CANON | C002, C004 |
 | Where the story leaves canon | the Linshui ceremony, after Qin Nan's reading | USER | O016 |
-| Now | end of Chapter 01 (draft): 真我武魂, Yellow seventh 品; 淬体一重, reached on the altar | USER + WORKING | O009, O028 |
+| Now | end of Chapter 01 (draft): True Self Martial Spirit, Yellow seventh rank; Body Tempering level one, reached on the altar | USER + WORKING | O009, O028 |
 | What he started with | the Talent; the Qin branch line; no special bloodline; his voice; his name; his family | USER | O007–O010, O014, O017 |
 
 ## 2. This world, and what the Talent does in it
 
 ### 2.1 What is true in this world (canon rows only)
 
-- **Everything goes through the 武魂.** 灵气 is drawn in through an awakened 武魂 (C002). Before the awakening a youth trains his body and learns 武技: Qin Nan killed a tiger barehanded at eleven and held ten 武技 at thirteen (C007). Nobody has a realm before the awakening (C029, C033).
-- **武魂 are graded and have kinds.** 天地玄黄, ten 品 each (C003). There are weapon 武魂 (the Red Flame Blade, C009) and beast 武魂 (the white tiger, C005). A Yellow fifth 品 is a top genius in Linshui, "once in three years" (C005).
+- **Everything goes through the martial soul.** spiritual energy is drawn in through an awakened martial soul (C002). Before the awakening a youth trains his body and learns martial skill: Qin Nan killed a tiger barehanded at eleven and held ten martial skills at thirteen (C007). Nobody has a realm before the awakening (C029, C033).
+- **Martial souls are graded and have kinds.** Heaven, Earth, Mystic and Yellow, ten ranks each (C003). There are weapon martial soul (the Red Flame Blade, C009) and beast martial soul (the white tiger, C005). A Yellow fifth rank is a top genius in Linshui, "once in three years" (C005).
 - **The ceremony is public.** It happens on a black altar before the family's disciples and elders, and each yellow light is counted aloud (C004, C005, C009).
-- **The grade sets the speed.** A 黄十 draws 灵气 about three times as fast as a 黄九 (ch.161, C078). A 黄十 has "a chance" at 武皇境; a 玄级 武魂 reaches it "without accident" (ch.180, C079).
-- **淬体境 tempers the 体魄 in order** (ch.6, C033): 皮肉 (skin and flesh), 筋骨 (sinew and bone), 内脏 (organs), 血液 (blood). Ten 重. Organ tempering is dangerous. Every 重 makes the 体魄 stronger.
-- **先天境 turns 灵气 into 真气:** "先天境，则是吸纳天地灵气，收为己用，化作自身真气" (ch.13).
-- **The realms named in what has been read:** 淬体境, 先天境, 武王境, 武宗境, 武皇境 (ch.13, 37, 166, 180, 191, 228). The full list is C006 (provisional).
-- **武技 have grades and mastery.** Low, middle and high grade (C029); mastery is 入门, 小成, 大成, 圆满, and 入微 above (ch.158). A 武技 can carry 刀意 (ch.158, 173).
-- **Pills are 炼化'd** (refined in the body) after they are swallowed (ch.3, ch.8). The 淬体丹 is the family's pill (C026).
-- **One 武魂 can press on another.** Changkong's white tiger came with a 压迫感 over the hall (ch.1). The God of War Soul can suppress other 武魂 (C010, provisional).
+- **The grade sets the speed.** A Yellow tenth rank draws spiritual energy about three times as fast as a Yellow ninth rank (ch.161, C078). A Yellow tenth rank has "a chance" at Martial Sovereign realm; a Mystic grade martial soul reaches it "without accident" (ch.180, C079).
+- **Body Tempering realm tempers the physique in order** (ch.6, C033): skin and flesh, sinew and bone, internal organs (organs), blood. Ten level. Organ tempering is dangerous. Every level makes the physique stronger.
+- **Innate realm turns spiritual energy into true energy:** "the Innate realm means drawing in the spiritual energy of heaven and earth, making it one's own and turning it into true energy" (ch.13).
+- **The realms named in what has been read:** Body Tempering realm, Innate realm, Martial King realm, Martial Master realm, Martial Sovereign realm (ch.13, 37, 166, 180, 191, 228). The full list is C006 (provisional).
+- **Martial skills have grades and mastery.** Low, middle and high grade (C029); mastery is entry, small success, great success, perfection, and subtle mastery above (ch.158). A martial skill can carry saber intent (ch.158, 173).
+- **Pills are refining'd** (refined in the body) after they are swallowed (ch.3, ch.8). The Body Tempering Pill is the family's pill (C026).
+- **One martial soul can press on another.** Changkong's white tiger came with a sense of pressure over the hall (ch.1). The God of War Soul can suppress other martial soul (C010, provisional).
 
 ### 2.2 What the Talent may and may not do here
 
 | Part of him | The Talent may | The Talent may not | What it costs |
 |---|---|---|---|
-| **体魄, before the awakening** | make his body grow sound: strong bones, quick healing, good eating and sleeping, a body that learns movements fast | give him any power before he has a 武魂 | food, sleep, training, time |
-| **体魄, from the awakening on** | let the 灵气 temper his 皮肉, 筋骨, 内脏 and 血液 cleanly, so each 重 he reaches is solid | skip a 重, or temper his body without 灵气 | 灵气, pills, time |
-| **The ceremony** | have shaped the boy who sits on the altar for sixteen years; take his 武魂 in at once; let it draw 灵气 while he is still on the altar (§2.7) | **change the light.** The grade the elders count is honest | — |
-| **His 武魂** | make it one with him from the first moment; make it stronger, steadier and more exact in use than its 品 suggests | change its grade (§2.4) | cultivation, use, time |
-| **灵气** | let more of the 灵气 his 武魂 draws reach his body and stay there | make the 武魂 draw faster than its grade allows (C078); make 灵气 from nothing | a place with 灵气, time, a method |
-| **Breakthroughs** | make each breakthrough clean and the 重 solid afterward | skip a realm; fake a realm. A strong strike never proves a higher realm | the 重's own requirement |
-| **Pills** | let his body 炼化 a pill more fully, with less of its force wasted | make a pill unneeded, or one pill do the work of ten | the pill itself, and rest |
-| **武技** | let him reach 入门, 小成 and 大成 faster than his 悟性 alone would; fix the flaws in his forms by practice | let him learn a 武技 by watching it once | practice, the manual |
+| **physique, before the awakening** | make his body grow sound: strong bones, quick healing, good eating and sleeping, a body that learns movements fast | give him any power before he has a martial soul | food, sleep, training, time |
+| **physique, from the awakening on** | let the spiritual energy temper his skin and flesh, sinew and bone, internal organs and blood cleanly, so each level he reaches is solid | skip a level, or temper his body without spiritual energy | spiritual energy, pills, time |
+| **The ceremony** | have shaped the boy who sits on the altar for sixteen years; take his martial soul in at once; let it draw spiritual energy while he is still on the altar (§2.7) | **change the light.** The grade the elders count is honest | — |
+| **His martial soul** | make it one with him from the first moment; make it stronger, steadier and more exact in use than its rank suggests | change its grade (§2.4) | cultivation, use, time |
+| **spiritual energy** | let more of the spiritual energy his martial soul draws reach his body and stay there | make the martial soul draw faster than its grade allows (C078); make spiritual energy from nothing | a place with spiritual energy, time, a method |
+| **Breakthroughs** | make each breakthrough clean and the level solid afterward | skip a realm; fake a realm. A strong strike never proves a higher realm | the level's own requirement |
+| **Pills** | let his body refining a pill more fully, with less of its force wasted | make a pill unneeded, or one pill do the work of ten | the pill itself, and rest |
+| **martial skill** | let him reach entry, small success and great success faster than his comprehension alone would; fix the flaws in his forms by practice | let him learn a martial skill by watching it once | practice, the manual |
 | **Wounds** | heal him faster and cleaner; old cuts close to thin pale lines | heal instantly; grow back what is lost | blood, food, rest |
 | **Mind** | sharpen what he learns by doing; keep him steady under pressure | give him knowledge he never learned | study, experience |
 | **Heart** | let him recover from shock and shame | take away his anger, pride or grief | lived experience |
-| **Pressure from other 武魂 and other cultivators** (威压, a beast 武魂's roar, an elder's 气势) | let him bear a pressure better each time he meets it again | make him immune; make the first time harmless | meeting it, surviving it |
-| **His self-form 武魂** (it is himself: O008, O009) | reach the 武魂 through him: what refines him refines it (`MARTIAL_SOUL.md` R3) | become the 武魂, or give it a will | his cultivation |
+| **Pressure from other martial soul and other cultivators** (pressure, a beast martial soul's roar, an elder's momentum) | let him bear a pressure better each time he meets it again | make him immune; make the first time harmless | meeting it, surviving it |
+| **His self-form martial soul** (it is himself: O008, O009) | reach the martial soul through him: what refines him refines it (`MARTIAL_SOUL.md` R3) | become the martial soul, or give it a will | his cultivation |
 | **Bloodline** | none: he has none (O017) | invent one | — |
 
 ### 2.3 The ceremony law
 
-**The light is honest.** The elders count what is there: seven yellow lights, Yellow seventh 品. The Talent's sixteen years show in the boy who sits on the altar, not in an extra light. The difference between the world's reading and Qin Yan opens **on the altar itself, after the count**: his 武魂 draws 灵气 at once and he breaks through to 淬体一重 before he comes down (O028, §2.7). It widens afterward: in the training yard, in the first fight, in how a pill sits in him.
+**The light is honest.** The elders count what is there: seven yellow lights, Yellow seventh rank. The Talent's sixteen years show in the boy who sits on the altar, not in an extra light. The difference between the world's reading and Qin Yan opens **on the altar itself, after the count**: his martial soul draws spiritual energy at once and he breaks through to Body Tempering level one before he comes down (O028, §2.7). It widens afterward: in the training yard, in the first fight, in how a pill sits in him.
 
 ### 2.4 The grade law
 
-The common belief in the novel is that a 武魂's grade is fixed at birth and can never change (ch.161, C078; the manhua says the same, C041). The text shows two exceptions, each from a great cause: the God of War Soul, which feeds on 混沌之气 from pills (C079), and 宫杨's ordinary 武魂, which rose 黄十 → 玄十 → 地一 through an inheritance at the 九重地府塔 (C080). So:
-- Qin Yan's 武魂 grows by **doing more than its 品 suggests**: stronger, steadier, more exact. That is real and it stays.
-- **A grade change** needs a cause as great as 宫杨's inheritance, earned on the page, never in Arc 1, and never from the Talent alone. Or his word.
+The common belief in the novel is that a martial soul's grade is fixed at birth and can never change (ch.161, C078; the manhua says the same, C041). The text shows two exceptions, each from a great cause: the God of War Soul, which feeds on chaos energy from pills (C079), and Gong Yang's ordinary martial soul, which rose Yellow tenth rank → Mystic tenth rank → Earth first rank through an inheritance at the Nine-Storey Underworld Tower (C080). So:
+- Qin Yan's martial soul grows by **doing more than its rank suggests**: stronger, steadier, more exact. That is real and it stays.
+- **A grade change** needs a cause as great as Gong Yang's inheritance, earned on the page, never in Arc 1, and never from the Talent alone. Or his word.
 - No ceiling is written either way.
 
 ### 2.5 How the Talent grows with his realm (WORKING; what it can reach, never a schedule)
 
-The Talent has no stages of its own. It grows with him: whatever his body and his 武魂 can reach, it reaches too, and it never falls behind him.
+The Talent has no stages of its own. It grows with him: whatever his body and his martial soul can reach, it reaches too, and it never falls behind him.
 
 | Where he is | What the Talent works on |
 |---|---|
 | Before the awakening | his body and his mind only: health, healing, how fast he learns movements, steadiness |
-| From the awakening (淬体境) | also his 武魂, the 灵气 it draws, each 重 of 淬体, the pills he 炼化's, the 武技 he practises, the pressure of other 武魂 |
-| 先天境 | also his 真气: how much 灵气 becomes 真气, and how cleanly it moves (ch.13) |
-| 武王境, 武宗境, 武皇境 and above | also whatever each realm brings, as the novel shows it. Nothing is written here before the text is read (C006 provisional) |
+| From the awakening (Body Tempering realm) | also his martial soul, the spiritual energy it draws, each level of Body Tempering, the pills he refining's, the martial skill he practises, the pressure of other martial soul |
+| Innate realm | also his true energy: how much spiritual energy becomes true energy, and how cleanly it moves (ch.13) |
+| Martial King realm, Martial Master realm, Martial Sovereign realm and above | also whatever each realm brings, as the novel shows it. Nothing is written here before the text is read (C006 provisional) |
 
 No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 
@@ -100,50 +100,50 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 
 ### 2.7 The awakening (USER, message 28; O028)
 
-**USER (O028):** the Talent depends on the one who carries it, so the moment his 武魂 awakens, the Talent changes with him. Everything he has changes with it, as this world has it. Unlike everyone else, his 武魂 starts drawing the 灵气 of heaven and earth the moment it wakes, and he breaks through. **WORKING** (Sara, under delegation): why, how far, what it costs, and what follows.
+**USER (O028):** the Talent depends on the one who carries it, so the moment his martial soul awakens, the Talent changes with him. Everything he has changes with it, as this world has it. Unlike everyone else, his martial soul starts drawing the spiritual energy of heaven and earth the moment it wakes, and he breaks through. **WORKING** (Sara, under delegation): why, how far, what it costs, and what follows.
 
 **1. Why it happens to him and to no one else.**
 
 | Step | What happens | Its cause |
 |---|---|---|
 | a | The Talent works on all of him and never falls behind him (§2.5) | O001 |
-| b | His 武魂 is himself (O008, O009). When it wakes, it is not something new his body must get used to. The Talent takes it in at once, as part of him | `MARTIAL_SOUL.md` §2, R3 |
-| c | So the Talent changes on the altar. Until that moment it could only work on his body and mind. From that moment it works on his 武魂 and the 灵气 too | §2.5 |
-| d | In canon a 武魂 begins to draw 灵气 as soon as it is out: the Red Flame Blade "一悬浮而出，便散发出来了一股玄妙的吸力" (ch.2); the God of War Soul draws 灵气 from all sides until a white mist gathers (ch.3). Other youths sit down and cultivate later. His 武魂, already one with him, draws at once, while he is still on the altar | novel ch.2, ch.3 |
-| e | 淬体一重 tempers 皮肉 with 灵气 (C033). Sixteen years of the Talent have made his 皮肉 as sound as a body without 灵气 can be (§3). The 灵气 goes into a body that is ready for it | C033, §3 |
-| f | In the time it takes to drink a cup of tea, he breaks through to **淬体一重** on the altar | — |
+| b | His martial soul is himself (O008, O009). When it wakes, it is not something new his body must get used to. The Talent takes it in at once, as part of him | `MARTIAL_SOUL.md` §2, R3 |
+| c | So the Talent changes on the altar. Until that moment it could only work on his body and mind. From that moment it works on his martial soul and the spiritual energy too | §2.5 |
+| d | In canon a martial soul begins to draw spiritual energy as soon as it is out: the Red Flame Blade "the moment it floated out, it gave off a mysterious pull" (ch.2); the God of War Soul draws spiritual energy from all sides until a white mist gathers (ch.3). Other youths sit down and cultivate later. His martial soul, already one with him, draws at once, while he is still on the altar | novel ch.2, ch.3 |
+| e | Body Tempering level one tempers skin and flesh with spiritual energy (C033). Sixteen years of the Talent have made his skin and flesh as sound as a body without spiritual energy can be (§3). The spiritual energy goes into a body that is ready for it | C033, §3 |
+| f | In the time it takes to drink a cup of tea, he breaks through to **Body Tempering level one** on the altar | — |
 
-**2. What the hall sees (only the signs canon gives for a breakthrough, ch.3).** 灵气 rolls in from all sides and gathers around him as a thin white mist. Inside his body there is a rushing sound, like flowing water. His skin grows hot and he sweats. Then crackling sounds come from inside his body, like beans frying in a pan. The presiding elder feels his breath change. The light stays honest: seven yellow lights, nothing more (§2.3).
+**2. What the hall sees (only the signs canon gives for a breakthrough, ch.3).** spiritual energy rolls in from all sides and gathers around him as a thin white mist. Inside his body there is a rushing sound, like flowing water. His skin grows hot and he sweats. Then crackling sounds come from inside his body, like beans frying in a pan. The presiding elder feels his breath change. The light stays honest: seven yellow lights, nothing more (§2.3).
 
 **3. Everything he has, as this world has it, before and after.**
 
 | What he has | Before the awakening | From the awakening on |
 |---|---|---|
-| 武魂 | none | 真我武魂, Yellow seventh 品, one with him from the first moment: what he knows with his hands, it knows (`MARTIAL_SOUL.md` R1–R2) |
-| 灵气 | he could not draw any | drawn through his 武魂 at a Yellow seventh's speed (C078). The speed is the grade's; the Talent does not raise it. What the Talent changes is how much of it stays in his body |
-| 体魄 | strong and sound for sixteen (`NATURAL_TALENTS.md` §3, gift 1) | 皮肉 tempered: 淬体一重. 筋骨, 内脏 and 血液 not yet |
-| Realm | none | 淬体一重 |
-| 武技 | the branch yard's two saber 武技 and the family's basic fist (`TECHNIQUES.md`) | the same 武技, now with 灵气 behind them; floor two of the pavilion opens to him (C029, C048: 淬体一重 needed) |
-| 悟性 | good, not extraordinary (`NATURAL_TALENTS.md` §3, gift 3) | one step higher: the Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's |
-| 刀法天赋 | eight years of saber (`NATURAL_TALENTS.md` §3, gift 2) | carried into the 绯焰刀 in his 武魂's hand: the saber forms his hands know, his 武魂 knows (R2) |
-| Pills | none (unawakened youths get none, C026) | his body is ready to 炼化 a 淬体丹 fully; he still needs every one |
-| Wounds | heal fast and clean | heal fast and clean, now helped by 灵气. Never instantly |
-| Pressure | he had never stood under a 武魂's pressure | the white tiger's 压迫感 that morning was his first. The next time, he bears it a little better (§5.2) |
+| martial soul | none | True Self Martial Spirit, Yellow seventh rank, one with him from the first moment: what he knows with his hands, it knows (`MARTIAL_SOUL.md` R1–R2) |
+| spiritual energy | he could not draw any | drawn through his martial soul at a Yellow seventh's speed (C078). The speed is the grade's; the Talent does not raise it. What the Talent changes is how much of it stays in his body |
+| physique | strong and sound for sixteen (`NATURAL_TALENTS.md` §3, gift 1) | skin and flesh tempered: Body Tempering level one. sinew and bone, internal organs and blood not yet |
+| Realm | none | Body Tempering level one |
+| martial skill | the branch yard's two saber martial skill and the family's basic fist (`TECHNIQUES.md`) | the same martial skill, now with spiritual energy behind them; floor two of the pavilion opens to him (C029, C048: Body Tempering level one needed) |
+| comprehension | good, not extraordinary (`NATURAL_TALENTS.md` §3, gift 3) | one step higher: the Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's |
+| talent for the saber | eight years of saber (`NATURAL_TALENTS.md` §3, gift 2) | carried into the Scarlet Flame Saber in his martial soul's hand: the saber forms his hands know, his martial soul knows (R2) |
+| Pills | none (unawakened youths get none, C026) | his body is ready to refining a Body Tempering Pill fully; he still needs every one |
+| Wounds | heal fast and clean | heal fast and clean, now helped by spiritual energy. Never instantly |
+| Pressure | he had never stood under a martial soul's pressure | the white tiger's sense of pressure that morning was his first. The next time, he bears it a little better (§5.2) |
 | Mind and heart | his own | still his own: no voice, nothing he can see, no knowledge he has not learned |
 
-**4. Why only one 重.** 淬体一重 tempers 皮肉, and sixteen years had already made his 皮肉 ready. 二重 tempers 筋骨 with 灵气 itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at 淬体一重 and climbs from there at a Yellow seventh's speed, with more of each day's 灵气 staying in him. The pace after Chapter 01 comes only from chapter footers.
+**4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one and climbs from there at a Yellow seventh's speed, with more of each day's spiritual energy staying in him. The pace after Chapter 01 comes only from chapter footers.
 
-**5. The cost.** The 灵气 is real and the change is real, so the cost is real: that day he is hungrier than he has ever been, his whole body aches, and he sleeps hard.
+**5. The cost.** The spiritual energy is real and the change is real, so the cost is real: that day he is hungrier than he has ever been, his whole body aches, and he sleeps hard.
 
-**6. How the world reads it.** Nobody in Linshui has seen a youth break through on the altar. The elders see it happen; nobody sees why. The hall explains it wrongly: "a 武魂 with his own face takes to his body at once"; "eight years of saber tempered him already"; "heaven favours him". The Talent stays unnamed (S-02).
+**6. How the world reads it.** Nobody in Linshui has seen a youth break through on the altar. The elders see it happen; nobody sees why. The hall explains it wrongly: "a martial soul with his own face takes to his body at once"; "eight years of saber tempered him already"; "heaven favours him". The Talent stays unnamed (S-02).
 
 **7. What it changes (D04).**
 - **The hall:** Changkong, a Yellow fifth, has not broken through. The branch boy now stands above him in grade and in realm.
-- **The Great Elder's line:** a Yellow seventh at 淬体一重 on the day of his awakening is worth more and is more dangerous. Qin Lu bows to Qin Shou in front of the whole family for that reason.
+- **The Great Elder's line:** a Yellow seventh at Body Tempering level one on the day of his awakening is worth more and is more dangerous. Qin Lu bows to Qin Shou in front of the whole family for that reason.
 - **Qin Tian:** learns, on the day his son falls, that a branch boy broke through on the altar.
 - **Elder Ying:** floor two of the pavilion is open to Qin Yan from the next day (C029, C048).
 - **Qin Xiao:** a Yellow third who took a pill and had no breakthrough for days (C030). The boy who broke his nose is now ahead of him.
-- **Qin Nan:** keeps every canon cause. He reaches 淬体一重 the next morning (C025) and soon passes Qin Yan through the God of War Soul. Qin Yan is one night ahead, no more.
+- **Qin Nan:** keeps every canon cause. He reaches Body Tempering level one the next morning (C025) and soon passes Qin Yan through the God of War Soul. Qin Yan is one night ahead, no more.
 - **Reputation:** "the boy who broke through on the altar".
 
 ## 3. Before the awakening: sixteen years (WORKING)
@@ -156,7 +156,7 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 
 ## 4. Kept apart from everything else he has
 
-Kept in full in `OC_FOUNDATIONS.md`. In short: the **Talent** (USER) is never his **武魂** (USER: 真我武魂, `MARTIAL_SOUL.md`), never his **natural gifts** (`NATURAL_TALENTS.md`), never a **bloodline** (none, O017), and never his **武技**. Each has its own row and its own source.
+Kept in full in `OC_FOUNDATIONS.md`. In short: the **Talent** (USER) is never his **martial soul** (USER: True Self Martial Spirit, `MARTIAL_SOUL.md`), never his **natural gifts** (`NATURAL_TALENTS.md`), never a **bloodline** (none, O017), and never his **martial skill**. Each has its own row and its own source.
 
 ## 5. How it works
 
@@ -164,21 +164,21 @@ Kept in full in `OC_FOUNDATIONS.md`. In short: the **Talent** (USER) is never hi
 It works without thinking. He feels it only as a body that already knows, or an idea that comes because he has been watching hard. Wanting something sincerely and working at it bends where it leans; it still never becomes a mind.
 
 ### 5.2 Meeting the same thing again
-For a pressure, a 武技 or a 武魂 he meets more than once (for example the white tiger's roar and pressure, C005):
+For a pressure, a martial skill or a martial soul he meets more than once (for example the white tiger's roar and pressure, C005):
 1. **The first time:** it is fully dangerous. His body only takes note of it.
 2. **The second time:** less of it gets through, and he reads its rhythm.
-3. **The third time:** he can stand against **that one** pressure or 武技 well. Anything different is new again.
+3. **The third time:** he can stand against **that one** pressure or martial skill well. Anything different is new again.
 
 This is how it usually goes, not a count that must be met. Watching and practice count too; he does not need to be hurt.
 
-### 5.3 Learning 武技
-Fast, yes. At a glance, no. He moves through the canon's own mastery: 入门, 小成, 大成, 圆满, 入微 (ch.158), each step on the page with its practice. Recorded in `TECHNIQUES.md`.
+### 5.3 Learning martial skill
+Fast, yes. At a glance, no. He moves through the canon's own mastery: entry, small success, great success, perfection, subtle mastery (ch.158), each step on the page with its practice. Recorded in `TECHNIQUES.md`.
 
 ### 5.4 Every gain is paid for
-In food, sleep, pills, 灵气, time, practice and rest. A big gain needs a big cause. "Always working" means holding and settling what he has as much as growing.
+In food, sleep, pills, spiritual energy, time, practice and rest. A big gain needs a big cause. "Always working" means holding and settling what he has as much as growing.
 
 ### 5.5 Too much at once
-Only with a cause on the page: too many changes at once, too little food or 灵气, or a wound to the body and the 武魂 together. Never added just for tension.
+Only with a cause on the page: too many changes at once, too little food or spiritual energy, or a wound to the body and the martial soul together. Never added just for tension.
 
 ### 5.6 What each change covers
 Every change says exactly what it covers. Bearing the white tiger's roar better does not mean bearing every roar better.
@@ -186,7 +186,7 @@ Every change says exactly what it covers. Bearing the white tiger's roar better 
 ### 5.7 Before any new ability (Sara's check, never on the page)
 1. Does this world allow it?
 2. What did he live, see, learn or get that leads to it?
-3. What in him carries it: 体魄, 武魂, 灵气, his saber?
+3. What in him carries it: physique, martial soul, spiritual energy, his saber?
 4. What paid for it?
 5. What changed?
 6. Can he control it?
@@ -197,10 +197,10 @@ If any answer is missing, the ability is written as not yet his.
 
 ## 6. Limits and costs
 
-- It never makes anything from nothing. A 武魂, a grade, 灵气, pills and knowledge all come from the world.
+- It never makes anything from nothing. A martial soul, a grade, spiritual energy, pills and knowledge all come from the world.
 - It never makes the first meeting with anything harmless. A stronger opponent can still beat him on the day.
 - It never makes him immune to anything.
-- It never works on another person's body, mind or 武魂.
+- It never works on another person's body, mind or martial soul.
 - It never makes him weaker than his causes allow, and never stronger than his causes have earned.
 - It never takes away his choices: he may refuse, risk, sacrifice, and choose love or pride over safety.
 
@@ -220,40 +220,40 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 ## 8. How it grows from here (laws, never plot)
 
-- **Now (淬体一重):** 淬体二重 (筋骨) through cultivation and 淬体丹; the 绯焰刀 into his own hand (`MARTIAL_SOUL.md` §5); a floor-two 武技 (C029).
+- **Now (Body Tempering level one):** Body Tempering level two (sinew and bone) through cultivation and Body Tempering Pill; the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029).
 - **What makes him grow:** cultivation, pills, fighting stronger people, teachers, the Xuanling Sect (C012), meeting pressure again, hardship.
-- **What holds him back:** a 黄七 draws 灵气 slower than any 黄十 (C078) and has worse odds at 武皇境 (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch boy's purse.
-- **Further on:** his own 武技 (canon: Qin Nan made his own middle-grade 武技 at sixteen, C007); 刀意 (canon: ch.158, 173); a grade change only by a cause like 宫杨's.
-- **Never:** learning a 武技 at a glance; the God of War Soul; free pills; a hidden ancient 武魂 of his own (that is Qin Nan's story); a voice inside him. His 武魂 is himself (O008), and there is nothing behind it.
+- **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch boy's purse.
+- **Further on:** his own martial skill (canon: Qin Nan made his own middle-grade martial skill at sixteen, C007); saber intent (canon: ch.158, 173); a grade change only by a cause like Gong Yang's.
+- **Never:** learning a martial skill at a glance; the God of War Soul; free pills; a hidden ancient martial soul of his own (that is Qin Nan's story); a voice inside him. His martial soul is himself (O008), and there is nothing behind it.
 - **Gains stay.** Every settled gain shows in later fights and costs. Nothing resets after a fight.
 
 ## 9. How it reaches the page
 
 **Show what happens, never the cause.** Nobody in the world names the Talent (O005). The words "Adaptation Talent" never appear in a chapter. The page shows:
 - the cut from the training post that has closed by evening, and the elder who frowns at it;
-- the third time he stands under a beast 武魂's roar, and finds he no longer flinches, and does not know why;
-- a 淬体丹 that puts other youths on their knees going through him steadily, *and he still needed the pill*;
+- the third time he stands under a beast martial soul's roar, and finds he no longer flinches, and does not know why;
+- a Body Tempering Pill that puts other youths on their knees going through him steadily, *and he still needed the pill*;
 - the stance he got wrong twice and right the third time, with no glow and no voice;
 - people explaining it wrongly: "lucky", "stubborn", "heaven favours him". Praise comes from other people's mouths, never from his own narration.
 
 | Wrong | Right |
 |---|---|
-| "Something inside him studied the tiger 武魂" | he felt its rhythm the second time; his body moved before he decided |
-| "He saw Qin Nan's 武技 once and could use it" | he saw where the weight went; using it needs practice |
-| "His 武魂 shone brighter than the elders counted" | the light was honest |
+| "Something inside him studied the tiger martial soul" | he felt its rhythm the second time; his body moved before he decided |
+| "He saw Qin Nan's martial skill once and could use it" | he saw where the weight went; using it needs practice |
+| "His martial soul shone brighter than the elders counted" | the light was honest |
 | "He survived the pressure, so he is immune" | he holds a little longer next time, against that pressure only |
 | "The Talent decided to protect him" | his trained body moved; nothing decided anything |
 
 ## 10. The Talent beside the God of War Soul (O006)
 
-- **Two different things.** The God of War Soul is a hidden 武魂 that devours resources and can suppress other 武魂 (C010). The Talent is not a 武魂 at all. They are never merged or traded.
-- **Suppression is real.** If the God of War Soul presses on Qin Yan's 武魂, it is fully dangerous the first time. He can bear it a little better each time after (§5.2). Never immune.
+- **Two different things.** The God of War Soul is a hidden martial soul that devours resources and can suppress other martial soul (C010). The Talent is not a martial soul at all. They are never merged or traded.
+- **Suppression is real.** If the God of War Soul presses on Qin Yan's martial soul, it is fully dangerous the first time. He can bear it a little better each time after (§5.2). Never immune.
 - **No copying.** Qin Yan never gains, borrows, copies or devours the God of War Soul, and never knows of it without a discovery on the page (`KNOWLEDGE.md` S-01).
 - **Neither is made smaller.** Qin Nan keeps every canon cause of his strength; Qin Yan keeps every cause of his. The causes in the scene decide who wins.
 
 ## 11. Who knows (O005)
 
-- The **ceremony** shows the 武魂 and its grade, never the Talent. **The whole hall saw him break through on the altar (O028); nobody knows why** (§2.7.6).
+- The **ceremony** shows the martial soul and its grade, never the Talent. **The whole hall saw him break through on the altar (O028); nobody knows why** (§2.7.6).
 - **Elders and sect examiners** may notice quick healing or quick learning. They see what happens, never why. Each sighting goes in `KNOWLEDGE.md` S-02.
 - **Qin Yan** knows only what he has lived: he heals fast and learns by doing. Whether he ever names it to himself is OPEN-13.
 
@@ -261,9 +261,9 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 1. Qin Yan has the Talent from before birth (O001, USER).
 2. He is Qin Nan's age (O002, USER).
-3. It changed with his awakening, and his 武魂 drew 灵气 at once (O028, USER).
+3. It changed with his awakening, and his martial soul drew spiritual energy at once (O028, USER).
 4. It has no voice and no will; it never speaks, decides or shows him anything.
-5. It is not his 武魂, his 灵气, his realm, a pill or a 武技; it works through them.
+5. It is not his martial soul, his spiritual energy, his realm, a pill or a martial skill; it works through them.
 6. No ceiling he has not locked; nothing absolute either way.
 7. Costs are real. Gains stay.
 8. The God of War Soul is Qin Nan's alone.
@@ -273,7 +273,7 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 | File | Holds |
 |---|---|
 | `ADAPTATION_TALENT.md` (this) | what the Talent is and does in this world |
-| `MARTIAL_SOUL.md` | 真我武魂 and how it and he answer each other (人魂相应) |
+| `MARTIAL_SOUL.md` | True Self Martial Spirit and how it and he answer each other (owner and soul in accord) |
 | `ADAPTATION_TALENT_LOG.md` | one dated entry for each real change |
 | `OC_STATUS_PANEL.md` | his whole state at each checkpoint |
 | `OC_FOUNDATIONS.md` | everything he is built from, kept apart |

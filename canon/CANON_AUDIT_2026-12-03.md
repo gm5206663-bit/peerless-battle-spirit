@@ -11,7 +11,7 @@
 
 - Every verified row was read on the page that day; none came from memory.
 - Two corrections against earlier notes:
-  1. The town is 临水城 Linshui City (C004); the blurb's "Shuicheng" is provisional.
+  1. The town is Linshui City (C004); the blurb's "Shuicheng" is provisional.
   2. The lightning strike was at fourteen (C008); Baike's ten is recorded as a contest.
 - One open contest: how the God of War Soul wakes (C010).
 

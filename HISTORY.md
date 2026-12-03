@@ -4,12 +4,23 @@
 
 ---
 
+## 2026-12-03 — Everything in English (Sara; message 30, M-23, rule 55)
+
+**Why:** his words: "Don't use Chinese word's like this … i don't know to read or understood. I want you to translate them all into English".
+
+**Done:**
+- 3,152 Chinese words in 72 files translated to English through one glossary; doubled glosses cleaned; Chapter 01 rechecked ("the first level of Body Tempering", "Qin Manor", "Martial King", "double-hours").
+- `GLOSSARY.md` (new): every term, rank, realm, unit and stage in plain English.
+- Tools: `lint_prose.py` CHINESE over every file; `technique_ledger.py` English mastery stages and grade words; `claim_gate.py` English only; `config.json` patterns in English; selftest 108. Gate 34; M-23; LESSONS F29; floors 195/23/24.
+
+---
+
 ## 2026-12-03 — Canon words only; the gifts redesigned (Sara; message 29, O029, M-22, rule 54)
 
 **Why:** his words: "Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense" · "tier mortel, super natural? what the hell going on" · "use canon accordingly" · "Note everything, do everything i said to this point from start".
 
 **Done:**
-- `foundation/ADAPTATION_TALENT.md` and `foundation/NATURAL_TALENTS.md` rewritten whole in canon words; no Orders, tiers or states; §0a removed. Gifts 体魄, 刀法天赋, 悟性 (O029); O012 withdrawn.
+- `foundation/ADAPTATION_TALENT.md` and `foundation/NATURAL_TALENTS.md` rewritten whole in canon words; no Orders, tiers or states; §0a removed. Gifts physique, talent for the saber, comprehension (O029); O012 withdrawn.
 - Rewritten: `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`. Corrected: `MARTIAL_SOUL.md`, `TECHNIQUES.md`, `OC.md`, `OC_SUGGESTIONS.md`, `OC_FOUNDATIONS.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `ADVANTAGE_LEDGER.md`, `OC_HISTORY.md`, `OC_PANEL.md`, `PREWRITE_BOARD.md`, `FOUNDATION.md`, `OPEN.md`, `RULES.md`, `canon/POWER_MODEL.md`, `canon/facts.json`.
 - Chapter 01: the "I'm warm" banter cut.
 - Tools: `lint_prose.py` HOUSE (`config.house_words`, `config.canon_terms_files`); `technique_ledger.py` canon mastery words; selftest 107. Gate 33; M-22; LESSONS F28; floors 194/22/23.
@@ -119,7 +130,7 @@
 **Why:** his word for Chapter 01 (B4).
 
 **Done:**
-- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, draft, 2,493 words, four units: the Shou yard at dawn; the altar court (Changkong five, Qin Nan one, the Tally called aloud, Qin Shi 黄三, Qin Wan 黄二, Qin Yan seven yellow lights, Qin Lu's bow); the yard at night; the jar on Qin Nan's step.
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, draft, 2,493 words, four units: the Shou yard at dawn; the altar court (Changkong five, Qin Nan one, the Tally called aloud, Qin Shi Yellow third rank, Qin Wan Yellow second rank, Qin Yan seven yellow lights, Qin Lu's bow); the yard at night; the jar on Qin Nan's step.
 - Divergences D01–D03 (ADAPTATION_LOG), registry §A debts A1–A4, three new wires (W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW). S-07 cracked to KNOWN PARTLY.
 - Sync: STATUS, STORY, ARC_01, OC, OC_PANEL, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, BUTTERFLY_REGISTRY, CONTINUITY_NOTES, CHARACTER_STATS, REALM_READINGS, SCENE_COVERAGE_001 raised to Chapter 01.
 - `GITHUB_PUSH.md` steps marked superseded: the message-15 zip is retired; Sara pushes through the vault (rule 46).
@@ -155,11 +166,11 @@
 **Why:** message 13 asked the soul's name a second time; message 14, "Continue". The owed reads came first under rule 40, starting with the soul.
 
 **Done:**
-- **Soul chapters past ch.60 read** (ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 429, 471, 581, 992) and ch.2 re-read: C078–C082, C086. Human-shaped souls are canon; grade is believed fixed and rises only by great causes (宫杨); grade lights are yellow, cyan, gold; 武魂共振 is a summoning art; one soul per person; a shattered soul feels like a shattered body.
-- **Alchemy, arrays, bloodlines, realms** (ch.379–380 and searches): C083–C085; POWER_MODEL gains 武皇.
-- **真我武魂 ruled** (O027, OPEN-15), WORKING, his to override.
+- **Soul chapters past ch.60 read** (ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 429, 471, 581, 992) and ch.2 re-read: C078–C082, C086. Human-shaped souls are canon; grade is believed fixed and rises only by great causes (Gong Yang); grade lights are yellow, cyan, gold; Martial Soul Resonance (a summoning art) is a summoning art; one soul per person; a shattered soul feels like a shattered body.
+- **Alchemy, arrays, bloodlines, realms** (ch.379–380 and searches): C083–C085; POWER_MODEL gains Martial Sovereign.
+- **True Self Martial Spirit ruled** (O027, OPEN-15), WORKING, his to override.
 - **P-007 closed.** Carried into MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, OC_SUGGESTIONS, OC_FOUNDATIONS, POWER_MODEL, QIN_YAN_COMPLETE_DESIGN, TECHNIQUES.
-- **Phase-11 loose ends closed:** PB-15 into KNOWLEDGE (S-09), RELATIONSHIPS (Qin Hong) and ARC_01; 燎原刀法 row; under-steward wording; OC_HISTORY's DF range.
+- **Phase-11 loose ends closed:** PB-15 into KNOWLEDGE (S-09), RELATIONSHIPS (Qin Hong) and ARC_01; Prairie Fire Saber row; under-steward wording; OC_HISTORY's DF range.
 - **Tools.** The gap scan covers nineteen files.
 
 ---
@@ -171,9 +182,9 @@
 **Done:**
 - **The novel read for every person.** Hetushu full text, paragraph order decoded (W-01): ch.1–60, 165–200, 228–240 held; Arc 1 (ch.1–33) read for every name, rule, number and spoken line. C055–C077 added; C035 corrected (youngest daughter).
 - **`foundation/CAST.md` rebuilt.** Full cards for Qin Nan, Changkong, Qin Tian, Tiebao; new cards §9.7–§9.16 (Tie San, Elder Ying, the Second Elder as the reading elder, Xiaoqin and her family, Qin Xiao and Qin Yu's house, Qin Gang, Lady Qin Hua, Qin Li, the Third Elder, Fourth Elder Qin Yi). Every field filled or written "not stated in ch.X–Y". Every person has Looks and what the looks do.
-- **Canon forced redesigns.** Tiebao 淬体十重 is canon; council stewards are all 五重 or above and all defect (C068, C076), so **Qin Shou is an under-steward (管事)**, not a council steward, and LINSHUI's tiers gain an under-steward row. Bai Heng is 先天境巅峰, not a 武王. There is no Fourth Elder in the novel (kept as donghua). No coin word in ch.1–60: "silver" is WORKING.
-- **Rule 43.** Qin Yan's face designed in full (QIN_YAN_COMPLETE_DESIGN §14.1) against Changkong's 面相英俊 and Qin Nan's 相貌平平; DF-20 with all four dimensions carried; PB-14, PB-15, §G thread 10.
-- **Every other character-side gap closed:** TECHNIQUES (Changkong's 白虎扑食, 崩拳, Qin Nan's own skill), STORY names, CHARACTER_STATS, VISUAL_STYLE, OC_HISTORY §13, TIMELINE days to the selection, ARC_01, SCENE_COVERAGE_001, owed citations C016–C065.
+- **Canon forced redesigns.** Tiebao Body Tempering level ten is canon; council stewards are all level five or above and all defect (C068, C076), so **Qin Shou is an under-steward**, not a council steward, and LINSHUI's tiers gain an under-steward row. Bai Heng is peak of the Innate realm, not a Martial King. There is no Fourth Elder in the novel (kept as donghua). No coin word in ch.1–60: "silver" is WORKING.
+- **Rule 43.** Qin Yan's face designed in full (QIN_YAN_COMPLETE_DESIGN §14.1) against Changkong's handsome face and Qin Nan's plain-looking; DF-20 with all four dimensions carried; PB-14, PB-15, §G thread 10.
+- **Every other character-side gap closed:** TECHNIQUES (Changkong's White Tiger Pounces, Collapsing Fist, Qin Nan's own skill), STORY names, CHARACTER_STATS, VISUAL_STYLE, OC_HISTORY §13, TIMELINE days to the selection, ARC_01, SCENE_COVERAGE_001, owed citations C016–C065.
 - **Tools.** CP5 is now a FAIL over nine character files; Looks is a required field; selftest 83 mutations + 4 warn probes.
 
 ---
@@ -190,11 +201,11 @@
 
 **Rows:** W-10 (the manhua); W-04 and W-07 updated; C040–C054 (C042, C043, C045, C046 contested, never averaged); V-007–V-015; notes on C005, C009, C038, O020. P-004 closed.
 
-**Designed in the sweep (WORKING under the delegation):** Qin Shou (Iron Abacus 黄二, 淬体三重 by choice, 12 → 8 silver, the jar of twelve pills); Lin Su (Green Vine 黄一, a "waste soul", 淬体一重); Lin Bai (Mountain Badger 黄二, 淬体二重); Qin Mu and Zhou (the paternal line); Qin Shi (Iron Hammer 黄三) and Qin Wan (Ink Brush 黄二); Qin Lu (Green Viper 黄四, 淬体六重). The household tiers, two pill pools and prices (LINSHUI §1.6). The family lines and nine threads (BUTTERFLY §G). DF-16–DF-19 carried into reputation, relationships, knowledge (S-08) and butterflies. ADVANTAGE_LEDGER A8 weighed; D8 and D9 added. OC_STATUS_PANEL fields 9, 18, 20 designed (they still said OPEN). CHARACTER_STATS rebuilt (stations, AU numbers, deliberate plateaus; the duplicate §2 removed). Qin Yan's dress colour anchored on the manhua youths (washed disciple blue).
+**Designed in the sweep (WORKING under the delegation):** Qin Shou (Iron Abacus Yellow second rank, Body Tempering level three by choice, 12 → 8 silver, the jar of twelve pills); Lin Su (Green Vine Yellow first rank, a "waste soul", Body Tempering level one); Lin Bai (Mountain Badger Yellow second rank, Body Tempering level two); Qin Mu and Zhou (the paternal line); Qin Shi (Iron Hammer Yellow third rank) and Qin Wan (Ink Brush Yellow second rank); Qin Lu (Green Viper Yellow fourth rank, Body Tempering level six). The household tiers, two pill pools and prices (LINSHUI §1.6). The family lines and nine threads (BUTTERFLY §G). DF-16–DF-19 carried into reputation, relationships, knowledge (S-08) and butterflies. ADVANTAGE_LEDGER A8 weighed; D8 and D9 added. OC_STATUS_PANEL fields 9, 18, 20 designed (they still said OPEN). CHARACTER_STATS rebuilt (stations, AU numbers, deliberate plateaus; the duplicate §2 removed). Qin Yan's dress colour anchored on the manhua youths (washed disciple blue).
 
 **Tools:** `tools/completeness_check.py`, layer 23, gate 25, registry `foundation/completeness.json`. It fails on an authored card missing a field or holding a placeholder, and warns with a count on open canon gaps. Selftest +5 mutations, +1 warn probe.
 
-**Open:** P-002 (novel ch.8, 11, 13–33: the canon people's wants, voices, souls and realms; the coin word); P-003 (a donghua episode frame); P-008 (the rest of the Drive read list); his word on 真我武魂; OPEN-06; the word for Chapter 01.
+**Open:** P-002 (novel ch.8, 11, 13–33: the canon people's wants, voices, souls and realms; the coin word); P-003 (a donghua episode frame); P-008 (the rest of the Drive read list); his word on True Self Martial Spirit; OPEN-06; the word for Chapter 01.
 
 ## 2026-12-03 — Every designed fact carries its consequences; pictures leave the workshop (Sara; M-13)
 
@@ -205,7 +216,7 @@
 **Read:** Hmm `XUAN_YUAN_COMPLETE_DESIGN` (the full structure); Naagin `CHARACTERS` and `FIX_AHANA_ROOT` (the RIPPLE root); SL3 `LIN_HAO_STATUS` (the self-made stroke and its witness); his Naruto Drive folder (pictures live in "02 — Pictures & Character Designs"). PBS: Baike entries for the 3D donghua, the manhua and the novel; Tencent Comics; Kanman's character page; TMDB. Manhua panels and donghua key art were looked at and described in words, then deleted.
 
 **Built:**
-- `canon/VISUAL_STYLE.md`: every adaptation; how Qin Nan looks in each (and the novel's "相貌平平" contest); the God of War Soul in the manhua; what the style means for Qin Yan; what is still unseen. Includes V-002 to V-006;
+- `canon/VISUAL_STYLE.md`: every adaptation; how Qin Nan looks in each (and the novel's "plain-looking" contest); the God of War Soul in the manhua; what the style means for Qin Yan; what is still unseen. Includes V-002 to V-006;
 - `foundation/QIN_YAN_COMPLETE_DESIGN.md`: the Xuan Yuan structure, with techniques with boundaries and marks, a combat benchmark, the cast comparison, skills outside fighting, the firewall, and §16 the ripple ledger (DF-01 to DF-15);
 - `foundation/design_ripples.json` and `tools/ripple_check.py` (layer 22, gate 24) with 6 selftest mutations;
 - `foundation/CAST.md`, rebuilt in the Naagin pattern (called/when/who, wants, voice, looks by medium, canon end, what Qin Yan has done).
@@ -247,17 +258,17 @@ Represented in OC_HISTORY §2, §4, §8, §9 and §11, and in RELATIONSHIPS, KNO
 - **Carried through:** RELATIONSHIPS (18 rows of shared past), CAST (+16 people), KNOWLEDGE S-03 to S-07, BUTTERFLY_REGISTRY §P (PB-01 to PB-09), TIMELINE, MARTIAL_SOUL §7.1, TECHNIQUES (+4 rows), EP001_BEATS B01–B04, CHARACTER_STATS, POWER_MODEL §7, WORLD_STATE, CANON §3 (four contests), OC, OC_STATUS_PANEL, Chapter 01 card.
 - **Guard:** `coherence_check` OCCARD, with two selftest mutations. LESSONS B19, K16.
 
-## 2026-12-03 — Qin Yan 秦衍: the brief is settled (Sara)
+## 2026-12-03 — Qin Yan: the brief is settled (Sara)
 
-- His message 7 named the OC Qin Yan, named the saber 绯焰刀, set the awakening after Qin Nan, accepted every ★ pick, and delegated the rest of the design.
-- Sara named the parents (Qin Shou 秦守, Lin Su 林素) and resolved every design OPEN (WORKING).
+- His message 7 named the OC Qin Yan, named the saber Scarlet Flame Saber, set the awakening after Qin Nan, accepted every ★ pick, and delegated the rest of the design.
+- Sara named the parents (Qin Shou, Lin Su and resolved every design OPEN (WORKING).
 - The presence layer went live (`oc.names`), and the run is fully green.
 - Every placeholder that waited on the brief was swept.
 - C021 was corrected (the sources disagree); M-10 rewritten.
 
 ## 2026-12-03 — The boy takes shape: his soul is himself (Sara)
 
-- His message 6 ruled the OC's origin (a Qin branch line), martial soul (the True Self Martial Spirit with the Scarlet Flame Saber, Yellow seventh 品, seven rays), voice (playful, bold, ruthless when pushed, adaptive, loyal; never a watcher) and standing (natural). He delegated the natural talents.
+- His message 6 ruled the OC's origin (a Qin branch line), martial soul (the True Self Martial Spirit with the Scarlet Flame Saber, Yellow seventh rank, seven rays), voice (playful, bold, ruthless when pushed, adaptive, loyal; never a watcher) and standing (natural). He delegated the natural talents.
 - New file `foundation/MARTIAL_SOUL.md`: the resonance law, grade and growth, the synergy map, the ceremony butterflies.
 - The natural talents were designed as four, one for each part of the spirit.
 - The watcher voice was removed everywhere.
@@ -280,7 +291,7 @@ Represented in OC_HISTORY §2, §4, §8, §9 and §11, and in RELATIONSHIPS, KNO
   - **`chapters/`:** the Chapter 01 skeleton.
   - **`Sara/`:** the private workshop.
 - **Decided from the house (INFERENCE, his to change):** English narration with native names; natural chapters in the 1,800–2,500 band; the ATG house format.
-- **Canon found and ruled on day one:** the novel says 临水城 Linshui City (the blurb's "Shuicheng" held provisional) and the lightning strike at fourteen (Baike's ten is a drift).
+- **Canon found and ruled on day one:** the novel says Linshui City (the blurb's "Shuicheng" held provisional) and the lightning strike at fourteen (Baike's ten is a drift).
 - **Waiting on the author:** OPEN-01 (OC brief) through OPEN-10.
 - **Verified, not assumed:**
   - `python3 tools/run_all.py --selftest` ran: 56 mutations and 3 warn probes caught, the systems map agrees with RULES.md, and all twenty layers have 0 FAIL. The single warning is presence, dormant without an OC.

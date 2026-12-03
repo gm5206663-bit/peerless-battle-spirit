@@ -6,7 +6,7 @@
 
 ## Position
 
-Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unaccepted until his word. The OC is **Qin Yan 秦衍**. His brief is settled (messages 5–7), and since message 8 he has sixteen years of life before page one (`foundation/OC_HISTORY.md`, completeness card green, guarded by OCCARD). Every design OPEN is resolved except OPEN-06.
+Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unaccepted until his word. The OC is **Qin Yan**. His brief is settled (messages 5–7), and since message 8 he has sixteen years of life before page one (`foundation/OC_HISTORY.md`, completeness card green, guarded by OCCARD). Every design OPEN is resolved except OPEN-06.
 
 ## Chapter ledger
 
@@ -16,9 +16,9 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 - Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
 - Time: day 0, the awakening ceremony, morning to late night
-- Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the 献魂术, woke the God of War Soul and lies unconscious in his courtyard)
-- Qin Yan realm: 1 (淬体一重, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
-- Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
+- Qin Nan realm: 0 (awakened, no level yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the Soul Offering Art, woke the God of War Soul and lies unconscious in his courtyard)
+- Qin Yan realm: 1 (Body Tempering level one, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
+- Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 - message 20 answered: Chapter 01 drafted (D01–D03 opened; wires W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW planted)
 - the foundation is built and runs green (twenty-three layers; numbers in the Sara ledger, printed by the tools); archives live on Drive only (his rule, 2026-12-03)
@@ -26,16 +26,16 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 - Qin Yan's life before page one is built: birth, household, the Tally with Qin Nan (0–37), the Ledger Winter, skills with no realm, reputation, secrets S-03 to S-07, butterflies PB-01 to PB-09 (O019–O026)
 - messages 16–18 answered: **public on GitHub**, https://github.com/gm5206663-bit/peerless-battle-spirit (without `Sara/`); Drive stays private
 - message 15 answered: the whole tree mirrored to Drive ("Peerless Battle Spirit — Project (Current)", private); GitHub has no connector here, so a commit-ready zip and `GITHUB_PUSH.md` wait on Drive
-- messages 13–14 answered: the soul's Chinese name ruled 真我武魂 (O027, WORKING, his to override); the soul chapters past ch.60 read (C078–C086), P-007 closed and carried into MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, POWER_MODEL, TECHNIQUES; PB-15 carried into KNOWLEDGE, RELATIONSHIPS, ARC_01; the gap scan covers nineteen files
+- messages 13–14 answered: the soul's Chinese name ruled True Self Martial Spirit (O027, WORKING, his to override); the soul chapters past ch.60 read (C078–C086), P-007 closed and carried into MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, POWER_MODEL, TECHNIQUES; PB-15 carried into KNOWLEDGE, RELATIONSHIPS, ARC_01; the gap scan covers nineteen files
 - message 12 (M-14) answered: novel ch.1–60, 165–200, 228–240 read from hetushu; CAST rebuilt with full cards for every person (canon leads, household, elders, servants), Looks on every card; Qin Yan's face designed with its consequences (DF-20); Qin Shou an under-steward (C076, C068); CP5 now a FAIL; P-002 closed
 - message 11 answered: manhua ch.1–5 read page by page, 164 pages (`canon/MANHUA_COVERAGE_CH1-5.md`); donghua stills only, no episode frame (P-003); Xuan Yuan §13–16 and the citation checks done; the sweep designed every authored person in full (CAST §9), the household's tiers and money (LINSHUI §1.6) and the family lines (BUTTERFLY §G); `tools/completeness_check.py` (layer 23) fails on undesigned authored fields and counts the open canon gaps as warnings
 - message 10 (M-13) answered: pictures out of the workshop; `canon/VISUAL_STYLE.md` (the canon look, text only); `foundation/QIN_YAN_COMPLETE_DESIGN.md` with the ripple ledger; `tools/ripple_check.py` (layer 22); CAST rebuilt; reputation rebuilt by deed
 - message 9 self-audit done: every file type in his system has a PBS home or a written reason (`AUDIT_2026-12-03.md` third amendment). New: `STORY_LAWS.md`, `ADVANTAGE_LEDGER.md`, OC_DESIGN.md with a picture (both removed under M-13; replaced by `foundation/QIN_YAN_COMPLETE_DESIGN.md` and `canon/VISUAL_STYLE.md`), `Sara/READING_CANON.md`
-- the OC is **Qin Yan 秦衍**: Qin branch line; True Self Martial Spirit with the Scarlet Flame Saber 绯焰刀, Yellow seventh 品, awakening after Qin Nan; voice playful, bold, ruthless when pushed, adaptive, loyal; parents Qin Shou and Lin Su (O001–O018). Design is delegated to Sara (message 7)
+- the OC is **Qin Yan**: Qin branch line; True Self Martial Spirit with the Scarlet Flame Saber, Yellow seventh rank, awakening after Qin Nan; voice playful, bold, ruthless when pushed, adaptive, loyal; parents Qin Shou and Lin Su (O001–O018). Design is delegated to Sara (message 7)
 
 ## Next step
 
 1. He reads Chapter 01 and accepts it or gives corrections (accepted only on his word, `tools/accept.py`). Chapter 02 (resource day, the jar found, Qin Lu's offer, Qin Xiao at the gate) is drafted on his word.
 2. OPEN-06 resolved: GitHub public (rule 45), Drive private unless he says "Drive public". Sara holds his key in a private vault outside the project and pushes herself (rule 46).
-3. The soul's Chinese name is ruled 真我武魂 (O027, WORKING); one word from him overrides it.
+3. The soul's Chinese name is ruled True Self Martial Spirit (O027, WORKING); one word from him overrides it.
 4. Sara continues the full read of his Drive (P-008) and a donghua episode frame (P-003). None of these leaves a character field open: every field is filled or written "not stated in ch.X–Y".

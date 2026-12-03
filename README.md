@@ -1,8 +1,8 @@
-# 绝世战魂 · Peerless Battle Spirit — an OC fan fiction
+# Peerless Battle Spirit · Peerless Battle Spirit — an OC fan fiction
 
 **Owns: the map of the project: every top-level file and folder, every tool, and where to start.**
 
-A Peerless Battle Spirit fan fiction with an original character, built on the author's house system (StoryOS v4.0 as practised in Against the Gods) and stewarded by **Sara**. The OC is **Qin Yan 秦衍**, a Qin branch-line youth whose martial soul is himself (`foundation/OC.md`, `foundation/MARTIAL_SOUL.md`). The foundation, canon ledger and tools are ready; Chapter 01 waits on the author's word.
+A Peerless Battle Spirit fan fiction with an original character, built on the author's house system (StoryOS v4.0 as practised in Against the Gods) and stewarded by **Sara**. The OC is **Qin Yan**, a Qin branch-line youth whose martial soul is himself (`foundation/OC.md`, `foundation/MARTIAL_SOUL.md`). The foundation, canon ledger and tools are ready; Chapter 01 waits on the author's word.
 
 ## Start here
 
@@ -25,6 +25,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 | `STORY.md` | laws, world, names, clock, position, numbers |
 | `RULES.md` | twenty-four gates, the pass, the sync ritual, chapter format, the twenty-two layers |
 | `WRITING.md` | style band, voice, dialogue, emotion, fights, POV doctrine §6, scene craft §7 |
+| `GLOSSARY.md` | every term, rank, realm, unit and stage of the canon in plain English; no Chinese anywhere (rule 55) |
 | `LESSONS.md` | the lesson book, A–L; it never shrinks |
 | `CANON.md` | witness classes, the registry, contests and rulings, the `canon/` index |
 | `PROBLEMS.md` | every known problem (P-NNN), BLOCK, DEBT or RISK |

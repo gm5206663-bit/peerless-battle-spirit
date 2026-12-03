@@ -29,15 +29,15 @@ The novel's version of the same scene is held in part (W-01, the ceremony). Wher
 
 ## Beats (recap evidence)
 
-Recap summary of ep.1–4 as held (C054): ep.1 the ceremony, the Xuanling place talk, the soul sacrificed that night; ep.2 Yellow sixth and 淬体一层, Qin Xiao's trio stopping 小琴, the Fourth Elder 秦易 at the storehouse; ep.3 one punch ends the trio, the pills from Qin Tian's own stipend, Yellow seventh, 惊雷刀法 and the map; ep.4 the 家主令, the 500 pills, Fang Xue's ambush. How the ceremony runs on the page is the manhua's staging (C053): the reading elder calls each youth, the youth sits on the circular platform, a pillar of light rises over the roofs, the soul appears overhead and the elder counts the yellow lights aloud.
+Recap summary of ep.1–4 as held (C054): ep.1 the ceremony, the Xuanling place talk, the soul sacrificed that night; ep.2 Yellow sixth and Body Tempering level one, Qin Xiao's trio stopping Xiao Qin, the Fourth Elder Qin Yi at the storehouse; ep.3 one punch ends the trio, the pills from Qin Tian's own stipend, Yellow seventh, Startling Thunder Saber and the map; ep.4 the family head's order, the 500 pills, Fang Xue's ambush. How the ceremony runs on the page is the manhua's staging (C053): the reading elder calls each youth, the youth sits on the circular platform, a pillar of light rises over the roofs, the soul appears overhead and the elder counts the yellow lights aloud.
 
 ### B01 · The ceremony (R)
-What the source carries: the Qin family's awakening ceremony; Changkong, the Great Elder's son, awakens a fifth-品 white tiger, with a sign on the platform and the clan cheering.
+What the source carries: the Qin family's awakening ceremony; Changkong, the Great Elder's son, awakens a fifth-rank white tiger, with a sign on the platform and the clan cheering.
 Contests: none with novel ch.1 (C005).
 Note for adaptation: in. Qin Yan's beats follow Qin Nan's (O016, O020; `foundation/MARTIAL_SOUL.md` §7.1).
 
-### B02 · Qin Nan's first 品 (R)
-What the source carries: the head's son, of whom so much was hoped, awakens the lowest first-品 soul; kin and friends are disappointed; looks and argument.
+### B02 · Qin Nan's first rank (R)
+What the source carries: the head's son, of whom so much was hoped, awakens the lowest first-rank soul; kin and friends are disappointed; looks and argument.
 Contests: none with novel ch.1–2 (C009, C023).
 Note for adaptation: in, with Qin Yan in the hall (§7.1 beat 4; PB-01).
 
@@ -47,6 +47,6 @@ Contests: the novel introduces the Xuanling Sect at ch.13. The donghua plants th
 Note for adaptation: in, as city talk. After seven rays the talk has a second Qin name in it.
 
 ### B04 · That night (R)
-What the source carries: Qin Nan, cultivating that night, destroys his own first-品 soul at great risk and wakes the God of War Soul that had lodged in him two years before.
+What the source carries: Qin Nan, cultivating that night, destroys his own first-rank soul at great risk and wakes the God of War Soul that had lodged in him two years before.
 Contests: agrees with novel ch.2 (C023, C024). Baike's "at the ceremony" is a compression.
 Note for adaptation: in, unchanged and unseen. Qin Yan arrives at a dark gate (§7.1 beat 7).

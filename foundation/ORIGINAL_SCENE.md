@@ -30,7 +30,7 @@ An engine is a recurring source of Qin Yan's own scenes, drawn from his brief (O
 
 | Engine | Source | What it makes | Label |
 |---|---|---|---|
-| E-BRANCH · the branch steward's son with a seventh-品 soul | O007, O009, O017 | both family lines court him; stipends, duties and invitations become scenes | WORKING |
+| E-BRANCH · the branch steward's son with a seventh-rank soul | O007, O009, O017 | both family lines court him; stipends, duties and invitations become scenes | WORKING |
 | E-FATHER · Qin Shou squeezed by the Great Elder's line | O017, C019 | the push that turns playful into ruthless; the wound on the page | WORKING |
 | E-RIVAL · Qin Changkong, eclipsed | C005, O009 | challenges, provocations, the white tiger against the True Self | WORKING |
 | E-QIN-NAN · two Qin youths, one ceremony | O011, O016, C009 | whatever shape grows between them: no fixed rule | USER (natural) |

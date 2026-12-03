@@ -10,19 +10,19 @@
   "witnesses": [
     {
       "id": "W-01",
-      "source": "绝世战魂 novel text by 极品妖孽 (Qidian mobile, book 1024404668; also Shuqi)",
+      "source": "Peerless Battle Spirit novel text by Jipin Yaonie (Qidian mobile, book 1024404668; also Shuqi)",
       "class": "P",
       "consulted": "Ch.1 read in full on Qidian mobile; ch.2, ch.3, ch.12 read in full on Zhangyue (book 11303738), 2026-12-03. Ch.4, 5, 6, 7, 9, 10, 21 read as long passages on mirror pages (biqumo, lizhip, ifeng, QQ abook, Zhangyue, wa01, yuledaily), two mirrors agreeing where cited, 2026-12-03. Chapter list 1–43 (uuks). | 2026-12-03 (message 12): ch.1–60, 165–200 and 228–240 fetched whole from hetushu.com (book 4842); the site shuffles paragraphs and the order was decoded from its own token and verified on all 109 chapters. Read: ch.4, 5, 8, 29–32 word for word; ch.1–3, 6–7, 9–28, 33 in a condensed pass (every paragraph with a name, number, rule, place or spoken line; pure reaction lines skipped); ch.34–40, 46–47, 171–175, 189–191 for the named people."
     },
     {
       "id": "W-02",
-      "source": "Baidu Baike entry 绝世战魂 (novel)",
+      "source": "Baidu Baike entry Peerless Battle Spirit (novel)",
       "class": "E",
       "consulted": "read 2026-12-03 (summary paragraphs and character list)"
     },
     {
       "id": "W-03",
-      "source": "QQ Reading encyclopaedia page 绝世战魂",
+      "source": "QQ Reading encyclopaedia page Peerless Battle Spirit",
       "class": "S",
       "consulted": "read 2026-12-03 (world tiers, realm list, factions, arc summaries)"
     },
@@ -46,7 +46,7 @@
     },
     {
       "id": "W-07",
-      "source": "绝世战魂 manhua adaptation",
+      "source": "Peerless Battle Spirit manhua adaptation",
       "class": "M",
       "consulted": "located 2026-12-03: it is W-10 (kanman 107271); ch1–5 viewed page by page"
     },
@@ -64,7 +64,7 @@
     },
     {
       "id": "W-10",
-      "source": "绝世战魂 manhua (天苍子 studio; credits 主笔 ROD, 编剧 张大孔), kanman comic 107271; locator 'manhua kanman chN pM'; page notes in canon/MANHUA_COVERAGE_CH1-5.md",
+      "source": "Peerless Battle Spirit manhua (Tiancangzi studio; credits lead artist ROD, writer Zhang Dakong), kanman comic 107271; locator 'manhua kanman chN pM'; page notes in canon/MANHUA_COVERAGE_CH1-5.md",
       "class": "M",
       "consulted": "ch1–5 viewed page by page 2026-12-03 (164 pages): ch2–5 from the kanman CDN; ch1 from a mirror of the same release (webmota/baozicdn) because kanman returned 403"
     }
@@ -72,7 +72,7 @@
   "facts": [
     {
       "id": "C001",
-      "claim": "绝世战魂 is an Eastern-fantasy web novel by 极品妖孽, completed, about 6.43 million characters.",
+      "claim": "Peerless Battle Spirit is an Eastern-fantasy web novel by Jipin Yaonie, completed, about 6.43 million characters.",
       "class": "E",
       "witness": "W-02",
       "grade": "provisional",
@@ -81,7 +81,7 @@
     },
     {
       "id": "C002",
-      "claim": "The story is set on the Canglan Continent (苍岚大陆), where a warrior must awaken a martial soul (武魂) to draw in spiritual energy and cultivate.",
+      "claim": "The story is set on the Canglan Continent, where a warrior must awaken a martial soul to draw in spiritual energy and cultivate.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -90,7 +90,7 @@
     },
     {
       "id": "C003",
-      "claim": "Martial souls are graded Heaven, Earth, Mystic and Yellow (天地玄黄), each split into ten 品; a higher grade means faster cultivation and greater potential.",
+      "claim": "Martial souls are graded Heaven, Earth, Mystic and Yellow, each split into ten ranks; a higher grade means faster cultivation and greater potential.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -99,7 +99,7 @@
     },
     {
       "id": "C004",
-      "claim": "The opening takes place in Linshui City (临水城), Luohe Kingdom (洛河王国), at the Qin family's martial soul awakening ceremony on a black altar.",
+      "claim": "The opening takes place in Linshui City, Luohe Kingdom, at the Qin family's martial soul awakening ceremony on a black altar.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -108,7 +108,7 @@
     },
     {
       "id": "C005",
-      "claim": "Qin Changkong (秦长空), son of the Qin family's Great Elder, awakens a Yellow-grade fifth-品 beast soul, a white tiger, before Qin Nan.",
+      "claim": "Qin Changkong, son of the Qin family's Great Elder, awakens a Yellow-grade fifth-rank beast soul, a white tiger, before Qin Nan.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -118,7 +118,7 @@
     },
     {
       "id": "C006",
-      "claim": "The cultivation ladder runs 淬体境 (Body Tempering), 先天境 (Innate), 武王, 武宗, 武尊, 武圣, 武帝, 武祖, then the immortal stages (半仙, 人仙, 地仙, 天仙, 仙王, 仙皇, 准帝, 仙帝).",
+      "claim": "The cultivation ladder runs Body Tempering realm, Innate realm, Martial King, Martial Master, Martial Venerable, Martial Saint, Martial Emperor, Martial Ancestor, then the immortal stages (Half-Immortal, Human Immortal, Earth Immortal, Heavenly Immortal, Immortal King, Immortal Sovereign, Quasi-Emperor, Immortal Emperor).",
       "class": "S",
       "witness": "W-03",
       "grade": "provisional",
@@ -127,7 +127,7 @@
     },
     {
       "id": "C007",
-      "claim": "Qin Nan (秦南) is the young master of the Qin family, son of the family head. He studied letters from six, turned to martial arts at nine, hunted a tiger barehanded at eleven, took up the blade at twelve, had ten martial skills at thirteen, and at sixteen created a blade technique ranked a middle-grade martial skill.",
+      "claim": "Qin Nan is the young master of the Qin family, son of the family head. He studied letters from six, turned to martial arts at nine, hunted a tiger barehanded at eleven, took up the blade at twelve, had ten martial skills at thirteen, and at sixteen created a blade technique ranked a middle-grade martial skill.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -136,7 +136,7 @@
     },
     {
       "id": "C008",
-      "claim": "Qin Nan was struck by heavenly lightning at fourteen and was unhurt (天雷劈中，浑身未伤).",
+      "claim": "Qin Nan was struck by heavenly lightning at fourteen and was unhurt.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -146,17 +146,17 @@
     },
     {
       "id": "C009",
-      "claim": "At the ceremony Qin Nan awakens a single yellow light: the Red Flame Blade (赤焰刀), a Yellow-grade first-品 soul, the lowest. He shows no despair, and a flicker of joy he hides.",
+      "claim": "At the ceremony Qin Nan awakens a single yellow light: the Red Flame Blade, a Yellow-grade first-rank soul, the lowest. He shows no despair, and a flicker of joy he hides.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "Manhua ch1 p27–30 (W-10): one yellow light; a dark-red single-edged saber with a gold ring pommel; he smiles, \"果然不出所料\"."
+      "note": "Manhua ch1 p27–30 (W-10): one yellow light; a dark-red single-edged saber with a gold ring pommel; he smiles, \"just as expected\"."
     },
     {
       "id": "C010",
-      "claim": "Hidden in Qin Nan is a God of War Soul (战神之魂) from the remote past, which can grow by devouring pills and resources and can suppress other martial souls.",
+      "claim": "Hidden in Qin Nan is a God of War Soul from the remote past, which can grow by devouring pills and resources and can suppress other martial souls.",
       "class": "S",
       "witness": "W-03",
       "grade": "provisional",
@@ -166,7 +166,7 @@
     },
     {
       "id": "C011",
-      "claim": "A cultivator of the 武王 realm once declared that Qin Nan's soul would surely be Yellow fifth-品 or higher; on that word he was named Linshui City's first genius before awakening.",
+      "claim": "A cultivator of the Martial King realm once declared that Qin Nan's soul would surely be Yellow fifth-rank or higher; on that word he was named Linshui City's first genius before awakening.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -220,7 +220,7 @@
     },
     {
       "id": "C017",
-      "claim": "Gong Yang of the Xuanling Sect becomes one of Qin Nan's closest sworn brothers and later inherits the Nine-Character Mantra (九字真言).",
+      "claim": "Gong Yang of the Xuanling Sect becomes one of Qin Nan's closest sworn brothers and later inherits the Nine-Word Mantra.",
       "class": "E",
       "witness": "W-02",
       "grade": "provisional",
@@ -247,17 +247,17 @@
     },
     {
       "id": "C020",
-      "claim": "PBS martial souls are widely varied in kind, as the novel's chapter titles show: a Yellow eighth-品 soul (ch.18), a Yin Thunder Giant Ghost soul 阴雷巨鬼 (ch.66), a broken-sword soul 残剑 (ch.157), a severed-arm soul 断臂 (ch.313), a heart-devouring soul 噬心 (ch.369), a chessboard soul 棋盘 (ch.429).",
+      "claim": "PBS martial souls are widely varied in kind, as the novel's chapter titles show: a Yellow eighth-rank soul (ch.18), a Yin Thunder Giant Ghost soul Yin Thunder Giant Ghost (ch.66), a broken-sword soul Broken Sword (ch.157), a severed-arm soul Broken Arm (ch.313), a heart-devouring soul Heart-Devourer (ch.369), a chessboard soul Chessboard (ch.429).",
       "class": "E",
       "witness": "W-02",
       "grade": "provisional",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "canon",
-      "note": "titles from the Baike chapter list; the chapters themselves were read in message 14 (ch.66, 158, 313, 369–370, 429, 581) and confirm the kinds (C078–C082). The 残剑 chapter is ch.158 in hetushu's numbering."
+      "note": "titles from the Baike chapter list; the chapters themselves were read in message 14 (ch.66, 158, 313, 369–370, 429, 581) and confirm the kinds (C078–C082). The Broken Sword chapter is ch.158 in hetushu's numbering."
     },
     {
       "id": "C021",
-      "claim": "Qin Nan's Dao partners (道侣) include Princess Miaomiao 妙妙公主, Jiang Bilan 江碧兰 and Xue Mengyao 薛梦瑶. The Feiyue Empress 飞越女帝 (an orphan with a Yellow tenth-品 soul who destroyed her own soul and created her own art) is named as one in Baike's summary and a fan list of four, but not in her own Baike character entry.",
+      "claim": "Qin Nan's Dao companions include Princess Miaomiao, Jiang Bilan and Xue Mengyao. The Feiyue Empress Empress Feiyue (an orphan with a Yellow tenth-rank soul who destroyed her own soul and created her own art) is named as one in Baike's summary and a fan list of four, but not in her own Baike character entry.",
       "class": "E",
       "witness": "W-02",
       "grade": "provisional",
@@ -277,7 +277,7 @@
     },
     {
       "id": "C040",
-      "claim": "Manhua: Yellow first 品 is the lowest grade and is called a waste soul (废武魂); most people awaken Yellow second 品 or higher (manhua kanman ch2 p6).",
+      "claim": "Manhua: Yellow first rank is the lowest grade and is called a waste soul; most people awaken Yellow second rank or higher (manhua kanman ch2 p6).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
@@ -287,13 +287,13 @@
     },
     {
       "id": "C041",
-      "claim": "Manhua: a martial soul is granted by heaven and, once awakened, stays with its owner for life and cannot be changed (武魂乃上天赐予…无法改变); the art shows beast, element (ice) and plant (rose) souls side by side (manhua kanman ch4 p22).",
+      "claim": "Manhua: a martial soul is granted by heaven and, once awakened, stays with its owner for life and cannot be changed (a martial soul is granted by heaven…cannot be changed); the art shows beast, element (ice) and plant (rose) souls side by side (manhua kanman ch4 p22).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "canon",
-      "note": "second witness for C022 (only the God of War Soul rises in grade) and C020 (varied kinds); bears on P-007(a): Qin Yan's 黄七 is fixed and grows by performance, not grade."
+      "note": "second witness for C022 (only the God of War Soul rises in grade) and C020 (varied kinds); bears on P-007(a): Qin Yan's Yellow seventh rank is fixed and grows by performance, not grade."
     },
     {
       "id": "C042",
@@ -307,17 +307,17 @@
     },
     {
       "id": "C043",
-      "claim": "How long Qin Nan cultivates: the manhua says three 时辰 before the sacrifice (manhua kanman ch2 p25–27) and three hours (三个小时) to reach 淬体一重 after it (ch3 p17–18).",
+      "claim": "How long Qin Nan cultivates: the manhua says three double-hours before the sacrifice (manhua kanman ch2 p25–27) and three hours to reach Body Tempering level one after it (ch3 p17–18).",
       "class": "M",
       "witness": "W-10",
       "grade": "contested",
       "owner": "foundation/LINSHUI.md",
       "status": "canon",
-      "note": "a 时辰 is two hours; the manhua's own two words differ. The novel's hour word governs (C023, C025)."
+      "note": "a double-hour is two hours; the manhua's own two words differ. The novel's hour word governs (C023, C025)."
     },
     {
       "id": "C044",
-      "claim": "Manhua: the maid 小琴 brings Qin Nan 'this month's provision' (这个月的供奉) to his courtyard: a celadon bottle on an orange cloth with about ten red 淬体丹; an ordinary Qin disciple gets one a month (manhua kanman ch4 p3–9).",
+      "claim": "Manhua: the maid Xiao Qin brings Qin Nan 'this month's provision' to his courtyard: a celadon bottle on an orange cloth with about ten red Body Tempering Pill; an ordinary Qin disciple gets one a month (manhua kanman ch4 p3–9).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
@@ -327,7 +327,7 @@
     },
     {
       "id": "C045",
-      "claim": "Who issued Qin Nan's ten pills: Qin Nan reasons only his father could have (manhua kanman ch4 p10); Qin Yu says the family head forced them through (家主强行发放, ch5 p33). The donghua recap says they came from Qin Tian's own stipend (W-09, ep3).",
+      "claim": "Who issued Qin Nan's ten pills: Qin Nan reasons only his father could have (manhua kanman ch4 p10); Qin Yu says the family head forced them through, ch5 p33). The donghua recap says they came from Qin Tian's own stipend (W-09, ep3).",
       "class": "M",
       "witness": "W-10",
       "grade": "contested",
@@ -337,47 +337,47 @@
     },
     {
       "id": "C046",
-      "claim": "Manhua: Qin Xiao 秦枭 (Yellow third 品, 青炎剑, a jade-green sword in blue flame) comes alone, blasts Qin Nan's courtyard gate and demands the pills; he has no cultivation yet (还没有修为); he fawned on Qin Nan while Qin Nan was the genius (manhua kanman ch4 p25–ch5 p9). The donghua recap gives Qin Xiao a trio (W-09, ep2).",
+      "claim": "Manhua: Qin Xiao (Yellow third rank, Green Flame Sword, a jade-green sword in blue flame) comes alone, blasts Qin Nan's courtyard gate and demands the pills; he has no cultivation yet; he fawned on Qin Nan while Qin Nan was the genius (manhua kanman ch4 p25–ch5 p9). The donghua recap gives Qin Xiao a trio (W-09, ep2).",
       "class": "M",
       "witness": "W-10",
       "grade": "contested",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "alone (manhua) vs trio (donghua recap). Soul name 青炎剑 and 'no cultivation yet' agree with C030."
+      "note": "alone (manhua) vs trio (donghua recap). Soul name Green Flame Sword and 'no cultivation yet' agree with C030."
     },
     {
       "id": "C047",
-      "claim": "Manhua: Qin Nan throws Qin Xiao with one blow labelled 低级武技·崩拳 (low-grade skill, Collapsing Fist); Qin Xiao cannot believe a 黄一 broke into 淬体一重 (manhua kanman ch5 p11–14).",
+      "claim": "Manhua: Qin Nan throws Qin Xiao with one blow labelled low-grade martial skills·Collapsing Fist (low-grade skill, Collapsing Fist); Qin Xiao cannot believe a Yellow first rank broke into Body Tempering level one (manhua kanman ch5 p11–14).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
       "owner": "foundation/TECHNIQUES.md",
       "status": "canon",
-      "note": "崩拳 is a first-floor (low-grade) skill: a skill a branch boy could also hold."
+      "note": "Collapsing Fist is a first-floor, low-grade skill: a skill a branch boy could also hold."
     },
     {
       "id": "C048",
-      "claim": "Manhua: the pavilion (武技阁) has four floors, low/middle/high/ultimate; its keeper, Elder Ying 鹰老, calls himself 本长老, says he is on good terms with Qin Nan, and bars floor two to anyone below 淬体一重 (manhua kanman ch5 p20–28). Floor two: ceiling-high shelves, hanging bronze lamps, a carved reading desk (ch5 p31).",
+      "claim": "Manhua: the pavilion (Martial Skill Pavilion) has four floors, low/middle/high/ultimate; its keeper, Elder Ying, calls himself \"this elder\", says he is on good terms with Qin Nan, and bars floor two to anyone below Body Tempering level one (manhua kanman ch5 p20–28). Floor two: ceiling-high shelves, hanging bronze lamps, a carved reading desk (ch5 p31).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
       "owner": "foundation/LINSHUI.md",
       "status": "canon",
-      "note": "agrees with C029; adds Ying's name character 鹰, his rank word (elder) and his manner."
+      "note": "agrees with C029; adds Ying's name character \"Ying\" (eagle), his rank word (elder) and his manner."
     },
     {
       "id": "C049",
-      "claim": "Manhua: Qin Yu 秦玉, Qin Xiao's elder brother, Yellow fourth 品, 寒冰弓 (Cold Ice Bow), counted a genius, is reading on floor two when Qin Nan arrives (manhua kanman ch5 p31–34).",
+      "claim": "Manhua: Qin Yu, Qin Xiao's elder brother, Yellow fourth rank, Frost Bow (Cold Ice Bow), counted a genius, is reading on floor two when Qin Nan arrives (manhua kanman ch5 p31–34).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "agrees with C030 (Qin Yu 黄四, 淬体一重): being on floor two needs 淬体一重 (C048)."
+      "note": "agrees with C030 (Qin Yu Yellow fourth rank, Body Tempering level one): being on floor two needs Body Tempering level one (C048)."
     },
     {
       "id": "C050",
-      "claim": "Manhua: Qin Nan's self-made martial skill is public knowledge; Changkong mocks it before the clan at the ceremony (就算你能自创武技又如何, manhua kanman ch2 p13).",
+      "claim": "Manhua: Qin Nan's self-made martial skill is public knowledge; Changkong mocks it before the clan at the ceremony (so what if you can create your own martial skill, manhua kanman ch2 p13).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
@@ -387,7 +387,7 @@
     },
     {
       "id": "C051",
-      "claim": "Manhua: after the reading the clan youths chant for Qin Nan's removal and for Changkong as 少主; the same day Linshui teahouse commoners gossip that the city's first genius, once favoured by a 武王-rank expert, is a waste (manhua kanman ch2 p7–22).",
+      "claim": "Manhua: after the reading the clan youths chant for Qin Nan's removal and for Changkong as young lord; the same day Linshui teahouse commoners gossip that the city's first genius, once favoured by a Martial King-rank expert, is a waste (manhua kanman ch2 p7–22).",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
@@ -407,7 +407,7 @@
     },
     {
       "id": "C053",
-      "claim": "Manhua: how the Qin ceremony runs. The reading elder (long white hair and beard, white robe with gold trim) calls each youth in turn; Changkong is read first and the elder then calls '下一个，秦南'. The youth sits cross-legged on the circular platform; light gathers at the hands and a pillar of light rises over the hall roofs; the soul appears overhead and the elder reads the grade by counting yellow lights aloud ('五道黄光…黄级五品的兽武魂', '一道黄光？黄级一品武魂？'). Disturbing an awakening is punished by house law (家法处置). Changkong's white tiger appears in gold rings. (manhua kanman ch1 p3–30)",
+      "claim": "Manhua: how the Qin ceremony runs. The reading elder (long white hair and beard, white robe with gold trim) calls each youth in turn; Changkong is read first and the elder then calls 'Next, Qin Nan'. The youth sits cross-legged on the circular platform; light gathers at the hands and a pillar of light rises over the hall roofs; the soul appears overhead and the elder reads the grade by counting yellow lights aloud ('five yellow lights…Yellow fifth rank beast soul', 'One yellow light? A Yellow first rank martial soul?'). Disturbing an awakening is punished by house law. Changkong's white tiger appears in gold rings. (manhua kanman ch1 p3–30)",
       "class": "M",
       "witness": "W-10",
       "grade": "provisional",
@@ -417,7 +417,7 @@
     },
     {
       "id": "C054",
-      "claim": "Donghua ep.1–4 as the recaps tell them (not a viewing): ep.1 the ceremony, the Xuanling slot talk, the soul sacrificed that night; ep.2 the God of War Soul at Yellow sixth and 淬体一层, Qin Xiao's trio (two pills each) stopping 小琴, the Fourth Elder 秦易 running the storehouse; ep.3 one punch ends the trio, the pills came from Qin Tian's own stipend, Yellow seventh and 二层, 惊雷刀法 and the map from Qin Tian; ep.4 the family-head token 家主令, the 500 pills bought with past merit, Fang Xue's ambush.",
+      "claim": "Donghua ep.1–4 as the recaps tell them (not a viewing): ep.1 the ceremony, the Xuanling slot talk, the soul sacrificed that night; ep.2 the God of War Soul at Yellow sixth and Body Tempering level one, Qin Xiao's trio (two pills each) stopping Xiao Qin, the Fourth Elder Qin Yi running the storehouse; ep.3 one punch ends the trio, the pills came from Qin Tian's own stipend, Yellow seventh and second floor, Startling Thunder Saber and the map from Qin Tian; ep.4 the family-head token the family head's order, the 500 pills bought with past merit, Fang Xue's ambush.",
       "class": "S",
       "witness": "W-09",
       "grade": "provisional",
@@ -460,7 +460,7 @@
     },
     {
       "id": "O004",
-      "claim": "The Adaptation Talent in the world of 绝世战魂 (foundation/ADAPTATION_TALENT.md §2): it makes his 体魄, his 武魂, the 灵气 his 武魂 draws, the pills he 炼化's, the 武技 he learns, his healing and his steadiness count for more. It never gives a 武魂, never sets the ceremony grade, never raises the 武魂's draw speed, and never replaces cultivation or pills. Written only in the canon's words (rule 54).",
+      "claim": "The Adaptation Talent in the world of Peerless Battle Spirit (foundation/ADAPTATION_TALENT.md §2): it makes his physique, his martial soul, the spiritual energy his martial soul draws, the pills he refining's, the martial skill he learns, his healing and his steadiness count for more. It never gives a martial soul, never sets the ceremony grade, never raises the martial soul's draw speed, and never replaces cultivation or pills. Written only in the canon's words (rule 54).",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -482,7 +482,7 @@
     },
     {
       "id": "O006",
-      "claim": "The Talent and the God of War Soul: if Qin Nan's 武魂 suppresses Qin Yan's, it is real and fully dangerous the first time; he bears it a little better each time after, against that pressure only, never immune (foundation/ADAPTATION_TALENT.md §5.2, §10). Qin Yan never copies, devours or inherits the God of War Soul.",
+      "claim": "The Talent and the God of War Soul: if Qin Nan's martial soul suppresses Qin Yan's, it is real and fully dangerous the first time; he bears it a little better each time after, against that pressure only, never immune (foundation/ADAPTATION_TALENT.md §5.2, §10). Qin Yan never copies, devours or inherits the God of War Soul.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -515,7 +515,7 @@
     },
     {
       "id": "O009",
-      "claim": "From his pasted design: working name True Self Martial Spirit; human-shaped, resembling its owner; the martial manifestation of his own existence, not another person, summoned warrior, beast or ancestor; Yellow seventh 品; seven yellow rays at awakening; one spirit; no fixed element; primary characteristic: resonance between spirit and owner.",
+      "claim": "From his pasted design: working name True Self Martial Spirit; human-shaped, resembling its owner; the martial manifestation of his own existence, not another person, summoned warrior, beast or ancestor; Yellow seventh rank; seven yellow rays at awakening; one spirit; no fixed element; primary characteristic: resonance between spirit and owner.",
       "class": "A",
       "witness": "W-08",
       "grade": "verified",
@@ -548,7 +548,7 @@
     },
     {
       "id": "O012",
-      "claim": "The OC's natural talents, designed by Sara under his delegation: bone root 根骨, saber sense 刀感, fire affinity 火灵亲和, combat instinct 战斗本能. Each feeds one part of the self-form spirit (foundation/NATURAL_TALENTS.md §3).",
+      "claim": "The OC's natural talents, designed by Sara under his delegation: bone root, saber sense, fire affinity, combat instinct. Each feeds one part of the self-form spirit (foundation/NATURAL_TALENTS.md §3).",
       "class": "A",
       "witness": "W-08",
       "grade": "withdrawn",
@@ -560,7 +560,7 @@
     },
     {
       "id": "O013",
-      "claim": "How 真我武魂 and Qin Yan answer each other, 人魂相应 (foundation/MARTIAL_SOUL.md §4): it mirrors him; what he trains it shows and what it grasps he learns; the Talent reaches it through him; no fixed element; one will; shared cost.",
+      "claim": "How True Self Martial Spirit and Qin Yan answer each other, owner and soul in accord (foundation/MARTIAL_SOUL.md §4): it mirrors him; what he trains it shows and what it grasps he learns; the Talent reaches it through him; no fixed element; one will; shared cost.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -571,25 +571,25 @@
     },
     {
       "id": "O014",
-      "claim": "The OC's name is Qin Yan 秦衍.",
+      "claim": "The OC's name is Qin Yan.",
       "class": "A",
       "witness": "W-08",
       "grade": "verified",
       "owner": "foundation/OC.md",
       "status": "authored",
       "authority": "USER",
-      "ruling": "USER-CONFIRMED 2026-12-03 message 7 (selected 秦衍 Qin Yan)"
+      "ruling": "USER-CONFIRMED 2026-12-03 message 7 (selected Qin Yan"
     },
     {
       "id": "O015",
-      "claim": "The OC's soul saber is the Scarlet Flame Saber 绯焰刀, distinct from Qin Nan's Red Flame Blade 赤焰刀.",
+      "claim": "The OC's soul saber is the Scarlet Flame Saber, distinct from Qin Nan's Red Flame Blade.",
       "class": "A",
       "witness": "W-08",
       "grade": "verified",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "authored",
       "authority": "USER",
-      "ruling": "USER-CONFIRMED 2026-12-03 message 7 (selected 绯焰刀)"
+      "ruling": "USER-CONFIRMED 2026-12-03 message 7 (selected Scarlet Flame Saber)"
     },
     {
       "id": "O016",
@@ -615,7 +615,7 @@
     },
     {
       "id": "O018",
-      "claim": "Under his standing delegation, Sara designs and decides what he does not specify: the family's given names (father Qin Shou 秦守, mother Lin Su 林素), the remaining story decisions (OPEN-02..05, 07, 08, 10, 11, 13), and the ceremony staging.",
+      "claim": "Under his standing delegation, Sara designs and decides what he does not specify: the family's given names (father Qin Shou, mother Lin Su, the remaining story decisions (OPEN-02..05, 07, 08, 10, 11, 13), and the ceremony staging.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -626,17 +626,17 @@
     },
     {
       "id": "C023",
-      "claim": "After the ceremony Qin Nan leaves the hall alone. That night, alone in his own courtyard, after three hours of fruitless cultivation with the Red Flame Blade, he uses the 献魂术 to sacrifice it and wake the God of War Soul, then faints. The art needs no qi, and the lower the soul's grade the surer the waking. The sacrifice is private, not at the ceremony.",
+      "claim": "After the ceremony Qin Nan leaves the hall alone. That night, alone in his own courtyard, after three hours of fruitless cultivation with the Red Flame Blade, he uses the Soul Offering Art to sacrifice it and wake the God of War Soul, then faints. The art needs no qi, and the lower the soul's grade the surer the waking. The sacrifice is private, not at the ceremony.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/TIMELINE.md",
       "status": "canon",
-      "note": "ch.2 read in full. W-09 (donghua ep.1 recap) agrees: 是夜. Baike's summary ('on the ceremony') compresses it; the novel governs (CANON.md §3)."
+      "note": "ch.2 read in full. W-09 (donghua ep.1 recap) agrees: That night. Baike's summary ('on the ceremony') compresses it; the novel governs (CANON.md §3)."
     },
     {
       "id": "C024",
-      "claim": "The God of War Soul is Qin Nan's biggest secret; even his father does not know. It entered him at fourteen when a red lightning struck him while he sheltered from rain, during training in the Longhu Mountains (龙虎山脉). All Linshui knows of the strike; no one knows of the soul.",
+      "claim": "The God of War Soul is Qin Nan's biggest secret; even his father does not know. It entered him at fourteen when a red lightning struck him while he sheltered from rain, during training in the Longhu Mountains. All Linshui knows of the strike; no one knows of the soul.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -646,7 +646,7 @@
     },
     {
       "id": "C025",
-      "claim": "The morning after the sacrifice the God of War Soul reads Yellow sixth 品, a blurry human figure; three hours of cultivation reach 淬体一重. After devouring ten 淬体丹 it rises to Yellow seventh 品, which doubles his cultivation speed.",
+      "claim": "The morning after the sacrifice the God of War Soul reads Yellow sixth rank, a blurry human figure; three hours of cultivation reach Body Tempering level one. After devouring ten Body Tempering Pills it rises to Yellow seventh rank, which doubles his cultivation speed.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -656,7 +656,7 @@
     },
     {
       "id": "C026",
-      "claim": "Qin family pill economy: on the monthly resource-issue day all Qin disciples together receive about one hundred 淬体丹 a month (ch.5); an ordinary disciple gets about one (ch.3); Qin Nan got ten because his father forced it through (ch.3); Qin Changkong gets ten a month, up to twenty (ch.12); the family head's own monthly allotment is fifteen (ch.6).",
+      "claim": "Qin family pill economy: on the monthly resource-issue day all Qin disciples together receive about one hundred Body Tempering Pills a month (ch.5); an ordinary disciple gets about one (ch.3); Qin Nan got ten because his father forced it through (ch.3); Qin Changkong gets ten a month, up to twenty (ch.12); the family head's own monthly allotment is fifteen (ch.6).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -666,17 +666,17 @@
     },
     {
       "id": "C027",
-      "claim": "Qin family structure: the family head Qin Tian is the family's only 先天境 cultivator (ch.5). The Great Elder Qin Tiebao 秦铁霸, the Second Elder and the Third Elder sit at the monthly family meeting in the 议事大殿 with more than thirty stewards (执事). Disciples are normally barred; Qin Changkong attends as first genius (ch.12).",
+      "claim": "Qin family structure: the family head Qin Tian is the family's only Innate realm cultivator (ch.5). The Great Elder Qin Tiebao Qin Tieba, the Second Elder and the Third Elder sit at the monthly family meeting in the council hall with more than thirty council stewards. Disciples are normally barred; Qin Changkong attends as first genius (ch.12).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/LINSHUI.md",
       "status": "canon",
-      "note": "W-09 (donghua) names a Fourth Elder, Qin Yi 秦易, who runs the storeroom; the novel's ch.1–12 as read do not name him."
+      "note": "W-09 (donghua) names a Fourth Elder, Qin Yi, who runs the storeroom; the novel's ch.1–12 as read do not name him."
     },
     {
       "id": "C028",
-      "claim": "Qin Tian asks the meeting for one thousand 淬体丹 for Qin Nan, settles for five hundred (about five months of the disciples' whole allotment) and gives up his own monthly allotment for good as compensation. Qin Tiebao and Qin Changkong move to impeach him.",
+      "claim": "Qin Tian asks the meeting for one thousand Body Tempering Pill for Qin Nan, settles for five hundred (about five months of the disciples' whole allotment) and gives up his own monthly allotment for good as compensation. Qin Tiebao and Qin Changkong move to impeach him.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -686,7 +686,7 @@
     },
     {
       "id": "C029",
-      "claim": "The Qin martial-skill pavilion (武技阁) has four floors: low-grade skills on the first, middle-grade on the second, high-grade on the third, and on the fourth, by rumour, one ultimate skill, the clan's treasure, that even Qin Changkong may not enter. The second floor needs 淬体一重. Before awakening a disciple may study only the first floor. No noise and no fighting inside, on pain of a lifetime ban. Its keeper is Elder Ying 鹰老, white-haired, on good terms with Qin Nan.",
+      "claim": "The Qin martial-skill pavilion (Martial Skill Pavilion) has four floors: low-grade skills on the first, middle-grade on the second, high-grade on the third, and on the fourth, by rumour, one ultimate skill, the clan's treasure, that even Qin Changkong may not enter. The second floor needs Body Tempering level one. Before awakening a disciple may study only the first floor. No noise and no fighting inside, on pain of a lifetime ban. Its keeper is Elder Ying, white-haired, on good terms with Qin Nan.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -696,17 +696,17 @@
     },
     {
       "id": "C030",
-      "claim": "Qin Xiao 秦枭 awakens a Yellow third-品 soul, takes one 淬体丹 and has not broken through days later; his elder brother Qin Yu 秦玉 has a Yellow fourth-品 soul, counted a genius, and is at 淬体一重 (ch.4). Qin Yu calls Qin Nan's pills wasted on a cripple. The brothers later hunt the spirit pool in the Longhu Mountains from an old map (ch.7).",
+      "claim": "Qin Xiao awakens a Yellow third-rank soul, takes one Body Tempering Pill and has not broken through days later; his elder brother Qin Yu has a Yellow fourth-rank soul, counted a genius, and is at Body Tempering level one (ch.4). Qin Yu calls Qin Nan's pills wasted on a cripple. The brothers later hunt the spirit pool in the Longhu Mountains from an old map (ch.7).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "ch.3 (Qin Xiao's three rays, the smashed gate), ch.4, ch.7 read. W-09: in the donghua Qin Xiao leads a trio of third-品 souls and Qin Changkong passes them the map."
+      "note": "ch.3 (Qin Xiao's three rays, the smashed gate), ch.4, ch.7 read. W-09: in the donghua Qin Xiao leads a trio of third-rank souls and Qin Changkong passes them the map."
     },
     {
       "id": "C031",
-      "claim": "Qin Nan's self-created saber technique at sixteen: ch.1 calls it a 中品 (middle-grade) martial skill; ch.5 says its power only reached the low grade (低级).",
+      "claim": "Qin Nan's self-created saber technique at sixteen: ch.1 calls it a middle-grade martial skill; ch.5 says its power only reached the low grade.",
       "class": "P",
       "witness": "W-01",
       "grade": "contested",
@@ -716,7 +716,7 @@
     },
     {
       "id": "C032",
-      "claim": "The Longhu Mountains (龙虎山脉) lie north of Linshui, two 时辰 away, named for a legend of dragon roars and tiger howls, full of demon beasts and good for honing martial skills. Before awakening Qin Nan often trained there under family guards. He later takes a black-iron (黑铁石) saber from the family and five days of rations. A spirit pool (灵气元池) three metres across is worth about fifty 淬体丹.",
+      "claim": "The Longhu Mountains lie north of Linshui, two double-hours away, named for a legend of dragon roars and tiger howls, full of demon beasts and good for honing martial skills. Before awakening Qin Nan often trained there under family guards. He later takes a black iron stone saber from the family and five days of rations. A spirit pool (Spiritual Energy Source Pool) three metres across is worth about fifty Body Tempering Pill.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -726,7 +726,7 @@
     },
     {
       "id": "C033",
-      "claim": "淬体境 has ten levels and tempers the body in order: skin and flesh, sinew and bone, organs, blood. Organ tempering is dangerous (a Linshui rogue cultivator died of it). After organ tempering (淬体四重) a cultivator can hide his breath. Low-grade skills hit harder with inner force at higher levels.",
+      "claim": "Body Tempering realm has ten levels and tempers the body in order: skin and flesh, sinew and bone, organs, blood. Organ tempering is dangerous (a Linshui rogue cultivator died of it). After organ tempering (Body Tempering level four) a cultivator can hide his breath. Low-grade skills hit harder with inner force at higher levels.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -736,7 +736,7 @@
     },
     {
       "id": "C034",
-      "claim": "Tie San 铁三, Qin Tian's black-clad bodyguard, is the second-strongest in the Qin family. He secretly protected Qin Nan and resents him after the awakening.",
+      "claim": "Tie San, Qin Tian's black-clad bodyguard, is the second-strongest in the Qin family. He secretly protected Qin Nan and resents him after the awakening.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -746,23 +746,23 @@
     },
     {
       "id": "C035",
-      "claim": "Fang Xue 方雪, youngest daughter (小女儿; corrected from 'eldest' by C059) of the Fang family, is arrogant and orders an opponent's limbs and dantian broken on a whim. Her three guards have Yellow first-品 souls at 淬体三重 and fight as one with a joint technique.",
+      "claim": "Fang Xue, youngest daughter (younger daughter; corrected from 'eldest' by C059) of the Fang family, is arrogant and orders an opponent's limbs and dantian broken on a whim. Her three guards have Yellow first-rank souls at Body Tempering level three and fight as one with a joint technique.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "ch.10 read as a long mirror passage (wa01). W-09 names Fang Rulong 方如龙 (heir, hidden Yellow sixth-品 hammer soul) and Fang Li 方厉. CORRECTED 2026-12-03 by C059: ch.9 calls her the Fang head's youngest daughter (小女儿), not the eldest. Read the claim with that correction."
+      "note": "ch.10 read as a long mirror passage (wa01). W-09 names Fang Rulong (heir, hidden Yellow sixth-rank hammer soul) and Fang Li. CORRECTED 2026-12-03 by C059: ch.9 calls her the Fang head's youngest daughter, not the eldest. Read the claim with that correction."
     },
     {
       "id": "C036",
-      "claim": "The Xuanling selection in Linshui is hosted by Fang Li 方厉 and judged by the Xuanling elders Xiao Qingxue 萧轻雪 and Bai Heng 白横. Round one is duels by drawn lots; round two shows martial-soul grade. Qin Hai 秦海, a Yellow fourth-品 Qin genius, asks Qin Nan to forfeit. Qin Nan is at 淬体五重 by then.",
+      "claim": "The Xuanling selection in Linshui is hosted by Fang Li and judged by the Xuanling elders Xiao Qingxue and Bai Heng. Round one is duels by drawn lots; round two shows martial-soul grade. Qin Hai, a Yellow fourth-rank Qin genius, asks Qin Nan to forfeit. Qin Nan is at Body Tempering level five by then.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/ARC_01.md",
       "status": "canon",
-      "note": "ch.21 read as a long passage (Zhangyue). Round two from W-09 ep.10. Refined by C065 (rules) and C063 (Bai Heng is 先天境巅峰, not 武王)."
+      "note": "ch.21 read as a long passage (Zhangyue). Round two from W-09 ep.10. Refined by C065 (rules) and C063 (Bai Heng is peak of the Innate realm, not Martial King)."
     },
     {
       "id": "C037",
@@ -776,13 +776,13 @@
     },
     {
       "id": "C038",
-      "claim": "Qin Nan's maid in the donghua is Xiaoqin 小琴; Baike lists a Xiaoqing 小晴 as his friend (好友). Whether they are one person is unread.",
+      "claim": "Qin Nan's maid in the donghua is Xiao Qin; Baike lists a Xiao Qing as his friend (close friend). Whether they are one person is unread.",
       "class": "S",
       "witness": "W-09",
       "grade": "contested",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "contest of names; never merged without the text. Manhua ch4 p3–6 names the maid 小琴 (witness W-10). Baike 63926505 lists 小晴 voiced by 枣儿; still never merged without the text."
+      "note": "contest of names; never merged without the text. Manhua ch4 p3–6 names the maid Xiao Qin (witness W-10). Baike 63926505 lists Xiao Qing voiced by Zao'er; still never merged without the text."
     },
     {
       "id": "C039",
@@ -852,7 +852,7 @@
     },
     {
       "id": "O024",
-      "claim": "Qin Yan's skills at sixteen, before awakening and with no cultivation realm: a hard-trained body; two first-floor low-grade skills of the Qin pavilion, Wood-Cleaving Saber 断木刀法 and Drifting Step 游身步, both at major mastery; a half-made draw cut of his own; herb lore from his mother and grandfather.",
+      "claim": "Qin Yan's skills at sixteen, before awakening and with no cultivation realm: a hard-trained body; two first-floor low-grade skills of the Qin pavilion, Wood-Cleaving Saber and Drifting Step, both at major mastery; a half-made draw cut of his own; herb lore from his mother and grandfather.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -863,7 +863,7 @@
     },
     {
       "id": "O025",
-      "claim": "Lin Su's father, Lin Bai 林柏, keeps a small herb shop in Linshui's south market and gathers on the near slopes of the Longhu Mountains. Lin Su treats the Qin servants for free, so the servants' quarter is on the Shou house's side.",
+      "claim": "Lin Su's father, Lin Bai, keeps a small herb shop in Linshui's south market and gathers on the near slopes of the Longhu Mountains. Lin Su treats the Qin servants for free, so the servants' quarter is on the Shou house's side.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -874,7 +874,7 @@
     },
     {
       "id": "O026",
-      "claim": "Qin Yan's reputation at entry, by group (foundation/OC_HISTORY.md §9): a loud, brawling branch boy who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; a son to be proud of and worried for in the branch yards; generous among the servants; 'old Lin's grandson' in the south market; unknown to the Fang family. Nobody expected more than a Yellow second or third 品 from him.",
+      "claim": "Qin Yan's reputation at entry, by group (foundation/OC_HISTORY.md §9): a loud, brawling branch boy who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; a son to be proud of and worried for in the branch yards; generous among the servants; 'old Lin's grandson' in the south market; unknown to the Fang family. Nobody expected more than a Yellow second or third rank from him.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -885,18 +885,18 @@
     },
     {
       "id": "O027",
-      "claim": "The True Self Martial Spirit's Chinese name is 真我武魂 (Zhēnwǒ Wǔhún, 'the martial soul of one's true self'). It follows the novel's own naming of souls, '<what it is> + 武魂' (绿藤武魂, 棋盘武魂, 噬心武魂, 断臂武魂, 残剑武魂, 紫心火武魂; C078–C081).",
+      "claim": "The True Self Martial Spirit's Chinese name is True Self Martial Spirit (Zhēnwǒ Wǔhún, 'the martial soul of one's true self'). It follows the novel's own naming of souls, '<what it is> + martial soul' (Green Vine martial soul, Chessboard martial soul, Heart-Devourer martial soul, Broken Arm martial soul, Broken Sword martial soul, Purple Heart Fire martial soul; C078–C081).",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "authored",
       "authority": "WORKING",
-      "ruling": "OPEN-15 (resolved under the delegation O018, 2026-12-03, message 14: asked twice, told 真我武魂, answered \"Continue\" with no objection; his to override)"
+      "ruling": "OPEN-15 (resolved under the delegation O018, 2026-12-03, message 14: asked twice, told True Self Martial Spirit, answered \"Continue\" with no objection; his to override)"
     },
     {
       "id": "O028",
-      "claim": "The moment Qin Yan's 武魂 awakens, the Adaptation Talent changes with him (it depends on its holder): from then on it works on his 武魂 and the 灵气 too, and his natural gifts and body move with it. His 武魂, being himself, starts drawing 天地灵气 at once, before he begins to cultivate, and he breaks through to 淬体一重 on the altar within a cup of tea (foundation/ADAPTATION_TALENT.md §2.7). WORKING within it: the cause chain, one level only, the cost, how the world misreads it.",
+      "claim": "The moment Qin Yan's martial soul awakens, the Adaptation Talent changes with him (it depends on its holder): from then on it works on his martial soul and the spiritual energy too, and his natural gifts and body move with it. His martial soul, being himself, starts drawing spiritual energy of heaven and earth at once, before he begins to cultivate, and he breaks through to Body Tempering level one on the altar within a cup of tea (foundation/ADAPTATION_TALENT.md §2.7). WORKING within it: the cause chain, one level only, the cost, how the world misreads it.",
       "class": "A",
       "witness": "W-08",
       "grade": "verified",
@@ -907,7 +907,7 @@
     },
     {
       "id": "O029",
-      "claim": "Qin Yan's natural gifts (天赋), only gifts the novel names: 体魄 (a strong body), 刀法天赋 (the novel's 武技天赋, for the saber only, far below Qin Nan's 天生武痴), 悟性 (good, not extraordinary; raised one step at the awakening, as the God of War Soul raised Qin Nan's, ch.9). Replaces O012 (foundation/NATURAL_TALENTS.md §3).",
+      "claim": "Qin Yan's natural gifts, only gifts the novel names: physique (a strong body), talent for the saber (the novel's talent for martial skills, for the saber only, far below Qin Nan's born martial fanatic), comprehension (good, not extraordinary; raised one step at the awakening, as the God of War Soul raised Qin Nan's, ch.9). Replaces O012 (foundation/NATURAL_TALENTS.md §3).",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -918,17 +918,17 @@
     },
     {
       "id": "C055",
-      "claim": "Novel ch.3: the ten 淬体丹 are brought to Qin Nan's room by an unnamed maid (侍女) carrying a tray with a jade bottle; the novel never names her in ch.1–33. Manhua 小琴 and donghua 小晴 are the named versions (C038, C044).",
+      "claim": "Novel ch.3: the ten Body Tempering Pills are brought to Qin Nan's room by an unnamed maid carrying a tray with a jade bottle; the novel never names her in ch.1–33. Manhua Xiao Qin and donghua Xiao Qing are the named versions (C038, C044).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/CAST.md",
       "status": "canon",
-      "note": "ch.3 read; ch.1–33 searched for 侍女/丫鬟/婢/小琴/小晴."
+      "note": "ch.3 read; ch.1–33 searched for maid / servant girl / bondmaid / Xiao Qin / Xiao Qing."
     },
     {
       "id": "C056",
-      "claim": "Novel family council (ch.6, 12–13): only three elders sit at it, the Great Elder Qin Tiebao, the Second and the Third Elder; the Second and Third side with Tiebao (ch.13). Qin Tiebao is at 淬体十重 (ch.14). No Fourth Elder appears in ch.1–33; 秦易 the Fourth Elder is donghua-only (C054).",
+      "claim": "Novel family council (ch.6, 12–13): only three elders sit at it, the Great Elder Qin Tiebao, the Second and the Third Elder; the Second and Third side with Tiebao (ch.13). Qin Tiebao is at Body Tempering level ten (ch.14). No Fourth Elder appears in ch.1–33; Qin Yi the Fourth Elder is donghua-only (C054).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -948,7 +948,7 @@
     },
     {
       "id": "C058",
-      "claim": "Tie San 铁三 (ch.12, 18–20): a middle-aged man in black, skin a little dark, cold face, an air of menace; Qin Tian's personal bodyguard and confidant, second in strength only to Qin Tian (so of the 淬体 realm in ch.12, since Qin Tian is the only 先天). Qin Tian calls him 小三, he calls Qin Tian 大哥, Qin Nan calls him 三叔 and he calls Qin Nan 少爷. He has practised 惊雷刀法 for decades and holds 人刀合一; gives Qin Nan his practice notes and stays a day to coach him; explains the 人器合一 realm (初成, 大成, 圆满) and the 入微之境 above it. Apologises for his ch.12 words once the meeting is won (ch.18).",
+      "claim": "Tie San (ch.12, 18–20): a middle-aged man in black, skin a little dark, cold face, an air of menace; Qin Tian's personal bodyguard and confidant, second in strength only to Qin Tian (so of the Body Tempering realm in ch.12, since Qin Tian is the only Innate). Qin Tian calls him Xiao San, he calls Qin Tian big brother, Qin Nan calls him Third Uncle and he calls Qin Nan young master. He has practised Startling Thunder Saber for decades and holds man and saber as one; gives Qin Nan his practice notes and stays a day to coach him; explains the man and weapon as one realm (first formed, great success, perfection) and the stage of subtle mastery above it. Apologises for his ch.12 words once the meeting is won (ch.18).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -958,7 +958,7 @@
     },
     {
       "id": "C059",
-      "claim": "Fang Xue 方雪 is the Fang head's youngest daughter (小女儿, ch.9), not the eldest: white fur cape, ice-blue long skirt, a pointed fair face. Her three guards are 淬体三重 with Yellow first souls (one, 雾草, senses everything within ten metres) and a joined technique. Qin Nan kills the guards and her in the Longhu (ch.10–11) and takes twenty-odd 淬体丹 and an old map from her belt; she had told him her brother holds a Yellow sixth soul. Ch.9 also gives a rumour that the Fang produced a Yellow eighth genius, unproven.",
+      "claim": "Fang Xue is the Fang head's youngest daughter (younger daughter, ch.9), not the eldest: white fur cape, ice-blue long skirt, a pointed fair face. Her three guards are Body Tempering level three with Yellow first souls (one, \"damn\" (slang), senses everything within ten metres) and a joined technique. Qin Nan kills the guards and her in the Longhu (ch.10–11) and takes twenty-odd Body Tempering Pill and an old map from her belt; she had told him her brother holds a Yellow sixth soul. Ch.9 also gives a rumour that the Fang produced a Yellow eighth genius, unproven.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -968,7 +968,7 @@
     },
     {
       "id": "C060",
-      "claim": "The Xuanling Sect is one of the four great sects of the 洛河王国 (ch.13). It normally selects every three years; the last was two years before, so this one is early (ch.13). No Qin disciple has ever entered it (ch.13). Tiebao announces Changkong 'pre-chosen' (内定) two days earlier and the sect due in five days (ch.13); Fang Rulong tells his father Bai Heng will in fact come in three, giving the Fang two days to prepare (ch.17).",
+      "claim": "The Xuanling Sect is one of the four great sects of the Luohe Kingdom (ch.13). It normally selects every three years; the last was two years before, so this one is early (ch.13). No Qin disciple has ever entered it (ch.13). Tiebao announces Changkong 'chosen in advance' two days earlier and the sect due in five days (ch.13); Fang Rulong tells his father Bai Heng will in fact come in three, giving the Fang two days to prepare (ch.17).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -978,7 +978,7 @@
     },
     {
       "id": "C061",
-      "claim": "Qin Hai 秦海 (ch.17, 20–22): Yellow fourth soul, the Qin's second genius after Changkong, 淬体二重 at the selection; often blackened Qin Nan's name; drew Qin Nan in bout one, asked him to forfeit with a promise of riches, called him trash, and surrendered under saber intent (ch.21–22). No description of his looks in ch.1–33.",
+      "claim": "Qin Hai (ch.17, 20–22): Yellow fourth soul, the Qin's second genius after Changkong, Body Tempering level two at the selection; often blackened Qin Nan's name; drew Qin Nan in bout one, asked him to forfeit with a promise of riches, called him trash, and surrendered under saber intent (ch.21–22). No description of his looks in ch.1–33.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -988,7 +988,7 @@
     },
     {
       "id": "C062",
-      "claim": "Fang Li 方厉, Fang head, a 先天 cultivator (ch.13): tall, imposing, wears a white tiger-skin robe (ch.17, 20); courteous to Qin Tian and pointedly ignores Tiebao (ch.20); 'trash has no right to live' (ch.23). Fang Rulong 方如龙: very tall like his father, white robe, shows only 淬体三重 while hiding more (ch.20, 22). The Fang are a hundred-year house (ch.9).",
+      "claim": "Fang Li, Fang head, a Innate cultivator (ch.13): tall, imposing, wears a white tiger-skin robe (ch.17, 20); courteous to Qin Tian and pointedly ignores Tiebao (ch.20); 'trash has no right to live' (ch.23). Fang Rulong: very tall like his father, white robe, shows only Body Tempering level three while hiding more (ch.20, 22). The Fang are a hundred-year house (ch.9).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -998,7 +998,7 @@
     },
     {
       "id": "C063",
-      "claim": "Bai Heng 白横 (ch.21, 24–25, 32, 34–37): middle-aged; white robe with gold cuffs and three gold dragons on the chest; 先天境巅峰, one step from 武王 (ch.24); his soul is only Yellow sixth (ch.32); a middling outer-court figure in the sect (ch.25); calls Xiao Qingxue 师姐 and fears her; colluded with the Fang (ch.26); fawns on Qin Nan after the eighth ray and bets him a hundred 先天丹 (ch.34–36). The selection's CAST 'Wuwang' label was wrong.",
+      "claim": "Bai Heng (ch.21, 24–25, 32, 34–37): middle-aged; white robe with gold cuffs and three gold dragons on the chest; peak of the Innate realm, one step from Martial King (ch.24); his soul is only Yellow sixth (ch.32); a middling outer-court figure in the sect (ch.25); calls Xiao Qingxue senior sister and fears her; colluded with the Fang (ch.26); fawns on Qin Nan after the eighth ray and bets him a hundred Innate Pill (ch.34–36). The selection's CAST 'Wuwang' label was wrong.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1008,7 +1008,7 @@
     },
     {
       "id": "C064",
-      "claim": "Xiao Qingxue 萧轻雪 (ch.21, 25, 28–34, 38, 172): fair face, crescent brows, eyes as if drawn with a brush, a fitted purple long dress that glows in the sun (ch.21); a Xuanling outer-court elder (外门长老, ch.32) at 武王境 (ch.34, 38); her own soul is Yellow eighth (ch.32); values the upright and unbending, despises the fawning (ch.23, 30); names Qin Nan the only disciple taken. Her parents were Xuanling elders who died; the sect leader adopted her and later ordered her betrothal to his son Ouyang Jun, to take effect when he reaches 武王 (ch.172).",
+      "claim": "Xiao Qingxue (ch.21, 25, 28–34, 38, 172): fair face, crescent brows, eyes as if drawn with a brush, a fitted purple long dress that glows in the sun (ch.21); a Xuanling outer-court elder (outer-sect elder, ch.32) at Martial King realm (ch.34, 38); her own soul is Yellow eighth (ch.32); values the upright and unbending, despises the fawning (ch.23, 30); names Qin Nan the only disciple taken. Her parents were Xuanling elders who died; the sect leader adopted her and later ordered her betrothal to his son Ouyang Jun, to take effect when he reaches Martial King (ch.172).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1028,7 +1028,7 @@
     },
     {
       "id": "C066",
-      "claim": "Qin Li 秦力 (ch.22, 29): a Qin disciple, Yellow third soul, at the peak of 淬体一重; surrenders to Fang Rulong and is crippled by one punch before the word is out (ch.22). In the collapse he speaks for the ten-odd disciples who stay: 'the Qin family was good to me… we live and die together' (ch.29).",
+      "claim": "Qin Li (ch.22, 29): a Qin disciple, Yellow third soul, at the peak of Body Tempering level one; surrenders to Fang Rulong and is crippled by one punch before the word is out (ch.22). In the collapse he speaks for the ten-odd disciples who stay: 'the Qin family was good to me… we live and die together' (ch.29).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1038,7 +1038,7 @@
     },
     {
       "id": "C067",
-      "claim": "Fang Rulong's soul (ch.27–28): Yellow sixth, a weapon soul (器系), a giant golden hammer; Xiao says it points toward 武宗. A Yellow sixth had not appeared in Linshui for ten years (ch.11, 28). After Rulong's reveal Qin Changkong kneels, begs, and joins the Fang (ch.28).",
+      "claim": "Fang Rulong's soul (ch.27–28): Yellow sixth, a weapon soul, a giant golden hammer; Xiao says it points toward Martial Master. A Yellow sixth had not appeared in Linshui for ten years (ch.11, 28). After Rulong's reveal Qin Changkong kneels, begs, and joins the Fang (ch.28).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1048,7 +1048,7 @@
     },
     {
       "id": "C068",
-      "claim": "The collapse (ch.28–29, 31): when Fang Li offers the Qin a choice, Tiebao defects first and every elder and every steward (执事) follows within half an incense stick; only ten-odd ordinary disciples stay with Qin Tian and Tie San. The novel's own count: 'the stewards and elders all betrayed' (ch.31).",
+      "claim": "The collapse (ch.28–29, 31): when Fang Li offers the Qin a choice, Tiebao defects first and every elder and every council steward follows within half an incense stick; only ten-odd ordinary disciples stay with Qin Tian and Tie San. The novel's own count: 'the stewards and elders all betrayed' (ch.31).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1068,7 +1068,7 @@
     },
     {
       "id": "C070",
-      "claim": "Three months later (ch.189–191): the Qin have swallowed the Fang; the compound is doubled and some call it 秦城; Qin Tian is at 先天五重, Tie San is a 先天 cultivator called 铁长老, and there are new elders; gate guards are 淬体八重. Qin Tian and Tie San keep a secret between the two of them, 'since the Linshui affair they know who is a friend unto death'.",
+      "claim": "Three months later (ch.189–191): the Qin have swallowed the Fang; the compound is doubled and some call it Qin Cheng; Qin Tian is at Innate level five, Tie San is a Innate cultivator called Elder Tie, and there are new elders; gate guards are Body Tempering level eight. Qin Tian and Tie San keep a secret between the two of them, 'since the Linshui affair they know who is a friend unto death'.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "C071",
-      "claim": "Ouyang Jun 欧阳君 (ch.171–175): son of the Xuanling sect leader; first genius of the inner court; founded the 君盟 league of geniuses; one step from 武王. Looks: face like jade, white clothes, a gold-dragon jade pendant at the waist, 'like a beautiful youth'. Proud; threatens Qin Nan when refused; betrothed to Xiao Qingxue (ch.172); sets Leng Feng on him.",
+      "claim": "Ouyang Jun (ch.171–175): son of the Xuanling sect leader; first genius of the inner court; founded the Lord's Alliance league of geniuses; one step from Martial King. Looks: face like jade, white clothes, a gold-dragon jade pendant at the waist, 'like a beautiful youth'. Proud; threatens Qin Nan when refused; betrothed to Xiao Qingxue (ch.172); sets Leng Feng on him.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1088,7 +1088,7 @@
     },
     {
       "id": "C072",
-      "claim": "Leng Feng 冷锋 (ch.173–174, 238–240): inner-court top ten; 先天七重, a Yellow tenth soul, minor 入微; a youth in black with a long saber on his back and a face like ice. Wants the saber set 七宗罪 Qin Nan won at auction; challenges him to the Palace of Life and Death (生死殿) with Ouyang Jun's backing.",
+      "claim": "Leng Feng (ch.173–174, 238–240): inner-court top ten; Innate level seven, a Yellow tenth soul, minor subtle mastery; a youth in black with a long saber on his back and a face like ice. Wants the saber set Seven Deadly Sins Qin Nan won at auction; challenges him to the Hall of Life and Death with Ouyang Jun's backing.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1098,7 +1098,7 @@
     },
     {
       "id": "C073",
-      "claim": "Gong Yang is 宫杨 (ch.46–48, 172): an inner disciple, described as a plain-looking youth (平凡青年); his soul is of 'super genius' grade; he reached 人器合一大成 at 淬体八重; meets Qin Nan on the pavilion's third floor, recognises a born martial fanatic, and asks to be called brother (ch.47); warns him about Ouyang Jun (ch.172).",
+      "claim": "Gong Yang is Gong Yang (ch.46–48, 172): an inner disciple, described as an ordinary young man; his soul is of 'super genius' grade; he reached man and weapon as one, great success at Body Tempering level eight; meets Qin Nan on the pavilion's third floor, recognises a born martial fanatic, and asks to be called brother (ch.47); warns him about Ouyang Jun (ch.172).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1108,7 +1108,7 @@
     },
     {
       "id": "C074",
-      "claim": "Looks in the novel's own words: Qin Changkong is 面相英俊 (handsome) and proud (ch.1), in a white robe with gold-trimmed cuffs (ch.12); Qin Nan is 相貌平平, 长相平凡 (plain), pale and slight in a black robe (ch.1); Qin Xiao comes in a gorgeous robe with a five-chi green sword soul (ch.3); Qin Yu wears a white gold-trimmed robe (ch.4); Qin Tian is tall, dressed simply at home (ch.5) and in a purple sable coat at council (ch.6); Tiebao is old, ruddy, in a gold robe (ch.6); Elder Ying is white-haired (ch.4).",
+      "claim": "Looks in the novel's own words: Qin Changkong has a handsome face and proud (ch.1), in a white robe with gold-trimmed cuffs (ch.12); Qin Nan is plain-looking, ordinary-looking (plain), pale and slight in a black robe (ch.1); Qin Xiao comes in a gorgeous robe with a five-chi green sword soul (ch.3); Qin Yu wears a white gold-trimmed robe (ch.4); Qin Tian is tall, dressed simply at home (ch.5) and in a purple sable coat at council (ch.6); Tiebao is old, ruddy, in a gold robe (ch.6); Elder Ying is white-haired (ch.4).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1118,7 +1118,7 @@
     },
     {
       "id": "C075",
-      "claim": "Money: no coin word appears in ch.1–60 (searched 金币, 银两, 银子, 两银, 金票, 灵石, 铜, 钱). The novel prices everything in pills: a spirit pool worth about fifty 淬体丹 (ch.7), one 先天丹 worth a hundred 淬体丹 and often not for sale at any price (ch.34).",
+      "claim": "Money: no coin word appears in ch.1–60 (searched gold coins, silver taels, silver, taels of silver, gold notes, spirit stones, copper, money). The novel prices everything in pills: a spirit pool worth about fifty Body Tempering Pill (ch.7), one Innate Pill worth a hundred Body Tempering Pills and often not for sale at any price (ch.34).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1128,17 +1128,17 @@
     },
     {
       "id": "C076",
-      "claim": "Rank and realm in the Qin hall: the stewards watching the ch.15 duel are 'every one at 淬体五重 or above'; a Yellow fourth disciple receives three pills a month (ch.4), a Yellow fifth ten, up to twenty with favour (ch.12), the head fifteen (ch.6).",
+      "claim": "Rank and realm in the Qin hall: the stewards watching the ch.15 duel are 'every one at Body Tempering level five or above'; a Yellow fourth disciple receives three pills a month (ch.4), a Yellow fifth ten, up to twenty with favour (ch.12), the head fifteen (ch.6).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/LINSHUI.md",
       "status": "canon",
-      "note": "ch.4, 6, 12, 15 read. Forces the Shou house redesign: a 淬体三重 man cannot be a council 执事 (LINSHUI §1.6)."
+      "note": "ch.4, 6, 12, 15 read. Forces the Shou house redesign: a Body Tempering level three man cannot be a council steward (LINSHUI §1.6)."
     },
     {
       "id": "C077",
-      "claim": "Demon beasts are graded by 阶 (tier), and a tier matches a 淬体 level: the 斑斓虎 that Qin Nan kills in the Longhu is a 三阶妖兽, as strong as a 淬体三重 cultivator, whose bite kills a 三重 fighter (ch.7).",
+      "claim": "Demon beasts are graded by tier, and a tier matches a Body Tempering level: the Striped Tiger that Qin Nan kills in the Longhu is a third-tier demon beast, as strong as a Body Tempering level three cultivator, whose bite kills a level three fighter (ch.7).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1148,7 +1148,7 @@
     },
     {
       "id": "C078",
-      "claim": "Souls in the novel (ch.158, 161): their kinds are 'countless'; a soul formed from a fallen strong cultivator (黄阙's 残剑, from a 武宗) gives its holder that cultivator's experience (eight years to 武宗 instead of ten); 'a soul's grade is inborn and cannot be changed' is the common belief (ch.161); grade sets how fast a cultivator draws spirit qi (a 黄十 draws about three times a 黄九); soul abilities work outside a fight (王若琳's 玉琴 charms with its music); a weapon soul can be taken into the hand ('剑在我手，人剑合一', ch.158); fire souls exist (魏豪's 紫心火, 黄十, said to burn even a 武宗).",
+      "claim": "Souls in the novel (ch.158, 161): their kinds are 'countless'; a soul formed from a fallen strong cultivator (Huang Que's Broken Sword, from a Martial Master) gives its holder that cultivator's experience (eight years to Martial Master instead of ten); 'a soul's grade is inborn and cannot be changed' is the common belief (ch.161); grade sets how fast a cultivator draws spirit qi (a Yellow tenth rank draws about three times a Yellow ninth rank); soul abilities work outside a fight (Wang Ruolin's Yuqin charms with its music); a weapon soul can be taken into the hand ('The sword in my hand: man and sword as one', ch.158); fire souls exist (Wei Hao's Purple Heart Fire, Yellow tenth rank, said to burn even a Martial Master).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1158,7 +1158,7 @@
     },
     {
       "id": "C079",
-      "claim": "The God of War Soul is a blurred human figure (人形虚幻, ch.66, 180). 人魂合一: an owner fuses with his soul for his strongest blow (阴杀公子 with his 阴雷巨鬼, 黄八, ch.66). At ch.180 the God of War Soul turns 玄级一品: its ten yellow lights shatter into cyan light (青光) and it grows from three 丈 to eight; only four youths in the Luohe Kingdom hold a 玄级 soul; a 黄十 has 'a chance' at 武皇, a 玄级 'without accident' reaches it. It grows by 混沌之气 born from pills (ch.307) and presses down souls below its grade (ch.379).",
+      "claim": "The God of War Soul is a blurred human figure (a phantom human shape, ch.66, 180). owner and soul as one: an owner fuses with his soul for his strongest blow (Young Master Yinsha with his Yin Thunder Giant Ghost, Yellow eighth rank, ch.66). At ch.180 the God of War Soul turns Mystic first rank: its ten yellow lights shatter into cyan light and it grows from thirty feet to eighty; only four youths in the Luohe Kingdom hold a Mystic grade soul; a Yellow tenth rank has 'a chance' at Martial Sovereign, a Mystic grade 'without accident' reaches it. It grows by chaos energy born from pills (ch.307) and presses down souls below its grade (ch.379).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "C080",
-      "claim": "An ordinary soul rises in grade in the novel: 宫杨's soul, nine ancient figures, is 黄十, then 玄十 while he cultivates at the top of the 九重地府塔 with the 临字 weapon spirit (ch.276), then 地级一品 in gold light (ch.471). Light colour by grade: yellow (黄), cyan (青) for 玄, gold (金) for 地 (ch.180, 276, 471, 581). Contest with C078's 'cannot be changed' (ch.161): the belief is the common one; the text shows exceptions by great causes.",
+      "claim": "An ordinary soul rises in grade in the novel: Gong Yang's soul, nine ancient figures, is Yellow tenth rank, then Mystic tenth rank while he cultivates at the top of the Nine-Storey Underworld Tower with the weapon spirit with the character \"Lin\" (ch.276), then Earth first rank in gold light (ch.471). Light colour by grade: yellow for Yellow, cyan for Mystic, gold for Earth (ch.180, 276, 471, 581). Contest with C078's 'cannot be changed' (ch.161): the belief is the common one; the text shows exceptions by great causes.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1178,7 +1178,7 @@
     },
     {
       "id": "C081",
-      "claim": "Soul abilities seen in the novel (ch.313–314, 369–370, 429): 绿藤 (玄四) binds and hauls; some souls cannot (brush 笔武魂, armour 铠甲武魂, ch.313); 冷傲天 spent a year 'communing with his soul, feeling out its mysteries' (沟通武魂，不断摸索它的奥秘) before his 断臂 soul (玄五) became a giant hand (ch.313); 江碧兰's 噬心 (玄八) sees the good and evil in a heart and swells the evil (ch.370); 萧鸿's 棋盘 (玄六) makes people pieces and moves them (ch.429); a soul can be struck directly (妙妙公主's 虚无烽火幡, ch.429); weapon spirits (器灵) wake to a strong will (ch.314).",
+      "claim": "Soul abilities seen in the novel (ch.313–314, 369–370, 429): Green Vine (Mystic fourth rank) binds and hauls; some souls cannot (brush Brush martial soul, armour Armour martial soul, ch.313); Leng Aotian spent a year 'communing with his soul, feeling out its mysteries' before his Broken Arm soul (Mystic fifth rank) became a giant hand (ch.313); Jiang Bilan's Heart-Devourer (Mystic eighth rank) sees the good and evil in a heart and swells the evil (ch.370); Xiao Hong's Chessboard (Mystic sixth rank) makes people pieces and moves them (ch.429); a soul can be struck directly (Princess Miaomiao's Void Beacon Banner, ch.429); weapon spirits wake to a strong will (ch.314).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1188,27 +1188,27 @@
     },
     {
       "id": "C082",
-      "claim": "武魂共振 in the novel is a summoning art: the owner makes his soul an altar and pays essence blood to open a road for a stronger being of its kind (姚极's 双翼血眼虎, 地七, summons the 啸日白虎, ch.581). Every person has one soul, 'even a 武神'; two souls means going beyond the martial rules (超越武道规则), unheard of (ch.992).",
+      "claim": "Martial Soul Resonance (a summoning art) in the novel is a summoning art: the owner makes his soul an altar and pays essence blood to open a road for a stronger being of its kind (Yao Ji's Two-Winged Blood-Eyed Tiger, Earth seventh rank, summons the Sun-Roaring White Tiger, ch.581). Every person has one soul, 'even a Martial God'; two souls means going beyond the martial rules, unheard of (ch.992).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "canon",
-      "note": "ch.581, 992 read. The workshop's own 'resonance law' (O013) is a different thing and is never called 武魂共振."
+      "note": "ch.581, 992 read. The workshop's own 'resonance law' (O013) is a different thing and is never called Martial Soul Resonance (a summoning art)."
     },
     {
       "id": "C083",
-      "claim": "Alchemy in the Lower Domain (ch.379–380): alchemists are ranked 星, 月, 日, ten 品 each; of three thousand, only a few dozen reach 月级一品; rank is shown by gold stripes on a white robe; alchemy is slow to rise; the Qinglong Holy Land's 草木峰 trains alchemists, grows herbs and settles quarrels by alchemy contests. No alchemist appears in Linshui in ch.1–60.",
+      "claim": "Alchemy in the Lower Domain (ch.379–380): alchemists are ranked Star, Moon and Sun, ten ranks each; of three thousand, only a few dozen reach Moon first rank; rank is shown by gold stripes on a white robe; alchemy is slow to rise; the Qinglong Holy Land's Grass and Tree Peak trains alchemists, grows herbs and settles quarrels by alchemy contests. No alchemist appears in Linshui in ch.1–60.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/NATURAL_TALENTS.md",
       "status": "canon",
-      "note": "ch.379, 380 read; ch.1–60 searched (炼丹, 丹师: none)."
+      "note": "ch.379, 380 read; ch.1–60 searched (alchemy, alchemist: none)."
     },
     {
       "id": "C084",
-      "claim": "Arrays, bloodlines and the top of the road (ch.37, 49–52, 166, 239–240, 992): arrays seal a room so a soul and cultivation cannot be sensed (ch.49), and five elders together run a teleport array that strains them (ch.51–52); Qin Nan forms a bloodline after fusing his left eye (ch.239–240), and beasts carry bloodlines (龙虎妖宗's 天龙雷虎血脉); a 武神 realm exists, and Qin Nan's aptitude stone says his road goes beyond it (ch.166).",
+      "claim": "Arrays, bloodlines and the top of the road (ch.37, 49–52, 166, 239–240, 992): arrays seal a room so a soul and cultivation cannot be sensed (ch.49), and five elders together run a teleport array that strains them (ch.51–52); Qin Nan forms a bloodline after fusing his left eye (ch.239–240), and beasts carry bloodlines (Longhu Demon Sect's Heavenly Dragon Thunder Tiger bloodline); a Martial God realm exists, and Qin Nan's aptitude stone says his road goes beyond it (ch.166).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
@@ -1218,23 +1218,23 @@
     },
     {
       "id": "C085",
-      "claim": "Realm names and steps in the text: 淬体 has ten 重 (一重 to 十重; ch.3–14); 先天 has 重 and a peak (先天五重, 六重, 七重, 先天境巅峰; ch.24, 173, 189–190); 武王境 has 重 and a peak (武王境三重, 武王境巅峰; ch.313); the pill ladder 武王丹 → 武宗丹 (one for a hundred) → 武皇丹 (one for a hundred) puts 武王 < 武宗 < 武皇 (ch.307); 武尊 (ch.379), 半步武圣 (ch.581), 武帝 and 武祖七重, 九重 (ch.992) and 武神 (ch.166, 992) are named. Their full order above 武皇 is not stated in what is held.",
+      "claim": "Realm names and steps in the text: Body Tempering has ten level one to ten levels; ch.3–14); Innate has level and a peak (Innate level five, level six, level seven, peak of the Innate realm; ch.24, 173, 189–190); Martial King realm has level and a peak (Martial King realm level three, peak of the Martial King realm; ch.313); the pill ladder Martial King Pill → Martial Master Pill (one for a hundred) → Martial Sovereign Pill (one for a hundred) puts Martial King < Martial Master < Martial Sovereign (ch.307); Martial Venerable (ch.379), half-step Martial Saint (ch.581), Martial Emperor and Martial Ancestor level seven, nine storeys (ch.992) and Martial God (ch.166, 992) are named. Their full order above Martial Sovereign is not stated in what is held.",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "canon/POWER_MODEL.md",
       "status": "canon",
-      "note": "Upgrades C006 (encyclopaedia ladder) where the text speaks; adds 武皇, which C006's list lacks."
+      "note": "Upgrades C006 (encyclopaedia ladder) where the text speaks; adds Martial Sovereign, which C006's list lacks."
     },
     {
       "id": "C086",
-      "claim": "A soul and its owner are one body (ch.2): a soul is 'given by heaven and born together with oneself'; when the 赤焰刀 shatters under the 献魂术, Qin Nan feels 'as if his soul were pulled out' and nearly suffocates, because 'a soul shattering is like one's own body shattering' (武魂破碎，就相当于秦南身体破碎一样). A weapon soul can be taken into the hand on the day it wakes (秦南心念一动，将赤焰刀握入手中, ch.2) and floats behind its owner while he cultivates, drawing spirit qi; three hours at 黄一 yields nothing, where Changkong (黄五) might break into 淬体一重 in the same time (ch.2).",
+      "claim": "A soul and its owner are one body (ch.2): a soul is 'given by heaven and born together with oneself'; when the Red Flame Blade shatters under the Soul Offering Art, Qin Nan feels 'as if his soul were pulled out' and nearly suffocates, because 'a soul shattering is like one's own body shattering'. A weapon soul can be taken into the hand on the day it wakes (With a thought, Qin Nan took the Red Flame Blade into his hand, ch.2) and floats behind its owner while he cultivates, drawing spirit qi; three hours at Yellow first rank yields nothing, where Changkong (Yellow fifth rank) might break into Body Tempering level one in the same time (ch.2).",
       "class": "P",
       "witness": "W-01",
       "grade": "verified",
       "owner": "foundation/MARTIAL_SOUL.md",
       "status": "canon",
-      "note": "ch.2 re-read in message 14. Corrects the first sweep's 'no soul-damage passage in what is held': the search pattern missed 武魂破碎."
+      "note": "ch.2 re-read in message 14. Corrects the first sweep's 'no soul-damage passage in what is held': the search pattern missed a shattered martial soul."
     }
   ],
   "authored_facts": []

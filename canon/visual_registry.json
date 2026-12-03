@@ -6,7 +6,7 @@
    "subject": "Qin Nan and a pink-haired girl, manhua cover art",
    "kind": "manhua_panel",
    "url": "https://m.ac.qq.com/comic/index/id/643504",
-   "locator": "Tencent Comics horizontal cover, 天苍子动漫",
+   "locator": "Tencent Comics horizontal cover, Tiancangzi Animation",
    "observed": "Cel-shaded anime style, saturated colour. Qin Nan: long black hair in a high ponytail tied with a red ribbon, loose bangs, amber-brown eyes, sharp brows; blue robe with a yellow collar; gold-orange flame from his hand. Behind him a girl with pink-lilac hair, a teal hair piece, blue eyes and a white high collar.",
    "not_established": "the girl's identity; which arc the costume belongs to",
    "identity_corroborated": false,
@@ -17,8 +17,8 @@
    "subject": "Qin Nan portrait and profile, manhua character page",
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/juese/842253/",
-   "locator": "Kanman character page for 秦南",
-   "observed": "Head portrait: long black hair in a high ponytail with a blue ribbon, brown eyes, thin handsome face, faint smile. Profile text: 180 cm, 70 kg, 剑眉星目, fair skin, slender, a bookish air, long black hair, likes black robes.",
+   "locator": "Kanman character page for Qin Nan",
+   "observed": "Head portrait: long black hair in a high ponytail with a blue ribbon, brown eyes, thin handsome face, faint smile. Profile text: 180 cm, 70 kg, sword-straight brows and bright eyes, fair skin, slender, a bookish air, long black hair, likes black robes.",
    "not_established": "whether the profile text is official or a fan-maintained page; era",
    "identity_corroborated": true,
    "era_corroborated": false
@@ -28,7 +28,7 @@
    "subject": "Qin Nan with the God of War Soul, manhua splash",
    "kind": "manhua_panel",
    "url": "https://zhuanlan.zhihu.com/p/425341782",
-   "locator": "Kanman-watermarked splash; caption 让你知道谁才是真正的废物！",
+   "locator": "Kanman-watermarked splash; caption I'll show you who the real waste is!",
    "observed": "Qin Nan in a purple-navy robe with gold bands, wide sleeves, crossed collar and a knotted sash, boots, saber held low, black ponytail streaming. Behind him a giant red-armoured warrior with gold trim, a horned crested helm, one glowing red eye and long white-silver hair, several times his height. Red-orange lightning and white wind.",
    "not_established": "chapter number; whether the soul's look is the same in the donghua",
    "identity_corroborated": true,
@@ -39,7 +39,7 @@
    "subject": "Qin Nan close-up and a purple-haired rival, manhua",
    "kind": "manhua_panel",
    "url": "https://zhuanlan.zhihu.com/p/425341782",
-   "locator": "two panels: '方如龙，你不服气是吧？' then '对，我就是不服！你是个垃圾！'",
+   "locator": "two panels: 'Fang Rulong, you won't accept it, is that it?' then 'Yes, I just won't accept it! You're trash!'",
    "observed": "Qin Nan: black-brown hair in a high ponytail with a red ribbon, orange-red eyes, a black robe with an orange collar band over a white inner collar. Rival: spiky violet hair, white robe over a red inner collar, a red shoulder badge with a cord, a clenched fist.",
    "not_established": "that the rival is Fang Rulong (inferred from the address in the panel before); chapter number",
    "identity_corroborated": false,
@@ -80,12 +80,12 @@
   },
   {
    "id": "V-009",
-   "subject": "小琴, Qin Nan's maid, manhua",
+   "subject": "Xiao Qin, Qin Nan's maid, manhua",
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/4.html",
    "locator": "manhua kanman ch4 p3–6",
    "observed": "Dark hair in twin side buns tied with pink ribbons; amber eyes; white robe with a blue butterfly print over a pink inner dress; dark-blue sash. Carries an orange cloth-wrapped tray with a pale celadon pill bottle.",
-   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether she is Baike's 小晴 (C038)",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether she is Baike's Xiao Qing (C038)",
    "identity_corroborated": true,
    "era_corroborated": true
   },
@@ -95,14 +95,14 @@
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/5.html",
    "locator": "manhua kanman ch5 p4 (Qin Xiao, captioned); ch5 p33 (Qin Yu, captioned)",
-   "observed": "Qin Xiao: long pale silver-blue hair, pale-blue eyes, grey-green long robe with white lapels, grey trousers; soul 青炎剑, a jade-green sword with a gold eye-guard in blue flame. Qin Yu: silver hair in a high ponytail with a jade ornament, sharp face, olive-green vest over a cream robe, baggy grey trousers, black boots; blue frost aura with a bow motif (寒冰弓).",
+   "observed": "Qin Xiao: long pale silver-blue hair, pale-blue eyes, grey-green long robe with white lapels, grey trousers; soul Green Flame Sword, a jade-green sword with a gold eye-guard in blue flame. Qin Yu: silver hair in a high ponytail with a jade ornament, sharp face, olive-green vest over a cream robe, baggy grey trousers, black boots; blue frost aura with a bow motif (Frost Bow).",
    "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
    "identity_corroborated": true,
    "era_corroborated": true
   },
   {
    "id": "V-011",
-   "subject": "Elder Ying 鹰老, keeper of the pavilion, manhua",
+   "subject": "Elder Ying, keeper of the pavilion, manhua",
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/5.html",
    "locator": "manhua kanman ch5 p22–28",
@@ -117,7 +117,7 @@
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/2.html",
    "locator": "manhua ch1 p2, p4; manhua kanman ch2 p2, p11, p23; ch3 p2; ch4 p2, p26; ch5 p17, p20–21, p31",
-   "observed": "Awakening square: circular stone platform with a radial segmented disk, stairs on four sides, a glowing ring, a multi-tier wooden hall and a pagoda tower behind. Qin Nan's courtyard: square paved yard with one tree, red-pillared halls with brown tiled roofs on three sides, a two-storey red-pillared pavilion with a gold finial. Gatehouse: painted beam in green/red/blue, red pillars, stone steps, red gate leaves. 武技阁: tall four-tier pagoda-hall, dark grey sweeping eaves, red-brown brackets, red lattice doors, plank floors; floor two with ceiling-high shelves, hanging bronze lamps and a carved reading desk.",
+   "observed": "Awakening square: circular stone platform with a radial segmented disk, stairs on four sides, a glowing ring, a multi-tier wooden hall and a pagoda tower behind. Qin Nan's courtyard: square paved yard with one tree, red-pillared halls with brown tiled roofs on three sides, a two-storey red-pillared pavilion with a gold finial. Gatehouse: painted beam in green/red/blue, red pillars, stone steps, red gate leaves. Martial Skill Pavilion: tall four-tier pagoda-hall, dark grey sweeping eaves, red-brown brackets, red lattice doors, plank floors; floor two with ceiling-high shelves, hanging bronze lamps and a carved reading desk.",
    "not_established": "the donghua's compound (P-003); where branch courtyards stand",
    "identity_corroborated": true,
    "era_corroborated": true
@@ -146,11 +146,11 @@
   },
   {
    "id": "V-015",
-   "subject": "The awakening as the manhua draws it: the platform, the light, Changkong's white tiger, 赤焰刀",
+   "subject": "The awakening as the manhua draws it: the platform, the light, Changkong's white tiger, Red Flame Blade",
    "kind": "manhua_panel",
    "url": "https://webmota.com/comic/chapter/jueshizhanhun-chuanqimanye/0_1.html",
    "locator": "manhua ch1 p2–30 (mirror of the kanman release; kanman ch1 403)",
-   "observed": "The Qin hall: a multi-tier red-and-gold palace with a dark green tiled roof and a plaque 秦府, pagoda towers behind. The youth sits cross-legged on the circular stone platform; golden light gathers in his cupped hands; a pillar of light shoots up over the hall roofs. Changkong's soul: a white tiger with green eyes in gold rings of light. Qin Nan's soul: a dark-red single-edged curved saber with a gold ring pommel and gold guard, wrapped in yellow flame and rune-script, above his head. The crowd stands round the platform on cracked stone paving.",
+   "observed": "The Qin hall: a multi-tier red-and-gold palace with a dark green tiled roof and a plaque Qin Manor, pagoda towers behind. The youth sits cross-legged on the circular stone platform; golden light gathers in his cupped hands; a pillar of light shoots up over the hall roofs. Changkong's soul: a white tiger with green eyes in gold rings of light. Qin Nan's soul: a dark-red single-edged curved saber with a gold ring pommel and gold guard, wrapped in yellow flame and rune-script, above his head. The crowd stands round the platform on cracked stone paving.",
    "not_established": "the donghua's ceremony; the novel's 'black altar' colour against this grey stone platform",
    "identity_corroborated": true,
    "era_corroborated": true
@@ -188,7 +188,7 @@
    "kind": "manhua_panel",
    "url": "https://www.kanman.com/107271/",
    "locator": "manhua kanman ch2 p18–22",
-   "observed": "A city street with a hanging 茶 banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first.",
+   "observed": "A city street with a hanging \"Tea\" banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first.",
    "not_established": "the donghua's street; the time of day"
   },
   {
@@ -306,7 +306,7 @@
   },
   {
    "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-   "quote": "a banner with the character 茶 hung outside a teahouse under a string of red lanterns",
+   "quote": "a banner with the word \"Tea\" hung outside a teahouse under a string of red lanterns",
    "ref": "V-019",
    "verdict": "met"
   },

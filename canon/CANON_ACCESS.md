@@ -6,14 +6,14 @@ The Soul Land kit's hardest lessons all live in this kind of file: a site died o
 
 ---
 
-## 1 · The novel 绝世战魂 (极品妖孽)
+## 1 · The novel Peerless Battle Spirit (Jipin Yaonie)
 
 | Route | What it gives | Last tested | Result |
 |---|---|---|---|
 | Qidian mobile, book `1024404668` | chapter text | 2026-12-03 | **worked** for Ch.1 opening (the ceremony to the Red Flame Blade) — W-01 |
 | Shuqi | chapter text | 2026-12-03 | named as a second copy of W-01; not separately fetched |
 | QQ Reading encyclopaedia | summaries, world tiers, realms | 2026-12-03 | worked; S-class only (W-03) |
-| Baidu Baike 绝世战魂 | summary, character list | 2026-12-03 | worked; E-class only (W-02) |
+| Baidu Baike Peerless Battle Spirit | summary, character list | 2026-12-03 | worked; E-class only (W-02) |
 
 Fetch rule: read the chapter on the page; record the chapter number **and its title**; quote no more than a scene needs; a summary may point to a chapter but never replaces it.
 

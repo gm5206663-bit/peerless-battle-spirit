@@ -1,9 +1,9 @@
 {
- "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan 秦衍 since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
+ "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
  "oc": {
   "names": [
    "Qin Yan",
-   "秦衍"
+   "Qin Yan"
   ],
   "presence_markers": [
    "Qin Yan",
@@ -18,10 +18,10 @@
   "voice_min_turns": 4,
   "presence_min_markers": 5,
   "scene_presence_floor_pct": 0,
-  "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan 秦衍 (O014); saber 绯焰刀 (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
+  "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
   "opening_probes": [
    "Qin Yan",
-   "秦衍",
+   "Qin Yan",
    "Yan"
   ]
  },
@@ -159,7 +159,7 @@
   "the Talent",
   "True Self Martial Spirit",
   "Scarlet Flame Saber",
-  "绯焰刀"
+  "Scarlet Flame Saber"
  ],
  "locks": [
   {
@@ -250,7 +250,7 @@
   ],
   "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
   "figurative_per_1000_fail": 3.0,
-  "canon_style_note": "Rule 47 (message 21): canon style of 绝世战魂, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (如同/仿佛/犹如/好像/宛如/似乎/一般/像是) per 1000 Chinese characters, an over-count, since 一般 is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
+  "canon_style_note": "Rule 47 (message 21): canon style of Peerless Battle Spirit, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (\"like\", \"as if\", \"as though\", \"seemed\") per 1000 Chinese characters, an over-count, since ordinary is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
   "opening_oc_free_words": 60,
   "look_words": [
    "red",
@@ -494,7 +494,7 @@
    "name": "the sacrifice",
    "probes": [
     "Soul Offering Art",
-    "献魂术"
+    "Soul Offering Art"
    ],
    "refs": [
     "V-020"
@@ -513,12 +513,12 @@
  "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",
  "modern_words": [
   {
-   "pattern": "\\b(minutes?|hours?|o'clock|seconds later|a few seconds|for a second|in a second|weeks? ago)\\b",
-   "reason": "clock time: the canon counts in 时辰, 一盏茶, 一炷香, breaths and days"
+   "pattern": "\\b(minutes?|(?<!double-)hours?|o'clock|seconds later|a few seconds|for a second|in a second|weeks? ago)\\b",
+   "reason": "clock time: the canon counts in double-hours, cups of tea, incense sticks, breaths and days"
   },
   {
    "pattern": "\\b(miles?|inch(es)?|kilometres?|metres?|meters?|centimetres?|pounds?|kilos?|percent)\\b",
-   "reason": "modern unit: the canon uses 丈, 尺, 里 or plain comparisons"
+   "reason": "modern unit: the canon uses feet, ten-foot lengths, li or plain comparisons"
   },
   {
    "pattern": "\\b(okay|ok|guys|cool|kids?|teenagers?|weekend|bye|hello|wow|yeah|nope|hey|boss|crazy|stressed?|mood|focus(ed)?)\\b",
@@ -537,15 +537,15 @@
   },
   {
    "pattern": "\\bmortal tier\\b|\\bsupernatural\\b|\\bcosmic tier\\b|\\bholder tier\\b|\\bLevel Framework\\b",
-   "reason": "house tier ladder: use the canon realms (淬体境, 先天境 …)"
+   "reason": "house tier ladder: use the canon realms (Body Tempering, Innate …)"
   },
   {
    "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[–-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
    "reason": "house measuring words: say what changed, in plain words"
   },
   {
-   "pattern": "火灵亲和|根骨|刀感|战斗本能|\\bfire affinity\\b|\\bbone root\\b|\\bsaber sense\\b|\\bcombat instinct\\b|\\bfire[- ]natured energy\\b|\\bfire energy\\b|人魂相融|火候|所及",
-   "reason": "withdrawn non-canon gift or invented term (M-22): the gifts are 体魄, 刀法天赋, 悟性"
+   "pattern": "\\bfire affinity\\b|\\bbone root\\b|\\bsaber sense\\b|\\bcombat instinct\\b|\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
+   "reason": "withdrawn non-canon gift or invented term (M-22): his gifts are physique, a talent for the saber and comprehension"
   }
  ],
  "canon_terms_files": [
@@ -570,5 +570,5 @@
   "STATUS.md",
   "OPEN.md"
  ],
- "canon_terms_note": "Rule 54 (message 29): the OC design files use only the canon's words and plain English. House framework words (Orders, tiers, states, substrate, Maturity) and the withdrawn gifts never return."
+ "canon_terms_note": "Rules 54 and 55 (messages 29 and 30): the design files use only the canon's terms, written in English. No Chinese characters anywhere. House framework words and the withdrawn gifts never return."
 }

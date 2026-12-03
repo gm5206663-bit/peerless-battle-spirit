@@ -1,6 +1,6 @@
 # SOURCE ARCHIVE — the map of PBS source editions
 
-**Owns: the map of every edition of 绝世战魂 we may draw on (novel platforms, the donghua, the manhua, the author's own archive for this project), what each has established, and what it has not.**
+**Owns: the map of every edition of Peerless Battle Spirit we may draw on (novel platforms, the donghua, the manhua, the author's own archive for this project), what each has established, and what it has not.**
 
 | Edition | Witness | Status | Established | Not established |
 |---|---|---|---|---|

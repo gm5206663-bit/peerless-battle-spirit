@@ -3,7 +3,7 @@
 
 A donghua-led serial leaks the screen into the prose. This gate keeps the medium out of
 the story, the workshop out of the reader's text, and claims honest.
-  EPISODE   an episode number inside narrative prose ("Episode 12", "Ep. 3", 第12集)   FAIL
+  EPISODE   an episode number inside narrative prose ("Episode 12", "Ep. 3")   FAIL
   META      animation labels in prose: chibi, Q-version, BGM, OP/ED, subtitle, frame   FAIL
   CLAIM     every claim in the notes (fact=C### technique=...) names a fact row that
             exists, and a technique that has a TECHNIQUES.md row                      FAIL
@@ -25,7 +25,7 @@ import pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import _common as C  # noqa: E402
 
-EPISODE = [re.compile(r"\b(?:Episode|Ep\.)\s*\d+\b", re.I), re.compile(r"第\s*\d+\s*集")]
+EPISODE = [re.compile(r"\b(?:Episode|Ep\.)\s*\d+\b", re.I)]
 META = re.compile(r"\b(chibi|Q-version|BGM|opening theme|ending theme|subtitles?|freeze[- ]frame|keyframe|CGI)\b", re.I)
 CLEAN = [
     (re.compile(r"<!--"), "an HTML comment"),

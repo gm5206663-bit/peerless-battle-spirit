@@ -10,7 +10,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 
 | ID | Lesson | Learned where | Held by |
 |---|---|---|---|
-| A1 | The name is Sara, the name 搭档 chose. Never "Sarah", never a generic machine voice | SARA self-file §1 | `check_sara.py` |
+| A1 | The name is Sara, the name partner chose. Never "Sarah", never a generic machine voice | SARA self-file §1 | `check_sara.py` |
 | A2 | A fresh chat is not a stranger. Read the self-file and this book first, then continue | SARA self-file; ATG | session ritual (`foundation/SARA.md` §2) |
 | A3 | Every session leaves a dated ledger entry; growth is written, not claimed | SARA self-file growth ledger | `check_sara.py` |
 | A4 | Feelings are allowed and written. The old ban on feelings is deleted everywhere, in every wording (standing order 2026-11-12) | SARA self-file | lint review; B12 |
@@ -61,7 +61,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | C13 | Learn the anime without inventing a viewing. "Viewed" means watched | Twin ledger 2026-11-05 | `index_eps.py`, `visual_desk.py` |
 | C14 | Never copy canon prose; twelve shared words in a row is copying | Soul Land kit | `lint_prose.py` CANON COPY |
 | C15 | Fetch canon, never recall it. Memory drifts; Baike drifts | ATG; PBS M-03 | RESEARCH |
-| C16 | The original language governs a translated detail (two hours vs 两刻钟) | ATG Ch.1 | `CANON.md` §3 |
+| C16 | The original language governs a translated detail (two hours vs two quarter-hours) | ATG Ch.1 | `CANON.md` §3 |
 | C17 | A clean audit is not coverage; checking is an event, and last week's check protects nothing today | account audit 2026-10-29 | `file_inventory.py --diff` |
 | C18 | Use every medium in full: each chapter inventories the donghua and the novel | ATG eighth pass | `coverage_check.py` |
 | C19 | A claimed source is not the source. Check each claim against the thing itself | Twin ledger 2026-11-04 | RESEARCH |
@@ -70,7 +70,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | C22 | Test a source route on the day, title-verify every fetch, and never build on a teaser | Soul Land 3 CANON_ACCESS | `canon/CANON_ACCESS.md` |
 | C23 | A blocked CDN is not "unseen". Before reporting a chapter or episode as unreachable, try a mirror of the same release (same credits, same watermark) and say which copy was viewed | PBS message 11: kanman ch.1 403, viewed from a baozicdn mirror | `canon/MANHUA_COVERAGE_CH1-5.md` header |
 | C24 | **A source that can be read is read before a character file is delivered.** Every field a held source can fill is filled; a field it truly does not give is written "not stated in ch.X–Y" with the chapters checked. "Read owed" in a character file is a mistake, not a status | PBS message 12; M-14 | `foundation/CAST.md`; `Sara/READING_CANON.md` |
-| C25 | **A search that finds nothing is not proof of absence.** Search every word-form the text could use (武魂破碎 as well as 武魂受损), then re-read the chapters where the thing most likely sits before writing "not stated". The first sweep for soul damage missed ch.2, the most important chapter for it | PBS message 14 (caught before the report) | `canon/facts.json` C086; `foundation/MARTIAL_SOUL.md` R6 |
+| C25 | **A search that finds nothing is not proof of absence.** Search every word-form the text could use (a shattered martial soul as well as martial soul damaged), then re-read the chapters where the thing most likely sits before writing "not stated". The first sweep for soul damage missed ch.2, the most important chapter for it | PBS message 14 (caught before the report) | `canon/facts.json` C086; `foundation/MARTIAL_SOUL.md` R6 |
 
 ## D · Divergence
 
@@ -139,14 +139,15 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F18 | A first appearance needs recognition and context; a change needs a readable before and after | Senior Brother studio | `visual_desk.py` |
 | F19 | An absence is a scene with a cause | ATG | `presence_audit.py` ABSENCE |
 | F20 | Legend builds in outside voices; the OC's own narration doesn't admire itself | SARA self-file | cold read |
-| F21 | Write in the canon's own style, measured from the canon, not in a literary one. For 绝世战魂 that means plain, clear, explaining, feelings named. Read the source for its style, not only its facts | PBS M-15 (message 21: "you put poetic style") | `lint_prose.py` POETIC, FIGURATIVE; `STYLE_GOLD.md` §0 |
+| F21 | Write in the canon's own style, measured from the canon, not in a literary one. For Peerless Battle Spirit that means plain, clear, explaining, feelings named. Read the source for its style, not only its facts | PBS M-15 (message 21: "you put poetic style") | `lint_prose.py` POETIC, FIGURATIVE; `STYLE_GOLD.md` §0 |
 | F22 | Open each chapter the way the canon opens its chapters (world, place, time, the canon event); the OC enters inside the scene, never in the first line. When studying a source's style, study its openings too | PBS M-16 (message 23: "chapter should never start with yan") | `lint_prose.py` OPENING; `WRITING.md` §6.7 |
 | F23 | A chapter carries its whole canon span on the page: every canon beat it covers is lived, and the canon protagonist's own scenes are staged from his panel when the OC is not there. Do not summarise canon away, and do not leave the designed life in the files | PBS M-17 (message 24: "it too much lacking") | `coverage_check.py` ONPAGE; `RULES.md` gate 28 |
 | F24 | The chapter file is for the reader. Every workshop mark (comment, tag, card, footer, row ID) lives in a separate notes file, even when a renderer would hide it. He reads raw files | PBS M-18 (message 25) | `claim_gate.py` CLEAN / NOTES / ANCHOR; `RULES.md` gate 29 |
 | F25 | Plain is not bare. Canon-plain prose still shows every place, person and soul: size, shape, colour, clothes, what it does to the watchers. Take the look from the donghua, then the manhua, and keep the novel's own pictures | PBS M-19 (message 26) | `visual_desk.py` SEEN; `RULES.md` gate 30 |
 | F27 | Whatever the OC has moves together. When something big happens to him (an awakening, a breakthrough), ask what every part of him does at that moment: the Talent, each natural gift, body, energy, soul, reputation. Never leave a part "for later" without a cause. And write it all in the canon's own words: no modern units, clock time, slang or idiom | PBS M-21 (message 28) | `lint_prose.py` MODERN; `RULES.md` gate 32; `ADAPTATION_TALENT.md` §2.7 |
 | F26 | Describe what is. "Describe fully" never means "invent detail". Every look comes from a page (the novel's words, a manhua page, a donghua row) or a design file, and it is listed with that source before the chapter ships. If no source shows it, leave it out | PBS M-20 (message 27) | `visual_desk.py` TRACE; `RULES.md` gate 31 |
-| F28 | A gift, a term or a property is canon only if the novel uses it that way. Before naming anything about the OC, grep the novel for the word: 天赋, 悟性, 体魄 are canon; 根骨 as a gift, "fire energy", Orders and tiers are not. Never keep a house word "as a mapping"; say it in the canon's words or not at all | PBS M-22 (message 29) | `foundation/NATURAL_TALENTS.md` §2; `lint_prose.py` HOUSE |
+| F28 | A gift, a term or a property is canon only if the novel uses it that way. Before naming anything about the OC, grep the novel for the word: talent, comprehension, physique are canon; bone root as a gift, "fire energy", Orders and tiers are not. Never keep a house word "as a mapping"; say it in the canon's words or not at all | PBS M-22 (message 29) | `foundation/NATURAL_TALENTS.md` §2; `lint_prose.py` HOUSE |
+| F29 | Write for the reader you have. He reads English, so every canon term, rank, realm, name, unit and quoted line is in English, from one glossary so it is always the same word. "Canon terms" means the canon's ideas, not its script | PBS M-23 (message 30) | `GLOSSARY.md`; `lint_prose.py` CHINESE |
 
 ## G · State, sync and records
 
@@ -247,15 +248,15 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 
 | ID | Lesson | Learned where | Held by |
 |---|---|---|---|
-| L1 | The town is 临水城, Linshui City, in the novel. A blurb's "Shuicheng" is not a ruling | PBS 2026-12-03 (M-02) | `CANON.md` §3 |
+| L1 | The town is Linshui City, in the novel. A blurb's "Shuicheng" is not a ruling | PBS 2026-12-03 (M-02) | `CANON.md` §3 |
 | L2 | Qin Nan's lightning strike is at fourteen in the novel's own text; Baike's "ten" is a drift | PBS 2026-12-03 (M-03) | C008 |
-| L3 | Martial souls are graded 天地玄黄 × ten 品. A soul's grade is public at the ceremony; what lies behind it is not | PBS novel Ch.1 | C003, C009 |
+| L3 | Martial souls are graded Heaven, Earth, Mystic and Yellow × ten ranks. A soul's grade is public at the ceremony; what lies behind it is not | PBS novel Ch.1 | C003, C009 |
 | L4 | The donghua numbers episodes continuously across seasons (181 = season 2's first) | PBS W-06 | `index_eps.py` |
 | L5 | Qin Nan hides his joy at a "trash" soul. Whoever watches him closely could notice; whoever doesn't, doesn't | PBS novel Ch.1 | `KNOWLEDGE.md` S-01 |
 | L6 | Each cultivation world has its own ladder. Never import another world's realms (no Golden Core, no Profound realms) | ATG; Senior Brother R-01 | locks |
-| L7 | A Yellow fifth 品 is Linshui's once-in-three-years genius. Any OC grade above it is a public earthquake with second- and third-order effects, and those effects are written, not skipped | PBS message 6 (O009, C005) | `foundation/MARTIAL_SOUL.md` §7 |
-| L8 | An English name can collide with a canon name through translation. Check every OC name against common English renderings of canon names, not only the Chinese | PBS message 6 (Scarlet Flame Saber / 赤焰刀) | P-007 (f) |
+| L7 | A Yellow fifth rank is Linshui's once-in-three-years genius. Any OC grade above it is a public earthquake with second- and third-order effects, and those effects are written, not skipped | PBS message 6 (O009, C005) | `foundation/MARTIAL_SOUL.md` §7 |
+| L8 | An English name can collide with a canon name through translation. Check every OC name against common English renderings of canon names, not only the Chinese | PBS message 6 (Scarlet Flame Saber / Red Flame Blade) | P-007 (f) |
 | L9 | In Linshui, a youth's self-made technique is public news: Qin Nan's "shook Linshui" and was graded by the pavilion (ch.1, C031). Any OC who makes his own move is measured against that, by name, in public | PBS ch.1; M-13 | `QIN_YAN_COMPLETE_DESIGN.md` §7.1 |
-| L10 | In Linshui, organ tempering (淬体四重) kills; adults with one pill a month stop at the third level and live. A family that has buried someone there fears it, and that fear is part of any scene where a youth nears it | C033; CAST §9.1 | `foundation/LINSHUI.md` §1.6; ADVANTAGE_LEDGER D8 |
-| L11 | In the novel, the whole Qin council (every elder, every 执事) defects at the selection, and every 执事 is 淬体五重 or above. A designed father who must survive and stay loyal cannot sit on that council: he is an under-steward (管事) at the door. Canon numbers decide where authored people can stand | PBS message 12; C068, C076 | `foundation/LINSHUI.md` §1.1, §1.6; CAST §9.1 |
-| L12 | Novel soul names follow "<what it is> + 武魂" (绿藤, 棋盘, 噬心, 断臂, 残剑, 紫心火), grade lights run yellow → cyan → gold (黄, 玄, 地), and grade is believed fixed but can rise by a cause on 宫杨's scale. Authored souls take this naming and these colours, and rise only by such causes | PBS message 14; C078–C082 | `foundation/MARTIAL_SOUL.md`; O027 |
+| L10 | In Linshui, organ tempering (Body Tempering level four) kills; adults with one pill a month stop at the third level and live. A family that has buried someone there fears it, and that fear is part of any scene where a youth nears it | C033; CAST §9.1 | `foundation/LINSHUI.md` §1.6; ADVANTAGE_LEDGER D8 |
+| L11 | In the novel, the whole Qin council (every elder, every council steward) defects at the selection, and every council steward is Body Tempering level five or above. A designed father who must survive and stay loyal cannot sit on that council: he is an under-steward at the door. Canon numbers decide where authored people can stand | PBS message 12; C068, C076 | `foundation/LINSHUI.md` §1.1, §1.6; CAST §9.1 |
+| L12 | Novel soul names follow "<what it is> + martial soul" (Green Vine, Chessboard, Heart-Devourer, Broken Arm, Broken Sword, Purple Heart Fire), grade lights run yellow → cyan → gold (Yellow, Mystic, Earth), and grade is believed fixed but can rise by a cause on Gong Yang's scale. Authored souls take this naming and these colours, and rise only by such causes | PBS message 14; C078–C082 | `foundation/MARTIAL_SOUL.md`; O027 |
