@@ -14,6 +14,9 @@ FAIL  a non-skeleton chapter whose coverage still has 'pending read' rows (C10)
 FAIL  an 'altered' beat whose Notes cite no O### or D## (unpaid change, D3)
 FAIL  a coverage row citing a C###/O### that does not exist
 FAIL  a missing adaptation inventory, or one without both a donghua and a novel row
+FAIL  ONPAGE: a 'retained' canon beat that the chapter does not put on the page: none of
+      its C### rows is CLAIMed in the chapter, or its Notes say 'off the page'
+      (M-17: the canon's own beats are lived in the chapter, not skipped)
 WARN  deferred beats (brief.py lists them as owed)
 
 Usage: python3 tools/coverage_check.py [--quiet]
@@ -48,6 +51,7 @@ def run():
         if inv is None:
             rep.bad(f"{f} has no '## Source inventory' table")
             continue
+        claimed = set(re.findall(r"CLAIM:[^>]*?fact=(C\d{3})", ch.text))
         for r in inv:
             if len(r) < 5:
                 rep.bad(f"{f} malformed row: {' | '.join(r)}")
@@ -59,6 +63,10 @@ def run():
                 rep.bad(f"{f} beat '{beat}' still 'pending read' (C10: read the source before drafting)")
             if typ == "altered" and not re.search(r"\b(O\d{3}|D\d{2})\b", notes):
                 rep.bad(f"{f} altered beat '{beat}' cites no O###/D## (D3)")
+            if typ == "retained":
+                cids = set(re.findall(r"\bC\d{3}\b", notes))
+                if "off the page" in notes.lower() or not (cids & claimed):
+                    rep.bad(f"ONPAGE {f} retained beat '{beat}' is not on the page of {ch.name} (no CLAIM for {', '.join(sorted(cids)) or 'any C###'}; M-17)")
             if typ == "deferred":
                 rep.warn(f"{f} beat '{beat}' deferred (owed)")
             for cid in C.FACT_ID.findall(" ".join(r)):

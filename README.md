@@ -105,4 +105,4 @@ Archives, old versions and backups live on Drive, never in this workshop (his ru
 
 ## Language
 
-English narration that keeps native names and terms; natural chapters in the 1,800–2,500 band (`STORY.md` §7).
+English narration that keeps native names and terms; natural chapters of 1,800–4,500 words, each carrying its whole canon span (`STORY.md` §7).

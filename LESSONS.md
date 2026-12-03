@@ -141,6 +141,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F20 | Legend builds in outside voices; the OC's own narration doesn't admire itself | SARA self-file | cold read |
 | F21 | Write in the canon's own style, measured from the canon, not in a literary one. For 绝世战魂 that means plain, clear, explaining, feelings named. Read the source for its style, not only its facts | PBS M-15 (message 21: "you put poetic style") | `lint_prose.py` POETIC, FIGURATIVE; `STYLE_GOLD.md` §0 |
 | F22 | Open each chapter the way the canon opens its chapters (world, place, time, the canon event); the OC enters inside the scene, never in the first line. When studying a source's style, study its openings too | PBS M-16 (message 23: "chapter should never start with yan") | `lint_prose.py` OPENING; `WRITING.md` §6.7 |
+| F23 | A chapter carries its whole canon span on the page: every canon beat it covers is lived, and the canon protagonist's own scenes are staged from his panel when the OC is not there. Do not summarise canon away, and do not leave the designed life in the files | PBS M-17 (message 24: "it too much lacking") | `coverage_check.py` ONPAGE; `RULES.md` gate 28 |
 
 ## G · State, sync and records
 

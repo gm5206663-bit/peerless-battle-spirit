@@ -355,3 +355,18 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Done:** Chapter 01's dawn scene is removed. The chapter now opens with the world rule, Linshui and the ceremony, and Changkong's five lights. Qin Yan first appears in the back rows, with his looks, his friends and his father placed there. His father's warning, his mother's resewn robe and her introduction moved into the scenes that remain.
 
 **Rule 49 (USER):** A chapter never opens on Qin Yan. It opens the way the canon opens (world, place, time, or the canon event and cast), and he enters naturally inside it. Held by `WRITING.md` §6.7, `STYLE_GOLD.md` §0, `RULES.md` gate 27 and `tools/lint_prose.py` OPENING.
+
+---
+
+## 2026-12-03 — message 24
+
+> "No,it too much lacking you need work lot in this chapter, do everything you need to take"
+
+**Sara's reading:**
+1. Chapter 01 is too thin (M-17). It summarised or skipped canon beats that novel ch.1–2 puts on the page: the crowd's hopes, Qin Nan's full record, Changkong's cold words, the scorn with its reason, the sycophants, the news spreading, and above all Qin Nan's own night (three hours of cultivation, the secret, the 献魂术, the God of War Soul, the faint).
+2. The designed life was left in the files: the Tally's history, the draw cut, the father's fear after Qin Lu's bow.
+3. "Do everything you need to take": take the work and the length the chapter needs. The band is widened to 1,800–4,500 words so a chapter can carry its whole canon span.
+
+**Done:** Chapter 01 rebuilt in six titled scenes, 4,182 words. The canon's ch.1–2 beats are all on the page. Qin Nan's night is a borrowed canon panel (U4). Qin Yan's history with Qin Nan, his father's fear and his own choice are lived. `coverage_check.py` ONPAGE guards it.
+
+**Rule (USER), by his word:** chapters run 1,800–4,500 words and carry their whole canon span (`STORY.md` §7, `WRITING.md` §1).

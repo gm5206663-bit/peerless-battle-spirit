@@ -16,7 +16,7 @@ Chapter 01 is drafted. These are the numbers true at its last page. They move on
 
 | Who | Soul | Realm | Pills a month | Row |
 |---|---|---|---|---|
-| Qin Nan | 赤焰刀 黄一 by the hall's reading (sacrificed that night off the page; the God of War Soul not on the page) | none: cultivation begins after awakening | none yet (resource day is day 1) | C009, C023, C029, C033 |
+| Qin Nan | 赤焰刀 黄一 by the hall's reading (sacrificed that night with the 献魂术, Ch01 U4; the God of War Soul woken, his secret, C024) | none: cultivation begins after awakening | none yet (resource day is day 1) | C009, C023, C029, C033 |
 | Qin Changkong | white tiger 黄五 | none | none yet | C005 |
 | Qin Xiao | unawakened at this ceremony (INFERENCE) → 青炎剑 黄三 | none | none yet | C030, C046 |
 | Qin Yu | 寒冰弓 黄四 (already awakened) | 淬体一重 by ch.4 | 1 (ordinary) | C030, C049 |

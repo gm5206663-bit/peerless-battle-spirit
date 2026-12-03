@@ -34,4 +34,4 @@ Factions named in the novel include the Qin and Jiang families, the Xuanling Sec
 
 ## Current positions
 
-End of Chapter 01 (draft), day 0, late night. Qin Nan behind his shut gate, the sacrifice off the page (C023); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second; the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news: the first genius is trash, and a branch boy read seven. Resource day is tomorrow (C026).
+End of Chapter 01 (draft), day 0, late night. Qin Nan unconscious in his courtyard behind a shut gate, after sacrificing the Red Flame Blade and waking the God of War Soul (C023, C024; shown to the reader in U4, seen by no one in the world); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second; the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news: the first genius is trash, and a branch boy read seven. Resource day is tomorrow (C026).

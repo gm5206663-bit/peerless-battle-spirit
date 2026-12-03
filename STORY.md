@@ -62,4 +62,4 @@ Chapter 01 is drafted (`chapters/Chapter_01_Thirty_Seven_to_Nothing.md`), unacce
 
 ## 7 · Language of the book
 
-English narration that keeps native names and terms (INFERENCE from every house serial; the author writes in English). Chapter length is natural, inside the house band of 1,800–2,500 words (Framework v4.0), never padded (LESSONS F3). If he wants otherwise, he says so and this line changes.
+English narration that keeps native names and terms (INFERENCE from every house serial; the author writes in English). Chapter length is natural, 1,800–4,500 words, never padded (LESSONS F3). The house band was 1,800–2,500 (Framework v4.0); he widened it in message 24 ("do everything you need to take") so that a chapter can carry its whole canon span on the page. If he wants otherwise, he says so and this line changes.

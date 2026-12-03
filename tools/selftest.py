@@ -228,6 +228,8 @@ MUTATIONS = [
     ("duplicate sentence", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Mo Han ran the sequence nine times on the roof tiles until the cold settled into his ankles."), "DUPLICATE", True),
     ("confession", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Nobody noticed him."), "CONFESSION", True),
     ("chapter opens on the OC", "lint_prose", sub(CH, "Frost lay white on the clan courtyard", "Mo Han saw frost lie white on the clan courtyard"), "OPENING", True),
+    ("retained beat off the page", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| the bout | retained | ep 1 | read | C001 |", "| the bout | retained | ep 1 | read | C001; off the page |"), "ONPAGE", True),
+    ("retained beat never claimed", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| the bout | retained | ep 1 | read | C001 |", "| the bout | retained | ep 1 | read | O001 |"), "ONPAGE", True),
     ("untitled scene", "pov_check", sub(CH, "## On the Roof", "---"), "TITLE", True),
     ("focal break without title", "pov_check", sub(CH, "## On the Roof", "* * *"), "TITLE", True),
     ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),
