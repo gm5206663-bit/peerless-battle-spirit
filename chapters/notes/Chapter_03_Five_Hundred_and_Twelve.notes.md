@@ -9,7 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O025, O029, O032, O033, O034, O036, D11, D12, D13, D14, D15, D19, D20, D21 (WORKING; MARTIAL_SOUL.md §5.5–§5.8; CAST §9.1 the pill jar S-08, §9.5 Qin Lu; LINSHUI §1 prices; BUTTERFLY_REGISTRY A1, A6; PB-11, PB-15); U1, U5, U7, U10 short borrowed canon panels in the council hall, Qin Nan's courtyard and the Longhu Mountains (novel ch.6–8, WRITING §6.3, STORY_LAWS L1)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="I'll put twelve back in this jar" · against="So will the accounts. Your father knows how easily accounts come up short." · choice="He picked up the pelts instead." · deed="The cut went through the wolf's neck."
+QIN YAN DRIVES: want="I'll put twelve back in this jar" · against="So will the accounts. Your father knows how easily accounts come up short." · choice="He picked up the pelts instead." · deed="The sixth went through the wolf's neck."
 ```
 
 ## Canon span and how it was carried
@@ -61,6 +61,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "seven yellow lights" · novel ch.8 seven yellow lights blazed out behind him; V-018 (Qin Yan's seven yellow lights)
 - "His skin was clean, his face leaner and sharper than he remembered it, and the eyes in the water were clear and steady." · Lin Su's face (CAST §9.2, "the face her son has"); the Talent refines his appearance at each wall and remakes it at the great walls, USER message 41 (O041); canon root novel ch.2 (Qin Nan's face turning rosy as spiritual energy enters)
 - "It only looked older than sixteen." · O041 (the bearing of an older cultivator); foundation/OC.md (sixteen)
+- "Prairie Fire Saber had reached small success." · foundation/TECHNIQUES.md (the canon mastery stages, ch.158: entry, small success, great success); in the fight with the fourth-tier wolf, at the edge of death, USER message 42 (O042)
 - "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them." · V-018 (Qin Yan's seven yellow lights and figure); the brightening is the sign before a grade rise, USER message 40, O037 (`foundation/ADAPTATION_TALENT.md` §2.4); canon frame: a soul that rises grows when it comes out (C079)
 - "Seven yellow lights blazed out" · novel ch.8 seven yellow lights blazed out behind him
 - "Four yellow lights" · novel ch.8 four yellow lights rose behind Qin Yu
@@ -121,7 +122,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - **The offer (D12; registry A1 paid).** As before, refused: "The Shou house doesn't bow twice." Qin Lu now answers with the threat a steward would use: the accounts. That is the opposition moving on his people, his inner want.
 - **The jar (D13; S-08; O034).** He refuses it first ("Those are your years"); his father's reason is the meeting and the accounts; he takes it on a promise: "I'll put twelve back in this jar. Every one." For once he does not hurry. Level four before dawn of day 5, as the pace sheets say.
 - **The north gate (D14).** Prairie Fire reaches entry on day 7 before witnesses. Lin Bai's arithmetic (LINSHUI §1: a pill about 20 silver; a pelt 6; a fourth-tier hide whole, 40 to the Fang pill house, WORKING) sends him past the second ridge. Qin Nan says "Alone" for the canon reason (the God of War Soul is his secret, C024); they go different ways, and the guard writes both names.
-- **Wolves (D19).** A fourth-tier beast matches the fourth level (C077); three wolves think together. The chain breaks on the big one; it opens the arm the wolf at fifteen opened (S-05); the moving form finishes it at a cost (MARTIAL_SOUL §5.6); he heals fast (A1).
+- **Wolves (D19).** A fourth-tier beast matches the fourth level (C077); three wolves think together. The chain breaks on the big one; pinned and bitten at the edge of death he goes cold, reads the wolf's pull, the soul comes out faster than ever, and the chain runs to six: Prairie Fire Saber reaches small success in the fight (USER message 42, O042: he grows strongest under pressure, in fights, at the edge of death); it opens the arm the wolf at fifteen opened (S-05); the moving form finishes it at a cost (MARTIAL_SOUL §5.6); he heals fast (A1).
 - **The brothers (D20; PB-15).** Qin Yu picks his place (D18). One sweep breaks an ice arrow from the second level; Qin Xiao reads the fourth level in his breath and pulls his brother on toward "the pool". Qin Yan lets them go unhurt, because what he wants is not up the stream bed. Every canon cause of the spirit pool stands: the map, the hatred of Qin Nan, the two levels, the arrow.
 - **Qin Yu's last thought (D15).** "Once in fifty years" stays verbatim (C090); this year the Qin family has two, and the first let him walk away the day before.
 - **The gate book (D21; S-09).** Four out, one back. Qin Hong waits for his sons and hears from Qin Yan himself that Qin Yu drew on him. Qin Hong's suspicion is now earned on the page and owed to the next chapter.
@@ -164,4 +165,5 @@ SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W
 - O037 the first signs of growth in his martial soul (day 8–9: brighter lights, a clearer figure, a faster draw): KNOWN PARTLY by Qin Yan (he sees it, does not know why); nobody else
 - O038 Wood-Cleaving Saber at perfection, running on into the draw cut (day 9, alone): KNOWN by Qin Yan only
 - O041 his face changed after level four (dawn of day 5): KNOWN by Lin Su (she sees it, does not know why) and Qin Yan (he sees it in the water barrel); nobody else yet
+- O042 Prairie Fire Saber at small success, reached in the fight with the fourth-tier wolf (day 8, alone): KNOWN by Qin Yan only
 SPECTATOR TEST: PASS

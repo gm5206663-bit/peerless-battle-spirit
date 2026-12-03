@@ -58,6 +58,8 @@ In the back rows, among the branch-family youths, a tall youth watched the tiger
 
 "Five," he said quietly. "He'll want that written over his door."
 
+The tiger's pressure lay on the back rows as heavily as on the front, and the youths around him were still hunched under it. It had hit him the same as everyone. By his third breath he was standing up under it.
+
 This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the youths around him and broad in the shoulder. His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
 
 On his left stood Qin Shi, the smith's son, big, square and plain, with cropped hair and forearms flecked with forge burns. Qin Shi coughed to hide a laugh. On his right stood Qin Wan, a thin, sharp-featured girl with ink on her left cuff and her hair pinned up with a writing brush.

@@ -44,7 +44,10 @@ GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
                r"never adds (one|a gift|a new)", r"never gives (him )?a new (one|gift)",
                r"unchanged in kind", r"count for more; never",
                r"(only|merely) (refines|makes .{0,20}count for more)",
-               r"face (never|does not) change", r"appearance (never|does not) change")
+               r"face (never|does not) change", r"appearance (never|does not) change",
+               # message 42 (M-35): pressure and fights written as danger only
+               r"a little better (each|next) time", r"bears it a little better", r"only takes note",
+               r"holds? a little longer", r"never a power-up", r"\bnever immune\b")
 
 
 def growth(rep):
@@ -62,7 +65,7 @@ def growth(rep):
             for rx in pats:
                 m = rx.search(line)
                 if m:
-                    rep.bad(f"GROWTH {rel}:{ln} writes a growth cap on the OC ('{m.group(0)}'); his martial soul, its grade, his skills and everything of his grow, rise and evolve by the Talent (rule 60, M-33, M-34, O037-O041)")
+                    rep.bad(f"GROWTH {rel}:{ln} writes a growth cap on the OC ('{m.group(0)}'); his martial soul, its grade, his skills and everything of his grow, rise and evolve by the Talent (rule 60, M-33, M-34, M-35, O037-O042)")
                     n += 1
                     break
     if not n:

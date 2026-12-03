@@ -12,9 +12,11 @@
 >
 > **The author, 2026-12-03 (message 40):** "because of adaption telent Yan martial soul can grow it's do grow and he also can his techniques low to mid to high to more like And others All things"
 >
+> **The author, 2026-12-03 (message 42):** "Well this was the mistake because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation, check and understand"
+>
 > **The author, 2026-12-03 (message 41):** "In everything natural telents also came also did his appearance and others All things, One it's not just grow, evolve and upgrade and others All things · You should understand yourself completely and degine the this project adaption telent properly"
 
-**Labels.** USER: he is male and carries the Talent (O001); he is Qin Nan's age (O002); the Talent changes at his awakening, everything he has changes with it, and his soul draws spiritual energy at once and he breaks through (O028); full absorption and the best foundation (O032, O033); his martial soul grows, its grade included (O037); his martial skills rise in grade (O038); **everything of his grows, rises, evolves and is joined, and new things come, by real causes (O039); his natural gifts among them (O040); his appearance among them (O041)**. INFERENCE: sixteen at the ceremony (O003). WORKING: everything else here, designed by Sara under his delegation (O018), his to override.
+**Labels.** USER: he is male and carries the Talent (O001); he is Qin Nan's age (O002); the Talent changes at his awakening, everything he has changes with it, and his soul draws spiritual energy at once and he breaks through (O028); full absorption and the best foundation (O032, O033); his martial soul grows, its grade included (O037); his martial skills rise in grade (O038); **everything of his grows, rises, evolves and is joined, and new things come, by real causes (O039); his natural gifts among them (O040); his appearance among them (O041); he naturally grows stronger under pressure, in fights and at the edge of death (O042)**. INFERENCE: sixteen at the ceremony (O003). WORKING: everything else here, designed by Sara under his delegation (O018), his to override.
 
 **How this file is written (rule 53, rule 54).** Only the words and things the world of Peerless Battle Spirit has: martial soul, rank, spiritual energy, true energy, Body Tempering realm and its levels, Innate realm and the realms above, physique, skin and flesh, sinew and bone, internal organs, blood, dantian, martial skill, entry · small success · great success · perfection · subtle mastery, saber intent, momentum, pressure, Body Tempering Pill, refining, comprehension, talent. No ladders, tiers, levels or numbers for the Talent itself. It has no stages with names. It is described by what it does to him, in the canon's words.
 
@@ -24,7 +26,7 @@
 
 ## 0. The Talent in one paragraph
 
-On the Canglan Continent, a person becomes a cultivator by awakening a martial soul, and through it draws in the spiritual energy of heaven and earth (C002). The world believes the martial soul's grade is fate: Heaven, Earth, Mystic and Yellow, ten ranks each, and the higher the grade, the faster the cultivation and the greater the future (C003). Qin Yan carries something nobody in this world has a name for. It has been part of him since before he was born, without a voice and without a will. It takes everything he really lives (cultivation, pills, fights, wounds, teachers, his saber, his people, his own wants) and with it **keeps, refines, grows, raises, evolves and joins every part of him, and brings forth what he did not have.** His body, his face and bearing, his senses, his mind, his martial soul and its grade, the Scarlet Flame Saber, his natural gifts, his martial skills and their grades: nothing of his stays where it started. Nothing comes from nothing and nothing is free: every change has its cause and its cost on the page, and every change stays. In a world that believes the martial soul decides everything, that is the whole story.
+On the Canglan Continent, a person becomes a cultivator by awakening a martial soul, and through it draws in the spiritual energy of heaven and earth (C002). The world believes the martial soul's grade is fate: Heaven, Earth, Mystic and Yellow, ten ranks each, and the higher the grade, the faster the cultivation and the greater the future (C003). Qin Yan carries something nobody in this world has a name for. It has been part of him since before he was born, without a voice and without a will. It takes everything he really lives (cultivation, pills, fights, wounds, teachers, his saber, his people, his own wants) and with it **keeps, refines, grows, raises, evolves and joins every part of him, and brings forth what he did not have.** His body, his face and bearing, his senses, his mind, his martial soul and its grade, the Scarlet Flame Saber, his natural gifts, his martial skills and their grades: nothing of his stays where it started. **Pressure, fighting and the edge of death are where it works hardest: the harder the fight, the more he comes out of it with** (O042). Nothing comes from nothing and nothing is free: every change has its cause and its cost on the page, and every change stays. In a world that believes the martial soul decides everything, that is the whole story.
 
 ## 0a. The words (house words are a mapping only; chapters show, never name)
 
@@ -86,7 +88,8 @@ Every row is a part of him. Each says what the Talent does there, what it needs,
 | **breakthroughs** | each clean, the level solid at once | **every breakthrough carries the whole of him up with it**: body, face, senses, soul, gifts, skills, each as far as it needs | what the new level makes possible | the level's own requirement | no realm skipped or faked |
 | **pills** | the whole force taken and fused (O032) | — | — | the pill itself | never more than the pill holds |
 | **wounds** | heal fast and clean; useless scars fade | deeper and faster with each realm | at higher realms, with real resources, what is lost may grow back | blood, food, rest; later great resources | never at once |
-| **pressure** (a martial soul's pressure, a roar, an elder's momentum) | each meeting teaches his body | a pressure met and mastered may come to nothing against him, that one pressure only | his own pressure, as his soul rises | meeting it and surviving it | the first meeting is fully dangerous; never immune to what he has not mastered |
+| **fights, pressure, the edge of death** (O042) | he goes cold and clear under danger; reads the opponent; guard, timing and footing correct inside the fight | a skill runs past where it always stopped; at the edge of death a stage of mastery, a wall broken, the cause of a soul's rise | new ways of the soul and joined movements, born in the fight | the fight itself, really fought | the danger is real: he can be hurt and can lose; the opponent adapts too |
+| **pressure** (a martial soul's pressure, a roar, an elder's momentum, killing intent) | he learns it inside the meeting, if he holds | each meeting takes less of him; once mastered it may come to nothing against him | his own pressure, as his soul rises | meeting it and surviving it | the first meeting is real danger; what he has not yet mastered can still hurt him |
 | **lifespan** | health kept | longer with each realm | — | realm | — |
 | **bloodline** | none at birth (USER, O017) | his Qin blood is tempered at the blood levels and refined by the Talent | on a long road, a line of his own may come of it (horizon, never Arc 1; never invented from nothing) | the blood levels, great causes | no foreign bloodline without a real medium |
 | **people he loves** (family, friends) | he understands them better, protects them better | — | — | living with them | they keep their own will; the Talent never works on another person |
@@ -103,24 +106,31 @@ Every row is a part of him. Each says what the Talent does there, what it needs,
 
 **3. The great walls remake the whole of him.** Every breakthrough carries all of him up with it (his doctrine §29.1). The great walls of the Body Tempering realm (the organs at level four, the blood above) and every realm after remake him visibly: body, face and bearing, senses, the soul's figure, comprehension. Between walls he is refined every day.
 
-**4. The martial soul (O037).** The world believes a martial soul's grade is fixed at birth (ch.161, C078; manhua C041). The canon shows grades rising only by great causes: the God of War Soul, which devours pills (C079), and Gong Yang's inheritance (C080). Those are other roads. Qin Yan's has its own: his martial soul is himself (O008; `MARTIAL_SOUL.md` R1), and the Talent adapts it to him.
+**4. Pressure, fights and the edge of death (USER, message 42; O042).** The Talent, his martial soul (himself) and everything else of his make him grow stronger **naturally** under pressure, in fighting, and in life-and-death danger; the harder it is, the more he grows. His doctrine: urgency speeds adaptation; life-or-death pressure reveals true potential and forces deep reconstruction; a fight grows the holder during and after contact (§16, §44). The canon: the Longhu Mountains are "a good place to hone martial skills" (ch.6), and Qin Nan's saber takes shape and climbs a stage in fights there (ch.7).
+- **During the fight (if he lives and has time).** He goes quiet and cold; the pain goes far away; he reads the opponent's weight and rhythm and knows the next move before it comes; his guard, timing and footing correct; a skill runs past where it always stopped; the soul comes out faster and its flame climbs; two movements of his become one. Each change shows as a deed, never a glow or a voice.
+- **After the fight.** All of it settles and stays: the stage of mastery, the reading of that kind of opponent, the body's answer. The fight feeds his realm, his soul's growth (point 5) and his skills.
+- **At the edge of death.** The deepest changes: a stage of mastery in one fight, a wall of the body broken, a new way of the soul, the cause of a grade rise.
+- **Honest.** The danger is real; he can be hurt badly and can lose to a stronger opponent on the day; the opponent changes too. He never seeks death for growth, and the book never hands him a fight made to fit (§6). But when he is in one, he grows; a fight he survives never leaves him as he was.
+- **On the page so far:** the white tiger's pressure in Ch01 (by the third breath he stands up under it); the fourth-tier wolf in Ch03 (pinned and bitten, he goes cold, reads its pull, the soul comes out at once, the chain runs from four to six and Prairie Fire Saber reaches small success in the fight; after it, Wood-Cleaving Saber at perfection and the soul's lights brighter).
+
+**5. The martial soul (O037).** The world believes a martial soul's grade is fixed at birth (ch.161, C078; manhua C041). The canon shows grades rising only by great causes: the God of War Soul, which devours pills (C079), and Gong Yang's inheritance (C080). Those are other roads. Qin Yan's has its own: his martial soul is himself (O008; `MARTIAL_SOUL.md` R1), and the Talent adapts it to him.
 - **Why it rises.** When what he has become outgrows its rank (a wall of the body tempered, a fight at the edge of death survived, all the spiritual energy fused), the Talent remakes the soul to fit him and its grade rises one rank.
 - **Before a rise.** When it comes out, its yellow lights burn brighter and the figure inside them stands clearer. It draws spiritual energy faster than its rank did before.
 - **The rise.** The next time it comes out, one more yellow light rises with it, and the figure is taller and heavier, as the God of War Soul grew from thirty feet to eighty when its grade rose (C079). Past Yellow tenth rank the light turns cyan, Mystic grade; past Mystic tenth rank, gold, Earth grade (C080). Each rank draws faster (C078).
 - **It evolves, too.** Its figure changes as his body and face change (R1). New ways of the soul come forth from what he lives (§2.2): the moving form, the saber into his hand, owner and soul as one, its own pressure at a higher rank.
 
-**5. Martial skills (O038).** He climbs a skill's mastery the canon's way, step by step: entry, small success, great success, perfection, subtle mastery (ch.158). At its peak the Talent adapts the skill to his body, his martial soul and his gifts: it becomes his own, with the power of the next grade (**low-grade → middle-grade → high-grade → ultimate**, and the grades above as the canon shows them). Two skills of his can be **joined** into one, and he can **make** his own. The pavilion grades it (C029, C031); a youth's own martial skill is public news in Linshui (LESSONS L9). Canon precedent: Qin Nan made his own middle-grade martial skill at sixteen (C007).
+**6. Martial skills (O038).** He climbs a skill's mastery the canon's way, step by step: entry, small success, great success, perfection, subtle mastery (ch.158). At its peak the Talent adapts the skill to his body, his martial soul and his gifts: it becomes his own, with the power of the next grade (**low-grade → middle-grade → high-grade → ultimate**, and the grades above as the canon shows them). Two skills of his can be **joined** into one, and he can **make** his own. The pavilion grades it (C029, C031); a youth's own martial skill is public news in Linshui (LESSONS L9). Canon precedent: Qin Nan made his own middle-grade martial skill at sixteen (C007).
 
-**6. Natural gifts (O040).** Each of his gifts grows, rises and evolves; a new gift comes forth when real causes build it (`NATURAL_TALENTS.md` §5).
+**7. Natural gifts (O040).** Each of his gifts grows, rises and evolves; a new gift comes forth when real causes build it (`NATURAL_TALENTS.md` §5).
 
-**7. Appearance (O041).** His body, face and bearing are refined with every level and remade at every great wall: clean skin, clear and steady eyes, a sharper face, the bearing of an older cultivator, a body that stands taller as he grows. It is always his own face, and the scars that are his story stay. The canon shows cultivation in the face (Qin Nan's pale face turning rosy as spiritual energy enters, ch.2); the Talent carries it further, and keeps it. His martial soul has his face, so it changes with him (R1).
+**8. Appearance (O041).** His body, face and bearing are refined with every level and remade at every great wall: clean skin, clear and steady eyes, a sharper face, the bearing of an older cultivator, a body that stands taller as he grows. It is always his own face, and the scars that are his story stay. The canon shows cultivation in the face (Qin Nan's pale face turning rosy as spiritual energy enters, ch.2); the Talent carries it further, and keeps it. His martial soul has his face, so it changes with him (R1).
 
-**8. What the world sees.** In Linshui nobody has seen an ordinary martial soul rise; the only cases people know are legends. Each rise is an earthquake with its butterflies (LESSONS L7; `MARTIAL_SOUL.md` §5.10). People see a boy who looks different after each wall, who heals clean, whose skills come out stronger than the manual. They guess a treasure, a secret master, an inheritance, heaven's favour. Nobody guesses the Talent (O005).
+**9. What the world sees.** In Linshui nobody has seen an ordinary martial soul rise; the only cases people know are legends. Each rise is an earthquake with its butterflies (LESSONS L7; `MARTIAL_SOUL.md` §5.10). People see a boy who looks different after each wall, who heals clean, whose skills come out stronger than the manual. They guess a treasure, a secret master, an inheritance, heaven's favour. Nobody guesses the Talent (O005).
 
-**9. Never free, never capped.** No change without its cause on the page; no ceiling written for any part of him (rule 60, gate 39).
+**10. Never free, never capped.** No change without its cause on the page; no ceiling written for any part of him (rule 60, gate 39).
 
 **Arc 1 (WORKING, planned from his line; `foundation/ARC_01.md`).**
-- **Already on the page:** the awakening (level one on the altar; comprehension one step higher; Ch01); full absorption, the best foundation (Ch02–03); **the first great wall** (level four, dawn of day 5): the shadows gone from under his eyes, his face leaner and sharper, his eyes clear and steady, still his own face and older than sixteen; his mother looks twice (Ch03, O041); after the fourth-tier wolf, the soul's lights brighter and the draw faster; Wood-Cleaving Saber at perfection running on into the draw cut (Ch03).
+- **Already on the page:** the awakening (level one on the altar; comprehension one step higher; Ch01); full absorption, the best foundation (Ch02–03); **the first great wall** (level four, dawn of day 5): the shadows gone from under his eyes, his face leaner and sharper, his eyes clear and steady, still his own face and older than sixteen; his mother looks twice (Ch03, O041); **in the fight with the fourth-tier wolf, Prairie Fire Saber from entry to small success (O042)**; after it, the soul's lights brighter and the draw faster; Wood-Cleaving Saber at perfection running on into the draw cut (Ch03).
 - **The first rise**, Yellow eighth rank, in the span of Chapters 04–05, when the next wall of his body and a fight at the edge come together; the family sees eight yellow lights when it comes out.
 - **His own middle-grade saber martial skill**: Wood-Cleaving Saber joined with the draw cut, landing in a real fight; Elder Ying's promise and the pavilion's grading fall due (PB-12).
 - **Prairie Fire Saber** climbs its mastery; at its peak, later, it rises to high-grade in his hands.
@@ -178,7 +188,7 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 | talent for the saber | eight years of saber (`NATURAL_TALENTS.md` §3, gift 2) | carried into the Scarlet Flame Saber in his martial soul's hand: the saber forms his hands know, his martial soul knows (R2) |
 | Pills | none (unawakened youths get none, C026) | he takes in the whole force of a Body Tempering Pill and fuses all of it (USER, O032); he still needs every one |
 | Wounds | heal fast and clean | heal fast and clean, now helped by spiritual energy. Never instantly |
-| Pressure | he had never stood under a martial soul's pressure | the white tiger's sense of pressure that morning was his first. The next time, he bears it a little better (§5.2) |
+| Pressure | he had never stood under a martial soul's pressure | the white tiger's sense of pressure that morning was his first; by the third breath he stood up under it (§5.2, O042) |
 | Mind and heart | his own | still his own: no voice, nothing he can see, no knowledge he has not learned |
 
 **4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one, and that level is **the best foundation it can be** (USER, O033): his skin and flesh tempered completely. He climbs from there at a Yellow seventh rank's speed, with all of each day's spiritual energy and every pill fused into him (O032). The pace after Chapter 01 comes only from chapter footers.
@@ -248,13 +258,13 @@ Kept in full in `OC_FOUNDATIONS.md`. In short: the **Talent** (USER) is never hi
 ### 5.1 No voice, no will
 It works without thinking. He feels it only as a body that already knows, or an idea that comes because he has been watching hard. Wanting something sincerely and working at it bends where it leans; it still never becomes a mind.
 
-### 5.2 Meeting the same thing again
+### 5.2 Meeting pressure, and meeting it again (O042)
 For a pressure, a martial skill or a martial soul he meets more than once (for example the white tiger's roar and pressure, C005):
-1. **The first time:** it is fully dangerous. His body only takes note of it.
-2. **The second time:** less of it gets through, and he reads its rhythm.
-3. **The third time:** he can stand against **that one** pressure or martial skill well. Anything different is new again.
+1. **The first time:** it is dangerous, and he learns it **inside the meeting** if he holds: the body steadies under it, he reads its rhythm, he answers it better by the end than at the start.
+2. **Each time after:** it takes less of him, and he reads it sooner.
+3. **Once mastered:** that pressure or martial skill may come to nothing against him. Something different is new again, and he learns it the same way.
 
-This is how it usually goes, not a count that must be met. Watching and practice count too; he does not need to be hurt.
+The harder the pressure, the faster and deeper he learns it (§2.4 point 4). No count must be met. Watching and practice count too; he does not need to be hurt.
 
 ### 5.3 Learning martial skill
 Fast, yes. Mastered at a glance, no (a rough first form after one look is possible only when everything the skill needs is already in him; his doctrine §27.2). He moves through the canon's own mastery: entry, small success, great success, perfection, subtle mastery (ch.158), each step on the page with its practice. At a skill's peak it becomes his own and rises a grade (§2.4, O038). Recorded in `TECHNIQUES.md`.
@@ -283,7 +293,7 @@ If any answer is missing, the ability is written as not yet his.
 ## 6. Limits and costs (honest boundaries, never ceilings)
 
 - **Nothing from nothing.** Spiritual energy, pills, knowledge and the world's laws come from the world. What the Talent brings forth is built from causes he really lived (his doctrine §25.1): earned making, never a gift from the sky.
-- **The first meeting is dangerous.** A stronger opponent can still beat him on the day. A pressure he has not mastered is fully dangerous.
+- **The first meeting is dangerous.** A stronger opponent can still beat him on the day, even while he grows inside the fight. A pressure he has not mastered is real danger. Growth under pressure is natural to him; a fight shaped to hand it to him is not (§2.4 point 4).
 - **Resistance is for what he has met.** A pressure mastered may come to nothing against him; a different one is new again.
 - **Never on another person.** It never works on another person's body, mind or martial soul.
 - **Never weaker than his causes allow, never stronger than they have earned** (his doctrine §61).
@@ -300,7 +310,7 @@ The Talent follows who he really is over time, not passing moods. **His voice is
 | Bold | real danger makes him grow faster, and the bill for the danger is real |
 | Ruthless when angered and pushed | anger is not cleaned out of him. Under a true push he grows sharper, and pays after |
 | Adaptive | his habit of changing plans in a fight is his choice; the Talent is not a choice. They help each other and stay two things |
-| Extremely loyal | he grows hardest when his own people are at stake. Never a power-up on cue: it is where his heart points |
+| Extremely loyal | he grows hardest when his own people are at stake: that is the pressure that cuts deepest. It is natural to him (O042); the cause is his people really in danger on the page, never the author's convenience |
 
 The humiliation of his father, his pride and his anger all shape what he becomes.
 
@@ -317,7 +327,8 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 **Show what happens, never the cause.** Nobody in the world names the Talent (O005). The words "Adaptation Talent" never appear in a chapter. The page shows:
 - the cut from the training post that has closed by evening, and the elder who frowns at it;
-- the third time he stands under a beast martial soul's roar, and finds he no longer flinches, and does not know why;
+- under a beast martial soul's roar he steadies before the roar is over, and the next time he does not flinch at all, and does not know why;
+- in a fight he goes cold, and a skill runs past where it always stopped;
 - a Body Tempering Pill that puts other youths on their knees going through him steadily, *and he still needed the pill*;
 - the stance he got wrong twice and right the third time, with no glow and no voice;
 - people explaining it wrongly: "lucky", "stubborn", "heaven favours him". Praise comes from other people's mouths, never from his own narration.
@@ -328,13 +339,14 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 | "He saw Qin Nan's martial skill once and could use it" | he saw where the weight went; using it needs practice |
 | "His martial soul shone brighter than the elders counted" (at the ceremony) | the light was honest; later the lights brighten for a cause, before a rise |
 | "He had evolved" / "his talent upgraded" | his mother stopped in the doorway and looked at him twice |
-| "He survived the pressure, so he is immune" | he holds a little longer next time, against that pressure only |
+| "His power surged in the face of death" | the pain went far away; he knew which way the wolf would pull before it pulled; the chain ran to six |
+| "He survived the pressure, so he is immune" | it took less of him this time; the time after, it took nothing |
 | "The Talent decided to protect him" | his trained body moved; nothing decided anything |
 
 ## 10. The Talent beside the God of War Soul (O006)
 
 - **Two different things.** The God of War Soul is a hidden martial soul that devours resources and can suppress other martial soul (C010). The Talent is not a martial soul at all. They are never merged or traded.
-- **Suppression is real.** If the God of War Soul presses on Qin Yan's martial soul, it is fully dangerous the first time. He can bear it a little better each time after (§5.2). Never immune.
+- **Suppression is real.** If the God of War Soul presses on Qin Yan's martial soul, it is dangerous the first time. He learns it as he learns every pressure (§5.2, O042): inside the meeting if he holds, faster each time, and once mastered it can come to nothing against him. Its cause (a hidden martial soul, C010) stays Qin Nan's.
 - **No copying.** Qin Yan never gains, borrows, copies or devours the God of War Soul, and never knows of it without a discovery on the page (`KNOWLEDGE.md` S-01).
 - **Neither is made smaller.** Qin Nan keeps every canon cause of his strength; Qin Yan keeps every cause of his. The causes in the scene decide who wins.
 

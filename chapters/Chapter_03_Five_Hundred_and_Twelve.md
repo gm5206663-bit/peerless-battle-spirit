@@ -246,13 +246,21 @@ He swept at it, and the chain broke. It went under the second sweep, and its jaw
 
 Pain went up his arm to the shoulder. He did not drop the saber.
 
-He released his martial soul. Seven yellow lights rose behind him, and his own figure stood up inside them with the Scarlet Flame Saber in its hand. He tore his arm free and swept with everything he had. The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in.
+The wolf's breath was hot on his face, and its teeth ground on the bone. For one moment he knew plainly that he could die here, past the second ridge, where nobody would ever find him.
 
-The cut went through the wolf's neck. Both edges of the wound were scorched black.
+Then everything in him went quiet and cold. The pain was still there, but far away. He felt the wolf shift its weight to tear, and he knew which way it would pull before it pulled.
+
+He released his martial soul. Seven yellow lights rose behind him at once, faster than they ever had, and his own figure stood up inside them with the Scarlet Flame Saber in its hand. He went with the wolf's pull instead of against it, tore his arm free and swept.
+
+The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in. The wolf twisted away from the first sweep. The second rolled out of the first and opened its shoulder. The third and the fourth came the way they had come on the practice ground the morning before. Then a fifth rolled out of the fourth, which no morning had ever given him, and a sixth out of the fifth, each heavier than the last, and the flame climbed higher with every one.
+
+The sixth went through the wolf's neck. Both edges of the wound were scorched black.
 
 The wolf went down and did not get up. Behind him the seven yellow lights went out, and the figure with them.
 
-He sat down where he was. His breath came in rags. Holding the soul for one sweep had cost him as much as a whole morning of Prairie Fire. His arm was torn from wrist to elbow.
+He sat down where he was. His breath came in rags. Six sweeps with the soul out had cost him more than a whole morning of Prairie Fire. His arm was torn from wrist to elbow.
+
+On the practice ground the chain had held at four. With a wolf on his arm it had held at six, and it had not broken; his strength had run out first. Prairie Fire Saber had reached small success.
 
 "One fourth-tier hide," he told Old Notch. "Whole. Forty."
 

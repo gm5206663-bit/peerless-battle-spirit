@@ -482,14 +482,14 @@
   },
   {
    "id": "O006",
-   "claim": "The Talent and the God of War Soul: if Qin Nan's martial soul suppresses Qin Yan's, it is real and fully dangerous the first time; he bears it a little better each time after, against that pressure only, never immune (foundation/ADAPTATION_TALENT.md §5.2, §10). Qin Yan never copies, devours or inherits the God of War Soul.",
+   "claim": "The Talent and the God of War Soul: if Qin Nan's martial soul suppresses Qin Yan's, it is real and dangerous the first time; under it he adapts as he does under every pressure, in the meeting itself if he holds, and faster each time; once mastered, that suppression can come to nothing against him (USER message 42, O042; foundation/ADAPTATION_TALENT.md §5.2, §10). Qin Yan never copies, devours or inherits the God of War Soul.",
    "class": "A",
    "witness": "W-08",
    "grade": "provisional",
    "owner": "foundation/ADAPTATION_TALENT.md",
    "status": "authored",
    "authority": "WORKING",
-   "ruling": "OPEN-05"
+   "ruling": "OPEN-05 Amended message 42 (M-35): 'a little better each time … never immune' was a cap he never set."
   },
   {
    "id": "O007",
@@ -1468,6 +1468,17 @@
    "status": "authored",
    "authority": "USER",
    "ruling": "USER-CONFIRMED 2026-12-03 message 41: \"also did his appearance\". WORKING within it: the great walls, the details, the first showing in Chapter 03."
+  },
+  {
+   "id": "O042",
+   "claim": "Because of the Adaptation Talent, his martial soul (himself) and everything else of his, Qin Yan naturally grows stronger under pressure, in fights and at the edge of death, and the harder it is the more he grows. During a fight, if he lives and has time: he goes cold and clear, reads the opponent, his guard and timing correct, a skill runs past where it always stopped, the soul comes faster and its flame climbs, old movements join. After it: all of it settles and stays, and the fight feeds his realm, his soul and his skills. At the edge of death: the deepest changes (a stage of mastery, a wall broken, a new way of the soul, the cause of a grade rise). A pressure he has met is learned fast, and once mastered can come to nothing against him. Honest: the danger is real, he can be hurt and can lose, the opponent adapts too, and nothing comes without the fight's real cause. Canon root: the Longhu Mountains, 'a good place to hone martial skills' (novel ch.6); Qin Nan's saber takes shape and climbs mastery in fights there (ch.7).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "verified",
+   "owner": "foundation/ADAPTATION_TALENT.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 42: \"because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation\". WORKING within it: the during/after/edge-of-death law, Prairie Fire Saber to small success in the wolf fight (Ch03), the Ch01 tiger breath."
   }
  ],
  "authored_facts": []

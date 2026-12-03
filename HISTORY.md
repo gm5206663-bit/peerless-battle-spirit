@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — He grows stronger under pressure, in fights and at the edge of death (Sara; message 42, M-35)
+
+**Why:** his words: "Well this was the mistake because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation, check and understand".
+**Root:** I read "honest danger" as "no growth in danger"; the design wrote pressure as cost only and the wolf fight grew him nothing.
+**Done:** O042; O006 amended; `ADAPTATION_TALENT.md` §2.4 point 4 and the pressure law §5.2; six design files; Chapter 03 wolf fight rewritten (Prairie Fire Saber to small success inside it); Chapter 01 tiger breath; rule 62, gate 41; F39.
+
 ## 2026-12-03 — The Adaptation Talent redesigned: it grows, raises, evolves and brings forth, for everything of his (Sara; message 41, M-34)
 
 **Why:** his words: "In everything natural telents also came also did his appearance and others All things, One it's not just grow, evolve and upgrade and others All things. You should understand yourself completely and degine the this project adaption telent properly.".

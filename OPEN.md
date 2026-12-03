@@ -81,7 +81,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 - The house law holds: no ceiling, nothing absolute, both ways.
 - The ceremony light is honest.
 - Soul-grade change only by a canon-valid route (P-007).
-- The God of War Soul is never copied; suppression is real; he bears it a little better each time, that pressure only (O006).
+- The God of War Soul is never copied; suppression is real and dangerous the first time; he learns it as he learns every pressure, inside the meeting and faster each time, and once mastered it can come to nothing against him (O006, O042).
 
 He can lock any destination he sees.
 
@@ -94,7 +94,7 @@ He can lock any destination he sees.
 - The house law holds: no ceiling, nothing absolute, both ways.
 - The ceremony light is honest.
 - Soul-grade change only by a valid PBS route (P-007).
-- The God of War Soul is never copied; suppression is real; he bears it a little better each time, that pressure only.
+- The God of War Soul is never copied; suppression is real; he learns it as he learns every pressure (O042).
 
 He can lock any destination he already sees.
 

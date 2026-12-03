@@ -664,3 +664,16 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** `ADAPTATION_TALENT.md` redesigned from his doctrine (the seven house words §0a; every part of him §2.2; the whole law §2.4; limits as honest boundaries §6); NATURAL_TALENTS §5b (how each gift grows, rises and evolves; new gifts); appearance rows in OC, OC_FOUNDATIONS, OC_STATUS_PANEL (13a), QIN_YAN_COMPLETE_DESIGN §14; MARTIAL_SOUL R1; ARC_01; Chapter 03 shows the first change in his face after level four (his mother looks twice).
 
+## 2026-12-03 — message 42 (verbatim)
+
+> Well this was the mistake because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation, check and understand
+
+**Sara's reading (M-35):** because of the Talent, his martial soul (himself) and everything else of his, he grows stronger **naturally** under pressure, in fighting and at the edge of death. My files wrote every fight as danger and cost only: "the first time his body only takes note", "a little better each time, that pressure only, never immune", "never a power-up on cue". In Chapter 03 the wolf fight hurt him, he won with one desperate sweep, and he grew nothing inside it. His own doctrine says the opposite (urgency speeds adaptation; life-or-death pressure reveals potential and forces reconstruction; a fight grows the holder during and after contact, §16, §44), and so does the canon (the Longhu Mountains are where martial skills are honed; Qin Nan's saber climbs in fights there).
+
+**O042 (USER):** he grows stronger under pressure, in fights and at the edge of death, the harder the more: inside the fight (cold and clear, reads the opponent, a skill runs past where it stopped, the soul faster, movements join), after it (all of it stays), at the edge of death (the deepest changes). Pressure is learned inside the meeting and, once mastered, can come to nothing against him. Honest: the danger is real and he can lose.
+**O006 amended:** the God of War Soul's suppression is learned the same way; "never immune" removed.
+
+**Rule 62 (message 42):** no fight, pressure or danger is written as cost only; each one he survives grows him, inside it and after it. Gate 41 (`technique_ledger.py` GROWTH widened to the danger-only phrases).
+
+**Done:** `ADAPTATION_TALENT.md` §0, §2.2 (fights row, pressure row), §2.4 point 4 (new), §2.7, §5.2, §6, §7, §9, §10; OC_STATUS_PANEL 18; OC_FOUNDATIONS; OPEN; MARTIAL_SOUL R7; NATURAL_TALENTS (combat instinct); QIN_YAN_COMPLETE_DESIGN; ARC_01; TECHNIQUES (Prairie Fire Saber at small success, day 8). Chapter 03: the wolf fight rewritten (pinned and bitten he goes cold, reads its pull, the soul comes out at once, the chain runs from four to six; small success in the fight). Chapter 01: by his third breath he stands up under the white tiger's pressure.
+

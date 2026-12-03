@@ -288,6 +288,7 @@ MUTATIONS = [
     ("unlocked ceiling", "technique_ledger", sub("foundation/TECHNIQUES.md", "deeper frost", "cannot exceed the fifth layer"), "ceiling", True),
     ("growth cap", "technique_ledger", sub("foundation/TECHNIQUES.md", "deeper frost", "deeper frost; a grade change only by a great cause, never in Arc 1"), "growth cap", True),
     ("narrowed talent", "technique_ledger", sub("foundation/TECHNIQUES.md", "deeper frost", "deeper frost; the Talent makes each gift count for more; never adds one"), "growth cap", True),
+    ("pressure as danger only", "technique_ledger", sub("foundation/TECHNIQUES.md", "deeper frost", "deeper frost; under pressure he bears it a little better each time, never immune"), "growth cap", True),
     ("panel count wrong", "pov_check", sub(CH, "- U3 Mo Han — home\n", ""), "UNITS", True),
     ("canon panel unsourced", "pov_check", sub(CH, "- U2 Mo Han — home", "- U2 Mo Han — canon: somewhere"), "SOURCE", True),
     ("dead path", "coherence_check", sub("CANON.md", "Files:", "See `canon/GONE.md`. Files:"), "PATHS", True),

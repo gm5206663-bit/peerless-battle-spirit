@@ -33,7 +33,7 @@ House law, carried from ATG's Jiang Yuan: *the foundations are separate, influen
 
 | Canon power | Holder | Rule for the OC | Row |
 |---|---|---|---|
-| God of War Soul | Qin Nan | never copied, devoured or inherited; suppression is real; he bears it a little better each time, that pressure only, never immune | C010, O006 |
+| God of War Soul | Qin Nan | never copied, devoured or inherited; suppression is real and dangerous the first time; he learns it inside the meeting and faster each time, and once mastered it can come to nothing against him (O042) | C010, O006 |
 | Red Flame Blade | Qin Nan | Qin Nan's alone. The OC's Scarlet Flame Saber is a different soul's weapon; its Chinese name waits on him (★ Scarlet Flame Saber: `MARTIAL_SOUL.md` §3.1) | C009, O008 |
 | White tiger beast soul | Qin Changkong | its roar and pressure are a first exposure for the OC; a natural three-exposure arc | C005 |
 | Heavenly lightning at fourteen | Qin Nan | canon and Qin Nan's own; the OC gains nothing from it | C008 |

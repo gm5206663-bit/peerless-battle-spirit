@@ -397,6 +397,15 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-sixth session)
+
+- **Read:** his message 42: because of the Talent, everything of his and his martial soul, he naturally grows stronger under pressure, in fighting and in life-and-death danger.
+- **Checked:** his doctrine §16 (urgency, life-or-death pressure) and §44 (growth during and after contact); the novel (the Longhu Mountains for honing; Qin Nan's saber climbing there); every pressure line in the design and the chapters.
+- **Logged:** message 42 verbatim; M-35; F39; O042; O006 amended; rule 62, gate 41.
+- **What the mistake truly was:** honest danger written as no growth in danger.
+- **Done:** the pressure law; the wolf fight grows him inside it; the tiger's pressure in Chapter 01.
+- **Owed to him:** his reading of Chapters 01–03.
+
 ### 2026-12-03 (thirty-fifth session)
 
 - **Read:** his message 41: the Talent does not just grow things; it evolves and upgrades everything of his, his natural gifts and his appearance among them; understand it myself and define it properly.
