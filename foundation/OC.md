@@ -49,6 +49,7 @@ Complete design, including his look in PBS's own visual style: `QIN_YAN_COMPLETE
 | Dress | plain cloth robe with a crossed collar, sleeves tied back for practice; no crown piece, no silver. **Colour WORKING: disciple blue washed to grey-blue, brown leather belt, no gold**, anchored on the manhua youths (V-013) until a donghua frame of branch dress is seen (`canon/VISUAL_STYLE.md` §5.1) | his standing |
 | Presence | loud and cheerful in a yard; quiet and cold when he is pushed | his voice (O010) |
 | His spirit | his own shape, larger than him, behind him in seven separate yellow lights, saber in hand (PBS draws souls huge, V-004) | O009 |
+| How it changes (USER, message 41) | refined with every level, remade at every great wall: since level four the face leaner and sharper, eyes clear and steady, older than sixteen; always his own face; scars of his story kept; his spirit's face changes with his | the Talent (O041; `ADAPTATION_TALENT.md` §2.4 point 7) |
 
 ## Wants, wound, flaw (★ accepted, O017)
 

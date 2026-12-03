@@ -15,6 +15,8 @@
 > **The author, 2026-12-03 (message 31):** "About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that"
 >
 > **The author, 2026-12-03 (message 31, his answer to my question):** "Bring all three back" (bone root, saber sense and combat instinct, each described plainly)
+>
+> **The author, 2026-12-03 (message 41):** "In everything natural telents also came also did his appearance and others All things, One it's not just grow, evolve and upgrade and others All things"
 
 **What was wrong before (M-22, M-24).** The first set was bone root, saber sense, fire affinity and combat instinct. What he called nonsense was the **description**: "fire energy comes to him most easily". "Fire energy" does not exist in this world (spiritual energy has no kinds in the text), and the lines built on it ("the brazier leans toward him", "runs hot in winter") were invented. In message 29 I removed fire affinity itself, which he never asked for. In message 31 he said the gift is "good and right": **fire affinity is back (USER, O030)**, now described only in the novel's own way of writing fire (§3a). When I asked, he brought back bone root, saber sense and combat instinct too (O031, USER), each described plainly (§3b).
 
@@ -25,7 +27,7 @@ The novel's word is **talent**. Linshui judged Qin Nan by his talent before his 
 | | What it is | Where it comes from |
 |---|---|---|
 | **talent** (natural gift) | something he was born good at: his body, a kind of martial skill, how fast he understands | birth |
-| **The Adaptation Talent** | what makes everything he has, his gifts included, count for more (`ADAPTATION_TALENT.md`) | before birth (O001) |
+| **The Adaptation Talent** | what keeps, refines, grows, raises and evolves everything he has, his gifts included, and brings forth what he did not have (`ADAPTATION_TALENT.md` §2.4) | before birth (O001) |
 | **martial soul** | what woke at the ceremony, graded Heaven, Earth, Mystic and Yellow × rank | the awakening (C002, C003) |
 
 **Rule.** A gift is never the Talent under another name. What the Talent does to a gift is written as the Talent's; the gift is written as the gift's.
@@ -48,9 +50,9 @@ Only these. Nothing is added from other novels or other worlds.
 
 **What I checked first:** his rulings (male; the Talent; the Qin branch line; True Self Martial Spirit armed with the Scarlet Flame Saber, Yellow seventh rank, no fixed element; O001, O007–O009); his voice (O010); his sixteen years (`OC_HISTORY.md`); the gifts the novel names (§2).
 
-**The rule I used:** each gift is below Qin Nan's, each shows in a way the page can see, and no two gifts do the same job (§3c). He has no eighth gift. His fighting experience comes from thirty-seven bouts and a demon wolf: it is lived (`OC_HISTORY.md`), not born.
+**The rule I used:** each gift **starts** below Qin Nan's (where it starts, not where it stops: §5b), each shows in a way the page can see, and no two gifts do the same job (§3c). He has no eighth gift. His fighting experience comes from thirty-seven bouts and a demon wolf: it is lived (`OC_HISTORY.md`), not born.
 
-| # | Gift | How strong | Why this one |
+| # | Gift | How strong at sixteen (where it starts) | Why this one |
 |---|---|---|---|
 | 1 | **physique** (a strong body) | strong for a sixteen-year-old; not a wonder | his martial soul is himself (O008), so it is as solid as the body it comes from; Body Tempering realm is all about the physique |
 | 2 | **talent for the saber** (a gift for saber martial skill: the novel's talent for martial skills, for the saber only) | good with the saber; ordinary with everything else. Far below Qin Nan's born martial fanatic, which covers every martial skill | the Scarlet Flame Saber is part of his martial soul (O008); he has carried a saber since he was ten |
@@ -78,7 +80,7 @@ Only these. Nothing is added from other novels or other worlds.
 - Not "fire energy" (the rejected wording, M-24). Spiritual energy has no kinds; he draws the same spiritual energy as everyone.
 - Not a fixed element of his martial soul (O009).
 - Not protection from fire. A fire that is not his own burns him like anyone else.
-- Not the Talent. The Talent makes the gift count for more; it does not make the gift (§5).
+- Not the Talent. The Talent grows, raises and evolves the gift; the gift itself was born his (§5, §5b).
 
 **How it is written (his correction, message 31: the description and its style were wrong; M-24).** Fire is written the way the novel writes it: a saber "wrapped in flame" (ch.1); the Red Flame Blade "giving off a faint heat" (ch.2); the flame grows, the flame sinks; a fire-natured skill strikes. Plain words, shown through what happens. Never "fire energy comes to him", never fire "leaning toward him", never warmth as a mood, never a property the canon does not have.
 
@@ -117,7 +119,7 @@ His answer (message 31): "Bring all three back". They were removed in message 29
 
 ## 5. How the Talent and the martial soul meet the gifts
 
-- The Talent makes each gift count for more. It never gives him a new one.
+- The Talent works on every gift: it keeps it, refines it, grows it, raises it, evolves it, and joins it with the others (O040; `ADAPTATION_TALENT.md` §2.2). A **new gift** can come forth when real causes build it (§5b). It is never Qin Nan's born martial fanatic.
 - **Together (USER, message 33; O032, O033):** his martial soul (himself), physique and bone root (a body that takes tempering firmly), comprehension and the Talent make him take in the whole of every pill and all the spiritual energy he draws, fuse all of it, and reach every level with the best foundation it can have (`ADAPTATION_TALENT.md` §2.8).
 - His martial soul is himself (O008), so each gift lives in it too (`MARTIAL_SOUL.md` R1–R2).
 - Each gift has its own row in `OC_FOUNDATIONS.md`.
@@ -133,8 +135,24 @@ His words (message 28): the Talent changes at the awakening, "so his everything 
 | fire affinity | asleep: nothing for it to work on | **woke with his martial soul.** The Scarlet Flame Saber appeared in the soul's hand wrapped in flame | the saber "wrapped in flame" at the awakening (Ch01) |
 | bone root | a sound frame with no spiritual energy in it | the first tempering on the altar settled at once and held: part of why he reached **Body Tempering level one on the altar**, with only hunger and aches as the cost | no new sign; the same white mist and crackling as physique (Ch01). Ch02: the whole force of fifteen pills goes into his sinew and bone and stays there (O032) |
 | saber sense | for his own iron saber and others' | it reaches the Scarlet Flame Saber in his martial soul's hand: he knows where its edge is the way he knows his own | none yet in Ch01 |
-| combat instinct | his body answering in a fight | **unchanged in kind.** It was born his and grows with every fight; the Talent makes it count for more | none yet in Ch01 |
+| combat instinct | his body answering in a fight | the same gift at the awakening; from then on it grows with every fight, and the Talent evolves it as it does the rest (§5b) | none yet in Ch01 |
 | comprehension | good | **one step higher.** The Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's | a floor-two martial skill reaches entry sooner than Elder Ying expects |
+
+## 5b. How each gift grows, rises and evolves (USER, message 41; O040)
+
+His words: "In everything natural telents also … not just grow, evolve and upgrade". The gifts in §3 are where he started at sixteen. None of them stays there. Each needs its cause; each change stays; each shows on the page the way the gift always does, never as a glow or a voice.
+
+| Gift | It grows (more of the same) | It rises and evolves (a step up, a change in kind) | What feeds it | On the page |
+|---|---|---|---|---|
+| physique | stronger, tougher, more stamina at every level | remade at every great wall (the organs at level four, the blood, the Innate realm) | spiritual energy, pills, food, fights | he carries what another boy could not; he is still standing when others are down |
+| talent for the saber | saber martial skills reach each stage of mastery sooner | at a skill's peak it helps make the skill his own (O038); in time it reaches beyond the saber to every edged weapon, never to Qin Nan's every martial skill | practice, manuals, fights with blades | a manual's cut comes out of his hand with his own turn in it |
+| comprehension | each martial skill understood a little faster | raised at the awakening (Ch01); raised again at the great walls; in time saber intent (canon ch.158, 173) | study, practice, fights at the edge | he sees why a form works after doing it, not after reading it |
+| fire affinity | the saber's flame stronger and steadier | the flame reaches the saber in his own hand, then other fire-natured martial skills; a fire-natured martial skill of his own when its causes are met | his martial soul, fights, fire-natured manuals | the flame on Old Notch's edge; the scorched wound edges |
+| bone root | each level settles firm | refined at each wall: a frame that takes heavier tempering each time | tempering itself | a level settles at once; a blow that should break him bruises him |
+| saber sense | reads more sabers, faster | reaches the Scarlet Flame Saber (the awakening), then any edge, then the line of a blade before it moves | fights against blades | he is out of reach before the cut starts |
+| combat instinct | answers sooner with every fight | evolves with what he has met: an opponent fought twice is read better the second time | every fight, every loss | he is already moving |
+
+**New gifts (brought forth).** A gift he did not have can come forth only from causes he really lived, never from the sky (his doctrine §25). The book does not choose one in advance; each is opened by a fight, a wall or a teacher on the page, recorded here and in `OC_FOUNDATIONS.md` before it shows. Never born martial fanatic (§2), never a sense written for the watcher voice (§6).
 
 ## 6. What was left out, and why
 
@@ -155,3 +173,4 @@ Any of these stays available on his word.
 | bone root | USER (message 31); the description is Sara's, WORKING | O031 |
 | saber sense | USER (message 31); the description is Sara's, WORKING | O031 |
 | combat instinct | USER (message 31); the description is Sara's, WORKING | O031 |
+| how each grows, rises and evolves; new gifts | USER (message 41); the details are Sara's, WORKING | O040 |

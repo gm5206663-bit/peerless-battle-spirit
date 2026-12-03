@@ -55,7 +55,7 @@ Full design: `MARTIAL_SOUL.md`. In short:
 
 **Can.** Makes real training stick, makes real wounds close cleanly, and makes meeting the same thing again (pain, one opponent's style, a martial soul's pressure) teach him something. At the awakening it changed with him, and his martial soul drew spiritual energy at once (O028, `ADAPTATION_TALENT.md` §2.7).
 
-**Grows.** Everything of his: his martial soul's grade, his martial skills' grades (low-grade to middle-grade to high-grade and beyond), his gifts, his body (USER, message 40, O037, O038).
+**Grows, rises, evolves.** Everything of his, not only growing but rising in grade and changing in kind, and new things coming forth by real causes: his martial soul's grade, figure and ways; his martial skills' grades (low-grade to middle-grade to high-grade and beyond), joined and made his own; his gifts, and new gifts; his body, remade at every great wall; his appearance and bearing (USER, messages 40–41; O037–O041; `ADAPTATION_TALENT.md` §2.2, §2.4).
 
 **Cannot.** Grant a realm without its cultivation, create qi before awakening, read minds, or know the God of War Soul. Nothing it does is free: food, rest and time pay for it. Nobody, him included, knows it exists.
 
@@ -176,6 +176,8 @@ Pattern from the Hmm project's XUAN_YUAN design: this section is **not current s
 - **His mother's tea on Qin Nan's step.** The first touch between the Shou house and the fallen genius comes from a waste-soul mother, not from the son (CAST §9.2). Where it leads is the page's business.
 
 ## 14. How he looks, in PBS's own style (text only; no picture in the workshop)
+
+**It does not stay still (USER, message 41; O041).** What follows is his look at sixteen, at the awakening. The Talent refines it with every level and remakes it at every great wall: since level four his face is leaner and sharper and his eyes clear and steady, older than sixteen. Always his own face; the scars of his story stay. Each great wall is recorded in `OC_STATUS_PANEL.md` 13a.
 
 Read `canon/VISUAL_STYLE.md` first. Facts from `OC.md` §Appearance; style from V-002 to V-014 (manhua ch.2–5 pages: `canon/MANHUA_COVERAGE_CH1-5.md`).
 

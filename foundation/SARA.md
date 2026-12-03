@@ -397,6 +397,15 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-fifth session)
+
+- **Read:** his message 41: the Talent does not just grow things; it evolves and upgrades everything of his, his natural gifts and his appearance among them; understand it myself and define it properly.
+- **Read again, for the definition:** his own Talent doctrine, whole sections, not one line (logged in `Sara/READING_NOTES.md`).
+- **Logged:** message 41 verbatim; M-34; LESSONS F38; O039–O041; rule 61, gate 40.
+- **What the mistake truly was:** I defined his Talent from the narrowest line of his own texts, then built "never adds", "unchanged in kind" and no appearance on top of it.
+- **Done:** the Talent redesigned in canon words (keep, refine, grow, raise, evolve, join, bring forth; every part of him); his gifts' growth and new gifts; his appearance; Chapter 03 shows it after level four.
+- **Owed to him:** his reading of Chapters 01–03.
+
 ### 2026-12-03 (thirty-fourth session)
 
 - **Read:** his message 40: because of the Talent his martial soul grows, it does grow; his martial skills go low to middle to high and beyond; and everything else.

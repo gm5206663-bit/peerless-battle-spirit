@@ -132,6 +132,16 @@ It settled at once, firm and whole. His father had stopped short of this wall fo
 
 Outside the door he found a pot of rice and a jug of water that his mother had left there in the night. He ate all of it, cold, sitting on the step, with the empty jar beside him.
 
+When the sun came over the wall, his mother came out for the pot. She stopped at the foot of the step and looked at him, and then she looked again.
+
+"What is it?" Qin Yan said.
+
+"Go and look in the water barrel," Lin Su said.
+
+He looked. The shadows that five nights of cultivation had put under his eyes were gone. His skin was clean, his face leaner and sharper than he remembered it, and the eyes in the water were clear and steady. It was still his own face, his mother's face, the one the whole street knew. It only looked older than sixteen.
+
+Lin Su looked at him a while longer, the way she looked at a root she had not seen before. "Eat twice as much tonight," she said, and took the pot in.
+
 ## Six Days
 
 In those same days, Qin Nan sank completely into cultivation. Since the God of War Soul had risen to the Yellow seventh rank, his cultivation speed was a full double what it had been before. Even so, it took him three full days to raise his cultivation to the second level of Body Tempering.

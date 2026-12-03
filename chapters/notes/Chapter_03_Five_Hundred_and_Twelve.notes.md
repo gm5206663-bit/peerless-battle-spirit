@@ -59,6 +59,8 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Yellow fifth rank" · novel ch.1 Changkong's Yellow fifth rank martial soul (C005)
 - "Yellow first rank" · novel ch.8 a waste with a Yellow first rank martial soul
 - "seven yellow lights" · novel ch.8 seven yellow lights blazed out behind him; V-018 (Qin Yan's seven yellow lights)
+- "His skin was clean, his face leaner and sharper than he remembered it, and the eyes in the water were clear and steady." · Lin Su's face (CAST §9.2, "the face her son has"); the Talent refines his appearance at each wall and remakes it at the great walls, USER message 41 (O041); canon root novel ch.2 (Qin Nan's face turning rosy as spiritual energy enters)
+- "It only looked older than sixteen." · O041 (the bearing of an older cultivator); foundation/OC.md (sixteen)
 - "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them." · V-018 (Qin Yan's seven yellow lights and figure); the brightening is the sign before a grade rise, USER message 40, O037 (`foundation/ADAPTATION_TALENT.md` §2.4); canon frame: a soul that rises grows when it comes out (C079)
 - "Seven yellow lights blazed out" · novel ch.8 seven yellow lights blazed out behind him
 - "Four yellow lights" · novel ch.8 four yellow lights rose behind Qin Yu
@@ -132,7 +134,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - Time: day 2 to day 11 (council hall day 4; the jar the night of day 4; both out on day 7; the wolves day 8; the brothers day 10; the spirit pool and Qin Yan's return day 11)
 - Qin Nan realm: 3 (Body Tempering level two on day 4, level three on day 7; Startling Thunder Saber first taken shape at the waterfall, small success after the Striped Tiger; badly wounded by the demon ape, partly eased; Qin Xiao and Qin Yu dead at the spirit pool; the pool not yet drawn; the God of War Soul Yellow seventh rank, secret; five hundred pills pledged by his father in the council hall
 - Qin Yan realm: 4 (three days and nights of drawing at a seventh's rate with nothing lost, then his father's twelve saved pills on the night of day 4, through the organ wall to Body Tempering level four before dawn of day 5; every pill fused whole; settled at once; O032, O033, O034); Prairie Fire Saber at entry on day 7
-- Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights; unchanged by the pills; the Scarlet Flame Saber in the figure's hand
+- Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights, brighter since the wolf (O037); unchanged by the pills; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Nan badly wounded by the demon ape, partly eased; Qin Yan's left forearm torn by a fourth-tier demon wolf on day 8, closing by day 9, bound on day 11
 ### Butterflies shown
 - B11 the head's twenty on day 1 -> the Great Elder throws them against the five hundred in the council hall; the Second Elder asks where the seventh's share would come from; the head holds it for the family meeting [D11]
@@ -161,4 +163,5 @@ SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W
 - S-08 the pill jar: Qin Yan learns of it from his father and spends it (KNOWN by Qin Yan and Qin Shou; Lin Su KNOWN PARTLY; the Great Elder's line does not know)
 - O037 the first signs of growth in his martial soul (day 8–9: brighter lights, a clearer figure, a faster draw): KNOWN PARTLY by Qin Yan (he sees it, does not know why); nobody else
 - O038 Wood-Cleaving Saber at perfection, running on into the draw cut (day 9, alone): KNOWN by Qin Yan only
+- O041 his face changed after level four (dawn of day 5): KNOWN by Lin Su (she sees it, does not know why) and Qin Yan (he sees it in the water barrel); nobody else yet
 SPECTATOR TEST: PASS

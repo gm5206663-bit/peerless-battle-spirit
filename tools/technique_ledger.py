@@ -39,7 +39,12 @@ GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
                r"never raises his martial soul", r"\braise the soul's grade",
                r"grade change only", r"change of grade only", r"only by a cause (like|on the scale)",
                r"never from the Talent alone", r"does not grow without",
-               r"(martial )?skills? (never|cannot) (rises?|changes?) (in )?grade")
+               r"(martial )?skills? (never|cannot) (rises?|changes?) (in )?grade",
+               # message 41 (M-34): narrowing the Talent to "makes it count for more"
+               r"never adds (one|a gift|a new)", r"never gives (him )?a new (one|gift)",
+               r"unchanged in kind", r"count for more; never",
+               r"(only|merely) (refines|makes .{0,20}count for more)",
+               r"face (never|does not) change", r"appearance (never|does not) change")
 
 
 def growth(rep):
@@ -57,7 +62,7 @@ def growth(rep):
             for rx in pats:
                 m = rx.search(line)
                 if m:
-                    rep.bad(f"GROWTH {rel}:{ln} writes a growth cap on the OC ('{m.group(0)}'); his martial soul, its grade, his skills and everything of his grow by the Talent (rule 60, M-33, O037, O038)")
+                    rep.bad(f"GROWTH {rel}:{ln} writes a growth cap on the OC ('{m.group(0)}'); his martial soul, its grade, his skills and everything of his grow, rise and evolve by the Talent (rule 60, M-33, M-34, O037-O041)")
                     n += 1
                     break
     if not n:

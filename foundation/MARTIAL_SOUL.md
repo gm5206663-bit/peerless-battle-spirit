@@ -65,10 +65,10 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 
 | Law | What it means | On the page |
 |---|---|---|
-| **R1 · Mirror** | the martial soul is him: its face is his face, and it grows as he grows, its grade included (USER, message 40, O037) | canon: when the God of War Soul's grade rose, it grew from thirty feet to eighty (C079). What he becomes, it becomes |
+| **R1 · Mirror** | the martial soul is him: its face is his face, and it grows, rises and evolves as he does: its grade, its figure (his face and build as they change, O041) and its ways (USER, messages 40–41, O037, O039) | canon: when the God of War Soul's grade rose, it grew from thirty feet to eighty (C079). What he becomes, it becomes |
 | **R2 · Two-way** | what he knows in his hands, the martial soul knows; what the martial soul learns in cultivation, his body learns | the saber forms he has practised for eight years are the forms the Scarlet Flame Saber moves in |
 | **R3 · The Talent reaches it through him** | the Talent refines *him*; by resonance, the refinement reaches the spirit. The Talent never becomes the spirit, and the spirit never becomes the Talent | "performance above grade" is natural for a soul that mirrors a refined owner, and when he outgrows its rank the grade itself rises (`ADAPTATION_TALENT.md` §2.4, O037) |
-| **R4 · No fixed element** | no fixed element (USER, O009). The flame is the Scarlet Flame Saber's (§3) | nothing new is added without a real cause on the page (`ADAPTATION_TALENT.md` §5.7) |
+| **R4 · No fixed element** | no fixed element (USER, O009). The flame is the Scarlet Flame Saber's (§3) | nothing new comes without a real cause on the page; with one, new ways come forth (O039) (`ADAPTATION_TALENT.md` §5.7) |
 | **R5 · One will** | it never acts against him or apart from him; it moves on his intent | it never "decides" or "warns" him |
 | **R6 · Shared cost** | strain on the manifested spirit costs his energy and will. Severe damage to it wounds him (WORKING). **Canon (C081, C082):** a soul can be struck directly (Princess Miaomiao's Void Beacon Banner attacks Xiao Hong's chessboard soul, ch.429), and spending a soul as an altar costs its owner essence blood (ch.581). **And the backlash itself is canon (C086):** when Qin Nan shatters his Red Flame Blade, he feels his soul pulled out and nearly suffocates, because "a soul shattering is like one's own body shattering" (ch.2). So R6 stands on the text: a badly damaged True Self Martial Spirit wounds Qin Yan in body and spirit. How much, per blow, is ours to stage, never lighter than ch.2 | real fatigue after long manifestation; backlash when it is broken |
 
@@ -167,7 +167,7 @@ Each one has its cause; each is at least canon size (rule 56):
 
 | Part | What it does for the rest |
 |---|---|
-| The Adaptation Talent (O001) | makes everything below count for more; reaches the martial soul through him (R3) |
+| The Adaptation Talent (O001) | keeps, grows, raises and evolves everything below and brings forth new things by real causes (O039); reaches the martial soul through him (R3) |
 | physique (natural gift) | the body the martial soul is shaped from; tempered by Body Tempering realm |
 | talent for the saber (natural gift) | the saber forms his hands know, which the Scarlet Flame Saber moves in (R2) |
 | comprehension (natural gift) | how fast he grasps a martial skill; raised one step at the awakening |

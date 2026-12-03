@@ -650,3 +650,17 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** `ADAPTATION_TALENT.md` §2.4 rewritten as the growth law; MARTIAL_SOUL R1, R3, §5 and the mastery stages; QIN_YAN_COMPLETE_DESIGN, OC, OC_FOUNDATIONS, OC_STATUS_PANEL, TECHNIQUES (Wood-Cleaving Saber at perfection, growth paths), LESSONS L12 note, facts O032 amended; ARC_01 plans the first rise (Yellow eighth rank, Chapters 04–05) and his own middle-grade saber skill (PB-12). Chapter 03, the wolves scene: three short paragraphs show it begin, never named: Wood-Cleaving Saber runs on into his draw cut; his martial soul comes out brighter and draws faster since the wolf.
 
+## 2026-12-03 — message 41 (verbatim)
+
+> In everything natural telents also came also did his appearance and others All things, One it's not just grow, evolve and upgrade and others All things. You should understand yourself completely and degine the this project adaption telent properly.
+
+**Sara's reading (M-34):** the Talent does not only make his things grow. It **evolves and upgrades** them (changes in kind, rises in grade) and brings forth new ones, and it does so to **everything** of his: his natural gifts, his appearance, and the rest. He told me not to ask but to understand it myself. I re-read his own Talent doctrine (the Master Foundation, its definition, scope and innovation law, appearance section, Level Framework, the Blue Silver and Su Yan modules) and found that my file had taken only its narrowest line ("it refines what exists") and built the rest on it: "makes each gift count for more; never adds one", "unchanged in kind", nothing on his appearance.
+
+**O039 (USER):** the Talent keeps, refines, grows, raises, evolves, joins, and brings forth what he did not have, for every part of him; every change has a real cause and a cost, and stays; every breakthrough carries the whole of him up.
+**O040 (USER):** his natural gifts grow, rise and evolve; a new gift can come forth from real causes (never Qin Nan's born martial fanatic).
+**O041 (USER):** his appearance and bearing are refined with every level and remade at every great wall; always his own face; first shown after level four (Chapter 03).
+
+**Rule 61 (message 41):** the Talent is never narrowed to "growing" or "refining": every part of him can grow, rise, evolve and be joined, and new things can come, each by a real cause. Gate 40 (`technique_ledger.py` GROWTH widened to the narrowing phrases).
+
+**Done:** `ADAPTATION_TALENT.md` redesigned from his doctrine (the seven house words §0a; every part of him §2.2; the whole law §2.4; limits as honest boundaries §6); NATURAL_TALENTS §5b (how each gift grows, rises and evolves; new gifts); appearance rows in OC, OC_FOUNDATIONS, OC_STATUS_PANEL (13a), QIN_YAN_COMPLETE_DESIGN §14; MARTIAL_SOUL R1; ARC_01; Chapter 03 shows the first change in his face after level four (his mother looks twice).
+

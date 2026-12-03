@@ -21,7 +21,7 @@
 
 ## The Talent
 
-8. **What it works on now:** his body, his mind, and since the altar his martial soul, the spiritual energy it draws, each level of Body Tempering, pills and martial skill (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
+8. **What it works on now:** everything of his (USER, O028, O039): his body and appearance, senses, mind, heart, and since the altar his martial soul (grade, figure, ways), the Scarlet Flame Saber, the spiritual energy it draws, each level of Body Tempering, pills, his gifts, martial skill and its grade (`ADAPTATION_TALENT.md` §2.2, §2.5). It keeps, refines, grows, raises, evolves, joins, and brings forth new things by real causes. It has no voice and he cannot see it.
 9. **What it leans toward now (unknown to him):** Body Tempering level four (the organs) when about fifty pills' worth is in his hands; Prairie Fire Saber to entry; the Scarlet Flame Saber toward his own hand (WORKING).
 
 ## Body
@@ -29,12 +29,13 @@
 10. **Physique:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); Body Tempering level one since the altar.
 11. **Now:** home on the evening of day 11; his mother shouting about the arm, which he has earned.
 12. **Wounds:** left forearm torn wrist to elbow by a fourth-tier demon wolf on day 8 (D19), the same arm the wolf at fifteen opened (S-05); closing by day 9, bound; it will leave lines over the old pale ones.
-13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
+13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; at the Body Tempering realm nothing lost grows back (deeper healing rises with his realm, `ADAPTATION_TALENT.md` §2.2).
+13a. **Appearance (USER, O041):** since level four (dawn of day 5) the shadows are gone from under his eyes, his face is leaner and sharper, his eyes clear and steady; still his own face, older than sixteen. His mother looked twice. Next change: the next great wall (the blood). The wolf lines on the left forearm will stay: they are his story.
 14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
 
 ## Gifts, martial skill and what he knows
 
-15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a); fire affinity (USER, O030): the Scarlet Flame Saber's flame answers his strength, and fire-natured martial skills come to him sooner (§3a); bone root, saber sense and combat instinct (USER, O031; §3b): a sound frame that takes tempering well, a feel for where an edge is, a body that answers in a fight before he thinks.
+15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a); fire affinity (USER, O030): the Scarlet Flame Saber's flame answers his strength, and fire-natured martial skills come to him sooner (§3a); bone root, saber sense and combat instinct (USER, O031; §3b): a sound frame that takes tempering well, a feel for where an edge is, a body that answers in a fight before he thinks. **Each grows, rises and evolves (USER, O040; `NATURAL_TALENTS.md` §5b).**
 16. **Martial skill:** Wood-Cleaving Saber at **perfection** since day 9 (one-handed after the wolves, it ran on into his draw cut; its way to his own middle-grade skill, O038) and Drifting Step at great success, both low-grade first-floor martial skill; Prairie Fire Saber at entry since day 7; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). Day 1: Elder Ying let him onto floor two (C029, C048); he chose **Prairie Fire Saber**, a middle-grade saber skill, not Qin Nan's Startling Thunder Saber; chosen, not learned (O024, `TECHNIQUES.md`, registry A6).
 17. **Other learning:** herb knowledge from his mother and grandfather; reads ledgers; knows Linshui on foot (`OC_HISTORY.md` §4).
 18. **Pressure he has stood under:** the white tiger's sense of pressure, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.
