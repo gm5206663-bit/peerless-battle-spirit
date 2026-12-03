@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
-<!-- SYNC: Chapter 04 -->
+<!-- SYNC: Chapter 05 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 >
@@ -88,7 +88,9 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-Live from Chapter 04 (draft): Body Tempering level five on day 13, at the edge of death in Qin Hong's attack at the drained pool (O044); his martial soul a Yellow eighth rank martial soul since that fight, the figure taller, its face his own (O043); the joined cut landed in a real fight (O045); a rib broken and the left shoulder pierced, bound; the forearm healed to a pink line in three days. Seen by Qin Hong and two guards of the roster; the family meeting opens on day 14.
+Live from Chapter 05 (draft): day 14, the family meeting. His level five and his Yellow eighth rank martial soul are known to the whole council hall through Qin Hong (not shown there); he refused the Great Elder's call to say the five hundred were his by right, facing the hall from the foot of the head's seat; his share is set at twenty a month from next month (O046); his saber sense reached another man's blade outside a fight and knew Startling Thunder's line as the cut across Qin Yu's back (O047; a suspicion only). Rib broken, shoulder scabbed, arm strapped.
+
+Earlier, from Chapter 04 (draft): Body Tempering level five on day 13, at the edge of death in Qin Hong's attack at the drained pool (O044); his martial soul a Yellow eighth rank martial soul since that fight, the figure taller, its face his own (O043); the joined cut landed in a real fight (O045); a rib broken and the left shoulder pierced, bound; the forearm healed to a pink line in three days. Seen by Qin Hong and two guards of the roster; the family meeting opens on day 14.
 
 Earlier, from Chapter 03 (draft): Body Tempering level four before dawn of day 5 on his father's twelve saved pills, the best foundation at each level (O033): level two before dawn of day 1, level three by its midnight, every pill fused whole (O032, O034). The Great Elder's offer refused (D12); Prairie Fire Saber at entry (D14). True Self Martial Spirit Yellow seventh rank, unchanged by pills. The first genius of the Qin family; received by the family head, who orders him twenty pills that day and leaves the months after to the family meeting. No wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
 

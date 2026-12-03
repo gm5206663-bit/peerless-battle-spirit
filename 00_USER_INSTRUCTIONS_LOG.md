@@ -684,3 +684,11 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Sara's reading:** draft Chapter 04 through the HANDOFF §3 pipeline, with Qin Yan driving (rule 59) and every standing rule in force; decide the design myself (message 39).
 
 **Done:** Chapter 04 "The Drained Pool" (novel ch.9–11), unaccepted until his word. Qin Yan goes to Qin Hong's door, takes Changkong's answer (A3), leads the steward up the stream bed, and at the drained pool, attacked at the edge of death, reaches Body Tempering level five and a Yellow eighth rank martial soul; the joined cut lands. C097–C100, O043–O045 (WORKING), D22–D25, W-EIGHTH; `canon/SCENE_COVERAGE_004.md`.
+
+## 2026-12-03 — message 44 (verbatim)
+
+> Next chapter
+
+**Sara's reading:** draft Chapter 05 through the HANDOFF §3 pipeline, with Qin Yan driving (rule 59) and every standing rule in force; decide the design myself (message 39).
+
+**Done:** Chapter 05 "Wall-Grass" (novel ch.12–16), unaccepted until his word. Qin Hong tells the family meeting all of it; the Great Elder calls on Qin Yan to say the five hundred were his by right, and he walks up the red carpet and refuses, facing the hall; Qin Nan's doors, duel and wall-grass speech whole; the share set at twenty a month from next month (A5); his saber sense knows Startling Thunder's line as the cut across Qin Yu's back. C101–C105, O046–O047 (WORKING), D26–D28; `canon/SCENE_COVERAGE_005.md`.

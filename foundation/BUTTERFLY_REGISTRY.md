@@ -2,7 +2,7 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 04 -->
+<!-- SYNC: Chapter 05 -->
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -22,7 +22,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | A2 | the jar on Qin Nan's step is found, and the morning answers it (Qin Nan's door; the God of War Soul stays his secret, C024; the reader saw the night in Ch01 U4, Qin Yan did not) | Ch01 / D03 | Ch02 | PAID Ch02 (B7: Xiao Qin carries it in; Qin Nan drinks it; "The tea was good"; the God of War Soul untouched) |
 | A3 | Changkong answers a branch-line disciple who outranks him and mocked his five in public | Ch01 / D01 D02 | Ch04 | PAID Ch04 (B23: Changkong in the lane at dawn of day 12 answers with the missing brothers and the family meeting, "It's the first part of it"; D22) |
 | A4 | the Shou house's pill share: a Yellow seventh rank's claim above Changkong's ten to twenty (C076) against a fixed pool of about a hundred (C026); the Second Elder's promise and Qin Lu's returned bottle (Ch01 U5); the family head's summons; the jar under the floor (S-08) | Ch01 / D02 | Ch02 | PAID Ch02 (B5, B8: the bottle returned at first light; the head orders twenty that day, the meeting to settle after; the Great Elder's men count them; level three by midnight; the jar under the floor not yet given, reworked message 36) |
-| A5 | the family meeting sets a Yellow seventh rank's monthly share against a pool of about a hundred (C026), in the same month as the head's 500 for a Yellow first rank (C028); the head's twenty on day 1 (D05) is the opening figure; the Great Elder's line counted them and means to take them back | Ch02 / D05 | Ch05 | OWED |
+| A5 | the family meeting sets a Yellow seventh rank's monthly share against a pool of about a hundred (C026), in the same month as the head's 500 for a Yellow first rank (C028); the head's twenty on day 1 (D05) is the opening figure; the Great Elder's line counted them and means to take them back | Ch02 / D05 | Ch05 | PAID Ch05 (B27: after the duel the head sets twenty a month from next month in the open hall, at most Changkong's figure; Qin Yan asks for next month himself; nobody objects; D27, O046) |
 | A6 | Prairie Fire Saber, chosen on day 1, reaches entry on the page (a saber hand, practice, the manual; fire affinity brings it sooner, O030); Qin Nan and the main line see a branch-line disciple who would not copy the young master | Ch02 / D09 | Ch04 | PAID Ch03 (B14: four sweeps roll on day 7; a main-line youth names fire over thunder; Qin Nan sees it; D14) |
 
 ## §B · Lines
@@ -50,10 +50,13 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The jar refilled | Ch03 / D19 | current | open | Ch03 | two pills in the jar, ten to go; the fourth-tier hide price is known to the Fang pill house; Prairie Fire's chain broke once on a live beast (small success is next) |
 | The brothers let go | Ch03 / D20 | bend | open | Ch03 | they reached the pool unhurt and died there (canon, ch.8); Qin Yan was the last of the family to see them alive |
 | The gate book | Ch03 / D21 | storm | open | Ch04 | Qin Hong's suspicion was carried up the stream bed and broken at the drained pool (D23, D24); what is left is "Then who?" (S-09) |
-| Changkong's answer | Ch04 / D22 | current | open | Ch04 | "the first part of it": the rest is the family meeting (ch.12–16), where the Great Elder's line speaks and Changkong means to stand first |
+| Changkong's answer | Ch04 / D22 | current | open | Ch05 | the missing brothers were taken from him in the hall by Qin Hong himself (D26); what Changkong has left is canon's road: beaten by Qin Nan, "I'll be a disciple of the Xuanling Sect" |
 | The steward's door | Ch04 / D23 | bend | open | Ch04 | Qin Yan went to Qin Hong instead of waiting for the hall; the two guards of the roster saw him lead |
 | The drained pool | Ch04 / D24 | storm | open | Ch04 | a Yellow eighth rank martial soul seen by a steward and two guards; level five; the joined cut landed (PB-12 due: the pavilion's grading); "Then who?" stays open (S-09); the Great Elder hears it first |
-| The gate book, answered | Ch04 / D25 | current | open | Ch04 | Qin Hong tells the family meeting all of it (Ch05, A5) |
+| The gate book, answered | Ch04 / D25 | current | open | Ch05 | paid in the hall (D26): Qin Hong told it all; what is left is the steward's debt to the boy who cleared himself, and the Great Elder's knowing first |
+| The red carpet | Ch05 / D26 | bend | open | Ch05 | the Great Elder was refused a second time, in front of the whole hall, and called the boy's loyalty cheap; the stewards know the second genius does not lean with the wind; the Great Elder's line must answer it before or at the selection (W-ELDER-LINE) |
+| Twenty from next month | Ch05 / D27 | current | open | Ch05 | the share is set and the storeroom owes it on the first of next month; the jar has two; the head said "I won't forget it" |
+| The cut from the inside | Ch05 / D28 | current | open | Ch05 | Qin Yan suspects the cut across Qin Yu's back was Qin Nan's (S-09 KNOWN PARTLY); he must test it with causes on the page, never by guess alone, and the God of War Soul stays Qin Nan's secret (S-01, C024); bout thirty-eight waits "when your shoulder's closed" |
 
 ## §C · Absorbed
 

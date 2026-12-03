@@ -397,6 +397,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-eighth session)
+
+- **Read:** his message 44, "Next chapter"; novel ch.12–16 in full.
+- **Decided, not asked (message 39):** the meeting stays Qin Nan's scene whole; Qin Yan drives around it. The eighth rank, told by Qin Hong, takes away Changkong's first-genius case and the brothers threat, so the Great Elder must pivot (his grievance, then canon's Xuanling card) and tries to use the boy as his knife; the boy refuses on the red carpet. The share after the duel (A5). Saber sense, first touch outside a fight: one suspicion about one cut, no secret named.
+- **Done:** `chapters/Chapter_05_Wall_Grass.md` (seven titled scenes, Qin Yan's panels 62%), notes, SCENE_COVERAGE_005, C101–C105, O046–O047, D26–D28, the state files synced; every gate green.
+- **Owed to him:** his reading of Chapters 01–05.
+
 ### 2026-12-03 (thirty-seventh session)
 
 - **Read:** his message 43, "Next chapter".

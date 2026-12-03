@@ -49,7 +49,15 @@
       "system": "prose hygiene",
       "home_doc": "WRITING.md",
       "gates": [
-        11
+        11,
+        26,
+        27,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
       ],
       "reads": [
         "LESSONS.md"
@@ -73,7 +81,8 @@
       "system": "presence",
       "home_doc": "foundation/OC.md",
       "gates": [
-        14
+        14,
+        38
       ],
       "reads": [
         "foundation/OC.md"
@@ -109,7 +118,8 @@
       "system": "canon coverage",
       "home_doc": "canon/SCENE_COVERAGE_001.md",
       "gates": [
-        3
+        3,
+        28
       ],
       "reads": [
         "canon/RESEARCH.md"
@@ -157,7 +167,11 @@
       "system": "abilities",
       "home_doc": "foundation/TECHNIQUES.md",
       "gates": [
-        4
+        4,
+        33,
+        39,
+        40,
+        41
       ],
       "reads": [
         "STORY.md"
@@ -169,7 +183,8 @@
       "system": "point of view",
       "home_doc": "WRITING.md",
       "gates": [
-        10
+        10,
+        27
       ],
       "reads": [
         "WRITING.md"
@@ -207,7 +222,8 @@
       "home_doc": "CANON.md",
       "gates": [
         2,
-        17
+        17,
+        29
       ],
       "reads": [
         "canon/facts.json"
@@ -219,7 +235,9 @@
       "system": "visual references",
       "home_doc": "canon/VISUAL_WORKFLOW.md",
       "gates": [
-        18
+        18,
+        30,
+        31
       ],
       "reads": [
         "canon/visual_registry.json"

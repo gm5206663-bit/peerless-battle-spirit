@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — Chapter 05 "Wall-Grass" drafted (Sara; message 44)
+
+**Why:** his word: "Next chapter".
+**Plan (decided, not asked; message 39):** the family meeting (novel ch.12–16) is Qin Nan's great canon scene and stays whole: Tie San and the five hundred, the impeachment, the Xuanling news, the doors, the duel, Startling Thunder, wall-grass. Qin Yan drives the chapter around it (rule 59): Qin Hong keeps his promise and tells the hall all of it (D25 paid), so the eighth rank undercuts Changkong's first-genius case and his threat over the brothers (D22); the Great Elder pivots as canon has him do, then calls on Qin Yan by name to say the five hundred were his by right; Qin Yan walks up the red carpet and refuses, facing the hall (D26). The head sets his share after the duel, twenty a month from next month (A5 paid, D27). His saber sense, reaching another man's blade for the first time outside a fight, knows Startling Thunder's line as the cut across Qin Yu's back (D28; a suspicion only, S-01 untouched).
+**Done:** `chapters/Chapter_05_Wall_Grass.md` and its notes; `canon/SCENE_COVERAGE_005.md`; C101–C105 and O046–O047 in `canon/facts.json`; D26–D28 in the ledger and §B; A5 paid; W-GREAT-ELDER-NO and W-PILL-POOL spent, W-SECT-CLOCK alive; six visual reviews (V-008, V-015, V-016, V-017, V-022, V-023; V-023 added to the elders' refs in `tools/config.json`); KNOWLEDGE S-09; NATURAL_TALENTS saber sense; the state files synced to Chapter 05.
+
 ## 2026-12-03 — Chapter 04 "The Drained Pool" drafted (Sara; message 43)
 
 **Why:** his word: "Next chapter".

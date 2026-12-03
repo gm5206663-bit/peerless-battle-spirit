@@ -2,7 +2,7 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 04 -->
+<!-- SYNC: Chapter 05 -->
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 
@@ -10,18 +10,18 @@ Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank fo
 
 ---
 
-## 0 · Current stations (end of fic chapter 04: dusk of day 13)
+## 0 · Current stations (end of fic chapter 05: the morning of day 14)
 
-Chapters 01 to 04 are drafted. These are the numbers true at the last page of Chapter 04. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
+Chapters 01 to 05 are drafted. These are the numbers true at the last page of Chapter 05. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
 
 | Who | Soul | Realm | Pills a month | Row |
 |---|---|---|---|---|
-| Qin Nan | the God of War Soul (secret, C024): six rays on waking, Yellow seventh rank after devouring ten pills (C025); the world still believes Red Flame Blade Yellow first rank | **Body Tempering level four** (level two day 4, three day 7, four at the spirit pool on day 11; C089, C095, C097) | 10 this month (C026); 500 won in the council hall on day 4, not yet delivered (C028, C094) | C025, C026, C033, C088 |
-| Qin Changkong | white tiger Yellow fifth rank | Body Tempering level three by day 12 (novel ch.12) | 10, up to 20 with favour (C076) | C005, C076 |
+| Qin Nan | the God of War Soul (secret, C024): six rays on waking, Yellow seventh rank after devouring ten pills (C025); the world still believes Red Flame Blade Yellow first rank | **Body Tempering level four** (level two day 4, three day 7, four at the spirit pool on day 11; C089, C095, C097) | 10 this month (C026); 500 won in the council hall on day 4, delivered by Tie San on day 14 (C028, C094, C102) | C025, C026, C033, C088 |
+| Qin Changkong | white tiger Yellow fifth rank | Body Tempering level three by day 12 (novel ch.12); beaten by Qin Nan's one cut on day 14, chosen in advance by the Xuanling Sect (C103, C105) | 10, up to 20 with favour (C076) | C005, C076 |
 | Qin Xiao | Green Flame Sword Yellow third rank | Body Tempering level one by the spirit pool; **dead** there, one Collapsing Fist (ch.8, C096) | 1 | C030, C046, C047, C096 |
 | Qin Yu | Frost Bow Yellow fourth rank | Body Tempering level two by the spirit pool; **dead** there (ch.8, C096) | 3 (ch.4, C076) | C030, C049, C076, C096 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | Innate, the only one; Innate level five by ch.189 | 15, given up for good on day 4 for the 500 (C028, C094) | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court; **Yellow eighth rank** since day 13 (O043) | **Body Tempering level five** on day 13 (O044); level four before dawn of day 5 (level one on the altar, O028; level two before dawn of day 1; level three by its midnight; level four on the jar's twelve); the best foundation at every level (O033) | the Second Elder's 3 (night of day 0); the head's 20 on day 1 (D05); his father's 12 saved pills on day 4's night (D13); the Great Elder's 10 a month refused (D12); his share waits for the family meeting (A5) | O009, O024, O028, O032, O033, O034, D02, D04, D05, D08, D12, D13 |
+| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court; **Yellow eighth rank** since day 13 (O043) | **Body Tempering level five** on day 13 (O044); level four before dawn of day 5 (level one on the altar, O028; level two before dawn of day 1; level three by its midnight; level four on the jar's twelve); the best foundation at every level (O033) | the Second Elder's 3 (night of day 0); the head's 20 on day 1 (D05); his father's 12 saved pills on day 4's night (D13); the Great Elder's 10 a month refused (D12); his share set at the family meeting on day 14: twenty a month from next month (A5, D27, O046) | O009, O024, O028, O032, O033, O034, D02, D04, D05, D08, D12, D13 |
 | Qin Shi (AU) | Iron Hammer Yellow third rank | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush ink Yellow second rank | none | none yet | O019 |
 
