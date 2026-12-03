@@ -24,7 +24,7 @@ Qin Changkong was the son of the Great Elder. He was handsome and proud, with fa
 
 The black altar began to work. Threads of white light rose from its wheel of stone, thin and soft, and crept toward him like long pale snakes. They went into his body, and everyone could see them circling under his skin.
 
-Suddenly a tiger's roar burst out of him. It was so loud that the girls in the front rows covered their ears.
+The light gathered in his chest. His back straightened, his hands clenched on his knees, and a faint shape of white light, with four legs and a long tail, began to move under his robe. A low growl came from his throat, deeper than any boy's voice. Then his mouth opened, and the growl became a tiger's roar. It was so loud that the girls in the front rows covered their ears.
 
 Behind him, rings of yellow light rose one after another, each one higher than the last. One, two, three, four, five. When the fifth ring appeared, a huge white tiger leaped up out of the light.
 

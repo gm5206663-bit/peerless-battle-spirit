@@ -9,7 +9,7 @@
 **Why:** his words: "Suddenly a tiger's roar came out of him? … how i know how Big and others All things, you should use manuha donghua about this both, I want you to properly describe naturally everything".
 
 **Done:**
-- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` redescribed throughout, 5,542 words; the Great Elder's looks corrected to canon (old, ruddy, gold robe).
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` redescribed throughout, 5,589 words; the Great Elder's looks corrected to canon (old, ruddy, gold robe).
 - `canon/visual_registry.json`: V-016 (donghua still, Qin Nan's crown piece), V-017 and V-018 (original: Qin Yan, his spirit), V-019 (manhua street and teahouse), V-020 (manhua sacrifice); 19 prose reviews; `canon/VISUAL_REVIEW.md` regenerated; `canon/VISUAL_STYLE.md` §5 (the new search).
 - `tools/visual_desk.py` SEEN; `tools/config.json` `visual_subjects` (12) and band 1,800–6,000; `tools/selftest.py` +2 (98 mutations, 0 problems).
 - `RULES.md` gate 30; `WRITING.md` §1; `STORY.md` §7; `README.md`; `foundation/OC_HISTORY.md` (a modern "ten-minute walk" removed). M-19; LESSONS F25; floors 191/19/20.
