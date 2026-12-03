@@ -55,10 +55,10 @@ Feelings are written straight onto the page, with their cause and the room's rea
 *House precedent, adopted for this book under his delegation (OPEN-08, resolved): close third on Qin Yan as home.*
 
 1. **One mind per unit.** A unit is a scene, or a focal break inside a scene written as `* * *`. Within a unit, the narration knows only what the focal character perceives, knows or infers.
-2. **Home viewpoint.** Once placed, the OC is home. Before that, Qin Nan is home in canon scenes.
+2. **Home viewpoint.** Qin Yan is home, in every chapter, and the chapter is his (message 39, M-31; STORY_LAWS L1, L10). Most units are his. A canon beat he cannot be at is a short borrowed panel (§6.3), never a run of them.
 3. **Borrowed panels.** A canon beat that belongs to someone else (an elder deciding, the envoy judging, an enemy plotting) may be staged from that person's panel. It is read out of canon with the butterflies applied, and the footer cites its source (`canon: ep N / C###`).
 4. **AU panels.** A panel with no canon behind it is an invention and is labelled `AU: O### / D##`.
-5. **No quotas.** Other minds are used where the story needs them and nowhere else.
+5. **One floor, no other quotas.** Qin Yan's units carry at least 60% of the chapter's words (gate 38). Beyond that, other minds are used where the story needs them and nowhere else.
 6. **No leaks.** A focal character never narrates another's secret (`foundation/KNOWLEDGE.md`).
 
 7. **How a chapter opens (rule 49, M-16; his words: "chapter should never start with yan it should like canon starting naturally").** A chapter never opens on Qin Yan. It opens the way Jipin Yaonie opens his chapters: with the world rule, the place, the time, or the canon event and the canon cast ("On the Canglan Continent…", "At this time, in the Luohe Kingdom, in Linshui City, in the Qin family…", "The next day, early morning…", "In the next few days…", "The whole hall was silent for several breaths"). Qin Yan enters naturally inside that scene, as one person in it. Opening narration is the canon's narrator's, plain and outside any one head, until he enters. `tools/lint_prose.py` OPENING fails a chapter that names him in its first 60 words.

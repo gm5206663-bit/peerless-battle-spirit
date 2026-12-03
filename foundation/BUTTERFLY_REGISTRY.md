@@ -43,7 +43,13 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | the offer refused | Ch03 / D12 | current | open | Ch03 | the Great Elder's line has been refused by the under-steward's son; Qin Lu promised the meeting will remember (W-GREAT-ELDER-NO); the girl of his house is not mentioned again in Arc 1 |
 | the jar's twelve | Ch03 / D13 | object | open | Ch03 | level four before dawn of day 5; the jar is empty; a steward who never drew his pill can be noticed at the meeting (S-08); his father's fear of each level after |
 | Prairie Fire at entry | Ch03 / D14 | current | open | Ch03 | Qin Nan saw the sweeps roll and refused company; the main line names fire over thunder; small success is next, and the Scarlet Flame Saber's flame waits on the saber in his hand (W-SABER-HAND) |
-| Qin Yu's two sevenths | Ch03 / D15 | current | open | Ch03 | none on the page after ch.8: Qin Yu is dead; the line is carried by Qin Hong's search (PB-15, S-09) when the brothers are missed |
+| Qin Yu's two sevenths | Ch03 / D15 | current | open | Ch03 | none on the page after ch.8: Qin Yu is dead; the line is carried by Qin Hong's search (PB-15, S-09, D21), and the first seventh let him walk away the day before (D20) |
+| The lane and the gate | Ch02 / D16 | bend | open | Ch03 | Qin Xiao's grudge has both its targets on the page; after ch.8 it passes to Qin Hong, who knows his son's wrist was twisted in the lane (S-09) |
+| The count at the storeroom | Ch02 / D17 | current | open | Ch03 | Qin Lu knows the boy counts; the family meeting and the accounts are where the Great Elder's line will answer (D12) |
+| "I'll pick the place" | Ch02 / D18 | current | open | Ch03 | spent in Ch03 at the stream bed (D20); what is left of it passes to Qin Hong (D21) |
+| The jar refilled | Ch03 / D19 | current | open | Ch03 | two pills in the jar, ten to go; the fourth-tier hide price is known to the Fang pill house; Prairie Fire's chain broke once on a live beast (small success is next) |
+| The brothers let go | Ch03 / D20 | bend | open | Ch03 | they reached the pool unhurt and died there (canon, ch.8); Qin Yan was the last of the family to see them alive |
+| The gate book | Ch03 / D21 | storm | open | Ch03 | Qin Hong's suspicion of Qin Yan (PB-15, S-09) is earned on the page and comes due when the brothers are missed |
 
 ## §C · Absorbed
 

@@ -9,6 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O009, O010, O028, O016, O018, O019, O020, O021, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md); U4 a borrowed canon panel, Qin Nan's courtyard (novel ch.2, WRITING §6.3)
 OC PRESENT: yes (Qin Yan)
+QIN YAN DRIVES: want="That's the count, and I'm not letting a rock settle my account!" · against="A second grade is fine. A third is good. Don't hope for too much." · choice="He pushed the jade bottle back across the table." · deed="Thirty-seven to nothing, young master!"
 ```
 
 ## Claims

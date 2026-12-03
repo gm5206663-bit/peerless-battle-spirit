@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — Qin Yan made the protagonist again; Chapters 02 and 03 rebuilt (Sara; message 39, M-31)
+
+**Why:** his words: "Serious problem, Yan literally feel like complete side character"; asked, he would not choose: "It's should be natural … you should understand yourself … Frist go underground properly everything sara".
+**Root:** the book's own laws (STORY_LAWS L1, L2, L4; the arc's panel plan; gate 28 read as full retelling) made Qin Nan the protagonist, and no gate measured whose chapter it was.
+**Done:** L1, L2, L4 rewritten and L10 (drive and share) added; gate 28 restated; rule 59, gate 38 built into `presence_audit.py` (SHARE, DRIVE; red test on the old chapters: 9 fails); WRITING §6.2, STORY §1, ARC_01, HANDOFF §3. Chapter 02 rebuilt in ten scenes (67% Qin Yan's: the question to the head, the lane with Qin Xiao, the broken gate, the storeroom count, Qin Yu on the steps, fire over thunder, all twenty pills in one night). Chapter 03 rebuilt in eleven scenes (62%: the chain before the main line, the offer and the threat to the accounts, the jar taken on a promise, Lin Bai's arithmetic, three demon wolves past the second ridge, the brothers let go in a stream bed, the gate book and Qin Hong). D16–D21 opened; coverage, notes, looks, reviews, registry, STATUS and design files synced. Chapter 01 checked (85%), one canon panel trimmed under 900 words. M-31, M-32, F36.
+
 ## 2026-12-03 — The canon's words for a martial soul (Sara; message 38, M-30)
 
 **Why:** his words: "And since a branch boy had awakened seven yellow lights on the same day … It's completely not canon style … What yellow light's … This type of mistakes many places you need to correct".

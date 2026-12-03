@@ -606,3 +606,32 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** every case fixed in Chapters 01, 02 and 03 (81 paragraphs), each rewritten in the canon's own words; scene titles "One Yellow Light" and "Seven Yellow Lights" renamed "The First Genius of Linshui" and "Qin Yan's Martial Soul"; Chapter 03's sentence now reads: "On the same day, Qin Yan, a branch-line disciple, had awakened a Yellow seventh rank martial soul. The Great Elder and the head each wanted him on their own side." The same shorthand cleared from 32 design and tracking files. Five lint locks now fail any return of it. GLOSSARY gives the canon usage. M-30; LESSONS F35.
 
+
+## 2026-12-03 — message 39 (verbatim)
+
+> Serious problem, Yan literally feel like complete side character
+
+**Sara's reading (SERIOUS; M-31, open):** measured from the notes' panel lists and word counts.
+- Share of each chapter told from Qin Yan's side: Ch01 85% (but mostly watching canon events), Ch02 26%, Ch03 17%. It falls every chapter.
+- Ch03: six of eight scenes are Qin Nan's canon retold; Qin Yan has two short scenes and is absent from the whole second half and the climax.
+- In three chapters Qin Yan has no fight, no enemy who acts against him on the page, no goal he chases, and no choice that changes what happens. Things are given to him (the head's twenty, his father's twelve, Qin Lu's offer) and he reacts. Every fight, discovery and kill belongs to Qin Nan.
+- Cause: I read message 24 ("too much lacking … do everything") as "retell every canon beat in full", and made it a gate (rule 28). The canon then filled the chapters and Qin Yan was fitted into the gaps, though the house doctrine says he is home (WRITING §6) and message 3 made him the protagonist.
+
+**Asked before rewriting** (the fix changes rule 28, which came from his own message 24): his role against Qin Nan, how Qin Nan's canon beats are carried when Qin Yan is not there, Qin Yan's own line, and which chapters to rebuild.
+
+**His answers when asked (verbatim):**
+> It's should be natural, sara i don't want give answer of this, you should understand yourself
+>
+> This is the serious problem then before, you asking, you should be understood yourself, natural, Frist go underground properly everything sara
+>
+> You should
+>
+> You should know
+
+**Sara's reading:** asking was itself part of the problem. He made Qin Yan the protagonist in message 3 and said "Completely not watcher not even once" in message 6; those already answer the questions. Decide from the root, and act.
+
+**Root cause (found by reading the foundation, not only the chapters):** the book's own laws made Qin Nan the protagonist and Qin Yan the guest. `foundation/STORY_LAWS.md` L1 ("canon with Qin Yan in it … not a separate journey … if it is the second, stop"), L2 (in the Longhu Qin Yan may have only "his own Longhu business"), L4 ("PBS is Qin Nan's story with an OC added. It is not an OC story with Qin Nan as a guest"); the arc plan's panels were mostly Qin Nan's; and gate 28, from my reading of message 24, made every canon beat a full retelling. No gate measured whose chapter it was, so 23 layers stayed green while Qin Yan fell to 17%.
+
+**Rule 59 (message 39):** Qin Yan is the protagonist and drives every chapter: on the page he wants something, someone acts against him, he makes a choice that changes what happens, and his body does it; his panels carry at least 60% of the words; a Qin Nan panel is short (at most 900 words); the rest of canon reaches the page through Qin Yan or as news. Gate 38.
+
+**Done:** STORY_LAWS L1, L2, L4 rewritten and L10 added; gate 28 restated; WRITING §6.2, STORY §1, ARC_01 and HANDOFF §3 aligned; `presence_audit.py` SHARE and DRIVE built; Chapters 02 and 03 rebuilt (Ch02 67%, Ch03 62%; D16–D21); Chapter 01 checked (85%), one Qin Nan panel trimmed under 900 words, drive line added. M-31, M-32, F36.

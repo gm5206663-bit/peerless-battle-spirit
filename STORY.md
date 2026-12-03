@@ -10,6 +10,8 @@ Every claim here points to a row in `canon/facts.json` (C### canon, O### ours). 
 
 An original-character fan fiction of **Peerless Battle Spirit / Peerless Battle Spirit**: the iQIYI donghua (W-04) and the novel by Jipin Yaonie behind it (W-01). The OC is **Qin Yan** (O014): a Qin branch-line youth, sixteen, carrying the Adaptation Talent, whose martial soul is himself, armed with the Scarlet Flame Saber (`foundation/OC.md`).
 
+**Qin Yan is the protagonist** (his messages 3, 6 and 39). The story follows him through the canon world; Qin Nan is its other great force, the rival who is always ahead, and his canon wins stay his (`foundation/STORY_LAWS.md` L1, L2, L4, L10).
+
 **Canon is the floor, not a track.** What happens in canon is the ore. Once the OC exists, the trajectory is ours, and every change is paid for on the page (LESSONS D1, D3; `foundation/ADAPTATION_MODULE.md`).
 
 ## 2 · The world (verified or provisional, never memory)

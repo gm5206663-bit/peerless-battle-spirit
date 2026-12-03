@@ -9,7 +9,7 @@
 ## Who and where
 
 1. **Who:** Qin Yan (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
-2. **When:** end of Chapter 03, about day 11, in Linshui; Body Tempering level four since before dawn of day 5 (D13); Prairie Fire Saber at entry since day 7 (D14). He awakened after Qin Nan (USER, O016).
+2. **When:** end of Chapter 03, the evening of day 11, in Linshui; Body Tempering level four since before dawn of day 5 (D13); Prairie Fire Saber at entry since day 7 (D14); back from four days past the second ridge of the Longhu (D19). He awakened after Qin Nan (USER, O016).
 3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
 
 ## Cultivation
@@ -27,8 +27,8 @@
 ## Body
 
 10. **Physique:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); Body Tempering level one since the altar.
-11. **Now:** healthy; asleep after three bowls of cold rice, every bone aching (the cost of twenty pills, `MARTIAL_SOUL.md` §5.8).
-12. **Wounds:** none open. The demon-wolf bite on the left forearm healed in nine days at fifteen (S-05); thin pale lines remain (OC_HISTORY §5–§6).
+11. **Now:** home on the evening of day 11; his mother shouting about the arm, which he has earned.
+12. **Wounds:** left forearm torn wrist to elbow by a fourth-tier demon wolf on day 8 (D19), the same arm the wolf at fifteen opened (S-05); closing by day 9, bound; it will leave lines over the old pale ones.
 13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
 14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
 
@@ -43,8 +43,8 @@
 
 19. **Things:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not used); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe (OC_HISTORY §6).
 20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). His father's jar of twelve pills was opened for him on day 1 and is empty (S-08, D08).
-21. **Pills:** none left. Night of day 0: the Second Elder's three. Day 1: Qin Lu's ten returned at first light; the head's twenty on his own order, counted by the Great Elder's men, refined that night; each giving its whole force, all of it fused, nothing lost (USER, O032; D05, D08). The months after: the family meeting (registry A5). His father's twelve stay under the floor (S-08).
-22. **Debts:** bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). A promise: Elder Ying's, about the draw cut (PB-12).
+21. **Pills:** two, in his father's herb jar under the ledger-room floor (S-08), bought by Lin Bai at the Fang pill house with the fourth-tier hide (D19); his promise is twelve, ten to go. History: night of day 0 the Second Elder's three; day 1 the head's twenty on his own order, nineteen in the clerk's bottle until he counted (D17), all twenty that night against his father's "five tonight"; night of day 4 the jar's twelve (D13).
+22. **Debts:** bout 38 owed to the Tally; ten pills owed to his father's jar (D13, D19). A promise: Elder Ying's, about the draw cut (PB-12). Owed to him: Qin Yu's "another day, in the family" (dead at the pool; it passes to Qin Hong, D21).
 
 ## Mind and people
 
@@ -56,7 +56,7 @@
 ## Dangers and growth
 
 27. **Weak points and threats:** sixteen, at Body Tempering level one, no pills in hand and a household paid a third short, its jar spent (Qin Lu's ten returned); a Yellow seventh rank who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
-28. **What changed today, and why:** days 2–7 (Ch03): drawing every night; the Great Elder's offer refused (D12); the jar's twelve fused into the organs, level four (D13); Prairie Fire Saber at entry (D14). Day 1: fifteen pills fully fused into sinew and bone (USER, O032; `ADAPTATION_TALENT_LOG.md`, Ch02 row); the head's audience; Prairie Fire Saber chosen. Day 0: the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
+28. **What changed today, and why:** days 2–11 (Ch03, rebuilt message 39): the chain before the main line (D14); the Great Elder's offer refused and Qin Lu's threat to the accounts (D12); the jar taken on a promise, level four (D13); Lin Bai's arithmetic and four days past the second ridge, three demon wolves, a torn arm, two pills in the jar (D19); the brothers let go in a stream bed (D20); the gate book and Qin Hong (D21). Day 1 (Ch02, rebuilt): the question to the head, the lane, the broken gate, the storeroom count, Qin Yu on the steps (D05, D16–D18).
 29. **What is his, what is not yet:**
     - His: the Talent (USER); True Self Martial Spirit and the Scarlet Flame Saber in its hand; Body Tempering level one.
     - Not yet: the Scarlet Flame Saber in his own hand; owner and soul as one (owner and martial soul striking as one, C079); saber intent; Prairie Fire Saber learned (chosen on day 1).

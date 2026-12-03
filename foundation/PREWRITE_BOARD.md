@@ -19,7 +19,7 @@ Learned from the Soul Land manifest: a chapter goes wrong when its writer starts
 | Realm is not combat strength | `canon/POWER_MODEL.md` §1 |
 | The OC has scenes of his own, not only guest scenes | `foundation/ORIGINAL_SCENE.md` |
 | Every chapter ends on a full footer | `RULES.md` §6 |
-| Canon scenes keep their owners; presence, ensemble, realm gap, receiver, gains, symmetry | `foundation/STORY_LAWS.md` L1–L9 |
+| Canon scenes keep their owners; presence, ensemble, realm gap, receiver, gains, symmetry | `foundation/STORY_LAWS.md` L1–L10 (L10: Qin Yan drives every chapter) |
 | Power placement derives from him; speed tracked from footers | `foundation/ADVANTAGE_LEDGER.md` |
 
 ## 2 · The OC

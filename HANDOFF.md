@@ -25,12 +25,13 @@ Learned from the Soul Land handoff and the DBZ lessons-and-handoff: a new sessio
 
 1. `python3 tools/brief.py` (the cockpit).
 2. The prewrite board (`tools/prewrite_board.py` for the wire count).
-3. Fetch the canon for the span as raw material (`canon/CANON_ACCESS.md`); fill the beats file; write the continuity header (`foundation/CONTINUITY_NOTES.md`).
-4. Write: the card in `chapters/notes/<stem>.notes.md`, then the titled scenes in the chapter file (the reader's text only, rule 50), then the claims and the full footer back in the notes file (`RULES.md` §6).
-5. Voice pass (`tools/voice_check.py`, `tools/lint_prose.py`).
-6. `python3 tools/state.py`, then `python3 tools/run_all.py`.
-7. The sync ritual (`RULES.md` §5): every file the chapter moved, in the same pass.
-8. Present it to the author. Accepted only on his word (`tools/accept.py`).
+3. **Whose chapter (rule 59, M-31).** Before any scene: write the card line `QIN YAN DRIVES: want · against · choice · deed` for this span, and plan the panels so Qin Yan's carry at least 60% and no Qin Nan panel runs past 900 words. Canon beats he cannot be at go into short panels or reach him as news (STORY_LAWS L1). If the plan makes him watch, re-plan before writing.
+4. Fetch the canon for the span as raw material (`canon/CANON_ACCESS.md`); fill the beats file; write the continuity header (`foundation/CONTINUITY_NOTES.md`).
+5. Write: the card in `chapters/notes/<stem>.notes.md`, then the titled scenes in the chapter file (the reader's text only, rule 50), then the claims and the full footer back in the notes file (`RULES.md` §6).
+6. Voice pass (`tools/voice_check.py`, `tools/lint_prose.py`).
+7. `python3 tools/state.py`, then `python3 tools/run_all.py`.
+8. The sync ritual (`RULES.md` §5): every file the chapter moved, in the same pass.
+9. Present it to the author. Accepted only on his word (`tools/accept.py`).
 
 ## 4 · Canon-fetch quick card
 

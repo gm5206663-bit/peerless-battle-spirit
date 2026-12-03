@@ -388,3 +388,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** 81 paragraphs fixed across Chapters 01–03; 32 design files cleared; five lint locks; the GLOSSARY usage line.
 - **Owed to him:** his reading of Chapters 01–03; whether "parents around him" was read right.
 
+### 2026-12-03 (thirty-third session)
+
+- **Read:** his message 39, serious: Qin Yan reads as a complete side character. Then his answers when I asked: decide it yourself, naturally, from the root.
+- **Logged:** message 39 and his answers verbatim; M-31 (the side character), M-32 (Chapter 03 written before its brief); LESSONS F36; rule 59, gate 38.
+- **What the mistake truly was:** not the chapters alone. My own laws said the book was Qin Nan's with Qin Yan added, and I obeyed them over his first words. Asking him to choose again was the same fault in another form.
+- **Done:** the laws rewritten; SHARE and DRIVE in the presence layer; Chapters 02 and 03 rebuilt from Qin Yan's line, with every canon beat still on the page and every canon win still Qin Nan's.
+- **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
+- **Owed to him:** his reading of Chapters 01–03.
+

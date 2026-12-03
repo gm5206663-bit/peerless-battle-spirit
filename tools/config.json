@@ -21,7 +21,16 @@
     "opening_probes": [
       "Qin Yan",
       "Yan"
-    ]
+    ],
+    "share_min_pct": 60,
+    "other_panel_max_words": 900,
+    "drive_parts": [
+      "want",
+      "against",
+      "choice",
+      "deed"
+    ],
+    "share_note": "Message 39 (M-31, STORY_LAWS L10): Qin Yan is the protagonist. His panels (footer '### Panels' lines whose owner is Qin Yan) carry at least share_min_pct of the chapter's words; any other panel is at most other_panel_max_words; the card line 'QIN YAN DRIVES:' quotes his want, what acts against him, his choice and his deed from the prose."
   },
   "state_lines": [
     {

@@ -346,7 +346,7 @@ Qin Nan went straight back to his own courtyard.
 
 It was a courtyard paved with grey brick. A red-pillared pavilion with lattice panels and a grey tiled roof stood under a green tree, with low halls behind it.
 
-His face had stayed calm the whole way, and he felt no anger. This was the way of the world. Only strength earned respect. He had always known that. Still, the faces of the family's disciples and elders in that square left his heart a little cold.
+His face had stayed calm the whole way, and he felt no anger. This was the way of the world. Only strength earned respect. Still, the faces of the family's disciples and elders in that square left his heart a little cold.
 
 "Forget it. Why argue with them?" Qin Nan thought. "First let me see what cultivating feels like with this soul."
 
@@ -374,7 +374,7 @@ There, a ball of red thunder the size of a fist floated up and down. It gave off
 
 This was Qin Nan's biggest secret. Even his father did not know it.
 
-When he was fourteen, he had gone out into the forest to train and been caught in a thunderstorm. While he ran for shelter, a bolt of red lightning came down and struck him. Everyone in Linshui City knew about the lightning. What nobody knew was that afterwards a piece of memory had appeared in his head, and a ball of red thunder had appeared in his body.
+When he was fourteen, he had gone out into the forest to train and been caught in a thunderstorm. While he ran for shelter, a bolt of red lightning came down and struck him. What nobody knew was that afterwards a piece of memory had appeared in his head, and a ball of red thunder had appeared in his body.
 
 "According to that broken memory, this red thunder is a martial soul without a master. Its name is the God of War Soul."
 
@@ -384,7 +384,7 @@ When he was fourteen, he had gone out into the forest to train and been caught i
 
 That was why he had not been sad for a moment in the square. If he had awakened a Yellow fifth rank martial soul, sacrificing it would have been a hard choice, and it might not even have worked. A Yellow first rank martial soul was no different from trash. Sacrificing it cost him nothing in his heart.
 
-He stopped smiling. He held the Red Flame Blade in his hand and took a deep breath.
+He held the Red Flame Blade in his hand and took a deep breath.
 
 "Now. I'll use this blade as the sacrifice."
 
