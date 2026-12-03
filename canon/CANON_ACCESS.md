@@ -14,6 +14,9 @@ The Soul Land kit's hardest lessons all live in this kind of file: a site died o
 | Shuqi | chapter text | 2026-12-03 | named as a second copy of W-01; not separately fetched |
 | QQ Reading encyclopaedia | summaries, world tiers, realms | 2026-12-03 | worked; S-class only (W-03) |
 | Baidu Baike Peerless Battle Spirit | summary, character list | 2026-12-03 | worked; E-class only (W-02) |
+| hetushu (book page, order-decoded) | full chapter text | 2026-12-03 (message 12) | **worked**, but the text is served scrambled: a cookie jar plus the `r{cid}.json` order decode. Read: ch.1–60, 165–200, 228–240 |
+| QQ abook `https://abook.qq.com/read/1034404667/{n}` (n = chapter number) | full chapter text, no decoding | 2026-12-03 (message 34) | **worked**; easiest route. Read: ch.3–5 (Chapter 02), agreeing with hetushu |
+| rzlib, diziwang, ttkan, twkan, lizhip, m.xklxsw, jszh.tianshigame | — | 2026-12-03 | denied or blocked from here; do not retry |
 
 Fetch rule: read the chapter on the page; record the chapter number **and its title**; quote no more than a scene needs; a summary may point to a chapter but never replaces it.
 
@@ -27,23 +30,31 @@ Fetch rule: read the chapter on the page; record the chapter number **and its ti
 
 ## 3 · The manhua
 
-Not yet located (W-07).
+| Route | What it gives | Last tested | Result |
+|---|---|---|---|
+| kanman `https://www.kanman.com/107271/{n}.html` (index to ch.768) | page images | 2026-12-03 (message 34) | **worked** (W-10): fetch the page with a browser user agent, take the `hw-chapter2…jpg` image links, download them in parallel with the kanman referer; view as contact sheets; delete the images after reading (rule 10). Ch.1 came from a mirror of the same release (CDN 403 then) |
+| mkzhan | — | 2026-12-03 | an empty shell; dead end |
+
+Read: ch.1–5 page by page, 164 pages (`canon/MANHUA_COVERAGE_CH1-5.md`); ch.6 pages 28–38 (message 34: Qin Tian, C087, V-021); ch.6 pages 1–27 not viewed.
 
 ## 4 · What is held
 
 | Range | Held | How read |
 |---|---|---|
-| novel Ch.1 | the ceremony to Qin Nan's awakening | on the page, partial |
-| novel Ch.2 onward | nothing | — |
-| donghua episodes | nothing viewed | synopsis and listings only |
+| novel ch.1–60 | Arc 1 whole: the ceremony to the Xuanling selection and after | on the page, in full (hetushu; ch.3–5 again on abook) |
+| novel ch.165–200, 228–240 | the soul chapters and later family scenes | on the page, in full (hetushu) |
+| novel, elsewhere | nothing | — |
+| manhua ch.1–5; ch.6 pages 28–38 | staging and looks | page by page (kanman) |
+| donghua episodes | nothing viewed | recaps, synopses and listings only (C054; P-003) |
 
 ## 5 · NEXT
 
-1. Novel Ch.1, the rest of it; then Ch.2 onward through the Xuanling selection (P-002).
-2. Donghua episode 1 (P-003), then `canon/EP001_BEATS.md` filled from the episode.
+1. Novel ch.6–11 again on abook before Chapter 03 (the meeting and the five hundred, then the Longhu); manhua ch.6 pages 1–27 and ch.7–9 for the looks.
+2. Donghua episodes 1–3 (P-003): a frame for every look now sourced from the manhua.
 
 ## 6 · Dead ends and cautions
 
+- Hetushu needs the order decode; abook does not: use abook first.
 - Episode numbering is continuous across seasons (LESSONS L4); a mirror's "S2E1" is episode 181.
 - A mirror's town name ("Shuicheng") contradicted the novel (M-02). Mirrors are never a place-name witness.
 - Nothing is copied into the workshop beyond the short excerpts `canon/excerpts/` allows; heavy media lives on Drive (rule 10).

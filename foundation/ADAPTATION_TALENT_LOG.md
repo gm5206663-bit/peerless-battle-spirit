@@ -2,7 +2,7 @@
 
 **Owns: one dated entry for each real change in Qin Yan that the Talent is part of, plus a short note for each ordinary chapter. Plot divergences live in `ADAPTATION_LOG.md`; this file is only about him. Written in the canon's words (rule 54).**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 ## How an entry is written
 
@@ -37,3 +37,4 @@ His words (message 28): "the moment he Awaken his martial soul, adaption telent 
 | Chapter | What changed | Cause on the page | Cost |
 |---|---|---|---|
 | Ch01 | Body Tempering level one on the altar; comprehension one step higher; the white tiger's pressure met once (that pressure only) | the awakening; Changkong's tiger | four bowls of rice, aches, sleep |
+| Ch02 | no evolution (no entry): fifteen Body Tempering Pills refined in one night, the whole force of each fused into sinew and bone, none lost (O032); still level one, the second days away; the seven lights unchanged (§2.8 limits) | his father's jar and the Second Elder's three, refined with his martial soul out (U7) | hands shaking with hunger, three bowls of cold rice, every bone aching, sleep |

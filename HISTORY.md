@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-03 — Chapter 02 drafted (Sara; message 34, "Next chapter")
+
+**Why:** his word for the next chapter (B4). Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.
+**Canon read for it:** novel ch.3–5 in full (QQ abook); manhua ch.6 page by page for Qin Tian's look (C087, V-021; images deleted after viewing); C088 for the day's canon details.
+**Done:** `chapters/Chapter_02_Ten_Pills_and_Fifteen.md` (seven titled scenes, novel ch.3–5 whole); its notes (card, claims, looks, design notes, footer); `canon/SCENE_COVERAGE_002.md`; D05–D09 in the ledger; registry A2 and A4 paid, A5 (the meeting's share) and A6 (Prairie Fire Saber to entry) owed; W-TEA-JAR spent, W-PILL-POOL planted; S-08 discovered. O032 and O033 on the page: the head feels a breath steadier than a year at the level; fifteen pills refined with nothing lost, the seven lights unchanged, the second level days away (§2.7 point 4).
+**Synced:** STATUS, STORY, ARC_01, OC, OC_PANEL, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, BUTTERFLY_REGISTRY, CONTINUITY_NOTES, CHARACTER_STATS (Qin Yu's three pills corrected from "1"), CANON index, the logs.
+
 ## 2026-12-03 — Full absorption and the best foundation (Sara; message 33, O032, O033, M-26)
 
 **Why:** his words: "Pills absorption and others All things is not normal for Yan … Fully absorb and fuse" · "his every level is best' foundation it could be not normal because of his everything and adaption telent".

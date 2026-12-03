@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's natural gifts: what a natural gift is in the world of Peerless Battle Spirit, the gifts canon itself names, the seven he has and why, what each one was before his awakening and what it became after, and how each shows on the page. He delegated the design (message 6, OPEN-14). The set is WORKING (O029, replacing O012): his to override.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 > **The author, 2026-12-03 (message 5):** "… and also natural telents file and others many"
 >
@@ -131,7 +131,7 @@ His words (message 28): the Talent changes at the awakening, "so his everything 
 | physique | a strong body with no spiritual energy in it | the spiritual energy tempered his skin and flesh at once: **Body Tempering level one on the altar**. Each later level still needs spiritual energy, pills and time | the white mist and the crackling on the altar (Ch01) |
 | talent for the saber | eight years with an iron saber | the saber forms his hands know, the Scarlet Flame Saber in his martial soul's hand knows too (`MARTIAL_SOUL.md` R2) | his martial soul stands holding the saber the way he holds his own |
 | fire affinity | asleep: nothing for it to work on | **woke with his martial soul.** The Scarlet Flame Saber appeared in the soul's hand wrapped in flame | the saber "wrapped in flame" at the awakening (Ch01) |
-| bone root | a sound frame with no spiritual energy in it | the first tempering on the altar settled at once and held: part of why he reached **Body Tempering level one on the altar**, with only hunger and aches as the cost | no new sign; the same white mist and crackling as physique (Ch01) |
+| bone root | a sound frame with no spiritual energy in it | the first tempering on the altar settled at once and held: part of why he reached **Body Tempering level one on the altar**, with only hunger and aches as the cost | no new sign; the same white mist and crackling as physique (Ch01). Ch02: the whole force of fifteen pills goes into his sinew and bone and stays there (O032) |
 | saber sense | for his own iron saber and others' | it reaches the Scarlet Flame Saber in his martial soul's hand: he knows where its edge is the way he knows his own | none yet in Ch01 |
 | combat instinct | his body answering in a fight | **unchanged in kind.** It was born his and grows with every fight; the Talent makes it count for more | none yet in Ch01 |
 | comprehension | good | **one step higher.** The Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's | a floor-two martial skill reaches entry sooner than Elder Ying expects |

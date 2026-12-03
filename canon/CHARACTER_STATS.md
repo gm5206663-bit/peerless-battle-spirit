@@ -2,7 +2,7 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 
@@ -10,18 +10,18 @@ Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank fo
 
 ---
 
-## 0 · Current stations (end of fic chapter 01: the ceremony night, day 0)
+## 0 · Current stations (end of fic chapter 02: the resource day, day 1)
 
-Chapter 01 is drafted. These are the numbers true at its last page. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
+Chapters 01 and 02 are drafted. These are the numbers true at the last page of Chapter 02. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
 
 | Who | Soul | Realm | Pills a month | Row |
 |---|---|---|---|---|
-| Qin Nan | Red Flame Blade Yellow first rank by the hall's reading (sacrificed that night with the Soul Offering Art, Ch01 U4; the God of War Soul woken, his secret, C024) | none: cultivation begins after awakening | none yet (resource day is day 1) | C009, C023, C029, C033 |
-| Qin Changkong | white tiger Yellow fifth rank | none | none yet | C005 |
-| Qin Xiao | unawakened at this ceremony (INFERENCE) → Green Flame Sword Yellow third rank | none | none yet | C030, C046 |
-| Qin Yu | Frost Bow Yellow fourth rank (already awakened) | Body Tempering level one by ch.4 | 1 (ordinary) | C030, C049 |
+| Qin Nan | the God of War Soul (secret, C024): six rays on waking, Yellow seventh rank after devouring ten pills (C025); the world still believes Red Flame Blade Yellow first rank | **Body Tempering level one** (three double-hours, day 1) | 10 this month, forced through by his father (C026); up to 500 pledged (ch.5, C088) | C025, C026, C033, C088 |
+| Qin Changkong | white tiger Yellow fifth rank | not stated for day 1 | 10, up to 20 with favour (C076) | C005, C076 |
+| Qin Xiao | Green Flame Sword Yellow third rank; soul struck by Collapsing Fist on day 1 | none (one pill taken, no breakthrough, C030) | 1 | C030, C046, C047 |
+| Qin Yu | Frost Bow Yellow fourth rank | Body Tempering level one by ch.4 | 3 (ch.4, C076) | C030, C049, C076 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | Innate, the only one; Innate level five by ch.189 | 15 | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level one**, broken through on the altar the moment the soul awoke (O028); the best foundation the level can have (O033) | three Body Tempering Pills from the Second Elder (Ch01) | O009, O024, O028, D02, D04 |
+| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level one**, broken through on the altar the moment the soul awoke (O028); the best foundation the level can have (O033) | share held until the family meeting, "not less than Changkong's" (D05); day 1: the Second Elder's 3 and his father's 12 refined, whole force fused, none lost (D08, O032) | O009, O024, O028, O032, O033, D02, D04, D05, D08 |
 | Qin Shi (AU) | Iron Hammer Yellow third rank | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush ink Yellow second rank | none | none yet | O019 |
 

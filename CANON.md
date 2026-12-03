@@ -87,7 +87,8 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/facts.json` | every fact row (C### canon, O### ours) and the witness list |
 | `canon/RESEARCH.md` | what has been read and viewed, what is owed, the reading plan |
 | `canon/SOURCE_ARCHIVE.md` | the map of the PBS source editions (novel platforms, donghua, manhua) and what each did and didn't establish |
-| `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage behind Chapter 01 (template until drafted). One per chapter |
+| `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage behind Chapter 01. One per chapter |
+| `canon/SCENE_COVERAGE_002.md` | beat-by-beat coverage behind Chapter 02 (novel ch.3–5) |
 | `canon/CANON_AUDIT_2026-12-03.md` | the dated founding canon audit (a record) |
 | `canon/episodes.json` | the donghua episode map, checked by `tools/index_eps.py` |
 | `canon/EPISODES.md` | the readable episode guide and arc mapping, with what has been viewed |

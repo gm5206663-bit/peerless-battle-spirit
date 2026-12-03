@@ -2,32 +2,32 @@
 
 **Owns: everything Qin Yan is and has at one checkpoint, in one place, in the canon's words. Rebuilt fully at a breakthrough, a correction or the author's request; ordinary chapters add a short change note to `ADAPTATION_TALENT_LOG.md` instead. The one-screen view for writing is `OC_PANEL.md`.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
-**Date:** 2026-12-03 (rebuilt message 29, in canon words only; rule 54) · **Checkpoint:** end of Chapter 01 (draft), day 0, late night. Earlier panels are in the git history. Every line carries its label.
+**Date:** 2026-12-03 (rebuilt message 29, in canon words only; rule 54) · **Checkpoint:** end of Chapter 02 (draft), day 1, midnight (moved message 34). Earlier panels are in the git history. Every line carries its label.
 
 ## Who and where
 
 1. **Who:** Qin Yan (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
-2. **When:** end of Chapter 01, day 0, late night, walking home from Qin Nan's dark gate after leaving the tea jar (D03). He awakened after Qin Nan (USER, O016).
+2. **When:** end of Chapter 02, day 1, midnight, asleep in the Shou yard after refining fifteen pills (D08). He awakened after Qin Nan (USER, O016).
 3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
 
 ## Cultivation
 
-4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); sinew and bone, internal organs and blood not yet (C033).
+4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); sinew and bone not yet tempered, but the whole force of fifteen Body Tempering Pills is fused into them (Ch02 U7; USER, O032); the second level is days away. internal organs and blood not yet (C033).
 5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
 6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; his martial soul, his gifts and the Talent together; `ADAPTATION_TALENT.md` §2.8). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
-7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
+7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Received by the family head on day 1, who felt his breath and said it was steadier than a year at the level (D05). Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
 
 ## The Talent
 
 8. **What it works on now:** his body, his mind, and since the altar his martial soul, the spiritual energy it draws, each level of Body Tempering, pills and martial skill (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
-9. **What it leans toward now (unknown to him):** Body Tempering level two (sinew and bone) through cultivation and Body Tempering Pill; the Scarlet Flame Saber toward his own hand (WORKING).
+9. **What it leans toward now (unknown to him):** Body Tempering level two (sinew and bone), the fifteen pills' force already in place; Prairie Fire Saber to entry; the Scarlet Flame Saber toward his own hand (WORKING).
 
 ## Body
 
 10. **Physique:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); Body Tempering level one since the altar.
-11. **Now:** healthy; very hungry after four bowls of rice; aching all over; tired (the breakthrough's cost, `ADAPTATION_TALENT.md` §2.7.5).
+11. **Now:** healthy; asleep after three bowls of cold rice, hands that shook with hunger and every bone aching (the cost of fifteen pills, `ADAPTATION_TALENT.md` §2.8).
 12. **Wounds:** none open. The demon-wolf bite on the left forearm healed in nine days at fifteen (S-05); thin pale lines remain (OC_HISTORY §5–§6).
 13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
 14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
@@ -35,15 +35,15 @@
 ## Gifts, martial skill and what he knows
 
 15. **Natural gifts (WORKING, O029):** physique; talent for the saber (a gift for saber martial skill); comprehension, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a); fire affinity (USER, O030): the Scarlet Flame Saber's flame answers his strength, and fire-natured martial skills come to him sooner (§3a); bone root, saber sense and combat instinct (USER, O031; §3b): a sound frame that takes tempering well, a feel for where an edge is, a body that answers in a fight before he thinks.
-16. **Martial skill:** Wood-Cleaving Saber and Drifting Step, both low-grade first-floor martial skill, both at great success; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). From day 1, floor two of the pavilion is open to him (C029, C048) (O024, `TECHNIQUES.md`).
+16. **Martial skill:** Wood-Cleaving Saber and Drifting Step, both low-grade first-floor martial skill, both at great success; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). Day 1: Elder Ying let him onto floor two (C029, C048); he chose **Prairie Fire Saber**, a middle-grade saber skill, not Qin Nan's Startling Thunder Saber; chosen, not learned (O024, `TECHNIQUES.md`, registry A6).
 17. **Other learning:** herb knowledge from his mother and grandfather; reads ledgers; knows Linshui on foot (`OC_HISTORY.md` §4).
 18. **Pressure he has stood under:** the white tiger's sense of pressure, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.
 
 ## Things, money, debts
 
 19. **Things:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not used); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe (OC_HISTORY §6).
-20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). Unknown to him: his father's jar of twelve pills (S-08).
-21. **Pills:** three Body Tempering Pills from the Second Elder (Ch01 U5); Qin Lu's ten go back. Each one he takes gives him its whole force, all of it fused (USER, O032). His monthly share is for the family meeting to settle, above Changkong's ten to twenty (C076; `MARTIAL_SOUL.md` §7.2).
+20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). His father's jar of twelve pills was opened for him on day 1 and is empty (S-08, D08).
+21. **Pills:** none left. Day 1: Qin Lu's ten returned at first light; the Second Elder's three and his father's twelve refined that night, fifteen in all, each giving its whole force, all of it fused, nothing lost (USER, O032; D08). His monthly share is held by the head for the family meeting: "not less than Changkong's" (D05; C076; `MARTIAL_SOUL.md` §7.2; registry A5).
 22. **Debts:** bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). A promise: Elder Ying's, about the draw cut (PB-12).
 
 ## Mind and people
@@ -51,15 +51,15 @@
 23. **Character:** playful, bold, ruthless when angered and pushed, adaptive, extremely loyal (USER, O010). Never a watcher.
 24. **Self:** one self; no possession, no second person in him, no knowledge of the novel.
 25. **People:** the outer-accounts steward's son (O021); sixteen years of shared past with everyone in `RELATIONSHIPS.md`; the Tally with Qin Nan at 0–37 (O022); reputation by group (`OC_HISTORY.md` §9), now also "the boy who broke through on the altar" (D04); standing beside Qin Nan follows causes, no fixed rule (O011).
-26. **Who knows what:** nobody knows of the Talent (O005). The whole hall saw the altar breakthrough; nobody knows why (S-02). The Great Elder's line has had the Shou house in its eye since the Ledger Winter (O021). Secrets S-03 to S-07 (`KNOWLEDGE.md`).
+26. **Who knows what:** nobody knows of the Talent (O005). The whole hall saw the altar breakthrough; nobody knows why (S-02). The Great Elder's line has had the Shou house in its eye since the Ledger Winter (O021). Secrets S-03 to S-07; S-08 now known to him and his mother (`KNOWLEDGE.md`).
 
 ## Dangers and growth
 
-27. **Weak points and threats:** sixteen, at Body Tempering level one, with three pills of the Second Elder's and a household paid a third short (Qin Lu's ten go back); a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
-28. **What changed today, and why:** the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
+27. **Weak points and threats:** sixteen, at Body Tempering level one, no pills in hand and a household paid a third short, its jar spent (Qin Lu's ten returned); a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
+28. **What changed today, and why:** day 1: fifteen pills fully fused into sinew and bone (USER, O032; `ADAPTATION_TALENT_LOG.md`, Ch02 row); the head's audience; Prairie Fire Saber chosen. Day 0: the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
 29. **What is his, what is not yet:**
     - His: the Talent (USER); True Self Martial Spirit and the Scarlet Flame Saber in its hand; Body Tempering level one.
-    - Not yet: the Scarlet Flame Saber in his own hand; owner and soul as one (owner and martial soul striking as one, C079); saber intent; a floor-two martial skill.
+    - Not yet: the Scarlet Flame Saber in his own hand; owner and soul as one (owner and martial soul striking as one, C079); saber intent; Prairie Fire Saber learned (chosen on day 1).
     - Never: the God of War Soul; a voice or screen inside him.
 30. **Against the last panel (before the ceremony):** realm none → Body Tempering level one; martial soul none → True Self Martial Spirit, Yellow seventh rank; spiritual energy none → drawn at a Yellow seventh's speed; comprehension good → one step higher; pressure never met → met once.
 31. **Locks:** the eight locks of `ADAPTATION_TALENT.md` §12.

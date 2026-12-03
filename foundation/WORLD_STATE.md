@@ -2,7 +2,7 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
 
@@ -34,4 +34,6 @@ Factions named in the novel include the Qin and Jiang families, the Xuanling Sec
 
 ## Current positions
 
-End of Chapter 01 (draft), day 0, late night. Qin Nan unconscious in his courtyard behind a shut gate, after sacrificing the Red Flame Blade and waking the God of War Soul (C023, C024; shown to the reader in U4, seen by no one in the world); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second, below a branch boy in grade and in realm (Qin Yan Body Tempering level one on the altar, D04); the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news of equal weight: the first genius is trash, and a branch boy of the Qin family awakened a Yellow seventh and broke through on the altar, so "the first genius of Linshui is still a Qin, only a different one". The Second Elder has named Qin Yan the first genius of the Qin family; the flatterers have left Changkong for him; the family head has summoned him for the morning; the Fang family has heard. Resource day is tomorrow (C026).
+End of Chapter 02 (draft), day 1, midnight. Qin Nan in his courtyard behind a repaired gate: Body Tempering level one, the God of War Soul at Yellow seventh rank after ten pills (secret, C024), Startling Thunder Saber in hand, his father pledged to find up to five hundred pills (the meeting, ch.6). Qin Xiao beaten with Collapsing Fist; Qin Yu sworn against Qin Nan. Qin Yan asleep in the Shou yard: Body Tempering level one with fifteen pills' force in sinew and bone; Prairie Fire Saber's manual home with him; his share held until the family meeting; Qin Lu's ten pills back with Qin Lu; the jar under the ledger-room floor empty. The tea jar is in Qin Nan's courtyard, drunk.
+
+Earlier: End of Chapter 01 (draft), day 0, late night. Qin Nan unconscious in his courtyard behind a shut gate, after sacrificing the Red Flame Blade and waking the God of War Soul (C023, C024; shown to the reader in U4, seen by no one in the world); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second, below a branch boy in grade and in realm (Qin Yan Body Tempering level one on the altar, D04); the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news of equal weight: the first genius is trash, and a branch boy of the Qin family awakened a Yellow seventh and broke through on the altar, so "the first genius of Linshui is still a Qin, only a different one". The Second Elder has named Qin Yan the first genius of the Qin family; the flatterers have left Changkong for him; the family head has summoned him for the morning; the Fang family has heard. Resource day is tomorrow (C026).

@@ -522,3 +522,11 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Kept, from the laws already in force:** never more than a pill holds; never a skipped level (each level still needs its spiritual energy, pills and time, and later levels need more, novel ch.6); pills never raise his martial soul's grade (that is the God of War Soul's road); a cost in hunger, aches and sleep.
 
 **Done:** `ADAPTATION_TALENT.md` new §2.8 (what the canon shows, the two rulings, why, how it shows on the page, what it never does) and §2.2, §2.7 rows; `OC_STATUS_PANEL.md` rows 4, 6, 21; `MARTIAL_SOUL.md` §5, §6; `NATURAL_TALENTS.md` §5; `OC_FOUNDATIONS.md`; `QIN_YAN_COMPLETE_DESIGN.md`; `ADVANTAGE_LEDGER.md`; `ADAPTATION_TALENT_LOG.md`; `canon/POWER_MODEL.md` §6; `canon/CHARACTER_STATS.md`; `canon/facts.json` (O032, O033). Chapter 01: after the breakthrough the Second Elder feels the boy's breath change "and then settle at once, as steady as if he had held this level for years". The line "Qin Nan soon passes Qin Yan" removed: who leads is decided by causes on the page (O011). The HOUSE check now rejects the overruled wording ("more of it stays", "less of its force wasted").
+
+## 2026-12-03 — message 34 (verbatim)
+
+> Next chapter
+
+**Read as:** his word for Chapter 02 (B4): day 1, through the full pipeline. Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.
+
+**Done:** `chapters/Chapter_02_Ten_Pills_and_Fifteen.md`, seven titled scenes, novel ch.3–5 on the page in full; the notes file; `canon/SCENE_COVERAGE_002.md`; C087 (Qin Tian's look, manhua ch.6), C088 (the day's canon details), V-021; D05–D09; the registry, the board, the continuity notes and every synced file moved to Chapter 02; `canon/CANON_ACCESS.md` brought up to date (abook, hetushu, kanman). His rulings on the page: full absorption (O032, fifteen pills, nothing lost) and the best foundation (O033, the head feels it); the seventh rank given its weight (rule 56: the head receives him, his share not less than Changkong's).

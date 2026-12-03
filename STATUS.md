@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 ## Position
 
@@ -10,16 +10,18 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_02_Ten_Pills_and_Fifteen.md — draft (message 34, "Next chapter"): seven titled scenes, novel ch.3–5 whole (Qin Nan's waking, the ten pills and the seventh light, Qin Xiao and Collapsing Fist, the pavilion, Elder Ying, Qin Yu, Startling Thunder Saber, Qin Tian and the five hundred); the OC's day: Qin Lu's bottle returned, the head's audience (share held until the meeting), floor two and Prairie Fire Saber, the pill jar and fifteen pills refined with nothing lost (O032, O033); every look traced (Qin Tian from manhua ch.6, V-021); notes in `chapters/notes/Chapter_02_Ten_Pills_and_Fifteen.notes.md`; unaccepted
 - Chapter_01_Thirty_Seven_to_Nothing.md — draft, rebuilt in full (message 24): six titled scenes, the whole of novel ch.1–2 on the page, Qin Nan's night as a borrowed canon panel; canon style, canon opening; 5,486 words; every look traced to the novel, a manhua page, a donghua row or a design file (messages 26–27) (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 
-- Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
-- Time: day 0, the awakening ceremony, morning to late night
-- Qin Nan realm: 0 (awakened, no level yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the Soul Offering Art, woke the God of War Soul and lies unconscious in his courtyard)
-- Qin Yan realm: 1 (Body Tempering level one, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
-- Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
+- Location: the Qin compound, Linshui City (Qin Nan's courtyard; the Shou yard; the main hall; the Martial Skill Pavilion)
+- Time: day 1, the monthly resource day, first light to midnight
+- Qin Nan realm: 1 (Body Tempering level one in three double-hours that morning; the God of War Soul read six rays, then rose to Yellow seventh rank after devouring the ten pills; secret; Startling Thunder Saber in hand; his father has agreed to find him pills, up to five hundred)
+- Qin Yan realm: 1 (Body Tempering level one; fifteen Body Tempering Pills refined in one night, all of their force fused into his sinew and bone, none lost; the second level not yet reached; O032, O033)
+- Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights; unchanged by the pills; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
+- message 34 answered ("Next chapter"): Chapter 02 "Ten Pills and Fifteen" drafted, the whole of novel ch.3–5 on the page in seven titled scenes, unaccepted until his word (D05–D09 opened; A2 and A4 paid; W-TEA-JAR spent; W-PILL-POOL planted; S-08 discovered)
 - message 20 answered: Chapter 01 drafted (D01–D03 opened; wires W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW planted)
 - the foundation is built and runs green (twenty-three layers; numbers in the Sara ledger, printed by the tools); archives live on Drive only (his rule, 2026-12-03)
 - the reading is logged in `Sara/READING_NOTES.md` (eleven passes; the eleventh is message 14's soul chapters) and, for the book itself, chapter by chapter in `Sara/READING_CANON.md`
@@ -35,7 +37,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Next step
 
-1. He reads Chapter 01 and accepts it or gives corrections (accepted only on his word, `tools/accept.py`). Chapter 02 (resource day, the jar found, Qin Lu's offer, Qin Xiao at the gate) is drafted on his word.
+1. He reads Chapters 01 and 02 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). Chapter 03 (day 2 on: the family meeting and the five hundred, novel ch.6; Qin Lu's offer, registry A1; the Longhu, ch.7) is drafted on his word.
 2. OPEN-06 resolved: GitHub public (rule 45), Drive private unless he says "Drive public". Sara holds his key in a private vault outside the project and pushes herself (rule 46).
 3. The soul's Chinese name is ruled True Self Martial Spirit (O027, WORKING); one word from him overrides it.
 4. Sara continues the full read of his Drive (P-008) and a donghua episode frame (P-003). None of these leaves a character field open: every field is filled or written "not stated in ch.X–Y".

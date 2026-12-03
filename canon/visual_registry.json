@@ -199,6 +199,17 @@
    "locator": "manhua kanman ch2 p24–49",
    "observed": "He cultivates seated in a paved courtyard with the flame blade above him (red blade, gold ring pommel, gold guard with cloud scroll); then summons it, it shatters into flaming pieces, blue rune-script floats around him, a purple-white flash at his lower belly; he ends exhausted and sweating. The red thunder in the dantian and the God of War Soul are drawn at p31–32.",
    "not_established": "the donghua's version; the novel sets it by night (C042)"
+  },
+  {
+   "id": "V-021",
+   "subject": "Qin Tian, the family head, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/6.html",
+   "locator": "manhua kanman ch6 p29, p33-35",
+   "observed": "Long silver-white hair swept back and hanging loose behind; thick white brows; white moustache and pointed white beard; stern lined face; amber eyes. Long blue sleeveless over-robe with gold borders and a darker blue cloud and roundel pattern, over a white robe with a black crossed collar; black boots; hands behind his back. Caption: the Qin family head, the only one to reach the Innate realm, Qin Nan's father.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); his council dress (the novel's purple sable coat, ch.6)",
+   "identity_corroborated": true,
+   "era_corroborated": true
   }
  ],
  "reviews": [
@@ -313,6 +324,78 @@
   {
    "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
    "quote": "Qin Nan's gatehouse had a painted beam and red pillars",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "the tall hall of red and gold with the dark green tiled roof",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "long black robe, and his long black hair was still tied up with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "The figure rose behind him in seven yellow lights, his own shape with the Scarlet Flame Saber in its hand",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "grey brick of his own courtyard, beside the red-pillared pavilion",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "under its painted beam and between its red pillars, over the broken gate leaf on the paving",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "long silver-white hair was swept back and hung loose behind him",
+   "ref": "V-021",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "white robe with a blue butterfly pattern over a pink inner dress, with a dark blue sash",
+   "ref": "V-009",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "long pale silver-blue hair and pale blue eyes, and he wore a grey-green long robe with white lapels and grey trousers",
+   "ref": "V-010",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "silver hair tied in a high ponytail with a jade ornament",
+   "ref": "V-010",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "long white beard and a scar on his cheek, and he wore a white robe with gold lapels over black",
+   "ref": "V-011",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Fifteen.md",
+   "quote": "tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets",
    "ref": "V-012",
    "verdict": "met"
   }

@@ -343,3 +343,14 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** he keeps telling me the same thing in different words: stop making Qin Yan small. I have it now.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** Qin Tian's look from canon before Chapter 02; P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; WORKSHOP_SYNC; the older Drive copies.
+
+### 2026-12-03 (twenty-eighth session)
+
+- **Read:** his message 34: "Next chapter".
+- **Logged:** message 34 verbatim.
+- **Read for it:** novel ch.3–5 in full (QQ abook, a new and easier route); manhua ch.6 pages 28–38 for Qin Tian's look (C087, V-021).
+- **Done:** Chapter 02 "Ten Pills and Fifteen", 5,952 words, seven titled scenes: Qin Nan's canon day whole (the six rays, the ten pills and the seventh, Qin Xiao, the pavilion, Qin Yu, Startling Thunder Saber, his father and the five hundred), and Qin Yan's day beside it (Qin Lu's bottle returned, the head's audience, floor two and Prairie Fire Saber, his father's jar and fifteen pills fused with nothing lost). Notes, coverage, D05–D09, and every synced file. CANON_ACCESS was stale since day one; rebuilt.
+- **What I checked against his rulings:** no quip at the seventh (rule 56); full absorption, not "a little better" (O032); the head feels the foundation (O033); no house words, no Chinese, no invented looks (Qin Tian from the manhua page, not memory).
+- **Owed to him:** his reading of Chapters 01 and 02.
+- **Owed by me:** P-003 (a donghua frame); P-008; the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; WORKSHOP_SYNC; the old MARTIAL_SOUL Drive duplicate.
+

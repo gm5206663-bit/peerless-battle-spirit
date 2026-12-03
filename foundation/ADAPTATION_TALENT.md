@@ -2,7 +2,7 @@
 
 **Owns: what the Adaptation Talent is in the world of Peerless Battle Spirit, what it does to Qin Yan's body, soul, spiritual energy, pills and martial skill, what it cannot do, what it costs, how it changed at his awakening, how it grows with his realm, and how it reaches the page. His natural gifts live in `NATURAL_TALENTS.md`; the list of everything he is built from lives in `OC_FOUNDATIONS.md`; his state now lives in `OC_STATUS_PANEL.md`; dated changes live in `ADAPTATION_TALENT_LOG.md`.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent (create a adaption telent file and make this world accordingly version …)" · "He same age as Qin Nan"
 >
@@ -29,7 +29,7 @@ On the Canglan Continent, a person becomes a cultivator by awakening a martial s
 | Age | Qin Nan's age: sixteen at the Qin family awakening ceremony | USER + INFERENCE | O002, O003 |
 | World | Canglan Continent, Luohe Kingdom, Linshui City, the Qin family | CANON | C002, C004 |
 | Where the story leaves canon | the Linshui ceremony, after Qin Nan's reading | USER | O016 |
-| Now | end of Chapter 01 (draft): True Self Martial Spirit, Yellow seventh rank; Body Tempering level one, reached on the altar | USER + WORKING | O009, O028 |
+| Now | end of Chapter 02 (draft): True Self Martial Spirit, Yellow seventh rank; Body Tempering level one, reached on the altar; fifteen pills' whole force fused into sinew and bone on day 1, the second level days away | USER + WORKING | O009, O028, O032, O033 |
 | What he started with | the Talent; the Qin branch line; no special bloodline; his voice; his name; his family | USER | O007–O010, O014, O017 |
 
 ## 2. This world, and what the Talent does in it

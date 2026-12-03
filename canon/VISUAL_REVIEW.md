@@ -25,6 +25,7 @@
 | V-018 | The True Self Martial Spirit and the Scarlet Flame Saber at awakening (original design) | original_au | A figure of yellow light in Qin Yan's own shape, with his face, roughly tied hair and practice-tied sleeves, among seven separate yellow lights; much bigger than he is, so that he looks small sitting under it. In its right hand, the Scarlet Flame Saber: single-edged, scarlet, wrapped in flame (MARTIAL_SOUL §1, §3.2). Length, guard and hilt not designed. | — |
 | V-019 | Linshui's street and teahouse, where the news spreads (manhua) | manhua_panel | A city street with a hanging "Tea" banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first. | the donghua's street; the time of day |
 | V-020 | Qin Nan's sacrifice of the Red Flame Blade (manhua) | manhua_panel | He cultivates seated in a paved courtyard with the flame blade above him (red blade, gold ring pommel, gold guard with cloud scroll); then summons it, it shatters into flaming pieces, blue rune-script floats around him, a purple-white flash at his lower belly; he ends exhausted and sweating. The red thunder in the dantian and the God of War Soul are drawn at p31–32. | the donghua's version; the novel sets it by night (C042) |
+| V-021 | Qin Tian, the family head, manhua | manhua_panel | Long silver-white hair swept back and hanging loose behind; thick white brows; white moustache and pointed white beard; stern lined face; amber eyes. Long blue sleeveless over-robe with gold borders and a darker blue cloud and roundel pattern, over a white robe with a black crossed collar; black boots; hands behind his back. Caption: the Qin family head, the only one to reach the Innate realm, Qin Nan's father. | the 3D donghua's version (the donghua rules looks; this is the fallback); his council dress (the novel's purple sable coat, ch.6) |
 
 ## Prose reviews
 
@@ -49,3 +50,15 @@
 | Chapter_01_Thirty_Seven_to_Nothing.md | a flash of purple-white light at his belly | V-020 | met |
 | Chapter_01_Thirty_Seven_to_Nothing.md | a banner with the word "Tea" hung outside a teahouse under a string of red lanterns | V-019 | met |
 | Chapter_01_Thirty_Seven_to_Nothing.md | Qin Nan's gatehouse had a painted beam and red pillars | V-012 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | the tall hall of red and gold with the dark green tiled roof | V-015 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | long black robe, and his long black hair was still tied up with the small silver crown piece | V-016 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | tall and broad in the shoulder, his black hair tied up high with a plain cloth tie | V-017 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | The figure rose behind him in seven yellow lights, his own shape with the Scarlet Flame Saber in its hand | V-018 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | grey brick of his own courtyard, beside the red-pillared pavilion | V-012 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | under its painted beam and between its red pillars, over the broken gate leaf on the paving | V-012 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | long silver-white hair was swept back and hung loose behind him | V-021 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | white robe with a blue butterfly pattern over a pink inner dress, with a dark blue sash | V-009 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | long pale silver-blue hair and pale blue eyes, and he wore a grey-green long robe with white lapels and grey trousers | V-010 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | silver hair tied in a high ponytail with a jade ornament | V-010 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | long white beard and a scar on his cheek, and he wore a white robe with gold lapels over black | V-011 | met |
+| Chapter_02_Ten_Pills_and_Fifteen.md | tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets | V-012 | met |

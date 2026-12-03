@@ -2,7 +2,7 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
 
@@ -33,7 +33,8 @@ Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with 
 | Day 0, that night | Qin Nan, alone in his courtyard, sacrifices the Red Flame Blade and wakes the God of War Soul; faints | C023 |
 | Day 0 in our story (Ch01, draft) | the same hall, plus: Qin Yan calls the Tally aloud (D01); Qin Shi Yellow third rank, Qin Wan Yellow second rank; seven yellow lights for Qin Yan (D02); his soul draws energy at once and he breaks through to Body Tempering level one on the altar (D04, O028); Qin Lu bows to Qin Shou; that night Lin Su's tea jar is left on Qin Nan's step (D03) | D01–D04, O009, O016, O028 |
 | Day 1 | the soul reads Yellow sixth; Body Tempering level one; resource day: ten pills, Yellow seventh; Qin Xiao smashes the gate | C025, C026, C030 |
-| Day 1–2 | the pavilion; Qin Yu; the Thunder Saber manual; Qin Tian at the repaired gate; the 500-pill ask | C029, C030 |
+| Day 1 (cont.) | the pavilion; Qin Yu; Startling Thunder Saber; Qin Tian at the repaired gate; the 500-pill ask, "Good!" (novel ch.4–5: the same day, "within two days" of awakening) | C029, C030, C088 |
+| Day 1 in our story (Ch02, draft) | the same day, plus: Qin Lu's bottle returned at first light; the head's audience (D05); Xiao Qin brings in the tea, Qin Nan drinks it (D07); Qin Xiao names the steward's son (D06); Qin Yan on floor two, Prairie Fire Saber (D09); the pill jar and fifteen pills refined by midnight (D08) | D05–D09, O032, O033 |
 | Days 2–8 | Body Tempering level two, level three; the meeting: 1000 asked, 500 settled, the head's allotment given up | C028, C033 |
 | Days 8–13 | the Longhu Mountains, five days: the saber manual takes; the Striped Tiger (third-tier, C077) and the demon ape; the spirit pool; Body Tempering level four; kills Qin Xiao and Qin Yu (ch.8); kills Fang Xue, the Fang head's youngest daughter (ch.11); a Martial King's palm print gives first man and saber as one (ch.11) | C032, C033, C035, C049, C059, C077 |
 | ~day 15 ("half a month" after the awakening, ch.14) | the monthly meeting: Changkong announced chosen in advance for Xuanling, the sect due in five days (C060); the impeachment motion; Qin Nan breaks the door at Body Tempering level four and breaks Changkong with one cut; Tie San's resentment, then his apology (ch.12–18). Qin Tian's tenure: five years by his word, ten-odd by the narration, never averaged (C057) | C027, C028, C034, C057, C060 |

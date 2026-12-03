@@ -47,9 +47,9 @@ Relative time (OPEN-03, resolved under delegation). Canon anchors: Qin Nan's lig
 
 ## 5 · Position
 
-Chapter 01 is drafted (`chapters/Chapter_01_Thirty_Seven_to_Nothing.md`), unaccepted: day 0, the ceremony. Qin Nan reads Yellow first and walks out alone; Qin Yan calls the Tally aloud and reads seven yellow lights. Next: day 1 (Chapter 02).
+Chapter 01 is drafted (`chapters/Chapter_01_Thirty_Seven_to_Nothing.md`), unaccepted: day 0, the ceremony. Qin Nan reads Yellow first and walks out alone; Qin Yan calls the Tally aloud and reads seven yellow lights. Chapter 02 is drafted (`chapters/Chapter_02_Ten_Pills_and_Fifteen.md`), unaccepted: day 1, the resource day. Qin Nan's God of War Soul reads six rays, devours ten pills and reads seven; Qin Yan meets the head, takes Prairie Fire Saber and refines fifteen pills with nothing lost. Next: day 2 (Chapter 03).
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 ## 6 · Numbers that must not drift
 

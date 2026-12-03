@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
-<!-- SYNC: Chapter 01 -->
+<!-- SYNC: Chapter 02 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 >
@@ -87,7 +87,7 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-Live from Chapter 01 (draft): Body Tempering level one, reached on the altar (O028); True Self Martial Spirit Yellow seventh rank read in public; named the first genius of the Qin family by the Second Elder; summoned by the family head for the next morning; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
+Live from Chapter 02 (draft): Body Tempering level one, the best foundation (O033), with fifteen Body Tempering Pills' whole force fused into his sinew and bone in one night (O032); the second level days away. True Self Martial Spirit Yellow seventh rank, unchanged by pills. The first genius of the Qin family; received by the family head, who holds his share until the family meeting and promises not less than Changkong's. Prairie Fire Saber chosen on floor two (not learned). No wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
 
 ## Placed OCs
 
