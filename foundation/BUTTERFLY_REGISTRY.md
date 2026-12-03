@@ -2,7 +2,7 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 02 -->
+<!-- SYNC: Chapter 03 -->
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -18,12 +18,12 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 
 | ID | Owed | Born (chapter / D-row) | By when | Status |
 |---|---|---|---|---|
-| A1 | the Great Elder's line makes its offer to the Shou house (Qin Lu's bow was the first payment; PB-11, PB-14's match as a sweetener, refused) | Ch01 / D02 | Ch03 | OWED |
+| A1 | the Great Elder's line makes its offer to the Shou house (Qin Lu's bow was the first payment; PB-11, PB-14's match as a sweetener, refused) | Ch01 / D02 | Ch03 | PAID Ch03 (B12: Qin Lu brings ten pills a month, the Great Elder's son's company and a girl of his house on day 4; refused, "The Shou house doesn't bow twice"; D12) |
 | A2 | the jar on Qin Nan's step is found, and the morning answers it (Qin Nan's door; the God of War Soul stays his secret, C024; the reader saw the night in Ch01 U4, Qin Yan did not) | Ch01 / D03 | Ch02 | PAID Ch02 (B7: Xiao Qin carries it in; Qin Nan drinks it; "The tea was good"; the God of War Soul untouched) |
 | A3 | Changkong answers a branch boy who outranks him and mocked his five in public | Ch01 / D01 D02 | Ch04 | OWED |
 | A4 | the Shou house's pill share: a Yellow seventh's claim above Changkong's ten to twenty (C076) against a fixed pool of about a hundred (C026); the Second Elder's promise and Qin Lu's returned bottle (Ch01 U5); the family head's summons; the jar under the floor (S-08) | Ch01 / D02 | Ch02 | PAID Ch02 (B5, B8: the bottle returned at first light; the head orders twenty that day, the meeting to settle after; the Great Elder's men count them; level three by midnight; the jar under the floor not yet given, reworked message 36) |
 | A5 | the family meeting sets a Yellow seventh's monthly share against a pool of about a hundred (C026), in the same month as the head's 500 for a Yellow first (C028); the head's twenty on day 1 (D05) is the opening figure; the Great Elder's line counted them and means to take them back | Ch02 / D05 | Ch05 | OWED |
-| A6 | Prairie Fire Saber, chosen on day 1, reaches entry on the page (a saber hand, practice, the manual; fire affinity brings it sooner, O030); Qin Nan and the main line see a branch boy who would not copy the young master | Ch02 / D09 | Ch04 | OWED |
+| A6 | Prairie Fire Saber, chosen on day 1, reaches entry on the page (a saber hand, practice, the manual; fire affinity brings it sooner, O030); Qin Nan and the main line see a branch boy who would not copy the young master | Ch02 / D09 | Ch04 | PAID Ch03 (B14: four sweeps roll on day 7; a main-line youth names fire over thunder; Qin Nan sees it; D14) |
 
 ## §B · Lines
 
@@ -33,12 +33,17 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | the second sensation of the day | Ch01 / D02 | bend | open | Ch02 | both lines court him; the pill pool must pay a Yellow seventh; the gossip's two faces (PB-14) must reach Qin Nan's ears unkindly |
 | the breakthrough on the altar | Ch01 / D04 | bend | open | Ch02 | (floor two and Elder Ying paid Ch02, D09); Changkong (Yellow fifth rank, no breakthrough) must answer it; the pill pool must reckon a seventh at level one; the reason the hall gives is wrong, and the true cause stays unnamed (S-02, O028) |
 | the jar on the step | Ch01 / D03 | object | PAID | Ch02 | none: found and answered in Ch02 (D07 carries what follows) |
-| the head's audience | Ch02 / D05 | bend | open | Ch02 | the meeting must set the share (A5); the Great Elder's line counted the twenty the head ordered for a branch boy; the head now knows the boy asks after his son |
-| Qin Xiao's reason | Ch02 / D06 | current | open | Ch02 | Qin Xiao has said aloud that he fears the steward's son; Qin Yu, at level one, has not; ch.7–8's spirit pool hunt keeps every canon cause (PB-15) |
-| the tea answered | Ch02 / D07 | current | open | Ch02 | Qin Nan knows the Shou yard sent tea and the Shou boy asked after him; nothing of the God of War Soul moves (C024); the next meeting of the two boys carries it |
-| the climb on day 0 and day 1 | Ch02 / D08 | object | open | Ch02 | level two before first light, level three by midnight (message 36): he walks into the family meeting at level three while Changkong took ten-odd days to reach it (C093); the Great Elder's argument for his son's share loses its ground; the pool's strain is larger |
+| the head's audience | Ch02 / D05 | bend | open | Ch03 | the meeting must set the share (A5); the Great Elder's line counted the twenty the head ordered for a branch boy; the head now knows the boy asks after his son |
+| Qin Xiao's reason | Ch02 / D06 | current | open | Ch03 | Qin Xiao has said aloud that he fears the steward's son; Qin Yu, at level one, has not; ch.7–8's spirit pool hunt keeps every canon cause (PB-15) |
+| the tea answered | Ch02 / D07 | current | open | Ch03 | Qin Nan knows the Shou yard sent tea and the Shou boy asked after him; nothing of the God of War Soul moves (C024); the next meeting of the two boys carries it |
+| the climb on day 0 and day 1 | Ch02 / D08 | object | open | Ch03 | level two before first light, level three by midnight, level four before dawn of day 5 (D13): he walks into the family meeting at level four while Changkong took ten-odd days to reach three (C093); the Great Elder's argument for his son's share loses its ground; the pool's strain is larger |
 | the split post | Ch02 / D10 | current | open | Ch02 | Tie San and the head know the figure moves with him; the disciples will hear of it; the moving form costs him breath (`MARTIAL_SOUL.md` §5.6) |
-| floor two on day 1 | Ch02 / D09 | current | open | Ch02 | Qin Shou's warning was broken in front of witnesses; the disciples saw the first waste and the first genius speak; he took Prairie Fire Saber, not Qin Nan's saber; entry is owed (A6) |
+| floor two on day 1 | Ch02 / D09 | current | open | Ch03 | Qin Shou's warning was broken in front of witnesses; the disciples saw the first waste and the first genius speak; he took Prairie Fire Saber, not Qin Nan's saber; entry is owed (A6) |
+| the council hall's two numbers | Ch03 / D11 | bend | open | Ch03 | the Great Elder named the seventh's twenty against the five hundred and the Second Elder asked where the share would come from; the head left it to the family meeting (A5), where both numbers meet again |
+| the offer refused | Ch03 / D12 | current | open | Ch03 | the Great Elder's line has been refused by the under-steward's son; Qin Lu promised the meeting will remember (W-GREAT-ELDER-NO); the girl of his house is not mentioned again in Arc 1 |
+| the jar's twelve | Ch03 / D13 | object | open | Ch03 | level four before dawn of day 5; the jar is empty; a steward who never drew his pill can be noticed at the meeting (S-08); his father's fear of each level after |
+| Prairie Fire at entry | Ch03 / D14 | current | open | Ch03 | Qin Nan saw the sweeps roll and refused company; the main line names fire over thunder; small success is next, and the Scarlet Flame Saber's flame waits on the saber in his hand (W-SABER-HAND) |
+| Qin Yu's two sevenths | Ch03 / D15 | current | open | Ch03 | none on the page after ch.8: Qin Yu is dead; the line is carried by Qin Hong's search (PB-15, S-09) when the brothers are missed |
 
 ## §C · Absorbed
 

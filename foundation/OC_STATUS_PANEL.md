@@ -2,19 +2,19 @@
 
 **Owns: everything Qin Yan is and has at one checkpoint, in one place, in the canon's words. Rebuilt fully at a breakthrough, a correction or the author's request; ordinary chapters add a short change note to `ADAPTATION_TALENT_LOG.md` instead. The one-screen view for writing is `OC_PANEL.md`.**
 
-<!-- SYNC: Chapter 02 -->
+<!-- SYNC: Chapter 03 -->
 
-**Date:** 2026-12-03 (rebuilt message 29, in canon words only; rule 54) · **Checkpoint:** end of Chapter 02 (draft), day 1, midnight (moved message 34). Earlier panels are in the git history. Every line carries its label.
+**Date:** 2026-12-03 (rebuilt message 29, in canon words only; rule 54) · **Checkpoint:** end of Chapter 03 (draft), about day 11 (moved message 37). Earlier panels are in the git history. Every line carries its label.
 
 ## Who and where
 
 1. **Who:** Qin Yan (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
-2. **When:** end of Chapter 02, day 1, midnight, asleep in the Shou yard after refining the head's twenty pills (D08). He awakened after Qin Nan (USER, O016).
+2. **When:** end of Chapter 03, about day 11, in Linshui; Body Tempering level four since before dawn of day 5 (D13); Prairie Fire Saber at entry since day 7 (D14). He awakened after Qin Nan (USER, O016).
 3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
 
 ## Cultivation
 
-4. **Realm:** **Body Tempering level three** (level one reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); **Body Tempering level two** before first light of day 1 (a night's drawing and the Second Elder's three pills) and **level three** by midnight (the head's twenty): sinew and bone tempered, every pill fused whole, each level settled at once (Ch02 U2, U7; USER, O032, O033, O034). Internal organs (level four) and blood not yet (C033); level four waits on about fifty pills' worth (`MARTIAL_SOUL.md` §5.5).
+4. **Realm:** **Body Tempering level four** since before dawn of day 5: three days and nights of drawing filled sinew and bone, and his father's twelve saved pills, each refined before the next, carried him through the organ wall; settled at once (Ch03 U4; USER, O032, O033, O034). Before it: **level three** (level one reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); **Body Tempering level two** before first light of day 1 (a night's drawing and the Second Elder's three pills) and **level three** by midnight (the head's twenty): sinew and bone tempered, every pill fused whole, each level settled at once (Ch02 U2, U7; USER, O032, O033, O034). Internal organs (level four) and blood not yet (C033); level four waits on about fifty pills' worth (`MARTIAL_SOUL.md` §5.5).
 5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
 6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; his martial soul, his gifts and the Talent together; `ADAPTATION_TALENT.md` §2.8). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
 7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Received by the family head on day 1, who felt his breath and said it was steadier than a year at the level (D05). Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
@@ -56,7 +56,7 @@
 ## Dangers and growth
 
 27. **Weak points and threats:** sixteen, at Body Tempering level one, no pills in hand and a household paid a third short, its jar spent (Qin Lu's ten returned); a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
-28. **What changed today, and why:** day 1: fifteen pills fully fused into sinew and bone (USER, O032; `ADAPTATION_TALENT_LOG.md`, Ch02 row); the head's audience; Prairie Fire Saber chosen. Day 0: the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
+28. **What changed today, and why:** days 2–7 (Ch03): drawing every night; the Great Elder's offer refused (D12); the jar's twelve fused into the organs, level four (D13); Prairie Fire Saber at entry (D14). Day 1: fifteen pills fully fused into sinew and bone (USER, O032; `ADAPTATION_TALENT_LOG.md`, Ch02 row); the head's audience; Prairie Fire Saber chosen. Day 0: the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
 29. **What is his, what is not yet:**
     - His: the Talent (USER); True Self Martial Spirit and the Scarlet Flame Saber in its hand; Body Tempering level one.
     - Not yet: the Scarlet Flame Saber in his own hand; owner and soul as one (owner and martial soul striking as one, C079); saber intent; Prairie Fire Saber learned (chosen on day 1).

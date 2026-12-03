@@ -50,3 +50,22 @@ CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATH
 CANON BEATS (novel ch.3–5, in order): waking and the ancient voice · six yellow lights · white mist, level one in three double-hours · the dream of the continent · the provision, ten pills, "Father…" · the pull, the third pill with the soul out, all ten, the seventh light · "calm" · the gate smashed · Qin Xiao's demand, Collapsing Fist, "who is the waste" · the pavilion's rules and floors · Elder Ying, the five finger marks · floor two, Qin Yu's taunt, Elder Ying's warning, the threats · the floor-two skills, Startling Thunder Saber · the gate repaired · Qin Tian: "Nobody dares to bully my son", "come to me for pills" · one hundred, two hundred, five hundred · "Good!"
 LEAVING (for Chapter 03): day 1 midnight. Qin Nan Body Tempering level one, the God of War Soul Yellow seventh rank (secret), Startling Thunder Saber in hand, his father pledged to find up to five hundred pills (the meeting is ch.6). Qin Yan Body Tempering level three (level two before dawn, three by midnight on the head's twenty); the scarred post split; the meeting to settle his share after; Prairie Fire Saber chosen, not learned; asleep. Qin Shou's jar still under the floor (S-08). Qin Xiao beaten and humiliated; Qin Yu sworn against Qin Nan. A1 still owed by Ch03
 ```
+
+
+## Chapter 03 (draft, `Chapter_03_Five_Hundred_and_Twelve.md`)
+
+```
+CANON ANCHOR: novel ch.6–8 (W-01, read in full messages 36–37), from Qin Nan's three days to level two to Qin Yu's death at the spirit pool; manhua ch.7–10 staging and looks (W-10; V-022–V-027); C024, C027, C028, C030, C032, C033, C076, C077, C089, C090, C091, C094, C095, C096
+TIMELINE: day 2 to about day 11 (council hall day 4; Qin Nan out on day 7; the spirit pool about day 11)
+LOCATION: the Qin compound (Qin Nan's courtyard; the council hall; the Shou yard; the practice ground); the Longhu Mountains (the waterfall; the forest; the spirit pool)
+ACTIVE CHARACTER STATE (entering):
+- Qin Nan: Body Tempering level one; the God of War Soul Yellow seventh rank (secret, C024); Startling Thunder Saber chosen, not trained; his father pledged up to five hundred pills
+- Qin Yan: Body Tempering level three since midnight of day 1; no pills in hand; Prairie Fire Saber chosen, not learned; his share left to the family meeting; Qin Lu's ten returned
+- Qin Shou: twelve saved pills under the ledger-room floor (S-08); afraid of level four (his father died at it)
+- Qin Tian: pledged the pills; has not yet told the elders
+- Qin Tiebao: his men counted the head's twenty; has meant to draw large numbers of pills for his son
+- Qin Xiao and Qin Yu: beaten and sworn against Qin Nan; Qin Yu holds an old map of a spirit pool (C030)
+CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-QIN-LU-BOW, W-PILL-POOL; debts owed A1 (the offer) by Ch03, A3 by Ch04, A5 by Ch05, A6 by Ch04
+CANON BEATS (novel ch.6–8, in order): three days at doubled speed to level two · the council hall: one thousand, five hundred, the tea, five months, the fifteen given up, the Innate shout · skin and flesh, sinew and bone, organs, blood; level three three days later; "cultivation alone is not enough"; the Longhu and its name · the black iron saber and five days of rations · the waterfall; two days; the soul comes out by itself; the flash; the cut stays open · the Striped Tiger halved; small success · two days of fighting; the demon ape; badly wounded · the spirit pool · the brothers' voices · Qin Xiao killed by Collapsing Fist · the ice arrow at half strength · seven yellow lights; once in fifty years · Qin Yu kneels and is killed
+LEAVING (for Chapter 04): about day 11. Qin Nan at the spirit pool, Body Tempering level three, Startling Thunder Saber at small success, badly wounded and partly eased, Qin Xiao and Qin Yu dead; the pool not yet drawn (ch.9); the five hundred won, not delivered. Qin Yan in Linshui at Body Tempering level four since before dawn of day 5, the jar spent; Prairie Fire Saber at entry; the Great Elder's offer refused (W-GREAT-ELDER-NO); his share for the family meeting (A5). A3 owed by Ch04
+```

@@ -31,6 +31,8 @@
 | breakthrough | rising from one level or realm to the next |
 | Body Tempering Pill | the pill used for cultivating the Body Tempering realm; an ordinary Qin disciple gets one a month |
 | refining | taking a pill's power into the body |
+| demon beast | a beast of the mountains with power. Demon beasts are graded by tier, and a tier matches a Body Tempering level: a third-tier beast is as strong as a fighter at level three |
+| spirit pool | a pool where the spiritual energy of heaven and earth has gathered; one about ten feet across is worth about fifty Body Tempering Pills |
 | dantian | the place below the navel where a cultivator gathers energy |
 
 ## Gifts and skills
@@ -57,6 +59,13 @@
 | council stewards | the thirty-odd officers of the family council, all at Body Tempering level five or above |
 | under-stewards | the clerks' heads below the council; Qin Yan's father is one |
 | Martial Skill Pavilion | where the family keeps its martial skills; four floors, low-grade to ultimate |
+| Longhu Mountains | the range north of Linshui City, named for a tale of a dragon's roar and a tiger's howl; full of demon beasts |
+| Striped Tiger | a third-tier demon beast of the Longhu |
+| Startling Thunder Saber | the middle-grade saber skill Qin Nan takes from floor two; "first taken shape" when his cut parts water and it stays open |
+| Prairie Fire Saber | the middle-grade saber skill Qin Yan takes from floor two (AU): wide sweeps that roll one into the next |
+| Autumn Water Sword | Qin Xiao's middle-grade sword skill |
+| Collapsing Fist | the low-grade fist skill Qin Nan uses on Qin Xiao |
+| council hall | the hall where the family head meets the elders |
 | house law | the family's punishments |
 | young lord, young master | what the family calls the head's son |
 

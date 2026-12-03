@@ -25,15 +25,15 @@ Why this file exists (M-28): Chapter 02 kept Qin Yan at level one through a nigh
 |---|---|---|---|---|---|
 | Qin Nan | God of War Soul, Yellow sixth then seventh | day 1 | 1 | three double-hours of cultivation | ch.3 (C088) |
 | Qin Nan | Yellow seventh | about day 4 | 2 | "three full days" at doubled speed, no pills (his ten went to the soul) | ch.6 (C089) |
-| Qin Nan | Yellow seventh | within days of that, before ch.8 | 3 | cultivation | ch.8 (C093) |
-| Qin Nan | Yellow seventh | about day 9 | 4 | the spirit pool, about 50 pills' worth | ch.9 (C091) |
+| Qin Nan | Yellow seventh | about day 7, three days after level two | 3 | cultivation | ch.6, ch.8 (C090, C095) |
+| Qin Nan | Yellow seventh | about day 11 (out on day 7, two days at the waterfall, two days of fighting; counted in message 37) | 4 | the spirit pool, about 50 pills' worth | ch.9 (C091) |
 | Qin Nan | Yellow eighth | within half a month | 5 | three days and nights | ch.19 (C092) |
 | Qin Changkong | Yellow fifth, 10–20 pills a month | ten-odd days | 3 | pills and cultivation | ch.12 (C093) |
-| Qin Yu | Yellow fourth, 3 pills a month | a few days | 2 | | ch.8 (C093) |
+| Qin Yu | Yellow fourth, 3 pills a month | a few days | 2 | | ch.8 (C096) |
 | Qin Xiao | Yellow third, 1 pill | days | 0 | "cultivated without rest… still haven't broken through" | ch.4 (C030) |
-| Fang Xue's guards | Yellow first | adults | 3 | | ch.10 (C093) |
+| Fang Xue's guards | Yellow first | adults | 3 | | ch.10 (C059) |
 
-**Canon judgments of speed (C093):** a Yellow first reaching level one within days "already defies heaven" (Qin Yu, ch.8); very few new awakeners reach level one within two days (ch.4); "A Yellow seventh soul appears once in fifty years in all Linshui City" (ch.8).
+**Canon judgments of speed (C090):** a Yellow first reaching level one within days "already defies heaven" (Qin Yu, ch.8); very few new awakeners reach level one within two days (ch.4); "A Yellow seventh soul appears once in fifty years in all Linshui City" (ch.8).
 
 ## 3 · The benchmark for Qin Yan (WORKING, from §1–§2)
 
@@ -45,3 +45,10 @@ Qin Yan is held to the canon's fastest climber, and never below him:
 4. **No stall without a cause.** If a page holds him at a level, the cause is on the page: no pills, no time to sit, a wound, the organ wall at level four. "Days passed and he did not break through" is never written without one.
 
 The schedule this gives is in `foundation/MARTIAL_SOUL.md` §5.5.
+
+## 4 · Qin Yan against the benchmark, chapter by chapter (WORKING)
+
+| Chapter | Qin Nan | Qin Yan | Cause on the page |
+|---|---|---|---|
+| Ch01–02 | level one on day 1 | level one day 0, two before dawn of day 1, three by its midnight | the altar (O028); the Second Elder's three; the head's twenty |
+| Ch03 | level two day 4, three day 7; four from the pool about day 11 (next chapter) | level four before dawn of day 5 | three days and nights of drawing at no loss, then the jar's twelve (D13). Qin Nan's own level two to three was three days of drawing alone; three to four is harder, so Qin Yan's three days of drawing plus twelve whole pills is the measure; the pool's fifty also healed Qin Nan's heavy wounds (ch.7) |

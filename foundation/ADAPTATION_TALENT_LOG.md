@@ -2,7 +2,7 @@
 
 **Owns: one dated entry for each real change in Qin Yan that the Talent is part of, plus a short note for each ordinary chapter. Plot divergences live in `ADAPTATION_LOG.md`; this file is only about him. Written in the canon's words (rule 54).**
 
-<!-- SYNC: Chapter 02 -->
+<!-- SYNC: Chapter 03 -->
 
 ## How an entry is written
 
@@ -38,3 +38,4 @@ His words (message 28): "the moment he Awaken his martial soul, adaption telent 
 |---|---|---|---|
 | Ch01 | Body Tempering level one on the altar; comprehension one step higher; the white tiger's pressure met once (that pressure only) | the awakening; Changkong's tiger | four bowls of rice, aches, sleep |
 | Ch02 | no evolution (no entry): the Second Elder's three and a night's drawing take him to level two before dawn; the head's twenty take him to level three by midnight; the whole force of each pill fused, none lost (O032, O034); the seven lights unchanged (§2.8 limits) | his father's jar and the Second Elder's three, refined with his martial soul out (U7) | hands shaking with hunger, three bowls of cold rice, every bone aching, sleep |
+| Ch03 | no evolution (no entry): three days and nights of drawing fill sinew and bone; his father's twelve saved pills, each refined before the next, carry him through the organ wall to Body Tempering level four before dawn of day 5, settled at once, nothing loose (O032, O033, O034); Prairie Fire Saber reaches entry by practice (saber talent, comprehension, O029); the seven lights unchanged | the jar (S-08), refined alone behind a shut door with his martial soul out (U4); mornings at the yard and the practice ground (U3, U5) | chest and belly aching, a pot of cold rice and a jug of water, sleep until noon |

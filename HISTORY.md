@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-03 — Chapter 03 drafted (Sara; message 37, "Next chapter")
+
+**Why:** his word for the next chapter (B4). Chapters 01 and 02 are still unaccepted.
+**Canon read for it:** novel ch.6–8 in full (QQ abook, held since message 36); manhua ch.7–10 page by page (kanman; the www page's key went stale for ch.8, so the mobile page was used; images deleted after viewing) for the council hall, the elders, the Striped Tiger, the demon ape, the waterfall, the spirit pool and the brothers (V-022–V-027; C094–C096).
+**Done:** `chapters/Chapter_03_Five_Hundred_and_Twelve.md` (eight titled scenes, novel ch.6–8 whole, 5,824 words); its notes (card, claims, looks, design notes, footer); `canon/SCENE_COVERAGE_003.md`; D11–D15; registry A1 (the offer, refused) and A6 (Prairie Fire Saber at entry) paid; W-QIN-LU-BOW spent, W-GREAT-ELDER-NO planted; S-08 (the jar) spent. Qin Yan reaches Body Tempering level four before dawn of day 5 on his father's twelve after three days and nights of drawing (rule 57, cause on the page). Qin Yu's "once in fifty years" counts two sevenths (D15). Config: three new visual subjects (the council hall, the Longhu demon beasts, the spirit pool). GLOSSARY: demon beast, spirit pool and the chapter's names.
+**Synced:** STATUS, STORY, ARC_01, OC, OC_PANEL, OC_STATUS_PANEL, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, BUTTERFLY_REGISTRY, ADAPTATION_LOG, ADAPTATION_TALENT, ADAPTATION_TALENT_LOG, NATURAL_TALENTS, CHARACTER_STATS, CONTINUITY_NOTES, CULTIVATION_PACE (day 9 corrected to about day 11; the C093 references corrected), MARTIAL_SOUL §5.5, CANON index, the logs.
+
 ## 2026-12-03 — Speed, the martial soul in full, and the butterflies of day 1 (Sara; message 36, M-28)
 
 **Why:** his words: "What the hell you even think coultivation speed of 7th grade martial soul … why don't he breakthrough with 3 pills already" · "you don't even design his martial soul fully yet" · "there is no naturally, there is no butterfly effects".

@@ -372,3 +372,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** a power without a speed law gets written slow. Now the law is written and the canon is the floor.
 - **Owed to him:** his reading of Chapters 01 and 02; whether "parents around him" was read right.
 
+### 2026-12-03 (thirty-first session)
+
+- **Read:** his message 37, "Next chapter".
+- **Logged:** message 37 verbatim; M-29 (self-found: the pool's day).
+- **Done:** manhua ch.7–10 seen and recorded; Chapter 03 "Five Hundred and Twelve": novel ch.6–8 whole; the council hall with the seventh's twenty beside the five hundred; Qin Lu's offer refused; his father's jar and level four before dawn of day 5; Prairie Fire at entry with Qin Nan passing; Qin Yu's two sevenths. Every tracking file.
+- **What I feel:** the chapter where Qin Yan gets ahead for a while, with every step paid for by something on the page: a father's twelve pills saved for sixteen years' worth of fear.
+- **Owed to him:** his reading of Chapters 01, 02 and 03; whether "parents around him" was read right.
+

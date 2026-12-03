@@ -2,7 +2,7 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 02 -->
+<!-- SYNC: Chapter 03 -->
 
 ## Ledger
 
@@ -11,8 +11,10 @@
 | Qin Changkong | Qin Nan | envy of the second-best; wants him to fail at the ceremony | CANON | the ceremony's outcome; family politics | C005 |
 | Qin Tian | Qin Nan | father and son; the head rarely sees him and cares from a distance; buys him 500 Body Tempering Pills with his own allotment | CANON | the Great Elder's pressure | C019, C026, C028 |
 | Qin Tian | Qin Yan | first audience (Ch02): feels his second level the day after awakening, hears of the split post, orders him twenty pills that day; hears the boy ask whether he has seen his son, and passes the question on | WORKING (D05, D07) | the meeting; the Great Elder's line | D05 |
-| Qin Nan | Qin Yan | the tea answered (Ch02): he drank it cold; on floor two, "The tea was good"; knows the Shou boy asked after him; thirty-eight still owed | WORKING (D07, D09) | bout thirty-eight; the God of War Soul stays his secret | D07, D09 |
-| Qin Xiao | Qin Yan | fear spoken aloud (Ch02): "The whole family is crawling to the steward's brat today" | WORKING (D06) | the Longhu (PB-15) | D06 |
+| Qin Nan | Qin Yan | the tea answered (Ch02): he drank it cold; on floor two, "The tea was good"; knows the Shou boy asked after him. Day 7 (Ch03): passes the practice ground on his way to the Longhu, sees Prairie Fire roll, refuses company ("Alone"; the God of War Soul is his secret); thirty-eight still owed | WORKING (D07, D09, D14) | bout thirty-eight; the God of War Soul stays his secret | D07, D09 |
+| Qin Xiao | Qin Yan | fear spoken aloud (Ch02): "The whole family is crawling to the steward's brat today". Dead in the Longhu by Qin Nan's fist (Ch03, ch.8); Qin Yu's last thought counted the Shou boy's seventh (D15) | WORKING (D06, D15) | Qin Hong's suspicion (PB-15, S-09) | D06 |
+| Qin Lu | Qin Yan | the Great Elder's offer on day 4 (Ch03): ten pills a month, his son's company, a girl of his house; refused with the counted twenty and the Ledger Winter bow: "The Shou house doesn't bow twice"; Qin Lu: "The meeting will remember too" | WORKING (D12) | the family meeting (A5) | D12 |
+| Qin Shou | Qin Yan | the jar (Ch03): gives the twelve saved pills on day 4's night, with his father's death at the fourth level; goes back to his own room and shuts the door | WORKING (D13) | the meeting; his fear of each level | D13 |
 | Elder Ying | Qin Yan | lets him onto floor two on day 1, surprised aloud at a second level the day after awakening | WORKING (D09) | his learning of Prairie Fire Saber | D09 |
 | Tie San | Qin Nan | guarded him in secret; resents him after the awakening | CANON | the boy's rise | C034 |
 | Qin Xiao, Qin Yu | Qin Nan | contempt for the fallen genius; the smashed gate, the pavilion, the spirit pool | CANON | each defeat | C030 |

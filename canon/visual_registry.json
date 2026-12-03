@@ -210,6 +210,72 @@
    "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); his council dress (the novel's purple sable coat, ch.6)",
    "identity_corroborated": true,
    "era_corroborated": true
+  },
+  {
+   "id": "V-022",
+   "subject": "The Qin council hall, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/7.html",
+   "locator": "manhua kanman ch7 p1–38",
+   "observed": "The head sits on a stone seat at the top of the hall. A red carpet with gold dragon roundels runs down the middle; dark wooden tables with stone tops stand on both sides. Qin Tian here in a blue-and-white robe with gold trim, white hair and beard.",
+   "not_established": "the donghua's hall (P-003); the novel's purple sable coat (ch.6) is not drawn; the hall's outside",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-023",
+   "subject": "The Great Elder, the Second Elder and the Third Elder in council, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/7.html",
+   "locator": "manhua kanman ch7 p1–38",
+   "observed": "Great Elder Qin Tiebao (caption: Qin family Great Elder, Qin Changkong's father): spiky red hair standing up, white beard, red-and-black robe with gold pattern, wrapped forearms, arms crossed, seated on the left. Second Elder: long white hair, blue-violet robe, seated on the right. Third Elder: bald, brown-orange robe with a white patterned collar.",
+   "not_established": "the donghua's elders; the novel dresses the Great Elder in a gold robe (ch.6), as Chapter 01 does on ceremony day",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-024",
+   "subject": "The Striped Tiger, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/8.html",
+   "locator": "manhua kanman ch8 p1–41",
+   "observed": "A great tiger, white with blue stripes, a blue glow around it, glowing blue eyes. Caption: third tier, comparable to Body Tempering level three.",
+   "not_established": "the novel's coat is multicoloured stripes (ch.7), a contest kept, not averaged; the donghua's tiger",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-025",
+   "subject": "The demon ape, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/9.html",
+   "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p25–32",
+   "observed": "A black ape with a purple flame aura around its body and red eyes; it knocks Qin Nan back and leaps; fourth tier, not third.",
+   "not_established": "the donghua's ape; its size",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-026",
+   "subject": "The waterfall and the spirit pool in the Longhu, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/10.html",
+   "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p33–43",
+   "observed": "The waterfall falls into a pool; Qin Nan stands on a rock below it to cut the water. The spirit pool: a small pool ringed with grey stones, gold wisps of spiritual energy rising from it; he later sits cross-legged in it.",
+   "not_established": "the novel's spirit pool is white with white mist (ch.7), a contest kept; the donghua's versions",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-027",
+   "subject": "Qin Yu and Qin Xiao in the Longhu, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/10.html",
+   "locator": "manhua kanman ch9 p1–41; ch10 p1–16",
+   "observed": "Both silver-haired, in dark green robes with cream collars and a white sash; Qin Xiao's long silver hair loose, his sword glowing blue; Qin Yu's hair tied up in a ponytail; Qin Yu's aura blue at Body Tempering level two.",
+   "not_established": "the donghua's brothers; the ice bow's own shape in these pages",
+   "identity_corroborated": true,
+   "era_corroborated": true
   }
  ],
  "reviews": [
@@ -397,6 +463,78 @@
    "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
    "quote": "tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets",
    "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side",
+   "ref": "V-022",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "long blue over-robe with gold borders, and his long silver-white hair hung loose behind him",
+   "ref": "V-021",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "stiff red hair that stood up from his head, and a white beard",
+   "ref": "V-023",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "The Second Elder's long white hair hung over a blue-violet robe",
+   "ref": "V-023",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "long white hair",
+   "ref": "V-013",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Seven yellow lights rose behind him, and inside them his own figure sat cross-legged as he sat, the Scarlet Flame Saber in its right hand",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Its coat was white with blue stripes, a blue glow hung around it, and its blue eyes glowed with killing intent",
+   "ref": "V-024",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "It was black, with purple flames burning around its body and red eyes",
+   "ref": "V-025",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "a small pool ringed with grey stones. Gold wisps of spiritual energy rose from it",
+   "ref": "V-026",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Both had silver hair, and both wore dark green robes with cream collars",
+   "ref": "V-027",
    "verdict": "met"
   }
  ]

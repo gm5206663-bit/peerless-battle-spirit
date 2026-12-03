@@ -504,6 +504,35 @@
    "refs": [
     "V-019"
    ]
+  },
+  {
+   "name": "the council hall",
+   "probes": [
+    "council hall"
+   ],
+   "refs": [
+    "V-022"
+   ]
+  },
+  {
+   "name": "the Longhu demon beasts",
+   "probes": [
+    "Striped Tiger",
+    "demon ape"
+   ],
+   "refs": [
+    "V-024",
+    "V-025"
+   ]
+  },
+  {
+   "name": "the spirit pool",
+   "probes": [
+    "spirit pool"
+   ],
+   "refs": [
+    "V-026"
+   ]
   }
  ],
  "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",

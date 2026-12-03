@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's natural gifts: what a natural gift is in the world of Peerless Battle Spirit, the gifts canon itself names, the seven he has and why, what each one was before his awakening and what it became after, and how each shows on the page. He delegated the design (message 6, OPEN-14). The set is WORKING (O029, replacing O012): his to override.**
 
-<!-- SYNC: Chapter 02 -->
+<!-- SYNC: Chapter 03 -->
 
 > **The author, 2026-12-03 (message 5):** "… and also natural telents file and others many"
 >

@@ -574,3 +574,12 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Rule 57 (message 36):** Qin Yan's cultivation speed is at least canon Qin Nan's at every step and faster with pills; he never stalls at a level without a cause shown on the page. Gate 36.
 
 **Done:** `canon/CULTIVATION_PACE.md` (new; C089–C093 from novel ch.6, 7–9, 12, 19); `MARTIAL_SOUL.md` §5.5 speed and schedule, §5.6 sitting and moving form, §5.7 by level, §5.8 limits, costs, signs, §5.9 how others read it, §5.10 butterflies; O034–O036; `POWER_MODEL.md` §6 speed row. Chapter 02 reworked and renamed "Ten Pills and Twenty": level two before first light on the elder's three; the split post (D10); the head names the once-in-fifty-years seventh and orders twenty pills; Elder Ying says "the second level" aloud before Qin Nan; the Great Elder's men count the twenty; level three by midnight. Every tracking file synced; the jar (S-08) stays unspent.
+
+## 2026-12-03 — message 37 (verbatim)
+
+> Next chapter
+
+**Read as:** his word for Chapter 03 (B4): novel ch.6–8, through the full pipeline, with every rule from messages 29–36 held (canon style, canon terms, English only, canon weight, full absorption, speed at least canon, butterflies with causes, cultivating alone behind a shut door). Chapters 01 and 02 are still unaccepted; his reading of them and his answer on "parents around him" are asked for again, not waited on.
+
+**Done:** manhua ch.7–10 viewed page by page (kanman; images deleted after reading, rule 10) and recorded in `canon/MANHUA_COVERAGE_CH1-5.md`; V-022–V-027; C094–C096. `chapters/Chapter_03_Five_Hundred_and_Twelve.md`, eight titled scenes, novel ch.6–8 whole; its notes; `canon/SCENE_COVERAGE_003.md`; D11–D15; registry A1 and A6 paid; W-QIN-LU-BOW spent, W-GREAT-ELDER-NO planted; S-08 spent. Qin Yan: Body Tempering level four before dawn of day 5 (the jar's twelve after three days and nights of drawing), ahead of Qin Nan's pool (about day 11) with the cause on the page. Every tracking file synced; the pool's day corrected from 9 to about 11 in `CULTIVATION_PACE.md` and `MARTIAL_SOUL.md` §5.5 (M-29).
+
