@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PBS Research Workbench — Sara</title>
+<style>
+:root{--ink:#1d1a16;--paper:#f6f1e7;--line:#d8cdb8;--red:#9b2c1f;--gold:#a57a1c;--mute:#6d6458}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 Georgia,serif;background:var(--paper);color:var(--ink)}
+header{padding:18px 24px;border-bottom:2px solid var(--red);display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+h1{margin:0;font-size:22px}h1 small{color:var(--mute);font-weight:normal;font-size:14px}
+nav{display:flex;gap:4px;flex-wrap:wrap;padding:8px 24px;border-bottom:1px solid var(--line)}
+nav button{border:1px solid var(--line);background:#fff;padding:6px 12px;cursor:pointer;font:inherit;border-radius:4px}
+nav button.on{background:var(--red);color:#fff;border-color:var(--red)}
+main{padding:16px 24px;max-width:1200px}table{border-collapse:collapse;width:100%;background:#fff}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:#efe6d4}
+.tag{display:inline-block;padding:1px 6px;border-radius:3px;font-size:12px;background:#eee}
+.verified{background:#dcefd8}.provisional{background:#fbf0cf}.contested,.withdrawn{background:#f6d6d0}
+.AWAITING{background:#fbf0cf}.note{color:var(--mute);font-size:13px}form{display:grid;gap:8px;max-width:640px}
+input,select,textarea{font:inherit;padding:6px;border:1px solid var(--line);border-radius:4px}
+.warn{padding:10px;border-left:4px solid var(--gold);background:#fff8e6;margin:10px 0}
+</style></head><body>
+<header><h1>绝世战魂 · Peerless Battle Spirit <small>research workbench — Sara</small></h1><span id="stamp" class="note"></span></header>
+<nav id="tabs"></nav><main id="view"><p>Opening the studio…</p></main>
+<script>
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null,tab='Facts';
+const T={
+ Facts:()=>tbl(['ID','Claim','Witness','Grade','Owner'],D.facts.map(f=>[f.id,f.claim,f.witness,`<span class="tag ${esc(f.grade)}">${esc(f.grade)}</span>`,f.owner]),[3]),
+ Witnesses:()=>tbl(['ID','Source','Class','Consulted'],D.witnesses.map(w=>[w.id,w.source,w.class,w.consulted])),
+ 'Author decisions':()=>tbl(['OPEN','State'],D.opens.map(o=>[o.id,`<span class="tag ${esc(o.state)}">${esc(o.state)}</span>`]),[1]),
+ Problems:()=>tbl(['ID','Kind','State','Problem'],D.problems.map(p=>[p.id,p.kind,p.state,p.problem])),
+ Chapters:()=>tbl(['Chapter','Status','Canon base','Words'],D.chapters.map(c=>[c.name,c.status,c.base,c.words])),
+ Episodes:()=>`<p>${esc(D.episodes.numbering)}</p><p><b>${D.episodes.count}</b> episodes indexed · <b>${D.episodes.viewed}</b> viewed.</p><p class="note">An index is a map, not a viewing (LESSONS C13).</p>`,
+ Visual:()=>tbl(['ID','Subject','Kind','Observed','Not established'],D.visual.map(v=>[v.id,v.subject,v.kind,v.observed,v.not_established])),
+ Notebook:()=>`<div class="warn">Notes are unverified annotations. They never mark evidence verified.</div>
+  <form id="nf"><select name="source">${D.witnesses.map(w=>`<option>${esc(w.id)}</option>`).join('')}</select>
+  <input name="scene" placeholder="scene / beat"><select name="kind"><option>observation</option><option>inference</option><option>question</option><option>design</option></select>
+  <input name="locator" placeholder="locator (chapter, episode + time)"><textarea name="text" rows="4" placeholder="note (text only)"></textarea><button>Save note</button></form><div id="nl"></div>`
+};
+function tbl(h,rows,raw=[]){return `<table><tr>${h.map(x=>`<th>${esc(x)}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map((c,i)=>`<td>${raw.includes(i)?c:esc(c)}</td>`).join('')}</tr>`).join('')}</table>`}
+function draw(){document.getElementById('tabs').innerHTML=Object.keys(T).map(k=>`<button class="${k===tab?'on':''}" data-t="${esc(k)}">${esc(k)}</button>`).join('');
+ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;draw()});
+ document.getElementById('view').innerHTML=T[tab]();if(tab==='Notebook')notebook()}
+async function notebook(){const r=await fetch('api/notes');const n=await r.json();
+ document.getElementById('nl').innerHTML=tbl(['Saved','Source','Kind','Scene','Note'],n.notes.slice().reverse().map(x=>[x.saved,x.source,x.kind,x.scene,x.text]));
+ document.getElementById('nf').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+  const r=await fetch('api/notes',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(f)});const j=await r.json();
+  if(!r.ok)alert(j.error);else{e.target.reset();notebook()}}}
+fetch('api/summary').then(r=>r.json()).then(j=>{D=j;document.getElementById('stamp').textContent=new Date().toLocaleString();draw()})
+ .catch(()=>{document.getElementById('view').innerHTML='<div class="warn">This page needs the studio API. Run <code>python3 tools/studio_server.py</code> and open the live preview.</div>'});
+</script></body></html>

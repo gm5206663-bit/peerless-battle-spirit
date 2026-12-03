@@ -1,0 +1,11 @@
+# Sara's private workshop never leaves this machine (LESSONS I1, I2; tools/publish_check.py)
+Sara/
+__pycache__/
+*.pyc
+# donghua media is inspected and deleted, never kept (canon/VISUAL_WORKFLOW.md).
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mkv
+*.webm

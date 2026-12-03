@@ -1,0 +1,37 @@
+# WORLD_STATE — who and what is where
+
+**Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
+
+<!-- SYNC: Chapter 00 -->
+
+The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
+
+## Places
+
+| Place | What it is | Row |
+|---|---|---|
+| Canglan Continent 苍岚大陆 | the world of the story's beginning | C002 |
+| Luohe Kingdom 洛河王国 | the kingdom of Linshui City | C004 |
+| Linshui City 临水城 | home of the Qin family (and the Fang family, C012) | C004 |
+| Qin family altar | black altar of the awakening ceremony | C004 |
+| Xuanling Sect | head of the four major sects | C012 |
+| Longhu Mountains 龙虎山脉 | north of Linshui, two 时辰; demon beasts, spirit pools | C032 |
+| Qin compound | meeting hall, martial-skill pavilion, storeroom, branch yards (`foundation/LINSHUI.md` §1.3) | C027, C029 |
+
+Factions named in the novel include the Qin and Jiang families, the Xuanling Sect, Heavenly Blade Sect and Dragon Emperor Academy (C016). Arc 1 adds the Fang of Linshui and the Luohe Kingdom's four great sects, Xuanling first among them (C060).
+
+## World registry
+
+| ID | Entity | Kind | Probes | Goal | Implied move |
+|---|---|---|---|---|---|
+| E01 | Great Elder's line of the Qin family | near | Great Elder / Changkong | take the family's future from the family head's line | press Qin Tian after Qin Nan's low awakening |
+| E02 | Fang family | near | Fang family / the Fangs | win the Xuanling Sect's places over the Qin | move against the Qin openly and in secret before the selection |
+| E03 | Xuanling Sect envoy (Xiao Qingxue) | due | Xuanling / Qingxue | select disciples in the city | arrive and judge the selection |
+| E04 | Ouyang Jun | far | Ouyang Jun | his claim around Xiao Qingxue | enters when the sect does |
+| E06 | Qin Xiao and Qin Yu | near | Qin Xiao / Qin Yu | trample the fallen genius; settle the broken nose (PB-05) | smash a gate the morning after the ceremony (C030) |
+| E07 | Qin Tian (the head's line) | near | Qin Tian / family head | hold the seat; back his son | buy 500 淬体丹 at the meeting (C028) |
+| E05 | Beihai family | far | Beihai | a later threat to Linshui City | the siege, in its canon season |
+
+## Current positions
+
+No chapter drafted. Canon opening position: the Qin family gathered at the black altar in Linshui City (C004).

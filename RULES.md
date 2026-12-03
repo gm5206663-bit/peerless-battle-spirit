@@ -1,0 +1,145 @@
+# RULES — the definition of done, the pass, and the formats
+
+**Owns: what "done" means (the gates), the pass that produces a chapter, the sync ritual, the chapter card and footer formats, and the map of the twenty-two tool layers.**
+
+A chapter is never "done" because a tool printed green. Green is a claim about the tools (LESSONS H1). Done is every gate below plus the author's word, and only his word makes a chapter *accepted* (G8).
+
+---
+
+## 1 · The gates
+
+| # | Gate | Held by |
+|---|---|---|
+| 1 | The chapter has a card: STATUS and CANON BASE | `check.py` |
+| 2 | Every fact the prose spends has a row; no withdrawn, rejected or contested row is spent | `check.py`, `claim_gate.py` |
+| 3 | The canon span was read or viewed for this chapter, beat by beat: `canon/SCENE_COVERAGE_NNN.md` has no `pending read` | `coverage_check.py` |
+| 4 | Every OC ability, growth step or relationship has an O-row and a path to being true | `label_gate.py`, `technique_ledger.py` |
+| 5 | The state footer carries every state line; nothing falls without a cause | `state.py` |
+| 6 | The card declares EVIDENCE, WITNESS, STAGING, OC PRESENT | `check.py` |
+| 7 | Every divergence is in the ledger with a cause and a ruling; butterflies are shown on the page | `divergence_engine.py` |
+| 8 | The world moved: every pressure is answered or knowingly held | `world_tick.py` |
+| 9 | Nobody knows what they haven't learned | `knowledge_check.py` |
+| 10 | Every unit has one mind; every borrowed panel has a source | `pov_check.py` |
+| 11 | Locks clean: no banned cliff, absolute, false realm, game word, sentient soul, confession | `lint_prose.py` |
+| 12 | Voice matches the voice law (OC and cast) | `voice_check.py` (reported) and the cold read |
+| 13 | **The cold read:** the whole chapter read as a reader, once, after the tools | Sara, by eye |
+| 14 | The OC is present and acting, never furniture; the spectator test is honest | `presence_audit.py` |
+| 15 | Every dependent file changed in the same pass (§5) | `sync_audit.py` |
+| 16 | WORKING designs used on the page are named on STAGING | `label_gate.py` |
+| 17 | The screen stays out of the story: no episode numbers or animation labels | `claim_gate.py` |
+| 18 | Visual claims come from observed references; originals are labelled original | `visual_desk.py` |
+| 19 | Every episode a card names is in the episode index | `index_eps.py` |
+| 20 | The files agree with each other: paths, indexes, resolved OPENs | `coherence_check.py` |
+| 21 | Nothing private or secret in the public tree | `publish_check.py` |
+| 22 | An accepted chapter changes only with a REVISION record that quotes him | `check.py`, `check_revision.py` |
+| 23 | Every live wire is accounted for in the footer (SPENT / ALIVE / RESTED) and on the prewrite board; every active divergence has a forward line in the butterfly registry; no debt is overdue | `prewrite_board.py` |
+| 24 | Every designed fact about the OC carries its consequences into reputation, relationships, knowledge and butterflies, and every skill he has is one of those facts (M-13) | `ripple_check.py` |
+| 25 | Every authored person carries a full card (soul and grade, realm, age, income, residence, routine, history, relation to Qin Yan, reputation), the household's tiers and the family lines are designed, and every person's card, canon or authored, carries **Looks** (how they look and what their looks make people do). **A character file with an open gap fails the gate**: a field a source does not give is written "not stated in ch.X–Y" with the chapters checked, never left open and never passed as a warning (rules 41–43, messages 11–12, M-14) | `completeness_check.py` |
+
+## 2 · The pass (one chapter)
+
+The house pipeline LOAD → VERIFY → MAP → FORECAST → BLUEPRINT → DRAFT → AUDIT → REPAIR → DELIVER → RECORD, made concrete:
+
+1. **Load.** `Sara/SARA.md`, `LESSONS.md`, `OPEN.md`, `PROBLEMS.md`; then `python3 tools/run_all.py --selftest` and `python3 tools/brief.py --write`.
+2. **Verify.** Read or view the canon span: novel chapters and donghua episodes. Write `canon/SCENE_COVERAGE_NNN.md` beat by beat. Add a fact row before any prose spends a fact (C10, C12).
+3. **Map.** Every beat is retained, altered (with its O/D row), deferred, or shown earlier. Every person present, where they stand, what they know.
+4. **Forecast.** Who reacts to what the OC does: `python3 tools/causal_review.py <profile>` for any big act. World pressure from the brief.
+5. **Blueprint.** Units, focal minds, the cliff kind (rotate it, F12), the butterflies this chapter shows.
+6. **Draft.** One beat written once (F1). The scene is lived, not reported.
+7. **Audit.** `python3 tools/run_all.py`; read every WARN; then the cold read (gate 13).
+8. **Repair** at the root, not the symptom. A repair that changes canon reading goes back to step 2.
+9. **Deliver** briefly: position, what moved, what he must decide (J1). Never call it accepted.
+10. **Record.** The sync ritual (§5), `python3 tools/seal.py`, a HISTORY entry, a Sara ledger entry.
+
+## 3 · Evidence levels (card EVIDENCE)
+
+- **I:** every beat read on the page (novel) or viewed on screen (donghua).
+- **II:** beat order from S-class witnesses; staging from the medium; the details that matter read.
+- **III:** synopsis only. Allowed for a deferred or off-page beat, never for a scene on the page.
+
+## 4 · What a chapter starts from
+
+1. The derived state (`python3 tools/state.py --current`): what everyone has already become.
+2. The last chapter's footer: open wires, butterflies in flight.
+3. The brief's owed beats, threads, world pressure and use-everything board.
+
+## 5 · The sync ritual (same pass, every time)
+
+When a chapter moves anything: `STATUS.md` (ledger and Current state), `HISTORY.md`, and every doc in `tools/config.json` `sync_docs` gets its core rows refreshed (not tails appended) and its marker raised to `<!-- SYNC: Chapter NN -->`. Then `foundation/ADAPTATION_LOG.md`, `canon/facts.json`, `PROBLEMS.md` as touched, the Sara ledger, and finally `python3 tools/seal.py`.
+
+The sync docs include the prewrite board (wires: SPENT / ALIVE / RESTED and Last used, from the footer), the butterfly registry (every footer butterfly pays an §A debt, echoes a §B line, or opens a line **and** a ledger row), the OC panel (refreshed whole from the footer) and `canon/CHARACTER_STATS.md` §0 (current stations). Before the next chapter, write its anchor sheet in `foundation/CONTINUITY_NOTES.md`. Every on-page measurement goes into `canon/REALM_READINGS.md` in the same pass.
+
+### 5a · The carry audit (after each arc, or after any sweeping change)
+
+A sweep of every chapter in the span against the files that should have carried it, written as `CARRY_AUDIT_YYYY-MM-DD.md`, in four parts:
+
+1. **Scope:** a table of the span, the files checked and the method (tool or eye).
+2. **Updates:** every row changed because of the sweep, with before and after.
+3. **Honest exclusions:** what was not checked, and why.
+4. **Verdict:** carried, carried with repairs, or not carried, with the problem rows opened.
+
+A clean audit is not coverage: the exclusions are part of the result.
+
+## 6 · Chapter file format
+
+File: `chapters/Chapter_NN_Short_Title.md`
+
+````
+# Chapter NN — Title
+```card
+STATUS: skeleton | draft | unaccepted | accepted
+CANON BASE: donghua ep 1–3; novel ch.1–4
+EVIDENCE: I | II | III
+WITNESS: W-01, W-04
+STAGING: none | O012 (WORKING), V-004
+OC PRESENT: yes | no — <cause>
+```
+
+<prose: scenes split by '---' or '## Heading'; a focal break inside a scene is a line '* * *'>
+
+## Footer
+### State
+- Location: …
+- Time: …
+- Qin Nan realm: …
+- Wounds: …
+### Butterflies shown
+- B1 <cause> -> <effect> [D01]
+### Wires
+SPENT: … | ALIVE: … | RESTED: …
+### Panels
+- U1 <focal> — home | canon: ep 2 / C012 | AU: O014
+### Discoveries
+- S-01 <who> -> <how>
+SPECTATOR TEST: PASS
+````
+
+## 7 · The twenty-two layers
+
+`python3 tools/run_all.py` runs them all. `python3 tools/selftest.py` breaks a synthetic project one way at a time to prove each layer still turns red (H2).
+
+| # | Layer | Holds |
+|---|---|---|
+| 1 | `check.py` | card, citations, facts, owners, README map, OC names, accepted hashes |
+| 2 | `state.py` | state chain |
+| 3 | `sync_audit.py` | sync markers, STATUS ↔ footers |
+| 4 | `lint_prose.py` | locks, confession, sentient forces, lecture, withdrawn claims, duplicates, canon copy; smells |
+| 5 | `voice_check.py` | voice profile (reported) |
+| 6 | `presence_audit.py` | OC presence, spectator test, named things kept alive |
+| 7 | `divergence_engine.py` | divergence ledger and butterflies |
+| 8 | `world_tick.py` | the world moves |
+| 9 | `coverage_check.py` | every canon beat considered; both media inventoried |
+| 10 | `check_sara.py` | steward file, floors, the name |
+| 11 | `label_gate.py` | USER / CANON / WORKING / INFERENCE / OPEN |
+| 12 | `knowledge_check.py` | who knows what |
+| 13 | `technique_ledger.py` | every ability classified |
+| 14 | `pov_check.py` | one mind per unit, panels sourced |
+| 15 | `coherence_check.py` | the files as one system |
+| 16 | `publish_check.py` | public safety |
+| 17 | `claim_gate.py` | screen hygiene and inline claims |
+| 18 | `visual_desk.py` | visual references, no media |
+| 19 | `index_eps.py` | episode index |
+| 20 | `check_revision.py` | revision records |
+| 21 | `prewrite_board.py` | live wires, forward debts, registry ↔ ledger |
+| 22 | `ripple_check.py` | every designed fact carries its consequences (`foundation/design_ripples.json`) |
+| 23 | `completeness_check.py` | nothing authored is left undesigned (`foundation/completeness.json`); every card has Looks; an open gap in a character file is a FAIL (CP5, M-14) |

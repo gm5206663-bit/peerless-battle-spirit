@@ -1,0 +1,66 @@
+# TIMELINE — when
+
+**Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
+
+<!-- SYNC: Chapter 00 -->
+
+Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
+
+## Before the story (Qin Nan's canon years, with Qin Yan beside them)
+
+Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with Baike's eighteen is C039). Qin Yan's column is WORKING (O019–O026); the full life is in `foundation/OC_HISTORY.md` §2.
+
+| Age | Qin Nan (CANON) | Qin Yan (WORKING) | Rows |
+|---|---|---|---|
+| 0 | — | born in the Shou branch yard, a few months after Qin Nan | O019 |
+| 5 | — | Qin Shou made under-steward of the outer accounts; a stillborn sister | O019, O021 |
+| 6 | letters | the branch bench of the family school; ledgers at night | C007, O019 |
+| 8 | famous in Linshui | the first bout with Qin Nan: the Tally begins; the feud with Qin Xiao | C007, O022 |
+| 9 | turns to martial arts | dawn stances; the pavilion's first floor | C007, C029 |
+| 10 | the fist arts | a wooden saber | C007, O024 |
+| 11 | a tiger barehanded in the Longhu Mountains | collared by Tie San at the north gate | C007, C032, C034 |
+| 12 | takes up the blade | Wood-Cleaving Saber; the rent rounds; Lin Su cures Xiaoqin's mother | C007, O024, O025 |
+| 13 | ten martial skills | the Ledger Winter: his father's bow | C007, O021 |
+| 14 | struck by a red lightning while sheltering from rain in the Longhu Mountains, unhurt; the God of War Soul lodges in him | sees the red lightning from the near slopes; breaks Qin Xiao's nose; Drifting Step | C008, C024, C052, O023 |
+| 15 | — | kills a demon wolf alone; Old Notch | O019 |
+| 16 | a saber technique of his own (grade contested); a 武王's forecast names him Linshui's first genius | Tally 37: Qin Nan steps back once | C007, C011, C031, O022 |
+
+## The ceremony day and the days after (novel order, read)
+
+| Day | Canon (novel) | Rows |
+|---|---|---|
+| Day 0, the hall | Changkong: five rays, white tiger. Qin Nan: one ray, Red Flame Blade; the hall turns; he walks out alone | C005, C009, C023 |
+| Day 0, that night | Qin Nan, alone in his courtyard, sacrifices the Red Flame Blade and wakes the God of War Soul; faints | C023 |
+| Day 1 | the soul reads Yellow sixth; 淬体一重; resource day: ten pills, Yellow seventh; Qin Xiao smashes the gate | C025, C026, C030 |
+| Day 1–2 | the pavilion; Qin Yu; the Thunder Saber manual; Qin Tian at the repaired gate; the 500-pill ask | C029, C030 |
+| Days 2–8 | 淬体二重, 三重; the meeting: 1000 asked, 500 settled, the head's allotment given up | C028, C033 |
+| Days 8–13 | the Longhu Mountains, five days: the saber manual takes; the 斑斓虎 (三阶, C077) and the demon ape; the spirit pool; 淬体四重; kills Qin Xiao and Qin Yu (ch.8); kills Fang Xue, the Fang head's youngest daughter (ch.11); a 武王's palm print gives first 人刀合一 (ch.11) | C032, C033, C035, C049, C059, C077 |
+| ~day 15 ("half a month" after the awakening, ch.14) | the monthly meeting: Changkong announced 内定 for Xuanling, the sect due in five days (C060); the impeachment motion; Qin Nan breaks the door at 淬体四重 and breaks Changkong with one cut; Tie San's resentment, then his apology (ch.12–18). Qin Tian's tenure: five years by his word, ten-odd by the narration, never averaged (C057) | C027, C028, C034, C057, C060 |
+| ~day 15–18 | three days and nights of cultivation; the soul reads 黄八; 淬体五重; Tie San's notes, 刀意 (ch.19–20). Bai Heng in fact comes in three days, not five, which only the Fang know (C060) | C060 |
+| ~day 18 | the selection at the Fang compound, thirty a side, lots, no rule against killing (C065); Qin Hai forfeits (C061); Qin Li crippled (C066); the Fang geniuses killed; Changkong kneels (C067); every elder and steward defects (C068); eight lights; the verdict and exile (C069) | C036, C061, C065–C069 |
+| ~day 19 | Qin Nan leaves for the sect with Xiao Qingxue and Bai Heng (ch.33) | C036 |
+| + three months | Qin Nan returns at 先天六重; the Qin have swallowed the Fang; 秦城 (C070) | C070 |
+
+Manhua staging of the night: the sacrifice in his paved courtyard under a daylight sky (C042); three 时辰 of cultivation before it and three hours to 淬体一重 after (C043). The ten pills: "only my father could have" (manhua), "the head forced them through" (Qin Yu), "from Qin Tian's own stipend" (donghua recap): never averaged (C045).
+
+Day counts are approximate from the chapters' own "three days", "two days", "half a month" (INFERENCE from ch.3–33, read in full). Qin Yan enters on day 0 after Qin Nan (O016, O020).
+
+## The canon road (donghua beat order, W-05; provisional)
+
+| # | Arc | Row |
+|---|---|---|
+| 1 | The Qin family awakening ceremony (novel Ch.1) | C004, C005, C009 |
+| 2 | The Xuanling Sect's selection in the city; the Qin–Fang struggle; Xiao Qingxue's fair judgement; the Fang family defeated | C012 |
+| 3 | Entering the sect; Ouyang Jun's hatred over Xiao Qingxue's forced marriage | C013 |
+| 4 | First place in the Wanxiang Competition | C014 |
+| 5 | First place in the Outer Sect Competition | C014 |
+| 6 | The Wuyuan Pavilion with the four sects' geniuses | C014 |
+| 7 | A shocking secret; the Palace of Life and Death with Leng Feng | C014 |
+| 8 | The Beihai family's siege of Linshui City | C014 |
+| 9 | The Nine-Character Mantra Tower | C014 |
+
+The novel beyond the donghua (Lower Domain onward, C015) is mapped when the reading reaches it.
+
+## Our road
+
+Begins at the branch point: the ceremony day, Qin Yan's seven rays (O016). Rows are added as chapters are drafted.

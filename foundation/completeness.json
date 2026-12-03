@@ -1,0 +1,164 @@
+{
+  "owner": "foundation/completeness.json — the design-completeness registry (rule 41, message 11: \"his parents coultivation level and others many things... most of things not degine fully yet\"). Every authored person has a card; every card carries every required field with a real value. Canon people's open fields are counted as visible gaps. Checked by tools/completeness_check.py. Message 12 (rules 42–43): 'Looks' is a required field on every card (how the person looks and what the looks make people do), canon leads and the household have cards, and an open gap in a character file is a FAIL, not a warning.",
+  "required_fields": [
+    "Age",
+    "[Ss]oul",
+    "[Rr]ealm",
+    "[Ii]ncome",
+    "Residence",
+    "[Rr]outine",
+    "History",
+    "To Qin Yan",
+    "What others say",
+    "Looks"
+  ],
+  "placeholders": "^(—|-|tbd|todo|read owed|unknown|unseen|\\?+)?$",
+  "cards": [
+    {
+      "person": "Qin Shou",
+      "file": "foundation/CAST.md",
+      "section": "### 9.1"
+    },
+    {
+      "person": "Lin Su",
+      "file": "foundation/CAST.md",
+      "section": "### 9.2"
+    },
+    {
+      "person": "Lin Bai",
+      "file": "foundation/CAST.md",
+      "section": "### 9.3"
+    },
+    {
+      "person": "Qin Shi and Qin Wan",
+      "file": "foundation/CAST.md",
+      "section": "### 9.4"
+    },
+    {
+      "person": "Qin Lu",
+      "file": "foundation/CAST.md",
+      "section": "### 9.5"
+    },
+    {
+      "person": "Qin Nan",
+      "file": "foundation/CAST.md",
+      "section": "### 1.1"
+    },
+    {
+      "person": "Qin Changkong",
+      "file": "foundation/CAST.md",
+      "section": "### 2.1"
+    },
+    {
+      "person": "Qin Tian",
+      "file": "foundation/CAST.md",
+      "section": "### 3.1"
+    },
+    {
+      "person": "Qin Tiebao",
+      "file": "foundation/CAST.md",
+      "section": "### 4.1"
+    },
+    {
+      "person": "Tie San",
+      "file": "foundation/CAST.md",
+      "section": "### 9.7"
+    },
+    {
+      "person": "Elder Ying",
+      "file": "foundation/CAST.md",
+      "section": "### 9.8"
+    },
+    {
+      "person": "The Second Elder (reading elder)",
+      "file": "foundation/CAST.md",
+      "section": "### 9.9"
+    },
+    {
+      "person": "Xiaoqin and her family",
+      "file": "foundation/CAST.md",
+      "section": "### 9.10"
+    },
+    {
+      "person": "Qin Xiao and Qin Yu's house",
+      "file": "foundation/CAST.md",
+      "section": "### 9.11"
+    },
+    {
+      "person": "Qin Gang",
+      "file": "foundation/CAST.md",
+      "section": "### 9.12"
+    },
+    {
+      "person": "Lady Qin Hua",
+      "file": "foundation/CAST.md",
+      "section": "### 9.13"
+    },
+    {
+      "person": "Qin Li",
+      "file": "foundation/CAST.md",
+      "section": "### 9.14"
+    },
+    {
+      "person": "The Third Elder",
+      "file": "foundation/CAST.md",
+      "section": "### 9.15"
+    },
+    {
+      "person": "Fourth Elder Qin Yi",
+      "file": "foundation/CAST.md",
+      "section": "### 9.16"
+    }
+  ],
+  "must_mention": [
+    {
+      "what": "the household tiers, pills and money",
+      "file": "foundation/LINSHUI.md",
+      "section": "### 1.6",
+      "terms": [
+        "Qin Tian",
+        "Tie San",
+        "Stewards",
+        "Servants",
+        "silver",
+        "淬体"
+      ]
+    },
+    {
+      "what": "the family lines",
+      "file": "foundation/BUTTERFLY_REGISTRY.md",
+      "section": "## §G",
+      "terms": [
+        "Qin Mu",
+        "Qin Shou",
+        "Lin Su",
+        "Lin Bai",
+        "Qin Yan"
+      ]
+    }
+  ],
+  "gap_scan": {
+    "files": [
+      "foundation/CAST.md",
+      "foundation/LINSHUI.md",
+      "foundation/OC_HISTORY.md",
+      "foundation/OC_STATUS_PANEL.md",
+      "foundation/OC.md",
+      "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+      "foundation/RELATIONSHIPS.md",
+      "canon/CHARACTER_STATS.md",
+      "STORY.md",
+      "foundation/MARTIAL_SOUL.md",
+      "foundation/ADAPTATION_TALENT.md",
+      "foundation/NATURAL_TALENTS.md",
+      "foundation/TECHNIQUES.md",
+      "foundation/KNOWLEDGE.md",
+      "foundation/OC_SUGGESTIONS.md",
+      "foundation/OC_FOUNDATIONS.md",
+      "foundation/ARC_01.md",
+      "foundation/BUTTERFLY_REGISTRY.md",
+      "canon/POWER_MODEL.md"
+    ],
+    "pattern": "read owed|\\bunseen\\b|decided on the page|\\bTBD\\b|:\\*\\* OPEN\\b"
+  }
+}

@@ -1,0 +1,102 @@
+# BUTTERFLY REGISTRY — what the story owes forward
+
+**Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
+
+<!-- SYNC: Chapter 00 -->
+
+Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
+
+---
+
+## Magnitude (the ledger's own types)
+
+The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a scene changes) · bend (an arc beat changes) · break (a canon event doesn't happen, or happens otherwise) · storm (the arc's ending changes) · object (a thing changes hands or exists that didn't) · held (decided, not yet on the page). A change too small for any of these (dust) isn't logged.
+
+**Both directions must derive.** A divergence must come from a cause on the page; a return to canon must also come from causes, not from convenience. A line that is never echoed again becomes `ABSORBED` only by a written ruling.
+
+## §A · Owed debts
+
+| ID | Owed | Born (chapter / D-row) | By when | Status |
+|---|---|---|---|---|
+
+None yet. The branch point is chosen (O016) and the expected first-order effects of seven rays are analysed in `foundation/MARTIAL_SOUL.md` §7; debts are logged once Chapter 01 shows them.
+
+## §B · Lines
+
+| Line | Born | Magnitude | State | Last echo | OPEN OBLIGATION |
+|---|---|---|---|---|---|
+
+None yet.
+
+## §C · Absorbed
+
+| Line | Absorbed in | Ruling | Why it no longer echoes |
+|---|---|---|---|
+
+None.
+
+## §P · Pre-story butterflies (already flown before page one)
+
+Qin Yan has lived sixteen years in the Qin compound (O019). Some of his life has already touched canon people and places. These rows are **design** (WORKING), not page divergences: none of them sits in the ADAPTATION_LOG ledger until a chapter shows it, and then it opens a D-row and a §B line in the same pass. The rule for every row: **no cause of Qin Nan's canon road is removed** (`foundation/OC_HISTORY.md` §2). What a row may do is add a person to a canon room, or add pressure to a canon beat that is still coming.
+
+| ID | Butterfly | Cause (age) | Canon it touches | Magnitude | Forward pressure | Label | Rows |
+|---|---|---|---|---|---|---|---|
+| PB-01 | **The Tally**: Qin Nan has had one persistent challenger his own age for eight years (0–37) | the first bout (8) | ch.1–12 give Qin Nan no named sparring partner; his legend (C007) is untouched; his new technique's first live use was on Qin Yan (C031) | current | in the hall, one voice that is neither sycophant nor scorner when Qin Nan falls; bout 38 is owed | WORKING | O022 |
+| PB-02 | **The servants' quarter is on the Shou side**: Lin Su treats servants for free; Xiaoqin's mother was cured | the lung fever (12) | Xiaoqin carries the pills to Qin Nan (ch.3) and the map from the Fourth Elder (donghua ep.3) | current | news from Qin Nan's courtyard reaches Qin Yan by the kitchen route; nothing is learned that no servant could see | WORKING | O025, C038 |
+| PB-03 | **The Ledger Winter**: the Great Elder's line failed to turn the outer accounts against the head; Qin Shou paid for it | the bow (13) | the 500-pill meeting and the impeachment motion (C028, ch.12): the Great Elder's line goes in with no steward's doctored ledger. The canon motion still happens | bend (held) | at the meeting Qin Shou sits at the back, a steward the Great Elder's line knows it cannot buy, with a seventh-品 son. S-04 can surface there | WORKING | O021, S-04 |
+| PB-04 | **A far witness to the red lightning** | the storm (14) | C024: the town knows the strike, not the soul | current (seed) | S-03 is one stray piece. It never becomes a discovery without a cause on the page | WORKING | O023, S-03 |
+| PB-05 | **Qin Xiao's grudge has two targets** | the broken nose (14) | ch.3: Qin Xiao smashes Qin Nan's gate; ch.4: Qin Yu at the pavilion; ch.7: the brothers at the spirit pool (C030) | bend (pressure on a canon beat) | the morning after the ceremony, a Yellow third 品 with a fresh nose and a Yellow seventh 品 in the same family. Whether Qin Xiao still goes for Qin Nan's gate first is decided by causes on the page, not by convenience | WORKING | O022, C030 |
+| PB-06 | **Tie San knows the boy who went looking for a tiger** | the north gate (11) | C034: Tie San guards Qin Nan in secret | current | a second face Tie San recognises in the mountains | WORKING | O019, S-06 |
+| PB-07 | **Elder Ying knows the first-floor ghost** | nine years on the first floor (9–16) | ch.4: the pavilion scene with Elder Ying and Qin Yu (C029) | current | if Qin Yan reaches 淬体一重, Elder Ying has already seen how he learns | WORKING | O024 |
+| PB-08 | **A channel into the Fang pill house**: Lin Bai sells herbs to it like anyone else | the herb trade (lifelong) | the Fang's game (C012, C037) | held | an outside ear in the Fang's commerce. Never a spy plot unless a cause makes one | WORKING | O025 |
+| PB-09 | **Two branch friends awaken the same morning** (Qin Shi, Qin Wan) | the shared well; the school bench | none: no canon person displaced | absorbed into the cast | who stands with Qin Yan after the hall turns | WORKING | O019 |
+| PB-10 | **The one who would notice**: eight years of the Tally mean Qin Yan knows Qin Nan's fighting habits better than anyone his age | the Tally (8–16) | C010, C024: the God of War Soul is secret. Qin Nan's fighting changes after the sacrifice (C025) | current (seed) | if they cross blades again, Qin Yan's body notices a changed fighter before his mind does. **He never learns why without a cause on the page**: the firewall in `QIN_YAN_COMPLETE_DESIGN.md` §15 | WORKING | O022, DF-01 |
+| PB-11 | **Qin Lu has a stipend offer ready**: bout 37's step back put the boy on the Great Elder's file as a possible purchase | bout 37 (16) | the Great Elder's line courts strength (C027, C028) | bend (pressure) | after seven rays, the offer reaches Qin Shou: the first loyalty choice of Arc 1, with PB-03 | WORKING | O021, DF-02 |
+| PB-12 | **"Half-Cut Yan" and Elder Ying's promise**: a self-made draw cut, seen eight times, never landed | bouts 30–37 (13–16); the question at fifteen | C029 the pavilion grades skills; C031 Qin Nan's self-made technique was graded | current | the nickname dies only in public, when a cut of his own lands; the pavilion's grading is then owed. Qin Nan and Changkong already know its line, so it must change before it can land on them | WORKING | O024, DF-03 |
+| PB-13 | **A wolf pelt in the south market**: hunters know Old Lin's grandson took a demon wolf alone; the compound doesn't | the wolf (15) | none: no canon person displaced | held | a rumour that can reach the compound (and his father) only through a cause on the page | WORKING | O025, DF-08 |
+| PB-14 | **Two faces in one hall** (DF-20): the morning the plain fallen genius (相貌平平, C074) reads 黄一, a handsome branch boy reads seven rays | his mother's face; the ceremony (16) | ch.1: the hall's eye goes to Changkong's handsome pride and Qin Nan's grade; C009 the fall | bend (pressure) | the gossip has a picture to hang on, unkind to Qin Nan; Changkong gains a rival in grade and face; Qin Lu's offer carries a match as a sweetener (refused: no pairing in Arc 1) | WORKING | C074, DF-20 |
+| PB-15 | **The vanishing points at Qin Yan**: Qin Xiao and Qin Yu go into the Longhu and never return (ch.8); canon never asks | the broken nose (14); the north gate at night (S-06) | ch.8 the brothers' deaths; ch.9–60 silent on them | bend (pressure, on the page if used) | their father Qin Hong, a council steward, asks; the first name on his lips is the branch boy who broke his son's nose and goes out at night. Qin Nan, 黄一 in everyone's eyes, is not suspected | WORKING | C049, CAST §9.11, S-09, RELATIONSHIPS (Qin Hong), ARC_01 |
+
+**What the pre-story does to the first forward lines** (for `foundation/MARTIAL_SOUL.md` §7):
+- PB-03 + PB-11 + seven rays + the fixed pill pool (C026) = the Great Elder's line courts a son whose father it has failed to break, with an offer Qin Lu drafted after bout 37. That is the first real choice of loyalty in Arc 1.
+- PB-01 + Qin Nan's fall + S-07 = the first divergence grows from a false belief cracking in public.
+- PB-05 = the ch.3 gate morning is under pressure from the first day.
+
+## §G · Genealogy: the threads (birth → payments → ledger row) and the two family lines
+
+Pattern carried from the SL3 project's TWELVE THREADS. Each thread names where it was born, what it has already paid, and the row that now carries its pressure. A new thread gets a line here the day it is born.
+
+### §G.1 The threads (pre-story; nothing has been paid on the page yet)
+
+1. **THE TALLY**: born at eight (the three-on-one Qin Nan broke up) → 37 bouts, 0–37 → bout 37's step back (DF-02) → the draw cut seen eight times (DF-03) → **PB-01, PB-10, PB-11, PB-12: Qin Nan has a challenger canon never gave him; bout 38 is owed.**
+2. **THE LEDGER WINTER**: born with Qin Mu's death at 淬体四重 (the house's fear of organ tempering) → Qin Shou stops at 淬体三重 → the steward who counts true (DF-07) → the refusal and the bow at Qin Yan's thirteen (S-04) → a third of the stipend docked → **PB-03, PB-11, S-08: the Great Elder's line has a grudge and an offer; the father has a jar.**
+3. **THE JAR**: born the month Qin Shou stalled → one pill a month saved → some sold for the Ledger Winter's shortfall → twelve left → **S-08: a father's gift for the first night after seven rays, and a charge Qin Lu can bring.**
+4. **THE WASTE-SOUL MOTHER**: born at Lin Su's sixteen (Green Vine, Yellow first 品, at the city altar) → a herb life → the servants treated free (PB-02) → **CAST §9.2: the tea jar on Qin Nan's step on the ceremony night; the first touch between the Shou house and the fallen genius.**
+5. **THE SLOPES**: born with Lin Bai's trade → the near slopes from seven → the red lightning seen far off at fourteen (S-03) → the wolf at fifteen (S-05, DF-08) → **PB-04, PB-08, PB-13: a far witness, a Fang channel, a pelt with no name.**
+6. **THE NORTH GATE**: born at eleven (looking for a tiger) → Tie San's arm (PB-06) → the guards who look away for salve (DF-10) → **S-06: a gate that has opened before, and a bodyguard who remembers.**
+7. **THE FIRST FLOOR**: born at nine → the ghost of the pavilion → caught moving through diagrams at ten → the question at fifteen and Ying's promise → **PB-07, PB-12: floor two opens the day he reaches 淬体一重 (C048), and the promise is due when the cut lands.**
+8. **THE NOSE**: born at eight (Qin Xiao's three-on-one) → scuffles at eleven → the broken nose at fourteen over a joke about the bow → **PB-05: Qin Xiao's grudge has two targets on the gate morning.**
+9. **THE WELL**: born with the shared well → Qin Shi and Qin Wan beside him → their souls on the same morning (Iron Hammer 黄三; Ink Brush 黄二) → **PB-09: friendship that seven rays will cost something.**
+10. **THE FACE**: born with Lin Su's bones → the slopes' sun and eight years of saber → the kitchens feed him and talk (DF-20) → the main line aims for the face → Qin Wan's "the ugly one" → **PB-14: two faces in one hall on the ceremony morning; Qin Lu's sweetener**
+
+*Usage: before any chapter, find the threads the scene touches, read their rows, and write the scene with that history behind it.*
+
+### §G.2 The Shou line (Qin branch, a younger son three generations back)
+
+| Generation | Person | Soul and realm | Life | Label |
+|---|---|---|---|---|
+| 3 back | **Qin Heng 秦衡**, a younger son of the family head of his day | unrecorded | given the east-wall yard and a guard's post; the branch begins | WORKING |
+| 2 back | **Qin Mu 秦牧** (grandfather) and **Zhou 周氏** (grandmother) | Qin Mu: Yellow second 品; died attempting 淬体四重 at 44 (C033) | storehouse clerk; died four years before Qin Yan's birth. Zhou lived in the Shou yard until Qin Yan was nine | WORKING |
+| 1 back | **Qin Shou 秦守** (father), married **Lin Su 林素** | Iron Abacus 黄二, 淬体三重; Green Vine 黄一, 淬体一重 | under-steward (管事) of the outer accounts; herbalist | ★ USER + WORKING |
+| 0 | **Qin Yan 秦衍**; a sister stillborn when he was five | True Self Martial Spirit 黄七 (O009); no realm at entry | — | USER + WORKING |
+
+### §G.3 The Lin line (commoners of the south market)
+
+| Person | Soul and realm | Life | Label |
+|---|---|---|---|
+| **Lin Bai 林柏** (grandfather), widower; his wife died when Lin Su was twelve | Mountain Badger 黄二, 淬体二重 | the herb shop; the near slopes | WORKING |
+| **Lin Su 林素** (only child) | as above | married into the Qin branch at nineteen | ★ USER + WORKING |
+
+## Sync rule
+
+Every chapter: each butterfly in the footer either pays an §A debt, echoes a §B line (update "Last echo"), or opens a new line here **and** a row in the ADAPTATION_LOG ledger, in the same pass. A fact kept in two places is kept in both or it is wrong in one.

@@ -1,0 +1,19 @@
+# ARC_01 — the first arc plan
+
+**Owns: the first arc: the canon span it covers, how that span maps to our chapters, where the story bends, and whose panels are used.**
+
+<!-- SYNC: Chapter 00 -->
+
+**Scope (WORKING; OPEN-07 resolved under delegation):** from the Qin family awakening ceremony through the Xuanling Sect's selection to Qin Nan entering the sect (C004 → C012 → C013).
+**Branch point:** the ceremony, after Qin Nan (O016). **OC:** Qin Yan 秦衍 (O014). **Source hierarchy:** the donghua for its span, the novel for the rest (OPEN-02, resolved).
+
+## Canon span → chapters (draft map; novel ch.1–33 read in full)
+
+| Ch | Canon base | Beats | Bends | Panels |
+|---|---|---|---|---|
+| 01 | novel Ch.1 (read in full); donghua opening episodes (not viewed) | the black altar; Qin Changkong's white tiger; Qin Nan's single yellow light, the Red Flame Blade; his hidden joy | Qin Yan's seven rays after Qin Nan's one (`MARTIAL_SOUL.md` §7.1) | home: Qin Yan (OPEN-08) |
+| 02+ | novel ch.2–33 (read): the night and the soul; resource day; the pavilion; the 500; the Longhu (ch.6–11); the meeting (ch.12–16); the selection (ch.17–33); donghua ep.2–19 (recaps) | the Great Elder's pressure; the Fang–Qin struggle; the selection hosted by Fang Li and judged by Xiao Qingxue and Bai Heng, duels by lot then souls (C036, C065); the collapse and the purge (C068, C069) | each beat is bent only by a cause Qin Yan carries (BUTTERFLY_REGISTRY §P, §G) | — |
+
+**Pressure points in the Longhu span (ch.6–11), from the registry:** PB-15. Qin Xiao and Qin Yu go into the Longhu after Qin Nan and never come back (ch.8). Canon never asks. Qin Hong, their father, would: his first suspect is Qin Yan, the boy who broke Qin Xiao's nose and goes out at night (S-09). WORKING, a bend: on the page only if a chapter chooses it. Qin Yan never kills them; canon's deaths stand as written (ch.8).
+
+The map above is filled beat by beat from `canon/SCENE_COVERAGE_001.md` as each chapter is designed (novel read; video still owed, P-003). Nothing is drafted before he asks (B4).

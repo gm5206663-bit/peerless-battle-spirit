@@ -1,0 +1,113 @@
+# STORY_LAWS — the writing laws the house learned the hard way, made PBS-specific
+
+**Owns: the nine standing laws on how Qin Yan lives inside canon: integration, scene ownership, presence, ensemble, the realm gap, the receiver law, gains, the symmetry clause and the correction rule. Each law gives its house origin, its Peerless Battle Spirit form and its check. The divergence types and the ledger stay in `ADAPTATION_MODULE.md` and `ADAPTATION_LOG.md`. Power placement is in `ADVANTAGE_LEDGER.md`.**
+
+Why this file exists: each of these laws cost one of his earlier stories a correction (SL3 codex laws oo, pp, the Ensemble, Realm Gap, Receiver and Advantage laws; the StoryOS OC-integration rule; the Naagin ripple fix). PBS starts with them in place, so they do not have to cost it anything (rule 33, M-12).
+
+---
+
+## L1 · Integration: the canon story with Qin Yan in it
+
+Source: StoryOS §OC integration; SL3 codex "OC Integration into Canon".
+
+Arc 1 is Qin Nan's fall and rise in Linshui, with Qin Yan in the family, in the yards and in the hall. It is not a separate journey for Qin Yan that runs next to canon. Canon events are the backbone. His presence changes them only through causes the page has paid for.
+
+**Test before each chapter:** am I writing canon with Qin Yan in it, or a Qin Yan story that leaves canon in the background? If it is the second, stop.
+
+## L2 · Scene ownership: what is Qin Nan's stays Qin Nan's
+
+Source: StoryOS canon scene ownership; SL3 codex.
+
+Each canon scene has an owner: who acts, who finds, who wins, who speaks the line, who chooses, who turns. Qin Yan may **witness, influence, help, complicate, prevent, delay or transform** a scene only when an earlier cause justifies it. He never casually takes it.
+
+| Arc 1 scene (row) | Owner | What Qin Yan may do | What he may never take |
+|---|---|---|---|
+| The reading that falls: one ray, 黄一 (C009) | Qin Nan | be in the hall, see it, and (by ceremony order, O016) awaken after it | the fall itself, the hidden joy, the walk-out (C023) |
+| 献魂术 that night (C023, C024) | Qin Nan, alone | nothing. The gate is dark to him (PB design); he never learns of it in Arc 1 (KNOWLEDGE S-01) | any witness, help or knowledge |
+| Qin Xiao at the gate; 崩拳 breaks the blade (C030) | Qin Nan | be near, or arrive late, if a cause puts him there | the win, the blow, the line |
+| The pavilion; Elder Ying; choosing 惊雷刀法 (C029, C031) | Qin Nan | be on another floor on his own business (first-floor rights) | the choice of the skill, Ying's regard |
+| The 500 pills; Qin Tian gives up his 15 (C028) | Qin Nan and Qin Tian | be outside the hall; hear it as gossip; his father may be in the room as a steward (O021) | the demand, the father's sacrifice |
+| Longhu: waterfall, ape, spirit pool (C032, C033) | Qin Nan | his own Longhu business, by his own causes (S-05 history) | the pool, the breakthroughs |
+| Fang Xue's guards (C035) | Qin Nan | nothing unless a paid cause puts him on the road | the kill |
+| The selection; Qin Hai crushed by saber intent (C036) | Qin Nan | fight his own draw; meet his own opponents | Qin Nan's bout and its line |
+
+This table grows with each arc map (`ARC_01.md`). The `chapters/` card names the owner of every canon scene it uses.
+
+## L3 · Presence: a person, never a device
+
+Source: SL3 LAW oo; his message 6: "Completely not watcher not even once".
+
+In every chapter Qin Yan:
+- speaks in his own voice (playful, bold, ruthless when pushed, adaptive, extremely loyal);
+- does physical things;
+- wants something small and immediate as well as the large things;
+- is treated by the cast as a fact of life. They call him by name, give him errands, argue with him and tease him.
+
+The failure state is the ghost at the seam who watches canon go past word for word. **Banned from Chapter 01.** Natural butterflies show on small surfaces too: who stands where, who laughs, who gets an errand, a joke that lands differently. Each has a visible cause and is listed in the footer. There is no quota (STORY §1): a scene shows what its causes produce.
+
+**Check:** `tools/presence_audit.py` (layer) and `tools/voice_check.py`.
+
+## L4 · Ensemble: Qin Nan and the canon cast are the spine
+
+Source: SL3 Ensemble Law.
+
+PBS is Qin Nan's story with an OC added. It is not an OC story with Qin Nan as a guest. Every chapter carries the canon cast at real density, meaning scenes and not mentions:
+- **Qin Nan:** no two consecutive chapters without him on the page, in person.
+- **Qin Tian, Qin Changkong, Qin Xiao and Qin Yu, Elder Ying, the Great Elder's line:** each has an arc in Arc 1 and each must move.
+- **Qin Yan's own people** (Qin Shou, Lin Su, Qin Shi and Qin Wan, Lin Bai) are his ensemble. They do not vanish once he awakens.
+
+**Check:** `tools/presence_audit.py` NAMED (every `config.json` ensemble member returns inside its window).
+
+## L5 · The realm gap is a force, not a ban
+
+Source: SL3 Realm Gap Law (v2.91, corrected after an absolute rule proved wrong).
+
+Each 重 of 淬体 is a step. 淬体 → 先天 and 先天 → 武王 are walls, qualitative changes (C033, POWER_MODEL). A lower-realm fighter who wins **must pay for it on the page**: a soul grade, a rising God of War Soul, saber intent, a skill out of its class, terrain, a trick held back. Canon does this constantly: Qin Nan at 淬体一重 breaks a 黄三 boy's blade (C030), and at 淬体四重 he kills three 淬体三重 guards who are working together (C035). **What is never allowed:** a win for no reason, or rank read off like a scoreboard. Qin Yan is held to the same law in both directions. When he wins up, the cost and the cause are on the page. When he loses, the loss is real.
+
+## L6 · The receiver law: romance comes from causes, never copied or swapped
+
+Source: SL3 Receiver Law v2; his ruling of no pairing in Arc 1 (★ accepted).
+
+Qin Nan's canon relationships (江碧兰, 薛梦瑶, 妙妙, C021; the maid 小琴/小晴, C038) belong to Qin Nan and to canon's later arcs. When canon brings a romance beat:
+- do not copy it;
+- do not swap Qin Yan into it;
+- ask what these people, given our causes, would actually do, and write that.
+
+Qin Yan has no pairing in Arc 1. Any later pairing grows from a scene, never from a decree, and goes to him before it is fixed (his property, B4).
+
+## L7 · Gains: every gain changes something later
+
+Source: SL3 Adaptation Talent refinements; house Master Foundation.
+
+Every consolidated gain must change later perception, difficulty, speed, cost or tactics on the page. A gain that changes nothing afterwards was never real. This applies to the Talent's results (`ADAPTATION_TALENT_LOG.md`), each 重, each new skill row (`TECHNIQUES.md`) and each change in standing. Overload needs a traceable excess (an incompatible change, too few resources, damaged channels). It is never a convenient dramatic weakness.
+
+## L8 · The symmetry clause: forcing divergence is the same disease as forcing canon
+
+Source: SL3 LAW pp clause 6; the Naagin ripple fix (canon pasted without its ripple).
+
+Two failures, one root:
+- **Forcing canon** means pasting a canon beat after its cause is gone, or "canon's beat respected" when our state says otherwise.
+- **Forcing divergence** means changing a beat because a change seems owed when our causes honestly produce canon's outcome.
+
+When our state and causes honestly imply canon's outcome, taking it is derivation, and it stands. The card says so in one line ("canon outcome, derived: <cause>"). When they imply something else, ours wins, and a dead canon event never returns (ADAPTATION_MODULE §2 break). Divergence compounds: each D-row presses on every thread it touches, not only the chapter where it was born. Paying a row may spawn child rows.
+
+## L9 · A correction is a fix, not a new centre of gravity
+
+Source: SL3 Ensemble Law, "why this happened"; StoryOS Recalibration.
+
+When he corrects something, the correction is applied everywhere it belongs (the sync ritual, RULES §5). It does not become the subject of every chapter afterwards. The story keeps its spine and its ensemble. After a big fix, the next chapter's card checks L4 by name.
+
+---
+
+## Where each law is enforced
+
+| Law | Enforced by |
+|---|---|
+| L1, L2 | chapter card fields CANON SPAN and STAGING; `tools/coverage_check.py`; the cold read |
+| L3 | `tools/presence_audit.py`, `tools/voice_check.py` |
+| L4 | `tools/presence_audit.py` NAMED windows (`tools/config.json` ensemble) |
+| L5 | `tools/claim_gate.py` on power claims; `canon/POWER_MODEL.md` |
+| L6 | `foundation/RELATIONSHIPS.md`; OPEN or B4 before any pairing |
+| L7 | `tools/technique_ledger.py`; ADAPTATION_TALENT_LOG Status Deltas |
+| L8 | `tools/divergence_engine.py`; footer `### Butterflies shown` |
+| L9 | RULES §5a carry audit |

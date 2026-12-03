@@ -1,0 +1,118 @@
+#!/usr/bin/env python3
+"""tools/lint_prose.py — Layer 4: PROSE LINT (zero-tolerance locks plus rot detectors).
+
+Reads PROSE only; the card and footer are excluded. A FAIL is grep-able and needs no
+judgment. A WARN is a smell to read, not a verdict.
+
+FAIL
+  LOCKS       config "locks" regexes: banned cliffs, defensive narration, absolutes,
+              false realms from other genres, game words, ceilings (F5 F6 F11 E5 L6)
+  CONFESSION  a sentence ABOUT the OC's absence (E9)
+  SENTIENT    a non-sentient force (config "sentient_subjects_forbidden") speaking or
+              deciding: the God of War soul is not a voice in the head (E16)
+  LECTURE     a character reciting the instruction sheet (config "lecture_fingerprints") (B9)
+  WITHDRAWN   the claim text of a withdrawn/rejected row appearing in prose (G7)
+  DUPLICATE   the same long sentence twice in one chapter (the seam of a two-pass build, F1)
+  CANON COPY  12 consecutive words shared with canon text in canon/excerpts/ (C14)
+WARN
+  CAMERA      screen words in prose (config style.camera_words) (F8)
+  NEGATION    "not / never / no" density above style.negation_per_1000_warn (F9)
+  SUMMARY     time-skip summary markers where a scene was owed (F4)
+  LONG        a sentence longer than style.sentence_cap words (F3)
+  ATTRIB      one dialogue tag repeated above style.attribution_repeat_warn (F10)
+
+Usage: python3 tools/lint_prose.py [--quiet]
+"""
+import collections
+import re
+import sys
+import pathlib
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import _common as C  # noqa: E402
+
+
+def unquoted(text):
+    return re.sub(r"[\"“][^\"”]*[\"”]", " ", text)
+
+
+def ngrams(text, n=12):
+    w = [x.lower() for x in C.words(text)]
+    return {" ".join(w[i:i + n]) for i in range(max(0, len(w) - n + 1))}
+
+
+def canon_grams():
+    d = C.root() / "canon" / "excerpts"
+    out = set()
+    if d.is_dir():
+        for p in d.glob("*.txt"):
+            out |= ngrams(p.read_text(encoding="utf-8"))
+    return out
+
+
+def run():
+    rep = C.Report("lint_prose (layer 4 · prose)")
+    cfg = C.config()
+    style = cfg.get("style", {})
+    locks = [(re.compile(l["pattern"], re.I), l["reason"]) for l in cfg.get("locks", [])]
+    conf = [re.compile(p, re.I) for p in cfg.get("confession_patterns", [])]
+    lect = [re.compile(p, re.I) for p in cfg.get("lecture_fingerprints", [])]
+    subs = cfg.get("sentient_subjects_forbidden", [])
+    sent_rx = [re.compile(r"\b(the )?" + re.escape(s) + r"\b[^.?!\n]{0,20}\b(said|says|whispered|told|decided|chose|warned|spoke|urged|commanded|wanted)\b", re.I) for s in subs]
+    withdrawn = [r.get("claim", "") for r in C.fact_rows().values() if r.get("grade") in ("withdrawn", "rejected") and len(r.get("claim", "")) > 25]
+    cg = canon_grams()
+    for ch in C.chapters(include_skeletons=False):
+        prose = ch.prose
+        narr = unquoted(prose)
+        for rx, why in locks:
+            m = rx.search(prose)
+            if m:
+                rep.bad(f"LOCKS {ch.name}: '{m.group(0)}' — {why}")
+        for rx in conf:
+            m = rx.search(prose)
+            if m:
+                rep.bad(f"CONFESSION {ch.name}: '{m.group(0)}' (E9: show presence, never confess absence)")
+        for rx in sent_rx:
+            m = rx.search(narr)
+            if m:
+                rep.bad(f"SENTIENT {ch.name}: '{m.group(0)}' (E16)")
+        for rx in lect:
+            m = rx.search(prose)
+            if m:
+                rep.bad(f"LECTURE {ch.name}: '{m.group(0)}' (B9)")
+        for claim in withdrawn:
+            if claim.lower() in prose.lower():
+                rep.bad(f"WITHDRAWN {ch.name}: prose repeats a withdrawn claim: {claim[:60]}…")
+        seen = collections.Counter(re.sub(r"[\"“”'’\s]+", " ", s).strip(" .") for s in C.sentences(prose) if len(C.words(s)) >= 12)
+        for s, n in seen.items():
+            if n > 1:
+                rep.bad(f"DUPLICATE {ch.name}: sentence appears {n}× — '{s[:60]}…' (F1)")
+        if cg:
+            hit = ngrams(prose) & cg
+            if hit:
+                rep.bad(f"CANON COPY {ch.name}: {len(hit)} 12-word run(s) shared with canon text, e.g. '{sorted(hit)[0]}' (C14)")
+        low = narr.lower()
+        for w in style.get("camera_words", []):
+            if w.lower() in low:
+                rep.warn(f"CAMERA {ch.name}: '{w}' (F8)")
+        nw = max(1, len(C.words(narr)))
+        neg = len(re.findall(r"\b(not|never|no|n't)\b", narr, re.I)) * 1000 / nw
+        if neg > style.get("negation_per_1000_warn", 14):
+            rep.warn(f"NEGATION {ch.name}: {neg:.1f} per 1000 words (F9)")
+        for w in style.get("summary_markers", []):
+            if w.lower() in low:
+                rep.warn(f"SUMMARY {ch.name}: '{w}' — was a scene owed? (F4)")
+        cap = style.get("sentence_cap", 70)
+        for s in C.sentences(prose):
+            if len(C.words(s)) > cap:
+                rep.warn(f"LONG {ch.name}: {len(C.words(s))}-word sentence '{s[:50]}…' (F3)")
+        tags = collections.Counter(re.findall(r"\b(\w+) (said|asked|replied)\b", prose))
+        for (who, verb), n in tags.items():
+            if n > style.get("attribution_repeat_warn", 8):
+                rep.warn(f"ATTRIB {ch.name}: '{who} {verb}' ×{n} (F10)")
+        rep.ok(f"{ch.name} linted")
+    return rep
+
+
+if __name__ == "__main__":
+    C.cli(run)

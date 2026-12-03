@@ -1,0 +1,2212 @@
+{
+"owner": "canon/episodes.json — the donghua episode map (a map, not a viewing). Checked by tools/index_eps.py. Built 2026-12-03 from W-06 listings; only the dates listed there are filled; every episode is 'unconsulted' until actually viewed or its synopsis read.",
+"series": "绝世战魂 Peerless Battle Spirit (iQIYI)",
+"numbering": "continuous across seasons: season 1 = 1–180, season 2 begins at 181 (W-06, provisional)",
+"schedule": "two episodes a week per W-06 (Tuesday and Saturday), provisional",
+"latest_known": {
+"ep": 220,
+"aired": "2026-11-10"
+},
+"episodes": [
+{
+"ep": 1,
+"season": 1,
+"season_ep": 1,
+"aired": "2024-04-27",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 2,
+"season": 1,
+"season_ep": 2,
+"aired": "2024-04-27",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 3,
+"season": 1,
+"season_ep": 3,
+"aired": "2024-04-27",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 4,
+"season": 1,
+"season_ep": 4,
+"aired": "2024-04-27",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 5,
+"season": 1,
+"season_ep": 5,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 6,
+"season": 1,
+"season_ep": 6,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 7,
+"season": 1,
+"season_ep": 7,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 8,
+"season": 1,
+"season_ep": 8,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 9,
+"season": 1,
+"season_ep": 9,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 10,
+"season": 1,
+"season_ep": 10,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 11,
+"season": 1,
+"season_ep": 11,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 12,
+"season": 1,
+"season_ep": 12,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 13,
+"season": 1,
+"season_ep": 13,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 14,
+"season": 1,
+"season_ep": 14,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 15,
+"season": 1,
+"season_ep": 15,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 16,
+"season": 1,
+"season_ep": 16,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 17,
+"season": 1,
+"season_ep": 17,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 18,
+"season": 1,
+"season_ep": 18,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 19,
+"season": 1,
+"season_ep": 19,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 20,
+"season": 1,
+"season_ep": 20,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 21,
+"season": 1,
+"season_ep": 21,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 22,
+"season": 1,
+"season_ep": 22,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 23,
+"season": 1,
+"season_ep": 23,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 24,
+"season": 1,
+"season_ep": 24,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 25,
+"season": 1,
+"season_ep": 25,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 26,
+"season": 1,
+"season_ep": 26,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 27,
+"season": 1,
+"season_ep": 27,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 28,
+"season": 1,
+"season_ep": 28,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 29,
+"season": 1,
+"season_ep": 29,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 30,
+"season": 1,
+"season_ep": 30,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 31,
+"season": 1,
+"season_ep": 31,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 32,
+"season": 1,
+"season_ep": 32,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 33,
+"season": 1,
+"season_ep": 33,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 34,
+"season": 1,
+"season_ep": 34,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 35,
+"season": 1,
+"season_ep": 35,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 36,
+"season": 1,
+"season_ep": 36,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 37,
+"season": 1,
+"season_ep": 37,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 38,
+"season": 1,
+"season_ep": 38,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 39,
+"season": 1,
+"season_ep": 39,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 40,
+"season": 1,
+"season_ep": 40,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 41,
+"season": 1,
+"season_ep": 41,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 42,
+"season": 1,
+"season_ep": 42,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 43,
+"season": 1,
+"season_ep": 43,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 44,
+"season": 1,
+"season_ep": 44,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 45,
+"season": 1,
+"season_ep": 45,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 46,
+"season": 1,
+"season_ep": 46,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 47,
+"season": 1,
+"season_ep": 47,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 48,
+"season": 1,
+"season_ep": 48,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 49,
+"season": 1,
+"season_ep": 49,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 50,
+"season": 1,
+"season_ep": 50,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 51,
+"season": 1,
+"season_ep": 51,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 52,
+"season": 1,
+"season_ep": 52,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 53,
+"season": 1,
+"season_ep": 53,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 54,
+"season": 1,
+"season_ep": 54,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 55,
+"season": 1,
+"season_ep": 55,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 56,
+"season": 1,
+"season_ep": 56,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 57,
+"season": 1,
+"season_ep": 57,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 58,
+"season": 1,
+"season_ep": 58,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 59,
+"season": 1,
+"season_ep": 59,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 60,
+"season": 1,
+"season_ep": 60,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 61,
+"season": 1,
+"season_ep": 61,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 62,
+"season": 1,
+"season_ep": 62,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 63,
+"season": 1,
+"season_ep": 63,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 64,
+"season": 1,
+"season_ep": 64,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 65,
+"season": 1,
+"season_ep": 65,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 66,
+"season": 1,
+"season_ep": 66,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 67,
+"season": 1,
+"season_ep": 67,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 68,
+"season": 1,
+"season_ep": 68,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 69,
+"season": 1,
+"season_ep": 69,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 70,
+"season": 1,
+"season_ep": 70,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 71,
+"season": 1,
+"season_ep": 71,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 72,
+"season": 1,
+"season_ep": 72,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 73,
+"season": 1,
+"season_ep": 73,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 74,
+"season": 1,
+"season_ep": 74,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 75,
+"season": 1,
+"season_ep": 75,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 76,
+"season": 1,
+"season_ep": 76,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 77,
+"season": 1,
+"season_ep": 77,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 78,
+"season": 1,
+"season_ep": 78,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 79,
+"season": 1,
+"season_ep": 79,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 80,
+"season": 1,
+"season_ep": 80,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 81,
+"season": 1,
+"season_ep": 81,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 82,
+"season": 1,
+"season_ep": 82,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 83,
+"season": 1,
+"season_ep": 83,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 84,
+"season": 1,
+"season_ep": 84,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 85,
+"season": 1,
+"season_ep": 85,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 86,
+"season": 1,
+"season_ep": 86,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 87,
+"season": 1,
+"season_ep": 87,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 88,
+"season": 1,
+"season_ep": 88,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 89,
+"season": 1,
+"season_ep": 89,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 90,
+"season": 1,
+"season_ep": 90,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 91,
+"season": 1,
+"season_ep": 91,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 92,
+"season": 1,
+"season_ep": 92,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 93,
+"season": 1,
+"season_ep": 93,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 94,
+"season": 1,
+"season_ep": 94,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 95,
+"season": 1,
+"season_ep": 95,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 96,
+"season": 1,
+"season_ep": 96,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 97,
+"season": 1,
+"season_ep": 97,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 98,
+"season": 1,
+"season_ep": 98,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 99,
+"season": 1,
+"season_ep": 99,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 100,
+"season": 1,
+"season_ep": 100,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 101,
+"season": 1,
+"season_ep": 101,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 102,
+"season": 1,
+"season_ep": 102,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 103,
+"season": 1,
+"season_ep": 103,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 104,
+"season": 1,
+"season_ep": 104,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 105,
+"season": 1,
+"season_ep": 105,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 106,
+"season": 1,
+"season_ep": 106,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 107,
+"season": 1,
+"season_ep": 107,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 108,
+"season": 1,
+"season_ep": 108,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 109,
+"season": 1,
+"season_ep": 109,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 110,
+"season": 1,
+"season_ep": 110,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 111,
+"season": 1,
+"season_ep": 111,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 112,
+"season": 1,
+"season_ep": 112,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 113,
+"season": 1,
+"season_ep": 113,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 114,
+"season": 1,
+"season_ep": 114,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 115,
+"season": 1,
+"season_ep": 115,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 116,
+"season": 1,
+"season_ep": 116,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 117,
+"season": 1,
+"season_ep": 117,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 118,
+"season": 1,
+"season_ep": 118,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 119,
+"season": 1,
+"season_ep": 119,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 120,
+"season": 1,
+"season_ep": 120,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 121,
+"season": 1,
+"season_ep": 121,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 122,
+"season": 1,
+"season_ep": 122,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 123,
+"season": 1,
+"season_ep": 123,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 124,
+"season": 1,
+"season_ep": 124,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 125,
+"season": 1,
+"season_ep": 125,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 126,
+"season": 1,
+"season_ep": 126,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 127,
+"season": 1,
+"season_ep": 127,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 128,
+"season": 1,
+"season_ep": 128,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 129,
+"season": 1,
+"season_ep": 129,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 130,
+"season": 1,
+"season_ep": 130,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 131,
+"season": 1,
+"season_ep": 131,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 132,
+"season": 1,
+"season_ep": 132,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 133,
+"season": 1,
+"season_ep": 133,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 134,
+"season": 1,
+"season_ep": 134,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 135,
+"season": 1,
+"season_ep": 135,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 136,
+"season": 1,
+"season_ep": 136,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 137,
+"season": 1,
+"season_ep": 137,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 138,
+"season": 1,
+"season_ep": 138,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 139,
+"season": 1,
+"season_ep": 139,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 140,
+"season": 1,
+"season_ep": 140,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 141,
+"season": 1,
+"season_ep": 141,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 142,
+"season": 1,
+"season_ep": 142,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 143,
+"season": 1,
+"season_ep": 143,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 144,
+"season": 1,
+"season_ep": 144,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 145,
+"season": 1,
+"season_ep": 145,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 146,
+"season": 1,
+"season_ep": 146,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 147,
+"season": 1,
+"season_ep": 147,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 148,
+"season": 1,
+"season_ep": 148,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 149,
+"season": 1,
+"season_ep": 149,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 150,
+"season": 1,
+"season_ep": 150,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 151,
+"season": 1,
+"season_ep": 151,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 152,
+"season": 1,
+"season_ep": 152,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 153,
+"season": 1,
+"season_ep": 153,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 154,
+"season": 1,
+"season_ep": 154,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 155,
+"season": 1,
+"season_ep": 155,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 156,
+"season": 1,
+"season_ep": 156,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 157,
+"season": 1,
+"season_ep": 157,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 158,
+"season": 1,
+"season_ep": 158,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 159,
+"season": 1,
+"season_ep": 159,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 160,
+"season": 1,
+"season_ep": 160,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 161,
+"season": 1,
+"season_ep": 161,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 162,
+"season": 1,
+"season_ep": 162,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 163,
+"season": 1,
+"season_ep": 163,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 164,
+"season": 1,
+"season_ep": 164,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 165,
+"season": 1,
+"season_ep": 165,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 166,
+"season": 1,
+"season_ep": 166,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 167,
+"season": 1,
+"season_ep": 167,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 168,
+"season": 1,
+"season_ep": 168,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 169,
+"season": 1,
+"season_ep": 169,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 170,
+"season": 1,
+"season_ep": 170,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 171,
+"season": 1,
+"season_ep": 171,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 172,
+"season": 1,
+"season_ep": 172,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 173,
+"season": 1,
+"season_ep": 173,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 174,
+"season": 1,
+"season_ep": 174,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 175,
+"season": 1,
+"season_ep": 175,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 176,
+"season": 1,
+"season_ep": 176,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 177,
+"season": 1,
+"season_ep": 177,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 178,
+"season": 1,
+"season_ep": 178,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 179,
+"season": 1,
+"season_ep": 179,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 180,
+"season": 1,
+"season_ep": 180,
+"aired": "2026-06-02",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 181,
+"season": 2,
+"season_ep": 1,
+"aired": "2026-06-09",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 182,
+"season": 2,
+"season_ep": 2,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 183,
+"season": 2,
+"season_ep": 3,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 184,
+"season": 2,
+"season_ep": 4,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 185,
+"season": 2,
+"season_ep": 5,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 186,
+"season": 2,
+"season_ep": 6,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 187,
+"season": 2,
+"season_ep": 7,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 188,
+"season": 2,
+"season_ep": 8,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 189,
+"season": 2,
+"season_ep": 9,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 190,
+"season": 2,
+"season_ep": 10,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 191,
+"season": 2,
+"season_ep": 11,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 192,
+"season": 2,
+"season_ep": 12,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 193,
+"season": 2,
+"season_ep": 13,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 194,
+"season": 2,
+"season_ep": 14,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 195,
+"season": 2,
+"season_ep": 15,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 196,
+"season": 2,
+"season_ep": 16,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 197,
+"season": 2,
+"season_ep": 17,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 198,
+"season": 2,
+"season_ep": 18,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 199,
+"season": 2,
+"season_ep": 19,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 200,
+"season": 2,
+"season_ep": 20,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 201,
+"season": 2,
+"season_ep": 21,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 202,
+"season": 2,
+"season_ep": 22,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 203,
+"season": 2,
+"season_ep": 23,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 204,
+"season": 2,
+"season_ep": 24,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 205,
+"season": 2,
+"season_ep": 25,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 206,
+"season": 2,
+"season_ep": 26,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 207,
+"season": 2,
+"season_ep": 27,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 208,
+"season": 2,
+"season_ep": 28,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 209,
+"season": 2,
+"season_ep": 29,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 210,
+"season": 2,
+"season_ep": 30,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 211,
+"season": 2,
+"season_ep": 31,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 212,
+"season": 2,
+"season_ep": 32,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 213,
+"season": 2,
+"season_ep": 33,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 214,
+"season": 2,
+"season_ep": 34,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 215,
+"season": 2,
+"season_ep": 35,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 216,
+"season": 2,
+"season_ep": 36,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 217,
+"season": 2,
+"season_ep": 37,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 218,
+"season": 2,
+"season_ep": 38,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 219,
+"season": 2,
+"season_ep": 39,
+"aired": null,
+"status": "unconsulted",
+"witness": null,
+"novel_chapters": "unknown",
+"beats": ""
+},
+{
+"ep": 220,
+"season": 2,
+"season_ep": 40,
+"aired": "2026-11-10",
+"status": "unconsulted",
+"witness": "W-06",
+"novel_chapters": "unknown",
+"beats": ""
+}
+]
+}

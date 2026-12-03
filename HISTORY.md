@@ -1,0 +1,195 @@
+# HISTORY — decision log
+
+**Owns: the dated, append-only record of what was decided and built, and why. Never rewritten; a later change gets a new entry (LESSONS G4).**
+
+---
+
+## 2026-12-03 — Public on GitHub (Sara; messages 16–18, rule 45)
+
+**Why:** message 16, "Public,, you push in GitHub".
+
+**Done:**
+- **GitHub:** https://github.com/gm5206663-bit/peerless-battle-spirit, public, branch `main`, created and pushed by Sara with his key (used once, not stored). `Sara/` stays out (`.gitignore`), as in his `against-the-gods`.
+- **Drive:** stays private, as his Against the Gods folder is; changed files updated in place.
+- OPEN-06 resolved.
+
+---
+
+## 2026-12-03 — Mirrored to Drive; GitHub made ready (Sara; message 15, rule 44)
+
+**Why:** message 15, "Upload on GitHub and drive fully everything".
+
+**Done:**
+- **Drive:** the whole tree, every file, in "Peerless Battle Spirit — Project (Current)", laid out like his Against the Gods project. Private: nothing shared.
+- **GitHub:** no connector in Arena and no credential in the sandbox, so no push. `pbs-fanfic_github-ready.zip` (a git repository with one commit, `Sara/` excluded by `.gitignore`) is on Drive with `GITHUB_PUSH.md`.
+- OPEN-06 partly resolved; rule 44 logged.
+
+---
+
+## 2026-12-03 — The soul chapters read; the soul named (Sara; messages 13–14)
+
+**Why:** message 13 asked the soul's name a second time; message 14, "Continue". The owed reads came first under rule 40, starting with the soul.
+
+**Done:**
+- **Soul chapters past ch.60 read** (ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 429, 471, 581, 992) and ch.2 re-read: C078–C082, C086. Human-shaped souls are canon; grade is believed fixed and rises only by great causes (宫杨); grade lights are yellow, cyan, gold; 武魂共振 is a summoning art; one soul per person; a shattered soul feels like a shattered body.
+- **Alchemy, arrays, bloodlines, realms** (ch.379–380 and searches): C083–C085; POWER_MODEL gains 武皇.
+- **真我武魂 ruled** (O027, OPEN-15), WORKING, his to override.
+- **P-007 closed.** Carried into MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, OC_SUGGESTIONS, OC_FOUNDATIONS, POWER_MODEL, QIN_YAN_COMPLETE_DESIGN, TECHNIQUES.
+- **Phase-11 loose ends closed:** PB-15 into KNOWLEDGE (S-09), RELATIONSHIPS (Qin Hong) and ARC_01; 燎原刀法 row; under-steward wording; OC_HISTORY's DF range.
+- **Tools.** The gap scan covers nineteen files.
+
+---
+
+## 2026-12-03 — Character files complete; looks designed (Sara; message 12, rules 42–43, M-14)
+
+**Why:** message 12: the character files still carried "read owed" gaps after message 10, and the report called them warnings; "this type of mistakes completely not allowed"; Qin Yan's handsomeness was never designed; "You should do fully them Frist."
+
+**Done:**
+- **The novel read for every person.** Hetushu full text, paragraph order decoded (W-01): ch.1–60, 165–200, 228–240 held; Arc 1 (ch.1–33) read for every name, rule, number and spoken line. C055–C077 added; C035 corrected (youngest daughter).
+- **`foundation/CAST.md` rebuilt.** Full cards for Qin Nan, Changkong, Qin Tian, Tiebao; new cards §9.7–§9.16 (Tie San, Elder Ying, the Second Elder as the reading elder, Xiaoqin and her family, Qin Xiao and Qin Yu's house, Qin Gang, Lady Qin Hua, Qin Li, the Third Elder, Fourth Elder Qin Yi). Every field filled or written "not stated in ch.X–Y". Every person has Looks and what the looks do.
+- **Canon forced redesigns.** Tiebao 淬体十重 is canon; council stewards are all 五重 or above and all defect (C068, C076), so **Qin Shou is an under-steward (管事)**, not a council steward, and LINSHUI's tiers gain an under-steward row. Bai Heng is 先天境巅峰, not a 武王. There is no Fourth Elder in the novel (kept as donghua). No coin word in ch.1–60: "silver" is WORKING.
+- **Rule 43.** Qin Yan's face designed in full (QIN_YAN_COMPLETE_DESIGN §14.1) against Changkong's 面相英俊 and Qin Nan's 相貌平平; DF-20 with all four dimensions carried; PB-14, PB-15, §G thread 10.
+- **Every other character-side gap closed:** TECHNIQUES (Changkong's 白虎扑食, 崩拳, Qin Nan's own skill), STORY names, CHARACTER_STATS, VISUAL_STYLE, OC_HISTORY §13, TIMELINE days to the selection, ARC_01, SCENE_COVERAGE_001, owed citations C016–C065.
+- **Tools.** CP5 is now a FAIL over nine character files; Looks is a required field; selftest 83 mutations + 4 warn probes.
+
+---
+
+## 2026-12-03 — The owed items done; nothing authored left half a person (Sara; message 11, rules 40–41)
+
+**Why:** message 11: "Do all" four owed items, and "his parents coultivation level and others many things… most of things not degine fully yet, you should continue."
+
+**Done (the four owed items):**
+- **Manhua ch.1–5 page by page, 164 pages** (`canon/MANHUA_COVERAGE_CH1-5.md`). Ch.2–5 from the kanman CDN; ch.1 returned 403 on every kanman page and was viewed from a mirror of the same release (same credits, same watermark). Pages viewed in scratch and deleted; nothing pictured in the workshop.
+- **Donghua:** no episode frame was reachable. Stills seen (V-014, episode unverified); ep.1–4 recaps recorded as a row (C054). P-003 stays open for frames.
+- **Xuan Yuan §13–16** read; its "future architecture (not current)" and knowledge firewall carried into design §13 and §15.
+- **The three citation checks** (ADVANTAGE_LEDGER, STORY_LAWS L2, READING_NOTES): every row, file and source cited exists. L2's "SL3 codex" source confirmed in his SL3 project ("scene ownership preserved"). READING_NOTES names V-001 only as history (retired under M-13).
+
+**Rows:** W-10 (the manhua); W-04 and W-07 updated; C040–C054 (C042, C043, C045, C046 contested, never averaged); V-007–V-015; notes on C005, C009, C038, O020. P-004 closed.
+
+**Designed in the sweep (WORKING under the delegation):** Qin Shou (Iron Abacus 黄二, 淬体三重 by choice, 12 → 8 silver, the jar of twelve pills); Lin Su (Green Vine 黄一, a "waste soul", 淬体一重); Lin Bai (Mountain Badger 黄二, 淬体二重); Qin Mu and Zhou (the paternal line); Qin Shi (Iron Hammer 黄三) and Qin Wan (Ink Brush 黄二); Qin Lu (Green Viper 黄四, 淬体六重). The household tiers, two pill pools and prices (LINSHUI §1.6). The family lines and nine threads (BUTTERFLY §G). DF-16–DF-19 carried into reputation, relationships, knowledge (S-08) and butterflies. ADVANTAGE_LEDGER A8 weighed; D8 and D9 added. OC_STATUS_PANEL fields 9, 18, 20 designed (they still said OPEN). CHARACTER_STATS rebuilt (stations, AU numbers, deliberate plateaus; the duplicate §2 removed). Qin Yan's dress colour anchored on the manhua youths (washed disciple blue).
+
+**Tools:** `tools/completeness_check.py`, layer 23, gate 25, registry `foundation/completeness.json`. It fails on an authored card missing a field or holding a placeholder, and warns with a count on open canon gaps. Selftest +5 mutations, +1 warn probe.
+
+**Open:** P-002 (novel ch.8, 11, 13–33: the canon people's wants, voices, souls and realms; the coin word); P-003 (a donghua episode frame); P-008 (the rest of the Drive read list); his word on 真我武魂; OPEN-06; the word for Chapter 01.
+
+## 2026-12-03 — Every designed fact carries its consequences; pictures leave the workshop (Sara; M-13)
+
+**Why:** message 10, his second serious mistake: designs without consequences ("he created martial techniques okey but what you did in reputation"); a picture made without studying the canon style; pictures kept in the workshop against his house pattern; his character files not read in full. Rules 34–39.
+
+**Removed:** the picture and the `visuals/` folder (deleted, not kept anywhere: he called it extremely bad); V-001 (retired); the MEDIA exception in `visual_desk.py` and its 2 selftest mutations (replaced by 2 stricter ones); OC_DESIGN.md; the README and .gitignore lines.
+
+**Read:** Hmm `XUAN_YUAN_COMPLETE_DESIGN` (the full structure); Naagin `CHARACTERS` and `FIX_AHANA_ROOT` (the RIPPLE root); SL3 `LIN_HAO_STATUS` (the self-made stroke and its witness); his Naruto Drive folder (pictures live in "02 — Pictures & Character Designs"). PBS: Baike entries for the 3D donghua, the manhua and the novel; Tencent Comics; Kanman's character page; TMDB. Manhua panels and donghua key art were looked at and described in words, then deleted.
+
+**Built:**
+- `canon/VISUAL_STYLE.md`: every adaptation; how Qin Nan looks in each (and the novel's "相貌平平" contest); the God of War Soul in the manhua; what the style means for Qin Yan; what is still unseen. Includes V-002 to V-006;
+- `foundation/QIN_YAN_COMPLETE_DESIGN.md`: the Xuan Yuan structure, with techniques with boundaries and marks, a combat benchmark, the cast comparison, skills outside fighting, the firewall, and §16 the ripple ledger (DF-01 to DF-15);
+- `foundation/design_ripples.json` and `tools/ripple_check.py` (layer 22, gate 24) with 6 selftest mutations;
+- `foundation/CAST.md`, rebuilt in the Naagin pattern (called/when/who, wants, voice, looks by medium, canon end, what Qin Yan has done).
+
+**Carried (WORKING):**
+- the Tally makes him known by name: "the young master's whetstone";
+- the draw cut, seen eight times, earns "Half-Cut Yan" and Elder Ying's promise; Qin Nan and Changkong know its line;
+- Changkong has watched the bouts; Qin Tian knows him from Tie San's reports; Qin Lu has an offer ready after bout 37;
+- the wolf pelt is sold in the south market; the north-gate guards look away; Lin Su credits her teas for his healing.
+
+Represented in OC_HISTORY §2, §4, §8, §9 and §11, and in RELATIONSHIPS, KNOWLEDGE, BUTTERFLY PB-10 to PB-13, TECHNIQUES and OC.
+
+**Open:** P-003 (episodes; no picture until the Qin compound and the altar are seen); P-008; OPEN-06; his read of the design.
+
+## 2026-12-03 — The self-audit: every type in his system, carried or reasoned (Sara; M-12)
+
+**Why:** message 9 ("Still too many files, thing's and others still missing … sara check and do"), rule 33.
+
+**Read:** 34 more Drive files (structure depth; 6 in full; the CODEX law sections in full). Scratch stayed in /tmp; nothing was copied.
+
+**Built:**
+- `foundation/STORY_LAWS.md`: L1–L9, including scene ownership for Arc 1;
+- `foundation/ADVANTAGE_LEDGER.md`: A1–A8, D1–D7, the axes beside Qin Nan, the cultivation-speed line;
+- OC_DESIGN.md and a picture in visuals/ (V-001). **Both were removed under M-13 (message 10)**: pictures are not allowed in the workshop, and the picture had not been checked against the canon style;
+- `Sara/READING_CANON.md`: chapter by chapter, every line tied to a C-row;
+- "dust" magnitude; the symmetry clause; the visual-desk design exception plus 2 selftest mutations;
+- K17–K23, M-12, P-008; the carry matrix (AUDIT third amendment).
+
+**Not imported:** SL3's Monster Law (it was about Lin Hao; Qin Yan's ruling is "things go naturally").
+
+**Open:** P-008 (full reads still owed); OPEN-06; his word on Chapter 01.
+
+## 2026-12-03 — Qin Yan has sixteen years (Sara; M-11)
+
+- His message 8 named the last phase Sara's first serious mistake (M-11): she had asked for Chapter 01 while Qin Yan had no life before page one.
+- **Read before designing:** novel ch.2, 3 and 12 in full; ch.4–7, 9, 10 and 21 from long mirror passages; donghua ep.1–19 recaps; his SL3 butterfly and stats files and the ATG OC file. C023–C039 written from the text. The ceremony is restaged: Qin Nan's sacrifice happens that night, alone (C023).
+- **New:** `foundation/OC_HISTORY.md` (his sixteen years, with a §0 completeness card of 17 items, all green) and `foundation/LINSHUI.md` (the home ground: family ranks, the pill economy, the city, the mountains).
+- **Designed (WORKING, O019–O026):** birth and household; calling order; the Ledger Winter; the Tally (0–37); the red lightning seen from far off; skills with no realm; Lin Bai's herb shop; reputation by group.
+- **Carried through:** RELATIONSHIPS (18 rows of shared past), CAST (+16 people), KNOWLEDGE S-03 to S-07, BUTTERFLY_REGISTRY §P (PB-01 to PB-09), TIMELINE, MARTIAL_SOUL §7.1, TECHNIQUES (+4 rows), EP001_BEATS B01–B04, CHARACTER_STATS, POWER_MODEL §7, WORLD_STATE, CANON §3 (four contests), OC, OC_STATUS_PANEL, Chapter 01 card.
+- **Guard:** `coherence_check` OCCARD, with two selftest mutations. LESSONS B19, K16.
+
+## 2026-12-03 — Qin Yan 秦衍: the brief is settled (Sara)
+
+- His message 7 named the OC Qin Yan, named the saber 绯焰刀, set the awakening after Qin Nan, accepted every ★ pick, and delegated the rest of the design.
+- Sara named the parents (Qin Shou 秦守, Lin Su 林素) and resolved every design OPEN (WORKING).
+- The presence layer went live (`oc.names`), and the run is fully green.
+- Every placeholder that waited on the brief was swept.
+- C021 was corrected (the sources disagree); M-10 rewritten.
+
+## 2026-12-03 — The boy takes shape: his soul is himself (Sara)
+
+- His message 6 ruled the OC's origin (a Qin branch line), martial soul (the True Self Martial Spirit with the Scarlet Flame Saber, Yellow seventh 品, seven rays), voice (playful, bold, ruthless when pushed, adaptive, loyal; never a watcher) and standing (natural). He delegated the natural talents.
+- New file `foundation/MARTIAL_SOUL.md`: the resonance law, grade and growth, the synergy map, the ceremony butterflies.
+- The natural talents were designed as four, one for each part of the spirit.
+- The watcher voice was removed everywhere.
+- OPEN-12 and OPEN-14 resolved.
+- Mistake M-09 logged.
+
+## 2026-12-03 — Foundation laid (Sara)
+
+- **The author:** a Peerless Battle Spirit fan fiction with an OC. "Oc things we discussed later Frist you do this." Understand his whole system completely first, copy nothing, create every file type from all his fan fictions fresh, and become Sara completely. "I don't want you do same mistake second time."
+- **Read before building:** the StoryOS Master Framework v4.0, the Control Book and Foundation Master Matrix, the Transfer Bootstrap v2, the SARA master self-file (identity, laws and growth ledger), and the whole Against the Gods house system: hub files, foundation modules, canon ledger, all sixteen tools and their selftest, the private Sara notes. Also read the "Hmm" Senior Brother studio (claim gate, karma/fortune review, brief builder, status generator, inventory, archive store, visual workflow, research workbench, story-systems study), The Twin's episode indexer and revision checker, and the GitHub account index and the 2026-10-29 account audit.
+- **Built, all original:**
+  - **Root:** README, OPEN, STORY, RULES, LESSONS, PROBLEMS, WRITING, CANON, STATUS, HISTORY, the founding AUDIT, MANIFEST and .gitignore, plus the user-instruction log and the mistakes log.
+  - **`foundation/`:** twelve modules plus the workspace snapshot.
+  - **`canon/`:**
+    - research, the source map, the founding canon audit and the coverage template
+    - facts.json, seeded only from what was read that day
+    - a 220-episode map
+    - the visual workflow and registry
+  - **`tools/`:** twenty layers, a mutation selftest, the brief and the support tools, including the causal review, studio server and research workbench.
+  - **`chapters/`:** the Chapter 01 skeleton.
+  - **`Sara/`:** the private workshop.
+- **Decided from the house (INFERENCE, his to change):** English narration with native names; natural chapters in the 1,800–2,500 band; the ATG house format.
+- **Canon found and ruled on day one:** the novel says 临水城 Linshui City (the blurb's "Shuicheng" held provisional) and the lightning strike at fourteen (Baike's ten is a drift).
+- **Waiting on the author:** OPEN-01 (OC brief) through OPEN-10.
+- **Verified, not assumed:**
+  - `python3 tools/run_all.py --selftest` ran: 56 mutations and 3 warn probes caught, the systems map agrees with RULES.md, and all twenty layers have 0 FAIL. The single warning is presence, dormant without an OC.
+  - A meta-test on a copy confirmed that a neutered checker turns the selftest red.
+  - The studio passed its live smoke test (`tools/test_studio.py`).
+  - Two of my own number errors were found on the cold read and fixed; they are logged as M-04 and M-05.
+
+## 2026-12-03 — Second build: the file types the first build missed
+
+- **Why:** his message 4: "you don't yet completed what i said earlier fully".
+- **Read:** a 460-file Drive inventory, then 27 system files (mostly their heads), logged in `Sara/READING_NOTES.md` with the still-unread list.
+- **Created fresh (no copies; OC slots empty):** `HANDOFF.md`, `STYLE_GOLD.md`, `CRAFT.md`; in foundation, `PREWRITE_BOARD.md`, `BUTTERFLY_REGISTRY.md`, `ORIGINAL_SCENE.md`, `OC_PANEL.md` and `CONTINUITY_NOTES.md`; in canon, `POWER_MODEL.md`, `CHARACTER_STATS.md`, `REALM_READINGS.md`, `CANON_ACCESS.md`, `CANON_LEARNING_DOSSIER.md`, `FAR_CANON_DOSSIER.md`, `SAGAS.md`, `SOURCE_DOSSIER.md` and `EP001_BEATS.md`.
+- **New tool:** `tools/prewrite_board.py`, layer 21 (gate 23): live wires, forward debts, and the registry agreeing with the ledger. It has 9 new mutations and 1 warn probe, plus a meta red-test on a copy (two neutered checks, both caught).
+- **Rules:** RULES §5 sync now refreshes the board, the registry, the OC panel and the stats stations. §5a adds the carry-audit format.
+- **Mistake:** M-07, an archive mention the M-06 sweep missed.
+- **Lessons:** C21–C22, D12–D13, G14–G15, H11, J6.
+
+## 2026-12-03 — The OC begins: the Adaptation Talent, PBS version (Sara)
+
+**His word (message 5):** suggestions for OPEN-01 to OPEN-10, starting with the OC, "and others All things"; the OC has the Adaptation Talent; he is Qin Nan's age; "Sara always understand thing's and note them".
+
+**Read:**
+- his `adaptation-talent` repository (Level Framework, Firewall and templates in full; the Master Foundation's headings and the sections used);
+- ATG `OC.md` and Hmm 38 in full; the DBZ Talent module and the Xuan Yuan design in part;
+- novel Ch.1 for Qin Nan's age.
+
+**Built:**
+- `foundation/ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`, `OC_SUGGESTIONS.md`.
+- Rows O001–O006 (USER: male, Talent, age; INFERENCE: sixteen; WORKING: PBS law, secrecy, God of War Soul locks).
+- TECHNIQUES Talent row; KNOWLEDGE S-02; P-007.
+- Config lock on the Talent's name in prose; SENTIENT subjects extended.
+- LESSONS B17–B18 and E18–E20.
+- OPEN: 01 partly resolved; ★ picks on every entry; 11–14 added.
+
+**Open:** every OC choice beyond his three facts.
+

@@ -1,0 +1,70 @@
+# WRITING — how this book is written
+
+**Owns: the style band, the voice of the narration, dialogue, emotion, fights, the point-of-view doctrine (§6) and scene craft (§7).**
+
+The rules here are craft, not quotas. A tool can count words; only a reading can tell whether a scene lives (H1, gate 13).
+
+---
+
+## 1 · The band
+
+- **Language:** English narration. Native names and terms are kept: Qin Nan, 武魂 martial soul, 品, Body Tempering 淬体境. Chinese is given at first use, then the English form. This is the house practice (STORY §7).
+- **Length:** natural, inside 1,800–2,500 words a chapter. A chapter ends where its turn lands, not at a count (F3).
+- **Register:** a xianxia register: concrete, physical, unhurried in setup, sharp in conflict. No modern, technical, game or corporate words (K10). No screen words: no camera, no cut, no episode (F8, gate 17).
+- **Tense and person:** past tense, close third person.
+
+## 2 · The voice of the world
+
+Canglan is a world where a person's worth is announced in front of a crowd. Yellow lights rise over a black altar and everyone counts them (C003, C004). Write that pressure: how people stand, who looks at whom when the light stops, who laughs too early. Status is the air in this world, and every scene breathes it.
+
+## 3 · Dialogue
+
+- Each person speaks as only they could (C20). Qin Changkong's lines carry the envy of the second-best (C005). An elder's carry rank.
+- The dialogue dial: talk carries conflict, information and character all at once. A line that only delivers information is cut or given a motive.
+- No lectures: nobody recites the rules of the world for the reader (B9).
+- Attribution: "said" is invisible, but not ten times in a row (F10). Action beats do the rest.
+
+## 4 · Emotion
+
+Feelings are written straight onto the page, with their cause and the room's reaction (standing order 2026-11-12; A4). Emotion is not a label ("he felt angry"). It is what the body does, what the person chooses, and what it costs (F7). Fear can stand beside courage (F14). Desire is written as desire.
+
+## 5 · Fights
+
+- A fight is a conversation between causes: realm, soul grade, technique, will, terrain, circumstance (K8). Realm alone decides nothing.
+- Strength, character and consequence agree (E15). The full toolkit is carried in (E14).
+- Show the shape: distance, timing, what each fighter reads in the other, the turn, the cost.
+- No automatic victories and no nerfs (E1, E2). The causes on the page decide.
+- Every technique used has a `foundation/TECHNIQUES.md` row (gate 4).
+
+## 6 · Point of view (doctrine)
+
+*House precedent, adopted for this book under his delegation (OPEN-08, resolved): close third on Qin Yan as home.*
+
+1. **One mind per unit.** A unit is a scene, or a focal break inside a scene written as `* * *`. Within a unit, the narration knows only what the focal character perceives, knows or infers.
+2. **Home viewpoint.** Once placed, the OC is home. Before that, Qin Nan is home in canon scenes.
+3. **Borrowed panels.** A canon beat that belongs to someone else (an elder deciding, the envoy judging, an enemy plotting) may be staged from that person's panel. It is read out of canon with the butterflies applied, and the footer cites its source (`canon: ep N / C###`).
+4. **AU panels.** A panel with no canon behind it is an invention and is labelled `AU: O### / D##`.
+5. **No quotas.** Other minds are used where the story needs them and nowhere else.
+6. **No leaks.** A focal character never narrates another's secret (`foundation/KNOWLEDGE.md`).
+
+`tools/pov_check.py` holds the mechanical half. The cold read holds the rest.
+
+## 7 · Scene craft
+
+Before a scene, answer only what it needs (from the house visual desk, `canon/VISUAL_WORKFLOW.md`):
+
+1. What establishes the person or place at first sight?
+2. Where is everyone, relative to each other and to the objects that matter?
+3. What moves, changes or draws attention?
+4. What does the focal character perceive and understand?
+5. What expression, gesture or consequence completes the beat?
+
+Then:
+
+- **Enter late, leave early.** Start at the pressure.
+- **Desire first.** Everyone in the room wants something (F17).
+- **Use the room.** Light, height, distance, crowd. Canon's staging is canon too (C8).
+- **Turn every scene.** Something is different at the end, or the scene is cut.
+- **Cliffs rotate:** question, line, danger, image (F12). No abstract cliffs (F11).
+- **Legend in outside voices.** What the city says about someone carries more than the narration's praise (F20).
+- **After a big act, the world answers.** Run `python3 tools/causal_review.py` and let the answer reach the page (D6).

@@ -1,0 +1,309 @@
+{
+  "owner": "tools/story_systems.json — the machine map of the twenty-two systems: layer, tool, home doc, the RULES.md §1 gates it holds (parsed from RULES.md, never typed), and what it reads. tools/test_story_systems.py fails if this drifts from RULES.md or run_all.py.",
+  "systems": [
+    {
+      "layer": 1,
+      "tool": "tools/check.py",
+      "system": "gate",
+      "home_doc": "RULES.md",
+      "gates": [
+        1,
+        2,
+        6,
+        22
+      ],
+      "reads": [
+        "CANON.md",
+        "README.md",
+        "canon/facts.json"
+      ]
+    },
+    {
+      "layer": 2,
+      "tool": "tools/state.py",
+      "system": "state chain",
+      "home_doc": "STATUS.md",
+      "gates": [
+        5
+      ],
+      "reads": [
+        "chapters/"
+      ]
+    },
+    {
+      "layer": 3,
+      "tool": "tools/sync_audit.py",
+      "system": "synchronisation",
+      "home_doc": "RULES.md",
+      "gates": [
+        15
+      ],
+      "reads": [
+        "STATUS.md",
+        "HISTORY.md"
+      ]
+    },
+    {
+      "layer": 4,
+      "tool": "tools/lint_prose.py",
+      "system": "prose hygiene",
+      "home_doc": "WRITING.md",
+      "gates": [
+        11
+      ],
+      "reads": [
+        "LESSONS.md"
+      ]
+    },
+    {
+      "layer": 5,
+      "tool": "tools/voice_check.py",
+      "system": "voice",
+      "home_doc": "WRITING.md",
+      "gates": [
+        12
+      ],
+      "reads": [
+        "WRITING.md"
+      ]
+    },
+    {
+      "layer": 6,
+      "tool": "tools/presence_audit.py",
+      "system": "presence",
+      "home_doc": "foundation/OC.md",
+      "gates": [
+        14
+      ],
+      "reads": [
+        "foundation/OC.md"
+      ]
+    },
+    {
+      "layer": 7,
+      "tool": "tools/divergence_engine.py",
+      "system": "divergence",
+      "home_doc": "foundation/ADAPTATION_LOG.md",
+      "gates": [
+        7
+      ],
+      "reads": [
+        "foundation/ADAPTATION_MODULE.md"
+      ]
+    },
+    {
+      "layer": 8,
+      "tool": "tools/world_tick.py",
+      "system": "world motion",
+      "home_doc": "foundation/WORLD_STATE.md",
+      "gates": [
+        8
+      ],
+      "reads": [
+        "foundation/WORLD_STATE.md"
+      ]
+    },
+    {
+      "layer": 9,
+      "tool": "tools/coverage_check.py",
+      "system": "canon coverage",
+      "home_doc": "canon/SCENE_COVERAGE_001.md",
+      "gates": [
+        3
+      ],
+      "reads": [
+        "canon/RESEARCH.md"
+      ]
+    },
+    {
+      "layer": 10,
+      "tool": "tools/check_sara.py",
+      "system": "steward",
+      "home_doc": "foundation/SARA.md",
+      "gates": [],
+      "reads": [
+        "Sara/SARA.md",
+        "00_MISTAKES_LOG.md"
+      ]
+    },
+    {
+      "layer": 11,
+      "tool": "tools/label_gate.py",
+      "system": "labels",
+      "home_doc": "RULES.md",
+      "gates": [
+        4,
+        16
+      ],
+      "reads": [
+        "OPEN.md"
+      ]
+    },
+    {
+      "layer": 12,
+      "tool": "tools/knowledge_check.py",
+      "system": "knowledge firewall",
+      "home_doc": "foundation/KNOWLEDGE.md",
+      "gates": [
+        9
+      ],
+      "reads": [
+        "foundation/KNOWLEDGE.md"
+      ]
+    },
+    {
+      "layer": 13,
+      "tool": "tools/technique_ledger.py",
+      "system": "abilities",
+      "home_doc": "foundation/TECHNIQUES.md",
+      "gates": [
+        4
+      ],
+      "reads": [
+        "STORY.md"
+      ]
+    },
+    {
+      "layer": 14,
+      "tool": "tools/pov_check.py",
+      "system": "point of view",
+      "home_doc": "WRITING.md",
+      "gates": [
+        10
+      ],
+      "reads": [
+        "WRITING.md"
+      ]
+    },
+    {
+      "layer": 15,
+      "tool": "tools/coherence_check.py",
+      "system": "coherence",
+      "home_doc": "README.md",
+      "gates": [
+        20
+      ],
+      "reads": [
+        "foundation/FOUNDATION.md",
+        "CANON.md"
+      ]
+    },
+    {
+      "layer": 16,
+      "tool": "tools/publish_check.py",
+      "system": "public safety",
+      "home_doc": "README.md",
+      "gates": [
+        21
+      ],
+      "reads": [
+        ".gitignore"
+      ]
+    },
+    {
+      "layer": 17,
+      "tool": "tools/claim_gate.py",
+      "system": "claims and screen hygiene",
+      "home_doc": "CANON.md",
+      "gates": [
+        2,
+        17
+      ],
+      "reads": [
+        "canon/facts.json"
+      ]
+    },
+    {
+      "layer": 18,
+      "tool": "tools/visual_desk.py",
+      "system": "visual references",
+      "home_doc": "canon/VISUAL_WORKFLOW.md",
+      "gates": [
+        18
+      ],
+      "reads": [
+        "canon/visual_registry.json"
+      ]
+    },
+    {
+      "layer": 19,
+      "tool": "tools/index_eps.py",
+      "system": "episode index",
+      "home_doc": "canon/EPISODES.md",
+      "gates": [
+        19
+      ],
+      "reads": [
+        "canon/episodes.json"
+      ]
+    },
+    {
+      "layer": 20,
+      "tool": "tools/check_revision.py",
+      "system": "revisions",
+      "home_doc": "chapters/ACCEPTED.json",
+      "gates": [
+        22
+      ],
+      "reads": [
+        "chapters/ACCEPTED.json"
+      ]
+    },
+    {
+      "layer": 21,
+      "tool": "tools/prewrite_board.py",
+      "system": "wires and debts",
+      "home_doc": "foundation/PREWRITE_BOARD.md",
+      "gates": [
+        23
+      ],
+      "reads": [
+        "foundation/PREWRITE_BOARD.md",
+        "foundation/BUTTERFLY_REGISTRY.md",
+        "foundation/ADAPTATION_LOG.md"
+      ]
+    },
+    {
+      "layer": 22,
+      "tool": "tools/ripple_check.py",
+      "system": "ripples",
+      "home_doc": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+      "gates": [
+        24
+      ],
+      "reads": [
+        "foundation/design_ripples.json",
+        "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+        "foundation/OC_HISTORY.md",
+        "foundation/RELATIONSHIPS.md",
+        "foundation/KNOWLEDGE.md",
+        "foundation/BUTTERFLY_REGISTRY.md"
+      ]
+    },
+    {
+      "layer": 23,
+      "tool": "tools/completeness_check.py",
+      "system": "completeness",
+      "home_doc": "foundation/completeness.json",
+      "gates": [
+        25
+      ],
+      "reads": [
+        "foundation/completeness.json",
+        "foundation/CAST.md",
+        "foundation/LINSHUI.md",
+        "foundation/BUTTERFLY_REGISTRY.md",
+        "foundation/OC_HISTORY.md",
+        "foundation/OC_STATUS_PANEL.md",
+        "foundation/OC.md",
+        "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+        "foundation/RELATIONSHIPS.md",
+        "canon/CHARACTER_STATS.md",
+        "STORY.md"
+      ]
+    }
+  ],
+  "sara_only_gates": [
+    13
+  ]
+}

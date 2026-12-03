@@ -1,0 +1,116 @@
+# OC — Qin Yan 秦衍
+
+**Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
+
+<!-- SYNC: Chapter 00 -->
+
+> **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
+>
+> **The author (message 6):** origin "Qin family branch line" · "His Martial Spirit is fundamentally himself, armed with his Scarlet Flame Saber., it's part of martial soul" · "Completely not watcher not even once, Playful,bold, ruthless (when you know angery and push), adaptive, extremely loyal" · "No fix like this, things go naturally"
+>
+> **The author (message 7):** selected "秦衍 Qin Yan" · selected "绯焰刀" · "After Qian Nan" · selected "Yes, all ★ picks" · "Sara you degine properly everything accordingly to everything (canon,my fen fictions, experience and others All things possible) … others you need to yourself."
+
+## Profile
+
+| Line | Value | Label | Row |
+|---|---|---|---|
+| Name | **Qin Yan 秦衍** (衍: to unfold, to evolve) | USER | O014 |
+| Sex | male | USER | O001 |
+| Age at entry | sixteen at the awakening ceremony, the same age as Qin Nan | USER + INFERENCE | O002, O003 |
+| Origin | a branch line of the Qin family, Linshui City | USER | O007 |
+| Father | **Qin Shou 秦守**, branch-line steward, alive: under-steward (管事) of the outer accounts, below the council's 执事 (C076; CAST §9.1). He keeps the family's outer accounts, is squeezed by the Great Elder's line (C019), and bows when he must. That bow is his son's wound | USER (★) + WORKING (name) | O017, O018 |
+| Mother | **Lin Su 林素**, a herbalist's daughter, alive. The house smells of medicine, and Qin Yan grew up knowing herbs by smell | USER (★) + WORKING (name, alive) | O017, O018 |
+| Bloodline / constitution | none special; Qin stock | USER (★) | O017 |
+| Adaptation Talent | innate from conception; non-sentient; never named in-world | USER + WORKING | O001, O004, O005 |
+| Martial soul | **True Self Martial Spirit**: himself in martial form, human-shaped, armed with **the Scarlet Flame Saber 绯焰刀**, which is part of the soul (`MARTIAL_SOUL.md`) | USER | O008, O009, O015 |
+| Soul grade | Yellow seventh 品; seven yellow rays | USER | O009 |
+| Element | none fixed; the saber carries the scarlet flame | USER + WORKING | O009, O013 |
+| Natural talents | bone root · saber sense · fire affinity · combat instinct | WORKING (delegated) | O012 |
+| Entry | native, no foreknowledge. The ceremony morning; he awakens **after Qin Nan** | USER + WORKING | O016, OPEN-04 |
+| Power law | house law: no ceiling, nothing absolute, both ways | WORKING (delegated) | OPEN-05 |
+| Standing beside Qin Nan | no fixed rule: "things go naturally" | USER | O011 |
+| Pairing | none in Arc 1; grows from the page | USER (★) | O017 |
+| Sixteen years | born in the Shou branch yard, a few months after Qin Nan; the Tally with Qin Nan (0–37); the Ledger Winter; the red lightning seen from afar; a demon wolf at fifteen. Full life in `OC_HISTORY.md` (card green) | WORKING | O019–O023 |
+| Skills at entry | no realm; Wood-Cleaving Saber and Drifting Step (low-grade, major); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
+| Reputation at entry | loud branch brawler who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; nobody expected more than Yellow second or third | WORKING | O026 |
+
+## Appearance (★ accepted, O017; each feature derived from a cause, E11)
+
+Complete design, including his look in PBS's own visual style: `QIN_YAN_COMPLETE_DESIGN.md` §14 (text only; no picture lives in the workshop, USER rule 36). The canon style it answers to: `canon/VISUAL_STYLE.md`.
+
+| Feature | Value | Derived from |
+|---|---|---|
+| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | bone root; saber work; the Talent's conditioning |
+| Face | strikingly handsome: his mother's strong cheekbones and straight brows, sun-browned, a small bump on the nose from a wooden saber at nine; a quick crooked grin that arrives before his words; when he stops joking, the face goes still and flat. **Full design and what it makes people do: `QIN_YAN_COMPLETE_DESIGN.md` §14.1 (DF-20)** | Lin Su's face (CAST §9.2); his voice: playful, then ruthless |
+| Eyes | dark, with warm brazier-light in them when he laughs | fire affinity |
+| Hair | black, tied back high and roughly with a plain cloth tie, strands escaping | a branch-line boy who trains more than he grooms; the young master wears a crown piece (V-006), he does not |
+| Hands | saber calluses on the right palm, a lighter set on the left | saber sense |
+| Skin | warm to the touch; runs hot in winter; old cuts healed to fine pale lines | fire affinity; the Talent's clean healing (never immunity) |
+| Dress | plain cloth robe with a crossed collar, sleeves tied back for practice; no crown piece, no silver. **Colour WORKING: disciple blue washed to grey-blue, brown leather belt, no gold**, anchored on the manhua youths (V-013) until a donghua frame of branch dress is seen (`canon/VISUAL_STYLE.md` §5.1) | his standing |
+| Presence | a loud warmth that fills a yard, and a cold that empties it when he is pushed | voice law |
+| His spirit | his own shape, larger than him, behind him in seven separate yellow lights, saber in hand (PBS draws souls huge, V-004) | O009 |
+
+## Wants, wound, flaw (★ accepted, O017)
+
+- **Outer want:** a Xuanling place (C012), then up the worlds (C015).
+- **Inner want:** to be strong enough that no one ever bends his people again. The Talent leans where his deepest desire points (`ADAPTATION_TALENT.md` §7).
+- **Wound:** his father, Qin Shou, bowing to the Great Elder's line.
+- **Flaw:** once pushed past joking, he doesn't stop at enough.
+- **Theme (WORKING):** "Fate measures once. Becoming never stops."
+
+## Voice law
+
+**His words (O010):** playful, bold, ruthless (when angered and pushed), adaptive, extremely loyal. **"Completely not watcher not even once."**
+
+| Trait | On the page | Sample (`OC_SUGGESTIONS.md` §5) |
+|---|---|---|
+| Playful | teases, grins first, enjoys the exchange even when it is a fight | "Five? Congratulations. Count slower next time, it'll feel like more." |
+| Bold | acts before he is allowed; treats "impossible" as someone else's opinion | "Impossible? You said that about the last boy too. Watch." |
+| Ruthless when angered and pushed | the joke stops, and he finishes things. Never before the push | "You touched my father. Stand up, so I can do this properly." |
+| Adaptive | changes method mid-fight without losing the grin | "Oh, that's how you do it? Again, then." |
+| Extremely loyal | his people are a line; crossing it is the push | "He's mine to argue with. Not yours." |
+
+Checked in every pass (gate 12).
+
+## Never-list
+
+- Never knows what he can't know (`KNOWLEDGE.md`); no foreknowledge of the novel.
+- Never a watcher, never passive (O010).
+- Never cruel unprovoked; never abandons his own (O010).
+- Never a non-sentient power speaking or deciding for him (E16). The Talent is never named in the prose and never speaks (`ADAPTATION_TALENT.md` §9, §12).
+- His spirit is himself: it never speaks, decides or acts apart from him (`MARTIAL_SOUL.md` §2).
+- Never copies, devours or inherits the God of War Soul (O006).
+- Never nerfed, never auto-victorious (E1, E2); no ceiling the author hasn't locked (E6).
+- Never narrated in modern, technical or game words (K10).
+- Never furniture: present, wanting, acting (E8, E10).
+- Never admires himself in narration; legend builds in other voices.
+
+## Checkpoint state
+
+None in prose yet. The design state is in `OC_STATUS_PANEL.md` (34 rows). The first drafted chapter's footer starts the live state (G1).
+
+## Placed OCs
+
+| OC | Name | Entry | Voice law | Source |
+|---|---|---|---|---|
+| OC-01 | Qin Yan 秦衍 | the Qin awakening ceremony, after Qin Nan (O016) | playful, bold, ruthless when pushed, adaptive, extremely loyal (O010) | his messages 5–7 (O001–O017); Sara's design (O012, O013, O018) |
+
+## The OC's file family
+
+- `QIN_YAN_COMPLETE_DESIGN.md`: the complete character design (house model: Xuan Yuan), with §16 the ripple ledger and `design_ripples.json`.
+- `OC_HISTORY.md`: his sixteen years before page one, and the §0 completeness card.
+- `ADAPTATION_TALENT.md`: the Talent, PBS law.
+- `MARTIAL_SOUL.md`: the True Self Martial Spirit and the Scarlet Flame Saber.
+- `NATURAL_TALENTS.md`.
+- `OC_FOUNDATIONS.md`: the nine-way separation.
+- `OC_STATUS_PANEL.md`: 34 rows.
+- `ADAPTATION_TALENT_LOG.md`: milestones.
+- `OC_SUGGESTIONS.md`: the ruled record and Sara's design notes.
+- `OC_PANEL.md`: the one-screen view.
+
+## Rules for OC material
+
+1. OC content is **ours**: declared as authored and never presented as canon. WORKING rows used in a chapter are named on the card's `STAGING:` line (gate 16).
+2. Every ability, growth step or relationship needs an O-row and a path to being true (gate 4), and every technique a `TECHNIQUES.md` row.
+3. Never less capable than his foundations justify, never automatically victorious. The scene's causes decide.
+4. Voice is checked against the voice law in every pass (gate 12).

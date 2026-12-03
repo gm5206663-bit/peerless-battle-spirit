@@ -1,0 +1,108 @@
+# CANON — how we know it
+
+**Owns: the evidence: what a witness is, which ones we have, what is contested and how it was ruled, what is ours, what was withdrawn, and the index of `canon/`.** The rows live in `canon/facts.json`.
+
+---
+
+## 1 · Witness classes
+
+| Class | What it is | Can prove |
+|---|---|---|
+| **P** | the novel text itself, on the page | events, order, who knows what, wording (when actually read) |
+| **P-R** | production record: release listings, numbering, staff | how and when the work was released; never story |
+| **M** | the donghua or manhua | what a scene looks like and how it moves: faces, costume, rooms, light, blocking, fight shape. Also what happens on screen, when actually viewed |
+| **T** | a translation of a passage | the shape of a line, not the original words |
+| **S** | synopsis, plot record, encyclopaedia summary | beat order and who is present. **Never** dialogue or motive |
+| **E** | encyclopaedic record: realm charts, author and publication data | realms, publication facts (provisional until P confirms) |
+| **D** | distributor blurb | that the work exists |
+| **A** | the author's own rulings and archive | what is **ours** (O-rows). Never canon |
+
+**A summary is not a witness** (C1). Absence from a summary is not evidence of absence. **Independence is by publisher** (C3): two streaming pages copying iQIYI's synopsis are one witness (W-05).
+
+## 2 · The witnesses
+
+| ID | Source | Class | Consulted | Good for |
+|---|---|---|---|---|
+| W-01 | 绝世战魂 novel by 极品妖孽 (Qidian, Shuqi) | P | Ch.1 opening read on the page, 2026-12-03 (partial) | everything on the page |
+| W-02 | Baidu Baike entry | E | read 2026-12-03 | publication data; provisional character data |
+| W-03 | QQ Reading encyclopaedia | S | read 2026-12-03 | world tiers, realm list, factions, beat order |
+| W-04 | the donghua (iQIYI; Sanjie Donghua, Zhonghui Donghua) | M | **not yet viewed** | staging, faces, costume, movement; donghua-span events once viewed |
+| W-05 | official series synopsis (mirrored) | S | read 2026-12-03 | arc beat order |
+| W-06 | episode listings (mirrors) | P-R | read 2026-12-03 | release dates, numbering (provisional) |
+| W-07 | manhua | M | not yet located | staging |
+| W-08 | the author's rulings and archive | A | none yet | O-rows |
+
+Do not claim a witness that was never consulted. When a source is read, its row here and in `canon/facts.json` change in the same pass.
+
+## 3 · Contests and rulings
+
+| Contest | Witnesses | Ruling |
+|---|---|---|
+| The town's name | W-01 临水城 Linshui City (C004) vs W-05 "Shuicheng" in the selection beat. W-05 itself says "Linshui City" for the Beihai siege | **Linshui City** provisionally (novel text; the blurb is self-inconsistent). Re-rule when W-04 is viewed (OPEN-02, OPEN-10) |
+| Qin Nan's age at the lightning strike | W-01 Ch.1 十四岁 (fourteen) vs W-02 Baike 十岁 (ten) | **Fourteen.** The novel's own text governs (C008; C15) |
+| How the God of War Soul wakes | W-02: he sacrifices his own soul at the ceremony. W-03: hidden in him, grows by devouring pills. W-01 ch.2–3 (read in full): that night, alone in his courtyard, he sacrifices the Red Flame Blade with the 献魂术; next morning the soul is Yellow sixth and it devours pills to Yellow seventh. W-09 (ep.1 recap): 是夜, the same night | **Ruled: the novel (C023, C025).** Baike compresses; QQ's "devours pills" is true and comes after the waking (C010 stands, its mechanism now read) |
+| The ceremony age | W-02 Baike: eighteen. W-01 ch.1: his years listed to sixteen, then the ceremony. W-09: the soul lodged "two years before" a strike at fourteen | **Sixteen** (C039, O003) |
+| Qin Nan's self-made saber technique | W-01 ch.1: 中品. W-01 ch.5: power only 低级 | **Not ruled; a contest inside the novel** (C031). The page says "a saber technique of his own" |
+| How Qin Tian pays for the 500 pills | W-01 ch.6: gives up his own monthly allotment for good. W-09 ep.4: trades his past merit | **The novel for the mechanism** (C028); both recorded |
+| Qin Nan's maid or friend | W-09: Xiaoqin 小琴 (maid). W-02: Xiaoqing 小晴 (friend) | **Not merged** (C038) |
+| Original publisher | W-02 Zhangyue/Migu vs W-03 Qidian (and a Qidian page exists) | Not a story contest; both recorded (C001) |
+| Donghua season boundary | W-06 mirrors: "season 1, 180 episodes"; ep 181 airs 2026-06-09 | Provisional: season 2 starts at 181 (C018); confirm on iQIYI (P-003) |
+
+**Standing rule (OPEN-02, resolved under delegation):** record both, rule each contest with the stronger witness for that kind of fact, and never blend.
+
+## 4 · The facts ledger
+
+`canon/facts.json` is the single source of truth. A row:
+
+```json
+{"id": "C009", "claim": "…", "class": "P", "witness": "W-01", "grade": "verified", "owner": "foundation/CAST.md", "status": "canon"}
+```
+
+Authored rows use `O###`, `status: "ours"`, an `authority` (USER, WORKING or INFERENCE) and the `ruling` that placed them (`OPEN-NN` or `USER-CONFIRMED`). Grades: **verified** (read on the page, viewed on screen, or the author's own word), **provisional** (secondary witness, or awaiting a re-read), **contested**, **withdrawn**, **rejected**.
+
+## 5 · Never average
+
+When two sources disagree: record the contest (§3), rule it, keep the ruling. An averaged detail exists in neither source and can't be checked against anything (C7).
+
+## 6 · What a chapter may spend
+
+Only a fact with a row. If the prose needs a fact no row holds, go back to the source and add the row first. Adaptation staging used on the page is noted in that chapter's `SCENE_COVERAGE_NNN.md` with its witness and, for looks, a `canon/visual_registry.json` reference.
+
+## 7 · Corrections
+
+A corrected fact is struck **in place, with the date**, in every file that stated it. Nothing is silently overwritten.
+
+## 8 · Withdrawn and contested rows
+
+| Row | Claim | Date | Why |
+|---|---|---|---|
+| — | none yet | — | — |
+
+Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py` blocks their claims on the page.
+
+## 9 · The canon/ folder
+
+| File | Owns |
+|---|---|
+| `canon/facts.json` | every fact row (C### canon, O### ours) and the witness list |
+| `canon/RESEARCH.md` | what has been read and viewed, what is owed, the reading plan |
+| `canon/SOURCE_ARCHIVE.md` | the map of the PBS source editions (novel platforms, donghua, manhua) and what each did and didn't establish |
+| `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage behind Chapter 01 (template until drafted). One per chapter |
+| `canon/CANON_AUDIT_2026-12-03.md` | the dated founding canon audit (a record) |
+| `canon/episodes.json` | the donghua episode map, checked by `tools/index_eps.py` |
+| `canon/EPISODES.md` | the readable episode guide and arc mapping, with what has been viewed |
+| `canon/visual_registry.json` | text-only visual references and original designs, checked by `tools/visual_desk.py` |
+| `canon/VISUAL_WORKFLOW.md` | the method: observe, design originals separately, judge the prose; pictures never live in the workshop |
+| `canon/VISUAL_STYLE.md` | how PBS is drawn: novel, manhua, motion comic, 3D donghua; how the cast looks in each; what that means for Qin Yan. Text only, V-cited |
+| `canon/MANHUA_COVERAGE_CH1-5.md` | the manhua (kanman 107271, W-10) page by page for ch.1–5 (164 pages), as text; what each page shows and which C-row or V-row it fed. Ch.1 from a mirror of the same release (kanman CDN 403) |
+| `canon/VISUAL_REVIEW.md` | generated by `python3 tools/visual_desk.py --write` |
+| `canon/CHARACTER_STATS.md` | every canon number (age, soul grade, realm, feat) with its row; numbers we don't have |
+| `canon/POWER_MODEL.md` | the canon ladders (soul grades, realms, world tiers) and the governing principle; Qin Yan's power law §6 |
+| `canon/REALM_READINGS.md` | every on-page measurement: instrument, subject, value, canon or AU, who reacts |
+| `canon/CANON_ACCESS.md` | which routes to the source work, when last tested, what is held, the next fetch |
+| `canon/CANON_LEARNING_DOSSIER.md` | the mechanics learned from the source itself and what each changes; what is still unread |
+| `canon/SAGAS.md` | the arc map of donghua and novel, research scope, and the divergence question per arc |
+| `canon/FAR_CANON_DOSSIER.md` | the far reaches from summaries only, quarantined until a primary read |
+| `canon/SOURCE_DOSSIER.md` | the per-episode source hunt and coverage matrix |
+| `canon/EP001_BEATS.md` | episode 1's beat ledger (empty shell until viewed). One per episode as each is viewed |
+| `canon/excerpts/` | short canon passages kept only for the copy check (`lint_prose.py` CANON COPY); never published prose |

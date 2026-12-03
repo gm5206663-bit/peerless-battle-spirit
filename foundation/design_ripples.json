@@ -1,0 +1,504 @@
+{
+ "owner": "foundation/design_ripples.json — the ripple registry (M-13, LESSONS L9). Every designed fact about Qin Yan names where its consequences in reputation, relationships, knowledge and butterflies are written; 'none' needs a reason. Checked by tools/ripple_check.py. Table twin: QIN_YAN_COMPLETE_DESIGN.md §16.",
+ "required": [
+  "reputation",
+  "relationships",
+  "knowledge",
+  "butterflies"
+ ],
+ "design_file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+ "design_section": "## 16.",
+ "skills_from": {
+  "file": "foundation/OC_HISTORY.md",
+  "section": "## §4"
+ },
+ "facts": [
+  {
+   "id": "DF-01",
+   "fact": "The Tally, 0–37, fought in the open for eight years",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "whetstone"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-01"
+   },
+   "knowledge": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "## 15.",
+    "term": "fighting habits"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-10"
+   }
+  },
+  {
+   "id": "DF-02",
+   "fact": "Bout 37: Qin Nan stepped back once",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "step back"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-02"
+   },
+   "knowledge": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §2",
+    "term": "practice ground saw it"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-11"
+   }
+  },
+  {
+   "id": "DF-03",
+   "fact": "The draw cut: his own, half-made, seen eight times",
+   "covers": [
+    "draw cut"
+   ],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "Half-Cut"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-03"
+   },
+   "knowledge": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "### 7.1",
+    "term": "eight times"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-12"
+   }
+  },
+  {
+   "id": "DF-04",
+   "fact": "Wood-Cleaving Saber, major",
+   "covers": [
+    "Wood-Cleaving Saber"
+   ],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "like a smith"
+   },
+   "relationships": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "## 7.",
+    "term": "Branch boys learn it from him"
+   },
+   "knowledge": {
+    "none": "a first-floor skill anyone may watch; it hides nothing"
+   },
+   "butterflies": {
+    "none": "no canon person displaced; a first-floor skill anyone may learn"
+   }
+  },
+  {
+   "id": "DF-05",
+   "fact": "Drifting Step, major",
+   "covers": [
+    "Drifting Step"
+   ],
+   "reputation": {
+    "none": "folded into the Tally (DF-01): his footwork is seen only as part of the bouts"
+   },
+   "relationships": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "## 7.",
+    "term": "Qin Shi, who can never catch him"
+   },
+   "knowledge": {
+    "none": "a first-floor skill anyone may watch; it hides nothing"
+   },
+   "butterflies": {
+    "none": "no canon person displaced; a first-floor skill anyone may learn"
+   }
+  },
+  {
+   "id": "DF-06",
+   "fact": "Herb lore; the city; smells pill freshness",
+   "covers": [
+    "Herb lore",
+    "The city"
+   ],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "herbalist's son"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "Lin Bai"
+   },
+   "knowledge": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "## 10.",
+    "term": "淬体丹"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-02"
+   }
+  },
+  {
+   "id": "DF-07",
+   "fact": "Reads ledgers and sees false numbers",
+   "covers": [
+    "Ledgers"
+   ],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "Count it twice"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-07"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "S-04"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-03"
+   }
+  },
+  {
+   "id": "DF-08",
+   "fact": "The demon wolf at fifteen",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "wolf pelt"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-08"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "Old Lin's grandson"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-13"
+   }
+  },
+  {
+   "id": "DF-09",
+   "fact": "Broke Qin Xiao's nose at fourteen",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "joke about his father"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "broken nose"
+   },
+   "knowledge": {
+    "none": "public: the compound saw him kneel in the ancestral hall for it"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-05"
+   }
+  },
+  {
+   "id": "DF-10",
+   "fact": "Night trips; the tiger at eleven",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "North-gate guards"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "north gate"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "DF-10"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-06"
+   }
+  },
+  {
+   "id": "DF-11",
+   "fact": "Saw red lightning on the ridge",
+   "covers": [],
+   "reputation": {
+    "none": "he never told anyone; Lin Bai was under the ledge and saw only the glare"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "red lightning"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "S-03"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-04"
+   }
+  },
+  {
+   "id": "DF-12",
+   "fact": "Carries his mother's medicine to the servants",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "Generous, rude, kind"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "Xiaoqin"
+   },
+   "knowledge": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "kitchen route"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-02"
+   }
+  },
+  {
+   "id": "DF-13",
+   "fact": "The Talent's results: clean, fast healing",
+   "covers": [
+    "Body"
+   ],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §5",
+    "term": "hardy boy"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "DF-13"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "DF-13"
+   },
+   "butterflies": {
+    "none": "results only; nothing a canon person could see as more than a hardy boy"
+   }
+  },
+  {
+   "id": "DF-14",
+   "fact": "Saw his father bow in the Ledger Winter",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "won't bend"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "Ledger Winter"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "S-04"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-03"
+   }
+  },
+  {
+   "id": "DF-15",
+   "fact": "Old Notch, bought with herb money",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "Old Notch"
+   },
+   "relationships": {
+    "file": "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "section": "## 6.",
+    "term": "south-market stall"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "a rock"
+   },
+   "butterflies": {
+    "none": "a common blade from a stall; no canon person touched"
+   }
+  },
+  {
+   "id": "DF-16",
+   "fact": "His father is an Iron Abacus Yellow second 品 at 淬体三重 for seventeen years, stopped on purpose because organ tempering killed Qin Mu",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "third-level"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "淬体三重"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "淬体三重"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §G",
+    "term": "THE LEDGER WINTER"
+   }
+  },
+  {
+   "id": "DF-17",
+   "fact": "His mother awakened a Green Vine, Yellow first 品, a 'waste soul', and is at 淬体一重",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "weed-soul"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "Yellow first 品 herself"
+   },
+   "knowledge": {
+    "none": "her soul is public: she awakened it at the city altar before witnesses, and the main line mocks it openly"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §G",
+    "term": "WASTE-SOUL MOTHER"
+   }
+  },
+  {
+   "id": "DF-18",
+   "fact": "The pill jar: twelve steward's pills his father saved for his first month",
+   "covers": [],
+   "reputation": {
+    "none": "nobody outside Qin Shou knows of it yet; a reputation follows only if Qin Lu learns of it (S-08)"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "the jar"
+   },
+   "knowledge": {
+    "file": "foundation/KNOWLEDGE.md",
+    "section": "## Ledger",
+    "term": "pill jar"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §G",
+    "term": "THE JAR"
+   }
+  },
+  {
+   "id": "DF-19",
+   "fact": "The household lives on 8 silver since the docked stipend, plus his mother's salves (about 3) and his grandfather's shop",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "8 silver"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "docked stipend"
+   },
+   "knowledge": {
+    "none": "household money is no secret in the branch yards; neighbours bring their own stipend slips to the son"
+   },
+   "butterflies": {
+    "none": "no canon person is touched by a branch household's budget"
+   }
+  },
+  {
+   "id": "DF-20",
+   "fact": "His face: handsome, warm and rough-groomed, his mother's; set against Changkong's 面相英俊 and Qin Nan's 相貌平平 (C074)",
+   "covers": [],
+   "reputation": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §9",
+    "term": "pretty brawler"
+   },
+   "relationships": {
+    "file": "foundation/RELATIONSHIPS.md",
+    "section": "## Qin Yan's relationships",
+    "term": "the ugly one"
+   },
+   "knowledge": {
+    "file": "foundation/OC_HISTORY.md",
+    "section": "## §7",
+    "term": "kitchens"
+   },
+   "butterflies": {
+    "file": "foundation/BUTTERFLY_REGISTRY.md",
+    "section": "## §P",
+    "term": "PB-14"
+   }
+  }
+ ]
+}

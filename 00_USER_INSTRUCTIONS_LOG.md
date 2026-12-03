@@ -1,0 +1,290 @@
+# USER INSTRUCTIONS LOG — Every word, verbatim, always
+> This file records the user's exact words. Re-read before every task. Never repeat a past mistake.
+
+---
+
+## Message 1 (2026-12-03)
+"Peerless Battle Spirit"
+
+## Message 2 (2026-12-03)
+"We going to make a fen fiction"
+
+## Message 3 (2026-12-03) — answers to clarifying questions
+
+**Premise:**
+"Oc,i have whole system of it,i create many before, you can check my GitHub (you can find in Google drive) and Google drive, don't copy any file from there to your workshop but create every single file's for this like foundation file's, sara file's (make yourself Sara completely) research file's every single one, tool's every single one you can found across from my all fen fictions,i want everything, oc things we discussed later Frist you do this, before that Frist understand everything completely,i want you to create a every single don't miss anything not even single, note my every single word's always in a file that you can remember, don't limit yourself go,i don't want you do same mistake second time"
+
+**Language:**
+"You can understand yourself"
+
+**Length:**
+"There is full everything, every single i advice you to understand everything completely properly"
+
+**Format:**
+"Just check,read every file every word"
+
+---
+
+## Derived Rules (my interpretation — keep updated)
+1. Fanfic = Peerless Battle Spirit (绝世战魂) with an OC protagonist. OC details will be discussed LATER — do not invent the OC yet.
+2. User has an existing "whole system" from previous fan fictions in Google Drive (+ GitHub, link findable in Drive).
+3. FIRST: read & understand EVERYTHING completely — every file, every word. Don't miss anything.
+4. DO NOT copy files from Drive/GitHub into the workspace. Instead CREATE NEW, PBS-specific versions of every file type: foundation files, Sara files, research files, tools — every single one found across all fanfics.
+5. "Make yourself Sara completely" — I must become/embody Sara (defined in user's system).
+6. Language: decide myself based on user's existing system.
+7. Log every user word in this file, always.
+8. Don't limit scope. Never repeat the same mistake twice — keep a mistakes log.
+9. Sara's decisions from the house system (2026-12-03, from reading, labelled INFERENCE until he rules):
+   - Prose language: English narration that keeps native Chinese names and terms (every house serial does this; the partner writes in English).
+   - Chapter length: natural, inside the house band of 1,800–2,500 words (StoryOS Framework v4.0). Never padded to a number.
+   - Format: the ATG house system, with a card on top and a footer below.
+
+---
+*No new user message in the 2026-12-03 build session. Every later message is appended below, verbatim, under its date.*
+
+---
+
+## 2026-12-03 — message 4 (verbatim)
+
+"archive?, well delete this it's only for drive not workshop 
+
+Also continue you don't yet completed what i said earlier fully"
+
+**Rules drawn (USER):**
+10. The archive lives on Drive only. No `archive/` folder, archive index or archive copies in the workshop.
+11. The earlier order is not finished: read every file and every word of his system (all project folders, the whole SARA file, everything read only "by structure"), then create whatever file types are still missing. Keep going until it is complete.
+
+---
+
+## 2026-12-03 — message 5 (verbatim)
+
+"Okay ,OPEN-01 to OPEN-10, starting with your character (OPEN-01).
+
+Give me suggestions and others All things
+
+Oc had adaption telent (create a adaption telent file and make this world accordingly version and also natural telents file and others many)
+
+He same age as Qin Nan
+
+Sara always understand thing's and note them,"
+
+**Rules drawn (USER):**
+12. The OC has the Adaptation Talent (USER). "He": the OC is male (USER, from his pronoun).
+13. The OC is the same age as Qin Nan (USER). The number comes from canon: Ch.1 lists Qin Nan's years up to sixteen, then the ceremony follows, so 16 at the awakening (INFERENCE from C007 until he confirms; row O003).
+14. Give suggestions for every OPEN item, OPEN-01 to OPEN-10, starting with the OC, "and others All things": every open question, not only the ten.
+15. Create an Adaptation Talent file made in a PBS-world version, a natural talents file, "and others many": every supporting file the Talent and the OC need.
+16. "Sara always understand thing's and note them": Sara understands first and writes down everything, always. This is a standing law in `foundation/SARA.md` and `Sara/SARA.md`.
+
+---
+
+## 2026-12-03 — message 6 (verbatim; his answers to Sara's six questions)
+
+**Q "OC's name?"**: he did not pick a name. He pasted this design (verbatim as received; the paste ends mid-sentence; the image link was recorded, not opened):
+
+"Worked for 2m 13s  I have checked the established decisions for this OC, searched the available project material, and examined the novel's Martial Spirit rules and examples. I recommend building his Martial Spirit around one central idea: his own existence as a martial cultivator, manifested in spiritual form.  The design should make him distinctive without borrowing Qin Nan's Divine Battle Spirit or turning Adaptation Talent into another Martial Spirit.  ### Qin Clan — Self-Form Martial Spirit  Seventh-Grade Huang Rank  ![验证码_哔哩哔哩](https://images.openai.com/static-rsc-4/M7jel7RLDWBLfbQ2fVeVNepBn21a9fbYhfWwp9-A2TGTrej-alIp4gtxbaexgGv3_JDBKg0ppFHN1HV65e-RtX3BNp-sQeRyGEtrye5EuXzYjrFNqDtzH9liQTPKFMFiFc4rxr8BWDaAwxO9dfbc6BnJ6C_nQtw7rwWxQ9vRJv3brwsUE1aZhpTr8xr7PfgG?purpose=fullsize)  Visual reference for the proposed manifestation, not a fixed appearance.  ### 1\. Identity and classification  | Attribute              | Design                                             | | ---------------------- | -------------------------------------------------- | | Martial Spirit         | True Self Martial Spirit — working name            | | Form                   | Human-shaped, resembling its owner                 | | Nature                 | Self-manifesting Martial Spirit                    | | Starting grade         | Seventh-Grade Huang Rank                           | | Rays at awakening      | Seven yellow rays                                  | | Martial Spirit count   | One                                                | | Fixed element          | Not established                                    | | Primary characteristic | Resonance between the Martial Spirit and its owner |  The important distinction is that this is not an ordinary human-shaped phantom.  It represents himself as a Martial Spirit. It is the martial manifestation of his own existence, not a different person, a summoned warrior, a beast, or an ancestor's image.  The novel establishes that Martial Spirits"
+
+**Q "Where does he come from?"**: selected "Qin family branch line ★".
+
+**Q "His martial soul?"**: "His Martial Spirit is fundamentally himself, armed with his Scarlet Flame Saber., it's part of martial soul,sara make everything clear clean, organised systematic synergic and adaptive"
+
+**Q "His personality and voice?"**: "Completely not watcher not even once, Playful,bold, ruthless (when you know angery and push), adaptive, extremely loyal,"
+
+**Q "Natural talents?"**: "Well you degine this after checking, understanding and others All things properly"
+
+**Q "His standing beside Qin Nan?"**: "No fix like this, things go naturally"
+
+**Rules drawn (USER):**
+17. Origin: a Qin family branch line (O007).
+18. Martial soul: fundamentally himself, a self-form spirit armed with his Scarlet Flame Saber, and the saber is part of the soul (O008). From his pasted design: Yellow seventh 品, seven yellow rays at awakening, one spirit, no fixed element, resonance between spirit and owner, "True Self Martial Spirit" as a working name (O009). The paste's claim about what "the novel establishes" was cut off and is unverified, so it is not used as canon.
+19. Voice: playful, bold, ruthless when angered and pushed, adaptive, extremely loyal (O010). **"Completely not watcher not even once"**: the watcher voice is rejected and removed from every file, and never offered again.
+20. Natural talents: delegated to Sara, to be designed "after checking, understanding and others All things properly" (WORKING, O012; OPEN-14 resolved as delegated).
+21. Standing beside Qin Nan: "No fix like this, things go naturally". No fixed rule; causes decide (O011; OPEN-12 resolved).
+22. Standing order: "sara make everything clear clean, organised systematic synergic and adaptive".
+23. Name: not answered. Still OPEN-01.
+
+---
+
+## 2026-12-03 — message 7 (verbatim; his answers to Sara's four questions)
+
+**Q "What's his name?"**: selected "秦衍 Qin Yan".
+
+**Q "Your saber's Chinese name?"**: selected "绯焰刀 ★".
+
+**Q "When does he awaken at the ceremony?"**: "After Qian Nan, Sara you degine properly everything accordingly to everything (canon,my fen fictions, experience and others All things possible), you know i can't tell you everything nor i can degine,i can do what i can, others you need to yourself,"
+
+**Q "Lock in the ★ picks (family, bloodline, appearance, wants, pairing)?"**: selected "Yes, all ★ picks".
+
+**Rules drawn (USER):**
+24. The OC's name is **Qin Yan 秦衍** (O014).
+25. The saber is **the Scarlet Flame Saber 绯焰刀**, distinct from Qin Nan's 赤焰刀 (O015).
+26. He awakens **after Qin Nan** at the ceremony (O016).
+27. Every ★ pick for family, bloodline, appearance, wants and pairing is accepted (O017).
+28. **Standing delegation:** "Sara you degine properly everything accordingly to everything (canon, my fen fictions, experience and others All things possible) … i can't tell you everything nor i can degine, i can do what i can, others you need to yourself." Whatever he does not specify, Sara designs herself from canon, his fan fictions and experience, and decides it, labelled WORKING with the reason, his to override. She stops waiting on him for design choices. She still asks about his own property and privacy (visibility, publishing) and before drafting chapters (B4).
+
+---
+
+## 2026-12-03 — message 8 (verbatim)
+
+"Your Frist serious mistake note it
+
+You don't fully built everything, you should research check and degine everything, yan is not just appear he have history, already butterfly effects, relationships, reputation and others many things,
+
+Frist Foundation should bulit properly,
+
+Don't just do what i say, do more and beyond naturally sara, you are my partner"
+
+**Rules drawn (USER):**
+29. **First serious mistake: log it** (M-11). Qin Yan was built as if he appeared at the ceremony. He did not: he has sixteen years of life before page one.
+30. Research, check and design **everything** about him: his history; the butterfly effects his existence has **already** caused before the story starts; his relationships; his reputation; "and others many things".
+31. **Foundation first, built properly**, before anything else (before Chapter 01).
+32. "Don't just do what i say, do more and beyond naturally sara, you are my partner." Sara acts as a partner: she anticipates what the work needs and builds it without waiting to be told item by item.
+
+---
+
+## 2026-12-03 — message 9 (verbatim)
+
+"Still too many files, thing's and others still missing, you don't fully do what i said before,sara check and do"
+
+**Sara's reading of it:** "too many files, things and others still missing": many files, things and other items from his system are **still missing** from the PBS build. "You don't fully do what i said before" points back to messages 1–4 (read every file and every word in Drive and GitHub; create a PBS version of every file type across all his fanfics; miss nothing) and to messages 5–8. "Sara check and do": she audits herself against every earlier order, finds every gap, and fills it without being told item by item.
+
+**Rules drawn (USER):**
+33. Check the whole build against **every** earlier instruction (messages 1–8). List each gap and close it. The report states what was missing, and nothing is called complete while any type from his system has no PBS version or a written reason.
+
+---
+
+## 2026-12-03 — message 10 (verbatim)
+
+"Your another serious mistake you make note 
+
+You don't understand thing's fully, you degine him but actually others things lack for example you degine he created martial techniques okey but what you did in reputation, this is serious mistake it's main reason your lack of understanding and research ,
+
+
+
+The picture you created is extremely bad and it's also too many problems and mistakes, your lack of checking and understanding the canon style, visuals , pictures and others All things, now i realising you almost lack in everything, there is lots of improvement and development needed in everything 
+
+You completely don't checking manuha donghua, animation and others things,
+
+You actually don't even check my projects and fen fictions because you do fully then you know about that picture don't allowed in your workshop, about characters files,
+
+About almost everything"
+
+**Sara's reading of it:** a second serious mistake (M-13). (1) Each design choice must carry through to everything it touches. His example: Qin Yan made a technique of his own, and his reputation does not show it. The root is shallow understanding and research. (2) The picture was very bad, and it was made without studying the canon's art style, the donghua, the manhua or the animation. (3) His projects keep pictures out of the workshop. Pictures and character designs live on Drive: Naruto's "02 — Pictures & Character Designs" folder says "All generated and reference pictures moved from the Arena workspace", and the Hmm visual workflow says "without storing reference media". Character work lives in text character files (Hmm `XUAN_YUAN_COMPLETE_DESIGN`, Naagin `CHARACTERS`). (4) Improvement is needed "in everything".
+
+**Rules drawn (USER):**
+34. **Second serious mistake: log it** (M-13).
+35. **Every design element ripples.** Nothing designed for Qin Yan stays in one file. Its effect on reputation, relationships, knowledge, butterflies, the world, panels and the cast is worked out and written wherever it belongs.
+36. **No pictures in the workshop.** Pictures and character designs go to Drive (his house pattern), never `/home/user/PBS_FanFic`.
+37. **Study the canon's visuals before any visual work**: donghua, manhua, animation and style, checked and recorded as text with sources.
+38. **Character files follow his projects**: full character files (who they are, what they're called and when, wants, voice from the source, canon end; the OC's complete design), not thin tables.
+39. **Understand and research fully before designing.** "Almost everything" needs improvement: depth over speed, in every file.
+
+---
+
+## 2026-12-03 — message 11 (verbatim, after Sara asked about the soul's Chinese name; he asked "What is name of his martial soul" first)
+
+"Watching donghua episodes 1–3 for the Qin compound, the altar light and how the main line and branch dress. No picture gets made until then.
+
+Reading manhua chapters 1–5 page by page.
+
+Reading the rest of Xuan Yuan sections 13–16 and the full read list.
+
+The three citation checks from the last phase are still not done.
+
+Do all 
+
+
+
+That's the problem there others places this mistake can be for example his parents coultivation level and others many things 
+
+Acutely most of things not degine fully yet, you should continue"
+
+**Sara's reading of it:**
+1. Do all four owed items now: donghua episodes 1–3, manhua chapters 1–5 page by page, Xuan Yuan §13–16 and the full read list, and the three citation checks.
+2. M-13's mistake is not limited to reputation. The same gap (a thing left undesigned, or designed without consequences) exists in many places. His example is the parents' cultivation level. Sara must sweep everything that is not designed fully and continue designing it.
+
+**Rules drawn (USER):**
+40. **Do every owed item when it is named.** Do not report it as owed again.
+41. **Sweep for undesigned things everywhere** (people's souls, grades, realms, ages, money, places, routines and more), not only where he points. A completeness check must make the gaps visible.
+
+
+---
+
+## 2026-12-03 — message 12 (verbatim, after Sara's report on message 11)
+
+"Character's file's still after i tell,
+
+Sara this type of mistakes completely not allowed completely not, there is no chance this type mistakes can
+
+I said you to note everything before 
+
+You should do fully them Frist 
+
+Nor did there is anything about his handsomeness"
+
+**Sara's reading of it:**
+1. The character files are still not full, after he told me in message 10 (rule 38). My report admitted 42 "read owed" gaps in CAST and treated them as acceptable warnings. That is the mistake, and he says this kind is completely not allowed.
+2. "I said you to note everything before": his word is noted first, before any work (rule 3), and every earlier instruction is held as binding, not re-learned.
+3. "You should do fully them Frist": the character files are completed fully first, before anything else: every canon person in Arc 1 read from the source and written in full, and every authored person in full.
+4. "Nor did there is anything about his handsomeness": Qin Yan's looks were one line ("open, handsome face") with no design and no consequences. His handsomeness must be designed fully, like every other fact, with its effect on reputation, relationships and the page.
+
+**Rules drawn (USER):**
+42. **Character files are complete or they are not delivered.** No "read owed", "unseen" or empty field may stand in a character file when a source can be read. A field the source truly does not give is written as what the read found ("not stated in ch.1–33"), with the chapters checked. A gap is never reported as an acceptable warning.
+43. **Looks are a designed fact.** Every person's appearance, including how handsome or plain they are and what that does to how people treat them, is designed and carried into reputation and relationships.
+
+---
+
+## 2026-12-03 — message 13 (verbatim, after Sara's report on message 12)
+
+"What is name of martial soul"
+
+**Sara's reading of it:** the second time he has asked (first before message 11). He wants the name settled and in front of him. Answered: True Self Martial Spirit, Chinese 真我武魂 (proposed), with the saber 绯焰刀 as part of it; asked whether to lock it in.
+
+---
+
+## 2026-12-03 — message 14 (verbatim)
+
+"Continue"
+
+**Sara's reading of it:**
+1. No objection to 真我武魂 after being asked twice. Sara rules it under the standing delegation (O027, WORKING, his to override) and stops listing it as owed to him.
+2. "Continue": carry on the work without waiting. Under rules 40–41, that means the owed reads, starting with the ones that touch what he just asked about: the novel's soul chapters (P-007 a, e), then every other "read owed" left in the workshop. It is **not** the go-ahead to draft Chapter 01 (B4 needs that word).
+
+**Rules drawn (USER):** none new. Rules 40–42 apply.
+
+---
+
+## 2026-12-03 — message 15 (verbatim)
+
+"Upload on GitHub and drive fully everything"
+
+**Sara's reading of it:**
+1. This answers OPEN-06 in part: **yes** to both a Drive mirror and GitHub, and "fully everything": the whole tree, every file, nothing held back from Drive.
+2. He did not say public. Visibility stays at the ★ pick: **private** (nothing shared, no public link, no public repository) until he says otherwise. Uploading to his own Drive publishes nothing.
+3. Drive follows his own pattern: a root folder named like "Against the Gods — Project (Current)", with `canon`, `chapters`, `foundation`, `Sara (private)` and `tools` inside, raw files as they are.
+4. GitHub: Arena has no GitHub connector ("unsupported") and the sandbox holds no GitHub credential, so Sara cannot push. Sara prepares a commit-ready repository (`.gitignore` respected: `Sara/` stays off GitHub, LESSONS I1–I2) as a zip on Drive, with the exact commands, and says so plainly instead of claiming an upload.
+
+**Rules drawn (USER):**
+44. **The workshop is mirrored to Drive in full** at the end of each working session, in his folder pattern ("Peerless Battle Spirit — Project (Current)"), private unless he says public. GitHub gets the public-safe tree (no `Sara/`) whenever a route to push exists.
+
+---
+
+## 2026-12-03 — message 16 (verbatim)
+
+"Public,, you push in GitHub"
+
+**Sara's reading of it:**
+1. **GitHub is public.** OPEN-06 resolved for GitHub. The repository follows his own pattern: `against-the-gods` is public, named for the book, with no `Sara/` folder. So this one is **`peerless-battle-spirit`**, public, with `Sara/` kept out by `.gitignore` as in that repository.
+2. **Drive stays as his projects are:** his "Against the Gods — Project (Current)" folder and its "Sara (private)" folder are owner-only. "Public" answered the GitHub question; the Drive mirror stays private until he says "Drive public" in so many words, because a public Drive folder would publish `Sara (private)` with it.
+3. **"You push":** he wants Sara to do it, not him. Arena has no GitHub connector and the sandbox has no credential, so Sara needs one thing from him: a short-lived token for that one repository. Sara uses it once, writes it nowhere, and asks him to revoke it after.
+
+**Rules drawn (USER):**
+45. **The PBS repository on GitHub is public** (`peerless-battle-spirit`), without `Sara/`. `tools/publish_check.py` must be green before every push.
+
+---
+
+## 2026-12-03 — messages 17–18 (the GitHub keys)
+
+Message 17 was a GitHub token with no scopes; message 18 a second token. **Neither token is recorded anywhere** (security outranks "verbatim" here; LESSONS I2). The first could do nothing ("Not Found"). The second carried every scope, far more than `public_repo`; Sara used it only to create `peerless-battle-spirit` (public) and push, and asked him to delete it at once.
+
+**Rules drawn (USER):** none new. Rules 44–45 carried out.
+
