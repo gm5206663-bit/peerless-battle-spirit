@@ -8,6 +8,9 @@ WITNESS: W-01, W-10
 STAGING: O009, O010, O016, O018, O019, O020, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md)
 OC PRESENT: yes (Qin Yan)
 ```
+
+## Before the Ceremony
+
 Before the roosters crowed, Qin Yan was already in the corner of the Shou family yard, cutting at a wooden post. He had cut at this post for eight years, and one side of it was covered in deep saber marks.
 
 A hundred cuts, as every morning. Then he hung his iron saber, Old Notch, next to the wooden saber his father had carved for him when he was ten.
@@ -38,7 +41,7 @@ The medicine was so bitter that his eyes watered. Qin Yan drank all of it anyway
 
 "You're going to sit on a stone in front of the whole family," Lin Su said, "and then walk home on your own feet. Keep it."
 
----
+## One Yellow Light
 
 The Qin family's black altar stood in the great courtyard in front of the ancestral hall, a round platform of black stone with steps on four sides. <!-- CLAIM: fact=C004 -->
 
@@ -104,7 +107,7 @@ Qin Nan had pills whenever he wanted, a 武王's forecast, and a father who neve
 
 People looked at him with a little contempt, but said nothing. He was a Yellow fifth now.
 
-Qin Nan sat down, and the white light went into his body. After a while a sharp ringing came out of him, the sound of a drawn blade. The whole courtyard held its breath.
+Qin Nan sat down, and the white light went into him. A sharp ringing came out, the sound of a drawn blade. The whole courtyard held its breath.
 
 Boom! One yellow light rose.
 
@@ -164,7 +167,7 @@ Changkong turned his head and found Qin Yan at once.
 
 "Somebody has to," Qin Yan said. "You're busy counting to five."
 
-"Silence!" the Second Elder shouted, his beard shaking with anger. "One more word from the branch rows and house law will deal with you!"
+"Silence!" the Second Elder shouted, his beard shaking. "One more word from the branch rows and house law will deal with you!"
 
 Qin Yan looked for his father along the back wall. Qin Shou had closed his eyes.
 
@@ -172,7 +175,7 @@ Qin Yan looked for his father along the back wall. Qin Shou had closed his eyes.
 
 "Afterwards," Qin Yan said, "he'd be gone."
 
-* * *
+## Seven Yellow Lights
 
 The rest of the main line awakened fourths and thirds. Then came the branch families.
 
@@ -244,9 +247,9 @@ His father stood against the wall with one hand flat on the stone. Qin Yan knew 
 
 He did not know which he was himself. He kept grinning and called the figure back. It returned into his body as easily as a breath.
 
----
+## Tea at the Young Master's Gate
 
-The Shou yard was full of visitors until long after dark: runners from two elders' courtyards, neighbours, and Qin Gang, who cried on Qin Yan's shoulder without saying why. Qin Shou answered all of them with the same careful politeness.
+The Shou yard was full of visitors until after dark: runners from two elders, neighbours, and Qin Gang, who cried on Qin Yan's shoulder without saying why. Qin Shou answered all of them with the same careful politeness.
 
 It was late when Lin Su found Qin Yan by the well. She put a lidded jar of tea into his hands.
 

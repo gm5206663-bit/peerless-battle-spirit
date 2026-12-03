@@ -28,6 +28,8 @@ import run_all  # noqa: E402
 DATE = "2026-01-01"
 
 PROSE = """
+## The Frozen Post
+
 Mo Han crossed the courtyard before the bell and set his palm on the frozen post. Frost Palm answered; a ring of white spread under his heel. <!-- CLAIM: fact=C001 technique=Frost_Palm row=O001 -->
 
 "You came early," Elder Wu said from the gate.
@@ -36,7 +38,7 @@ Mo Han crossed the courtyard before the bell and set his palm on the frozen post
 
 Elder Wu laughed and pushed off the gatepost.
 
----
+## Before the Elders
 
 The clan sat in a row under the eaves. Mo Han bowed, then spoke before the steward could dismiss him. "Dawn favours no one. Noon favours the challenger, and the clan loses face if the bout looks bought."
 
@@ -46,7 +48,7 @@ The third elder frowned. Mo Han held his ground and flexed his cold hand until t
 
 "I accept," Mo Han said, and took the wooden token.
 
----
+## On the Roof
 
 Night came down wet and grey. Mo Han ran the sequence nine times on the roof tiles until the cold settled into his ankles. Below, a cousin sharpened a borrowed blade and called up a question about the challenger.
 
@@ -225,6 +227,8 @@ MUTATIONS = [
     ("sentient soul", "lint_prose", sub(CH, "Night came down", "The God of War Soul whispered that night came down"), "SENTIENT", True),
     ("duplicate sentence", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Mo Han ran the sequence nine times on the roof tiles until the cold settled into his ankles."), "DUPLICATE", True),
     ("confession", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Nobody noticed him."), "CONFESSION", True),
+    ("untitled scene", "pov_check", sub(CH, "## On the Roof", "---"), "TITLE", True),
+    ("focal break without title", "pov_check", sub(CH, "## On the Roof", "* * *"), "TITLE", True),
     ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),
     ("figurative density", "lint_prose", sub(CH, "Night came down", "He moved like a cat, like a ghost, like a shadow, like a wolf, as if the roof were water, as though the tiles were ice, like a reed, like a hawk. Night came down"), "FIGURATIVE", True),
     ("withdrawn claim in prose", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The clan once banished every sword student from the city forever."), "WITHDRAWN", True),

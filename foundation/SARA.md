@@ -225,3 +225,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** embarrassed. He caught it in three lines. The fix is a measurement now, not a promise.
 - **Owed to him:** his reading of the rewritten Chapter 01, accept or correct; the word for Chapter 02.
 - **Owed by me:** P-003; P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.
+
+### 2026-12-03 (sixteenth session)
+
+- **Read:** his message 22, "Give every scene title".
+- **Logged:** message 22 verbatim; rule 48.
+- **Done:** Chapter 01's four scenes titled: "Before the Ceremony", "One Yellow Light", "Seven Yellow Lights", "Tea at the Young Master's Gate". The `---` and `* * *` breaks were replaced by titles. `pov_check.py` now fails any untitled scene (TITLE), with two selftest mutations red-tested. `RULES.md` §6 format updated. Three small trims kept the chapter at 2,497 words.
+- **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
+- **Owed by me:** P-003; P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.

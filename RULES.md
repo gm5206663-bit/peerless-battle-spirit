@@ -96,7 +96,9 @@ STAGING: none | O012 (WORKING), V-004
 OC PRESENT: yes | no — <cause>
 ```
 
-<prose: scenes split by '---' or '## Heading'; a focal break inside a scene is a line '* * *'>
+## <Scene title>
+
+<prose: every scene opens with a '## ' title (rule 48). Titles are plain and clear, in the canon style (rule 47). No '---' or '* * *' breaks>
 
 ## Footer
 ### State

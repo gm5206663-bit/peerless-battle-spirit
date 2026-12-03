@@ -15,7 +15,7 @@ Chapter file (RULES §6):
     STAGING: <WORKING rows used on the page, or "none">
     OC PRESENT: yes | no — <cause>
     ```
-    <prose; scenes split by a line '---' or a '## ' heading; a focal break is '* * *'>
+    <prose; every scene opens with a '## ' title (rule 48); pov_check fails an untitled scene>
     ## Footer
     ### State            - <Line>: <value>   (every config state line; 'HELD' allowed)
     ### Butterflies shown - B1 <cause> -> <effect> [D##]

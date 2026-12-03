@@ -330,3 +330,13 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 3. This binds every chapter, not only Chapter 01. Chapter 01 is rewritten in that style.
 
 **Rule 47 (USER):** Prose is written in the canon style of 绝世战魂: simple, clean, clear, readable and understandable. No poetic or literary style. Measured from the novel and held in `WRITING.md` §1, `STYLE_GOLD.md` §0 and `tools/lint_prose.py` (POETIC, FIGURATIVE).
+
+---
+
+## 2026-12-03 — message 22
+
+> "Give every scene title"
+
+**Sara's reading:** every scene in a chapter opens with its own title. Chapter 01 gets four: "Before the Ceremony", "One Yellow Light", "Seven Yellow Lights", "Tea at the Young Master's Gate". Titles are plain and clear, in the canon style (rule 47). This binds every chapter, so a tool holds it.
+
+**Rule 48 (USER):** Every scene opens with a `## ` title. No untitled scene, and no bare `---` or `* * *` break. Held by `RULES.md` §6 and `tools/pov_check.py` (TITLE), red-tested in `selftest.py`.

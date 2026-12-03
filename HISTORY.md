@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-03 — Every scene titled (Sara; message 22, rule 48)
+
+**Why:** his words: "Give every scene title".
+
+**Done:**
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`: four `## ` scene titles replace the `---` and `* * *` breaks. Units and panels are unchanged (4). 2,497 words.
+- `tools/pov_check.py` TITLE check; `selftest.py` fixture titled, plus two mutations (87 mutations, 0 problems). `RULES.md` §6 and `tools/_common.py` format note updated.
+- Floors: sara_ledger_entries 16.
+
+---
+
 ## 2026-12-03 — Chapter 01 rewritten in the canon style (Sara; message 21, M-15)
 
 **Why:** his words: "you put poetic style you should write in canon style (style) simple, clean and clear and readable and understandable". Rule 47.
