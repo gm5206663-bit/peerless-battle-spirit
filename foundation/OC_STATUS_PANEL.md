@@ -17,7 +17,7 @@
 4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered; sinew and bone, internal organs and blood not yet (C033).
 5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
 6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). More of it stays in his body than in other people's (the Talent; `ADAPTATION_TALENT.md` §2.7.3). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
-7. **Standing in Linshui:** the highest grade of the day, and the only youth at Body Tempering level one on day 0.
+7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
 
 ## The Talent
 
@@ -55,7 +55,7 @@
 
 ## Dangers and growth
 
-27. **Weak points and threats:** sixteen, at Body Tempering level one, with no pills and a household paid a third short; a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
+27. **Weak points and threats:** sixteen, at Body Tempering level one, with three pills of the Second Elder's and a household paid a third short (Qin Lu's ten go back); a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
 28. **What changed today, and why:** the awakening, the Talent's change and Body Tempering level one on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
 29. **What is his, what is not yet:**
     - His: the Talent (USER); True Self Martial Spirit and the Scarlet Flame Saber in its hand; Body Tempering level one.

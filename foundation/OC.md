@@ -87,7 +87,7 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-Live from Chapter 01 (draft): realm 0, awakened, no level; True Self Martial Spirit Yellow seventh rank read in public; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
+Live from Chapter 01 (draft): Body Tempering level one, reached on the altar (O028); True Self Martial Spirit Yellow seventh rank read in public; named the first genius of the Qin family by the Second Elder; summoned by the family head for the next morning; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
 
 ## Placed OCs
 

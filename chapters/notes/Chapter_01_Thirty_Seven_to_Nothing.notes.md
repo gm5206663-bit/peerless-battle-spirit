@@ -25,6 +25,10 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U2 · fact=C040 · "Most people got a Yellow second or higher."
 - U3 · fact=C033 · "He has broken through to the first level of Body Tempering. On the altar!"
 - U3 · fact=C027 · "He looked at Qin Yan for a long time without any expression."
+- U3 · fact=C011 · "The Martial King only said the young master would get a fifth or above!"
+- U3 · fact=C060 · "my Qin family will finally have someone to send!"
+- U5 · fact=C076 · "a Yellow fifth's whole month."
+- U5 · fact=C005 · "Linshui gets a fifth once in three years!"
 - U4 · fact=C033 · "flesh first, then sinew and bone, then the organs, then the blood."
 - U4 · fact=C024 · "Even his father did not know it."
 - U4 · fact=C023 · "It needed no spiritual energy and asked no price."
@@ -93,6 +97,15 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "The blade was scarlet and wrapped in flame" · foundation/MARTIAL_SOUL.md §3.2; V-018
 - "Seven yellow lights" · foundation/MARTIAL_SOUL.md §1
 - "Changkong's face had gone white" · reaction
+- "The Second Elder's voice cracked on the word." · reaction (foundation/MARTIAL_SOUL.md §7.1 step 6)
+- "At that moment, every elder and disciple in the square felt a pressure, heavier than the white tiger's had been" · novel ch.1 felt a huge sense of pressure (the tiger); a higher grade, a heavier pressure (C003; foundation/MARTIAL_SOUL.md §7.2)
+- "The Second Elder's white beard was shaking, and his face was full of a wild excitement" · manhua ch2 p11 (white beard); novel ch.1 his face filled with excitement (for Changkong); foundation/MARTIAL_SOUL.md §7.1 step 6
+- "The bald, heavy youth in the black robe over white pushed his way to the front again." · manhua ch2 p16
+- "In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills" · novel ch.3 a jade bottle of pills (C055); foundation/MARTIAL_SOUL.md §7.1 step 7
+- ""A small gift from the Great Elder," the servant said, "for the family's new genius."" · foundation/MARTIAL_SOUL.md §7.1 step 7
+- "He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way" · novel ch.12 (middle-aged, in black, skin a little dark, a cold face, people keep their distance); foundation/CAST.md §9.7
+- "Qin Lu's jade bottle stood in front of him, unopened." · novel ch.3 jade bottle (C055); foundation/MARTIAL_SOUL.md §7.1 step 7
+- "He pushed the jade bottle back across the table." · foundation/MARTIAL_SOUL.md §7.1 step 7
 - "an old man with a ruddy face, dressed in a robe of gold silk" · novel ch.6 (old man, ruddy, gold robe); foundation/CAST.md §4
 - "sleek, well-fed man of fifty with a trimmed beard, a jade ring and a plum silk robe" · foundation/CAST.md §9.5
 - "the seven yellow lights were gone" · foundation/MARTIAL_SOUL.md §1

@@ -21,7 +21,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | A1 | the Great Elder's line makes its offer to the Shou house (Qin Lu's bow was the first payment; PB-11, PB-14's match as a sweetener, refused) | Ch01 / D02 | Ch03 | OWED |
 | A2 | the jar on Qin Nan's step is found, and the morning answers it (Qin Nan's door; the God of War Soul stays his secret, C024; the reader saw the night in Ch01 U4, Qin Yan did not) | Ch01 / D03 | Ch02 | OWED |
 | A3 | Changkong answers a branch boy who outranks him and mocked his five in public | Ch01 / D01 D02 | Ch04 | OWED |
-| A4 | the Shou house's pill share: a Yellow seventh queues on resource day against a fixed pool (C026); the jar under the floor (S-08) | Ch01 / D02 | Ch02 | OWED |
+| A4 | the Shou house's pill share: a Yellow seventh's claim above Changkong's ten to twenty (C076) against a fixed pool of about a hundred (C026); the Second Elder's promise and Qin Lu's returned bottle (Ch01 U5); the family head's summons; the jar under the floor (S-08) | Ch01 / D02 | Ch02 | OWED |
 
 ## §B · Lines
 
@@ -92,7 +92,7 @@ Pattern carried from the SL3 project's TWELVE THREADS. Each thread names where i
 | 3 back | **Qin Heng**, a younger son of the family head of his day | unrecorded | given the east-wall yard and a guard's post; the branch begins | WORKING |
 | 2 back | **Qin Mu** (grandfather) and **Zhou Lady Zhou** (grandmother) | Qin Mu: Yellow second rank; died attempting Body Tempering level four at 44 (C033) | storehouse clerk; died four years before Qin Yan's birth. Zhou lived in the Shou yard until Qin Yan was nine | WORKING |
 | 1 back | **Qin Shou** (father), married **Lin Su** | Iron Abacus Yellow second rank, Body Tempering level three; Green Vine Yellow first rank, Body Tempering level one | under-steward of the outer accounts; herbalist | ★ USER + WORKING |
-| 0 | **Qin Yan**; a sister stillborn when he was five | True Self Martial Spirit Yellow seventh rank (O009); no realm at entry | — | USER + WORKING |
+| 0 | **Qin Yan**; a sister stillborn when he was five | True Self Martial Spirit Yellow seventh rank (O009); no realm before the ceremony, Body Tempering level one on the altar (O028) | — | USER + WORKING |
 
 ### §G.3 The Lin line (commoners of the south market)
 

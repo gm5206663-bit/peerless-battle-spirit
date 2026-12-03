@@ -32,6 +32,8 @@ FAIL
 WARN
   CAMERA      screen words in prose (config style.camera_words) (F8)
   NEGATION    "not / never / no" density above style.negation_per_1000_warn (F9)
+  WEIGHT      a rank, realm or feat on the page without the reactions and consequences the canon gives
+              its own parallels (config weight_rules; rule 56, message 32: "like joke, like he go back to normal")
   SUMMARY     time-skip summary markers where a scene was owed (F4)
   LONG        a sentence longer than style.sentence_cap words (F3)
   ATTRIB      one dialogue tag repeated above style.attribution_repeat_warn (F10)
@@ -121,6 +123,13 @@ def run():
         for l in cfg.get("modern_words", []):
             for m in re.finditer(l["pattern"], prose, re.I):
                 rep.bad(f"MODERN {ch.name}: '{m.group(0)}' — {l['reason']} (rule 53)")
+        for w in cfg.get("weight_rules", []):
+            if w.get("chapter") and w["chapter"] not in ch.name:
+                continue
+            if re.search(w["trigger"], prose, re.I):
+                missing = [r for r in w.get("requires_all", []) if not re.search(r, prose, re.I)]
+                if missing:
+                    rep.bad(f"WEIGHT {ch.name}: '{w['trigger']}' is on the page without its canon weight: missing {missing} — {w['reason']} (rule 56)")
         nwn = max(1, len(C.words(narr)))
         figs = fig_rx.findall(narr) if fig_rx else []
         rate = len(figs) * 1000 / nwn

@@ -323,3 +323,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Asked him:** whether bone root, saber sense and combat instinct, removed at the same time, should come back too. **His answer: "Bring all three back".** Done as O031: seven gifts, each kept apart from the others (`NATURAL_TALENTS.md` §3b, §3c).
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.
+
+### 2026-12-03 (twenty-sixth session)
+
+- **Read:** his message 32: "This is another serious mistake, qin yan awakening 7th grade is like joke, like he go back to normal what the hell, check everything and understand properly everything".
+- **Logged:** message 32 verbatim; rule 56; M-25; LESSONS F31; gate 35.
+- **What I found when I checked:** the canon makes a Yellow fifth an event (the Second Elder shouts, the square explodes, the crowd flocks to Changkong). My chapter gave the seventh a flat count, jokes, polite runners and a quiet evening. Three state files still said "realm 0".
+- **Done:** U3 and U5 rewritten to the canon measures; `MARTIAL_SOUL.md` §7.2 (what a Yellow seventh is worth in Linshui, from ten canon measures); eleven design and state files corrected; the WEIGHT check; selftest 109.
+- **What I feel:** I designed an earthquake and wrote a shrug. He saw it at once.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** Qin Tian's look from canon before Chapter 02's audience with the head; P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; WORKSHOP_SYNC; the older Drive copies.

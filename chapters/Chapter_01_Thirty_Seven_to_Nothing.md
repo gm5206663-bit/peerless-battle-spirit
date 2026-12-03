@@ -248,27 +248,29 @@ A pillar of light went up over the roofs of the hall, as high as Qin Nan's had g
 
 People began to murmur.
 
-"Four." The elder's voice was uncertain now. "Five."
+"Four." The elder's voice changed. "Five!"
 
 The whole square went silent. Five was where Changkong had stopped.
 
-"Six."
+"Six!"
 
-Someone gasped.
+Someone gasped. In the elders' seats, men were getting to their feet.
 
-"… Seven!"
+"Seven!"
 
-Qin Yan opened his eyes. Everyone was staring at him, with the same shock they had shown for Qin Nan, only the other way around.
+The Second Elder's voice cracked on the word.
 
-Behind him, among seven separate yellow lights, stood a figure made of yellow light. It was his own shape: broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back for practice. It was much bigger than he was, and he looked small sitting under it, the way Changkong had looked under the tiger. It had his face.
+Behind Qin Yan, among seven separate yellow lights, stood a figure made of yellow light. It was his own shape: broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back for practice. It was much bigger than he was, and he looked small sitting under it, the way Changkong had looked under the tiger. It had his face.
 
 In its right hand it held a single-edged saber, the Scarlet Flame Saber. The blade was scarlet and wrapped in flame.
 
-He lifted his right hand. The figure behind him lifted its right hand. He grinned, and the figure grinned the same crooked grin.
+At that moment, every elder and disciple in the square felt a pressure, heavier than the white tiger's had been.
 
-"Seven yellow lights," the Second Elder said, stunned. "A Yellow seventh rank… and in the shape of a man…"
+Qin Yan opened his eyes. He lifted his right hand, and the figure behind him lifted its right hand.
 
-"It has his face!" someone shouted. "It has his face!"
+"Seven… seven yellow lights!" The Second Elder's white beard was shaking, and his face was full of a wild excitement far greater than he had shown for Changkong. "A Yellow seventh rank martial soul! A Yellow seventh! Heavens, in my Qin family!"
+
+"It has his face!" someone shouted. "The soul has his face!"
 
 Then something happened that nobody there had ever seen at an awakening.
 
@@ -282,41 +284,61 @@ The Second Elder's mouth fell open. He could feel the boy's breath change.
 
 "The first level of Body Tempering…" he said. "He has broken through to the first level of Body Tempering. On the altar!"
 
-The square exploded again, louder than for the tiger.
+The square exploded, louder than it had for the tiger, louder than for anything that day.
 
-"Seven? A branch boy got seven?"
+"Seven! A Yellow seventh!"
 
-"Heavens, that's higher than Changkong!"
+"Two ranks above Changkong!"
 
-"He broke through on the altar?"
+"The Martial King only said the young master would get a fifth or above! This is a seventh!"
 
-"What kind of soul is that? A beast? A tool? It's a person holding a saber!"
+"He broke through before he even began to cultivate! Who has ever seen that?"
 
-"The plain one falls and the good-looking one rises, on the same morning," a woman behind him said.
+"Our Qin family has never had a soul above Yellow fifth. Never!"
 
 "…"
 
-Qin Yan thought of the empty gate and did not laugh.
+The Second Elder pointed at him with a shaking hand. "Qin Yan! Good! Good! From today, you are the first genius of my Qin family!" He turned to the crowd, his voice ringing. "When the Xuanling Sect comes to choose disciples again, my Qin family will finally have someone to send!"
 
-Changkong's face had gone white. He had a Yellow fifth, and he had not broken through. For years he had used Qin Yan as a measuring stick for Qin Nan. Now the measuring stick stood higher than him in grade and in realm.
+Changkong's face had gone white. A short while ago he had called himself the first genius of the Qin family. He had a Yellow fifth, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
 
-"Seven," Changkong said through his teeth. "For a steward's brat."
+The youths who had crowded around Changkong began to move. They came to the foot of the altar steps, all smiles.
 
-"Seven," Qin Yan agreed cheerfully. "Count slower next time, young master. Then five will feel like more."
+"Brother Yan! I always said you were different!"
 
-Someone in the branch rows laughed out loud and quickly covered his mouth.
+"Young master Yan, from today I'm your man! Tell me east, I'll never go west!"
 
-In the elders' seats, the Great Elder Qin Tiebao had turned in his chair. He was an old man with a ruddy face, dressed in a robe of gold silk. He looked at Qin Yan for a long time without any expression.
+The bald, heavy youth in the black robe over white pushed his way to the front again. "Right! Brother Yan is the real genius of the Qin family!"
+
+"…"
+
+Qin Yan looked at the bald youth for a long moment. That same mouth had shouted that Qin Nan was not fit to be young master. Then it had said the same words to Changkong.
+
+He did not smile.
+
+"You said that to Changkong," he said. "And before him, for years, to the young master."
+
+He came down the steps and walked through them, and they had to move out of his way.
+
+Behind them, Changkong stood with far fewer people around him than before.
+
+"Seven," Changkong said through his teeth as Qin Yan passed. "For a steward's brat."
+
+"Seven," Qin Yan said, and did not stop.
+
+In the elders' seats, the Great Elder Qin Tiebao had risen to his feet. He was an old man with a ruddy face, dressed in a robe of gold silk. He looked at Qin Yan for a long time without any expression.
 
 Beside him stood his steward, Qin Lu, a sleek, well-fed man of fifty with a trimmed beard, a jade ring and a plum silk robe. Three years ago, Qin Lu was the man who had stood over Qin Shou while he bowed. Now Qin Lu looked across the crowd, found Qin Shou at the back, and bowed his head to him.
 
 Qin Lu had bowed to his father.
 
-Qin Yan kept smiling, but his heart went cold. He knew what a bow cost in this family. He had watched his father pay for one. The Great Elder's line would want something back for this one.
+Qin Yan's heart went cold. He knew what a bow cost in this family. He had watched his father pay for one. The Great Elder's line would want something back for this one.
 
 His father stood very still among the under-stewards. Qin Yan knew that face. It was the face his father wore when the numbers in a ledger came out wrong. He could not tell if his father was proud or afraid.
 
-He did not know which he was himself. He kept grinning and called the figure back. It went back into his body, and the seven yellow lights were gone.
+He did not know which he was himself. He called the figure back. It went back into his body, and the seven yellow lights were gone.
+
+But the square did not go back to what it had been. Every eye followed him to the branch rows, and the branch rows made room for him.
 
 ## The Red Flame Blade
 
@@ -404,19 +426,39 @@ On the street, a banner with the word "Tea" hung outside a teahouse under a stri
 
 "Sigh…"
 
-"Changkong of the Qin family got a fifth. And some steward's son got seven! Seven, and the soul has his own face!"
+"But that's not all! A branch boy of the Qin family awakened a Yellow seventh!"
+
+"A seventh? You're dreaming. Linshui gets a fifth once in three years!"
+
+"I'm not dreaming! Seven yellow lights, and the soul has his own face! And he broke through to the first level of Body Tempering right there on the altar!"
+
+"Heavens… So the first genius of Linshui is still a Qin. Only a different one."
+
+"The Fang family won't sleep well tonight."
 
 "…"
 
 The Shou yard was a narrow three-room courtyard on the east wall, by the outer storehouses. It shared a well with two other branch households. Herb racks lined the edge of the roof, and in one corner stood a wooden post scarred by eight years of saber cuts. Until that day, nobody important had ever come through its gate.
 
-Now it was full of visitors until after dark. Runners came from the elders with polite questions. The branch households came to see the boy who had broken through on the altar. Qin Shou answered every one of them with the same careful politeness.
+Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
+
+After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see the boy who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it: a Yellow fifth's whole month.
+
+"A small gift from the Great Elder," the servant said, "for the family's new genius."
+
+At dusk Tie San came to the gate. He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way.
+
+"The family head will see Qin Yan and his father tomorrow morning," he said. He looked at Qin Yan once, and went.
 
 Between visitors, Qin Yan ate four bowls of rice and was still hungry. His whole body ached, and his robe was still damp with the morning's sweat.
 
-When the last visitor had gone, Qin Shou shut the gate and sat down at the table in the ledger room. For a long time he only looked at his ink-stained hands.
+When the last visitor had gone, Qin Shou shut the gate and sat down at the table in the ledger room. Qin Lu's jade bottle stood in front of him, unopened. For a long time he only looked at his ink-stained hands.
 
-"Qin Lu bowed to me today," Qin Shou said at last.
+"This morning I told you a third was good," Qin Shou said at last.
+
+"You said it twice."
+
+"Qin Lu bowed to me today."
 
 "I saw," Qin Yan said.
 
@@ -424,23 +466,23 @@ When the last visitor had gone, Qin Shou shut the gate and sat down at the table
 
 "That they want something."
 
-"They want you." His father looked up. "A Yellow seventh in a branch house, at the first level of Body Tempering before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up."
+"They want you." His father looked up. "A Yellow seventh in a branch house, at the first level of Body Tempering before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up. The family head sent Tie San for the same reason."
 
 Qin Yan sat down across from him.
 
-"Then let him bend down. I'm not lying in the street."
+"Then let them bend down. I'm not lying in the street."
 
 "Don't joke about this."
 
-"I'm not joking." Qin Yan's grin was gone, and his face had gone flat and still. "Three years ago you bowed so they couldn't make you lie. I watched you do it. If they want to buy me with the same hand that pushed your head down, they can keep their pills."
+"I'm not joking." Qin Yan's face was flat and still. He pushed the jade bottle back across the table. "Three years ago you bowed so they couldn't make you lie. I watched you do it. If they want to buy me with the same hand that pushed your head down, they can keep their pills. Send it back tomorrow."
 
 Qin Shou stared at his son. His eyes were red.
 
 "Today, when the elder counted seven," he said slowly, "I was proud. And I was afraid. Both at once. I still am."
 
-"Me too," Qin Yan said. Then the grin came back. "But mostly proud. Did you see Changkong's face?"
+"Me too," Qin Yan said. "But mostly proud."
 
-His father let out a breath that was almost a laugh. Then his face became serious again.
+His father nodded slowly. Then his face became serious again.
 
 "Stay away from the young master for a while," Qin Shou told him. "The Great Elder's line is watching the head's house now. A branch boy who shouts for Qin Nan in front of the whole family is easy to mark."
 

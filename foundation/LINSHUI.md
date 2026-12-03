@@ -57,7 +57,7 @@ The **main line** is the head's line and the elders' lines. The **branch lines**
 | Qin Nan after the ceremony | 10 (forced through by his father, C026, C045; the manhua shows Xiao Qin bringing them to his room in a celadon bottle, C044) |
 | The family head himself | 15, which he gives up for good to buy Qin Nan 500 (ch.6, ch.12) |
 
-**What this means once Qin Yan has seven rays (INFERENCE, for the forward lines).** The pool is fixed at about a hundred. A Yellow seventh rank has a claim at Changkong's level or above. Every pill he gets is a pill someone else doesn't. And the head's 500 for a Yellow first rank now has a living comparison in the same month: *"Why feed a cripple when the family has a seventh rank?"* The Great Elder's line will say it at the meeting (C028). The registry carries this as a forward line.
+**What this means once Qin Yan has seven rays (INFERENCE from C076, C026; `MARTIAL_SOUL.md` §7.2).** A Yellow fourth draws three pills, a Yellow fifth ten to twenty (C076). A Yellow seventh's claim is **above Changkong's**, and the Second Elder promises on day 0 to speak for it at the family meeting. The pool is fixed at about a hundred. Every pill he gets is a pill someone else doesn't. And the head's 500 for a Yellow first rank now has a living comparison in the same month: *"Why feed a cripple when the family has a seventh rank?"* The Great Elder's line will say it at the meeting (C028). The registry carries this as a forward line.
 
 ### 1.5 Rules and customs
 
@@ -91,7 +91,7 @@ Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator 
 | Stewards of the council (30+) | Qin Lu, Qin Hong and the rest of the council | Body Tempering level five to level seven (canon: every one level five or above, ch.15) | 1 each (the stewards' share, separate from the disciples' hundred) | 14 to 20 by post | CANON (floor) + WORKING | C027, C076 |
 | Under-stewards steward | Qin Shou and the heads of the clerks, kitchens and stables | Body Tempering level two to level four | 1 each | 8 to 12 by post | WORKING | C076 |
 | Guards | the compound and gate guards | Body Tempering level two to level five | 1 each | 6 | WORKING | O019 |
-| Awakened disciples | Changkong, Qin Xiao, Qin Yu and the rest | from no level of Body Tempering up | 1 ordinary; 10 to 20 for Changkong; 10 for Qin Nan after the ceremony | 1 allowance | CANON (pills) + WORKING (silver) | C026, C044 |
+| Awakened disciples | Changkong, Qin Xiao, Qin Yu and the rest | from no level of Body Tempering up | 1 ordinary; 10 to 20 for Changkong; 10 for Qin Nan after the ceremony; Qin Yan (Yellow seventh) above Changkong's, to be settled at the meeting (WORKING, `MARTIAL_SOUL.md` §7.2) | 1 allowance | CANON (pills) + WORKING (silver) | C026, C044 |
 | Unawakened children | Qin Yan, Qin Shi, Qin Wan before the ceremony | none: no realm before awakening | none | none | CANON | C029 |
 | Servants | maids, cooks, grooms (Xiao Qin among them) | mostly unawakened, or awakened with no pills to cultivate | none | 2, with board | WORKING | C038 |
 

@@ -96,7 +96,7 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 - **What Qin Yan has done to him (WORKING):**
   - He knows the boy only from **Tie San's reports**: "the steward's boy who keeps your son honest" (DF-01).
   - He does not know the Ledger Winter was fought partly over his own spending (S-04).
-  - After seven rays: the only head in fifty years to have a Yellow seventh born in his house, and it is a branch boy whose father the Great Elder's line tried to break (PB-03).
+  - After seven rays: the first soul above Yellow fifth the Qin family has had (the crowd's words in Ch01; WORKING), born in a branch house whose father the Great Elder's line tried to break (PB-03). He sends Tie San the same evening: he will see Qin Yan and his father the next morning (Ch01 U5; `MARTIAL_SOUL.md` §7.1).
 - Rows: C019, C027, C028, C037, C057, C068, C069, C070.
 
 ### 3.1 Card

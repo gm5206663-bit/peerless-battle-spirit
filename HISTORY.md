@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-03 — The seventh rank given its canon weight (Sara; message 32, M-25, rule 56)
+
+**Why:** his words: "qin yan awakening 7th grade is like joke, like he go back to normal what the hell, check everything and understand properly everything".
+
+**Done:** Chapter 01 U3 and U5 rewritten (the first-genius title, the heavier pressure, the flatterers leaving Changkong, the Second Elder's visit and pills, Qin Lu's pills sent back, the family head's summons); `MARTIAL_SOUL.md` §7.2 (canon measures of a Yellow seventh); state files corrected from "realm 0"; `lint_prose.py` WEIGHT; selftest 109. Gate 35; M-25; LESSONS F31; floors 197/25/26.
+
+---
+
 ## 2026-12-03 — Fire affinity restored (Sara; message 31, M-24, O030)
 
 **Why:** his words: "About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that".

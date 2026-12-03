@@ -2,7 +2,6 @@
  "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
  "oc": {
   "names": [
-   "Qin Yan",
    "Qin Yan"
   ],
   "presence_markers": [
@@ -20,7 +19,6 @@
   "scene_presence_floor_pct": 0,
   "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
   "opening_probes": [
-   "Qin Yan",
    "Qin Yan",
    "Yan"
   ]
@@ -158,7 +156,6 @@
   "Adaptation Talent",
   "the Talent",
   "True Self Martial Spirit",
-  "Scarlet Flame Saber",
   "Scarlet Flame Saber"
  ],
  "locks": [
@@ -493,7 +490,6 @@
   {
    "name": "the sacrifice",
    "probes": [
-    "Soul Offering Art",
     "Soul Offering Art"
    ],
    "refs": [
@@ -570,5 +566,19 @@
   "STATUS.md",
   "OPEN.md"
  ],
- "canon_terms_note": "Rules 54 and 55 (messages 29 and 30): the design files use only the canon's terms, written in English. No Chinese characters anywhere. House framework words and the withdrawn gifts never return."
+ "canon_terms_note": "Rules 54 and 55 (messages 29 and 30): the design files use only the canon's terms, written in English. No Chinese characters anywhere. House framework words and the withdrawn gifts never return.",
+ "weight_rules": [
+  {
+   "chapter": "Chapter_01",
+   "trigger": "\\bseven yellow lights\\b",
+   "requires_all": [
+    "you are the first genius",
+    "pressure, heavier than the white tiger",
+    "youths who had crowded around Changkong began to move",
+    "family head will see Qin Yan",
+    "did not go back to what it had been"
+   ],
+   "reason": "a Yellow seventh in Linshui is two ranks above the once-in-three-years top genius (C005); it gets the reaction the canon gives Changkong's fifth, larger: the first-genius title, the heavier pressure, the flatterers moving, both lines courting him, no return to normal (foundation/MARTIAL_SOUL.md §7.2)"
+  }
+ ]
 }
