@@ -288,3 +288,18 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 
 **Rules drawn (USER):** none new. Rules 44–45 carried out.
 
+---
+
+## 2026-12-03 — message 19
+
+> "Please use the token secretly i want you to manage" (stopped by him), then:
+> "Please save the token secretly i want you to manage"
+
+**Sara's reading:**
+1. He wants Sara to hold the GitHub key and run every push herself, without asking for a new key each time.
+2. "Secretly": the key lives only in a private vault **outside** the project (`/home/user/.sara_vault/`, owner-only file permissions). It is never in the project, the Drive mirror, the GitHub tree, a remote URL, a git config, a log or a report. Records name where it is, never what it is.
+3. This reverses, for this project, the "tokens never stored" habit from his ATG Sara notes and Sara's own message-18 record. His word outranks the habit.
+4. Honest limit told to him: the vault is a plain file in this workspace's saved snapshots, not an encrypted safe; the key also passed through chat. Advised a key limited to `public_repo` (or one repo) in place of the all-scopes key.
+
+**Rule 46 (USER):** Sara keeps his GitHub key in the private vault and manages pushes of `peerless-battle-spirit` herself (vault script runs `publish_check` first; `Sara/` never pushed). The key's value is never written anywhere else. If he gives a new key, the vault copy is replaced; if the key stops working, Sara tells him and asks for a new one.
+

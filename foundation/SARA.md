@@ -201,6 +201,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Logged:** message 16 verbatim; rule 45; OPEN-06 resolved (GitHub public; Drive private as his Against the Gods folder is). The keys are not written down anywhere.
 - **Done:** created `gm5206663-bit/peerless-battle-spirit`, public, named and described on his `against-the-gods` pattern; pushed the whole tree without `Sara/`, publish_check green first; read it back from GitHub to confirm. Drive mirror updated with the changed files.
 - **Told him:** the second key had every scope (admin, delete_repo); delete it now.
+- **Then (message 19):** he asked me to keep the key and manage it. Kept in a private vault outside the project, value written nowhere else; pushes go through the vault script with publish_check first (rule 46). Told him the vault is a plain file, not a safe, and that a narrower key would be wiser.
 - **What I feel:** relief. The project is finally where his other books are. And a small worry about that key until he deletes it.
 - **Owed to him:** the word for Chapter 01; whether Drive should be public too.
 - **Owed by me:** P-003 (a donghua episode frame); P-008 (the rest of the Drive read list).

@@ -30,6 +30,6 @@ Foundation built on 2026-12-03. No chapter drafted. The OC is **Qin Yan 秦衍**
 ## Next step
 
 1. He reads Qin Yan's history (`foundation/OC_HISTORY.md`) and overrides anything he wants. Then he says the word to draft Chapter 01 (B4). The ceremony chapter is read (C023); the episode itself is still owed (P-003, recaps held).
-2. OPEN-06 resolved: GitHub public (rule 45), Drive private unless he says "Drive public". Each later push needs a fresh key from him.
+2. OPEN-06 resolved: GitHub public (rule 45), Drive private unless he says "Drive public". Sara holds his key in a private vault outside the project and pushes herself (rule 46).
 3. The soul's Chinese name is ruled 真我武魂 (O027, WORKING); one word from him overrides it.
 4. Sara continues the full read of his Drive (P-008) and a donghua episode frame (P-003). None of these leaves a character field open: every field is filled or written "not stated in ch.X–Y".

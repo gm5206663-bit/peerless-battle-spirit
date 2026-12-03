@@ -9,7 +9,7 @@
 **Why:** message 16, "Public,, you push in GitHub".
 
 **Done:**
-- **GitHub:** https://github.com/gm5206663-bit/peerless-battle-spirit, public, branch `main`, created and pushed by Sara with his key (used once, not stored). `Sara/` stays out (`.gitignore`), as in his `against-the-gods`.
+- **GitHub:** https://github.com/gm5206663-bit/peerless-battle-spirit, public, branch `main`, created and pushed by Sara with his key. Message 19: he asked Sara to keep the key; it lives in a private vault outside the project (rule 46), never in any project file. `Sara/` stays out (`.gitignore`), as in his `against-the-gods`.
 - **Drive:** stays private, as his Against the Gods folder is; changed files updated in place.
 - OPEN-06 resolved.
 
