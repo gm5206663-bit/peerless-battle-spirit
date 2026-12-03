@@ -36,29 +36,29 @@ It was a phantom of light, fierce and savage. Its fur was white with black strip
 
 At that moment, every elder and disciple there felt a huge pressure.
 
-"This is…" The Second Elder froze for a moment. Then his face filled with excitement and he shouted, "Five yellow lights! Five! This is a Yellow fifth rank martial soul! A Yellow fifth beast soul!"
+"This is…" The Second Elder froze for a moment. Then his face filled with excitement and he shouted, "Five yellow lights! Five! This is a Yellow fifth rank martial soul! A Yellow fifth rank beast martial soul!"
 
 The square exploded.
 
-"What? A Yellow fifth?"
+"What? A Yellow fifth rank martial soul?"
 
-"Heavens, Changkong really awakened a Yellow fifth!"
+"Heavens, Changkong really awakened a Yellow fifth rank martial soul!"
 
 "A genius! An absolute genius! Our Qin family has a top genius!"
 
 "…"
 
-Everyone's face was full of shock. A Yellow fifth martial soul appeared in Linshui City only once in three years, and anyone who had one had a great future ahead of him. They had thought Changkong would get a fourth at most.
+Everyone's face was full of shock. A Yellow fifth rank martial soul appeared in Linshui City only once in three years, and anyone who had one had a great future ahead of him. They had thought Changkong could awaken a Yellow fourth rank martial soul at most.
 
 Changkong's face was full of wild joy. He looked up at the white tiger over his head, then down at the crowd. His eyes swept the crowd and stopped on a plain-looking disciple, full of challenge.
 
 "Ha! I am the first genius of the Qin family," he thought. "Qin Nan is nothing!"
 
-In the back rows, among the branch-family youths, a tall boy watched the tiger and grinned.
+In the back rows, among the branch-family youths, a tall youth watched the tiger and grinned.
 
 "Five," he said quietly. "He'll want that written over his door."
 
-This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the boys around him and broad in the shoulder. His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
+This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the youths around him and broad in the shoulder. His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
 
 On his left stood Qin Shi, the smith's son, big, square and plain, with cropped hair and forearms flecked with forge burns. Qin Shi coughed to hide a laugh. On his right stood Qin Wan, a thin, sharp-featured girl with ink on her left cuff and her hair pinned up with a writing brush.
 
@@ -78,7 +78,7 @@ Three years ago, the Great Elder's people had pressed his father to falsify the 
 
 That morning, while Qin Yan ran his saber stances in their narrow yard, his father had told him twice: "A second grade is fine. A third is good. Don't hope for too much."
 
-## One Yellow Light
+## The First Genius of Linshui
 
 "Next," the Second Elder called, his eyes full of hope. "Qin Nan!"
 
@@ -88,7 +88,7 @@ Qin Nan was not only famous in the Qin family. In Linshui City he was a legend.
 
 He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts, and at ten he began to train his fists. At eleven he killed a tiger with his bare hands. At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill.
 
-A powerful Martial King had once heard of him and said that this boy would awaken a Yellow fifth at the very least. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
+A powerful Martial King had once heard of him and said that the martial soul this child awakened would surely be Yellow fifth rank, or even above it. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
 
 Now he walked out of the front rows toward the altar.
 
@@ -98,7 +98,7 @@ He climbed the steps. "Phew, this day has finally come," he said to himself, and
 
 Qin Yan watched him walk. He knew that walk better than anyone in the square.
 
-The first time they fought, Qin Yan was eight. Qin Xiao and two main-line boys had laughed at his father's ink-stained hands. Qin Yan fought all three of them and lost. Qin Nan broke it up with one sentence: "Three on one is ugly." Qin Yan was so angry at being rescued that he challenged Qin Nan on the spot and lost in one exchange.
+The first time they fought, Qin Yan was eight. Qin Xiao and two other main-line children had laughed at his father's ink-stained hands. Qin Yan fought all three of them and lost. Qin Nan broke it up with one sentence: "Three on one is ugly." Qin Yan was so angry at being rescued that he challenged Qin Nan on the spot and lost in one exchange.
 
 He got up from the dirt and said, "That's one."
 
@@ -110,9 +110,9 @@ Wisps of white light floated up from under the altar and went into Qin Nan's bod
 
 "I have a feeling the young master's soul will be something special!"
 
-"Of course! Changkong got a fifth, and the young master's talent is higher than his!"
+"Of course! Changkong awakened a Yellow fifth rank martial soul, and the young master's talent is higher than his!"
 
-"Hiss… a soul above Yellow fifth? Our Qin family has never had one!"
+"Hiss… a martial soul above Yellow fifth rank? Our Qin family has never had one!"
 
 "Shut up, all of you! Keep quiet!" the Second Elder roared. "Whoever disturbs the young master's awakening will answer to house law!"
 
@@ -122,9 +122,9 @@ The square went silent. Even the elders were nodding and smiling.
 
 Changkong's joy had drained away. His face looked terrible. He stood with his arms crossed among a knot of youths in pale blue robes.
 
-"Hmph. A martial soul is decided by heaven," Changkong said coldly. "Nothing else counts. Do you really think a Yellow fifth comes whenever you want one? Don't be surprised if our young master only gets a Yellow second!"
+"Hmph. A martial soul is decided by heaven," Changkong said coldly. "Nothing else counts. Do you really think a Yellow fifth rank martial soul is something you awaken just because you want to? Don't be surprised if the martial soul our young master awakens is only Yellow second rank!"
 
-The youths around him looked at him with a little contempt. But nobody said anything. He was a Yellow fifth now. Changkong fixed his eyes on the altar, and his lips moved without sound.
+The youths around him looked at him with a little contempt. But nobody said anything. He had a Yellow fifth rank martial soul now, and his standing was no small thing. Changkong fixed his eyes on the altar, and his lips moved without sound.
 
 "He's praying for the young master to fail," Qin Yan murmured. "Look at him. He's praying so hard his ears are red."
 
@@ -142,7 +142,7 @@ Inside the yellow light, a big saber wrapped in flame slowly appeared, floating 
 
 In that moment, the whole square froze.
 
-One yellow light? A Yellow first? The lowest martial soul there was? How was that possible?
+One yellow light? A Yellow first rank martial soul? The lowest martial soul there was? How was that possible?
 
 Even Changkong, who had been cursing him a moment ago, stood with his mouth open.
 
@@ -158,15 +158,15 @@ Qin Yan frowned. He had studied those shoulders for eight years. They looked exa
 
 The square stayed silent for several breaths.
 
-Changkong was the first to react. He burst out laughing. "Ha ha ha! Qin Nan, I never thought you'd awaken a Yellow first! What kind of genius is that? You're trash, complete trash! Linshui's first genius? From today, I am the first genius of the Qin family!"
+Changkong was the first to react. He burst out laughing. "Ha ha ha! Qin Nan, I never thought you'd awaken a Yellow first rank martial soul! What kind of genius is that? You're trash, complete trash! Linshui's first genius? From today, I am the first genius of the Qin family!"
 
-A Yellow first was the lowest grade of all, and people called it a waste soul. Even in the Qin family, very few people awakened one. Most people got a Yellow second or higher.
+A Yellow first rank martial soul was the lowest of all martial souls, and people called it a waste soul. Even in the Qin family, very few people awakened one. Most people awakened a martial soul of Yellow second rank or higher.
 
 Changkong's laugh woke everyone up. The way they looked at Qin Nan changed at once. Their respect and hope turned into disappointment and contempt.
 
-"A Yellow first. What garbage."
+"A Yellow first rank martial soul. What garbage."
 
-"What a waste of my feelings! First genius? He's a Yellow first piece of trash!"
+"What a waste of my feelings! First genius? He's just a waste with a Yellow first rank martial soul!"
 
 "Right. Changkong is the real genius. Qin Nan is the first trash of the Qin family!"
 
@@ -224,13 +224,13 @@ Qin Yan looked for his father at the back. Qin Shou had closed his eyes.
 
 "Afterwards," Qin Yan said, "he'd be gone."
 
-## Seven Yellow Lights
+## Qin Yan's Martial Soul
 
 The rest of the main line came up one by one. Then came the branch families.
 
-Qin Shi got three yellow lights and an Iron Hammer, a Yellow third. The hammer floated behind him, a square-headed iron hammer as long as he was tall. He came down the steps grinning all over his face, and at the back his father, the smith Qin Gang, was crying. Qin Yan whooped, and the Second Elder glared him quiet.
+Three yellow lights rose behind Qin Shi, and in them floated an Iron Hammer, a Yellow third rank martial soul. It was a square-headed iron hammer as long as he was tall. He came down the steps grinning all over his face, and at the back his father, the smith Qin Gang, was crying. Qin Yan whooped, and the Second Elder glared him quiet.
 
-Qin Wan got two yellow lights and an Ink Brush, a Yellow second: a long writing brush with a black tip. A clerk's soul, exactly what she had feared. She came back with a stiff face and said nothing.
+Two yellow lights rose behind Qin Wan, and in them floated an Ink Brush, a Yellow second rank martial soul: a long writing brush with a black tip. A clerk's soul, exactly what she had feared. She came back with a stiff face and said nothing.
 
 "A brush is better than a hammer," Qin Yan whispered. "You can write things about him."
 
@@ -268,7 +268,7 @@ At that moment, every elder and disciple in the square felt a pressure, heavier 
 
 Qin Yan opened his eyes. He lifted his right hand, and the figure behind him lifted its right hand.
 
-"Seven… seven yellow lights!" The Second Elder's white beard was shaking, and his face was full of a wild excitement far greater than he had shown for Changkong. "A Yellow seventh rank martial soul! A Yellow seventh! Heavens, in my Qin family!"
+"Seven… seven yellow lights!" The Second Elder's white beard was shaking, and his face was full of a wild excitement far greater than he had shown for Changkong. "A Yellow seventh rank martial soul! Heavens, in my Qin family!"
 
 "It has his face!" someone shouted. "The soul has his face!"
 
@@ -280,27 +280,27 @@ The energy went into him. Inside his body there was a rushing sound, like flowin
 
 In the time it takes to drink a cup of tea, the rushing stopped. Then a string of crackling sounds came from inside his body, like beans frying in a pan.
 
-The Second Elder's mouth fell open. He could feel the boy's breath change, and then settle at once, as steady as if he had held this level for years.
+The Second Elder's mouth fell open. He could feel Qin Yan's breath change, and then settle at once, as steady as if he had held this level for years.
 
 "The first level of Body Tempering…" he said. "He has broken through to the first level of Body Tempering. On the altar!"
 
 The square exploded, louder than it had for the tiger, louder than for anything that day.
 
-"Seven! A Yellow seventh!"
+"Yellow seventh rank! A Yellow seventh rank martial soul!"
 
 "Two ranks above Changkong!"
 
-"The Martial King only said the young master would get a fifth or above! This is a seventh!"
+"The Martial King only said the young master's martial soul would be Yellow fifth rank or above! This one is Yellow seventh rank!"
 
 "He broke through before he even began to cultivate! Who has ever seen that?"
 
-"Our Qin family has never had a soul above Yellow fifth. Never!"
+"Our Qin family has never had a martial soul above Yellow fifth rank. Never!"
 
 "…"
 
 The Second Elder pointed at him with a shaking hand. "Qin Yan! Good! Good! From today, you are the first genius of my Qin family!" He turned to the crowd, his voice ringing. "When the Xuanling Sect comes to choose disciples again, my Qin family will finally have someone to send!"
 
-Changkong's face had gone white. A short while ago he had called himself the first genius of the Qin family. He had a Yellow fifth, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
+Changkong's face had gone white. A short while ago he had called himself the first genius of the Qin family. He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
 
 The youths who had crowded around Changkong began to move. They came to the foot of the altar steps, all smiles.
 
@@ -366,7 +366,7 @@ Three double-hours, and he had gained nothing at all. In three double-hours, Cha
 
 Then the bitter smile turned into a real one.
 
-"But it's good that I got a Yellow first. If I had got anything higher, now I would really have a headache."
+"But it's good that the martial soul I awakened was Yellow first rank. If it had been any other rank, now I would really have a headache."
 
 He turned his mind inward, to his dantian.
 
@@ -380,9 +380,9 @@ When he was fourteen, he had gone out into the forest to train and been caught i
 
 "To get it, I must sacrifice my own martial soul."
 
-"And the higher my own soul's grade, the smaller the chance it wakes. If my soul is a Yellow first, it will surely wake!"
+"And the higher my own soul's grade, the smaller the chance it wakes. If my own martial soul is Yellow first rank, it will surely wake!"
 
-That was why he had not been sad for a moment in the square. If he had awakened a Yellow fifth, sacrificing it would have been a hard choice, and it might not even have worked. A Yellow first was no different from trash. Sacrificing it cost him nothing in his heart.
+That was why he had not been sad for a moment in the square. If he had awakened a Yellow fifth rank martial soul, sacrificing it would have been a hard choice, and it might not even have worked. A Yellow first rank martial soul was no different from trash. Sacrificing it cost him nothing in his heart.
 
 He stopped smiling. He held the Red Flame Blade in his hand and took a deep breath.
 
@@ -418,19 +418,19 @@ Not long after, what had happened at the ceremony spread through the whole Qin f
 
 On the street, a banner with the word "Tea" hung outside a teahouse under a string of red lanterns. Inside, men in plain blue and khaki robes sat round a table with their teacups and talked of nothing else.
 
-"Linshui's first genius, Qin Nan, awakened a Yellow first martial soul!"
+"Linshui's first genius, Qin Nan, awakened a Yellow first rank martial soul!"
 
-"Qin Nan was the boy a Martial King-level expert said was a genius! How is that possible?"
+"Qin Nan was the one a Martial King-level expert called a genius! How is that possible?"
 
 "Nothing is impossible! Has Linshui seen too few geniuses fall?"
 
 "Sigh…"
 
-"But that's not all! A branch boy of the Qin family awakened a Yellow seventh!"
+"But that's not all! Qin Yan, a branch-line disciple of the Qin family, awakened a Yellow seventh rank martial soul!"
 
-"A seventh? You're dreaming. Linshui gets a fifth once in three years!"
+"A Yellow seventh rank? You're dreaming. A Yellow fifth rank martial soul appears in Linshui only once in three years!"
 
-"I'm not dreaming! Seven yellow lights, and the soul has his own face! And he broke through to the first level of Body Tempering right there on the altar!"
+"I'm not dreaming! The whole ceremony saw it! A Yellow seventh rank martial soul, and it has his own face! And he broke through to the first level of Body Tempering right there on the altar!"
 
 "Heavens… So the first genius of Linshui is still a Qin. Only a different one."
 
@@ -442,7 +442,7 @@ The Shou yard was a narrow three-room courtyard on the east wall, by the outer s
 
 Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
 
-After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see the boy who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it: a Yellow fifth's whole month.
+After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see Qin Yan, who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it, as many as the Great Elder's son drew in a whole month.
 
 "A small gift from the Great Elder," the servant said, "for the family's new genius."
 
@@ -466,7 +466,7 @@ When the last visitor had gone, Qin Shou shut the gate and sat down at the table
 
 "That they want something."
 
-"They want you." His father looked up. "A Yellow seventh in a branch house, at the first level of Body Tempering before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up. The family head sent Tie San for the same reason."
+"They want you." His father looked up. "A branch-line disciple with a Yellow seventh rank martial soul, at the first level of Body Tempering before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up. The family head sent Tie San for the same reason."
 
 Qin Yan sat down across from him.
 
@@ -484,7 +484,7 @@ Qin Shou stared at his son. His eyes were red.
 
 His father nodded slowly. Then his face became serious again.
 
-"Stay away from the young master for a while," Qin Shou told him. "The Great Elder's line is watching the head's house now. A branch boy who shouts for Qin Nan in front of the whole family is easy to mark."
+"Stay away from the young master for a while," Qin Shou told him. "The Great Elder's line is watching the head's house now. A branch-line disciple who shouts for Qin Nan in front of the whole family is easy to mark."
 
 Qin Yan was quiet for a moment.
 
@@ -496,13 +496,13 @@ Qin Shou did not answer that.
 
 It was late when his mother, Lin Su, found him by the well. She was a herbalist's daughter, a handsome woman with strong cheekbones and straight brows, the same face as her son. She was sun-browned from the drying racks, her hair was wound up with a plain wooden pin, and her hands were stained with herbs. She put a jar of tea into his hands. It was still warm.
 
-"For the boy who got my grade," she said.
+"For the young master," she said. "His martial soul is Yellow first rank, the same as mine."
 
-Qin Yan understood at once. When his mother was sixteen, she had awakened a Yellow first at the city office altar. Her father had paid for it with a whole season's pills. He had always known that. But he had never once thought about how she felt on the walk home that day.
+Qin Yan said nothing. When his mother was sixteen, she had awakened a Yellow first rank martial soul at the city office altar. Her father had paid for it with a whole season's pills. He had always known that. But he had never once thought about how she felt on the walk home that day.
 
 "Go," she said. "Before it gets cold. Your father won't ask where you went."
 
-The main line's courtyards were only a short walk from the Shou yard, but no branch boy went there without a reason. Qin Nan's gatehouse had a painted beam and red pillars. Tonight its light was out and the gate was shut. Nobody was there at all.
+The main line's courtyards were only a short walk from the Shou yard, but no branch-line disciple went there without a reason. Qin Nan's gatehouse had a painted beam and red pillars. Tonight its light was out and the gate was shut. Nobody was there at all.
 
 Qin Yan raised his hand to knock, then stopped. A man who walked out alone wanted to be left alone. Qin Yan had learned that from his own father.
 

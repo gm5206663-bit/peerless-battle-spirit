@@ -28,7 +28,7 @@ Chapter 03 is drafted (2026-12-03, message 37); `tools/coverage_check.py` enforc
 | The brothers' voices; the old map; their faces freeze | retained | novel Ch.7 | read | C030; look from manhua ch.10 p1–8 (V-027) |
 | Qin Yu at level two, Qin Xiao at level one; they mean to kill him where the family cannot see; "not fit to know" | retained | novel Ch.8 | read | C096 |
 | Qin Xiao's Autumn Water Sword against Collapsing Fist; Qin Xiao killed | retained | novel Ch.8 | read | C096 |
-| The Frost Bow's ice arrow broken with half his strength; "a Yellow first within days already defies heaven" | retained | novel Ch.8 | read | C096, C090 |
+| The Frost Bow's ice arrow broken with half his strength; "a Yellow first rank within days already defies heaven" | retained | novel Ch.8 | read | C096, C090 |
 | Seven yellow lights; "once in fifty years in all Linshui City" | retained | novel Ch.8 | read | C090 |
 | Qin Yu's thought counts two sevenths in the Qin family this year | altered | Chapter 03 U8 (design) | read | D15; O036 |
 | Qin Yu kneels and begs and is killed; "remember this when you are born again"; he walks away | retained | novel Ch.8 | read | C096 |

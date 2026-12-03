@@ -24,7 +24,7 @@ Qin Nan stared at it. "This is… the God of War Soul?"
 
 Soon joy showed on his face.
 
-The God of War Soul had not let him down. It had reached the Yellow sixth rank. That was far less than he had expected, but the aura that came off it was ancient, deep and endless. It gave him the feeling that this martial soul was much more than a sixth.
+The God of War Soul had not let him down. It had reached the Yellow sixth rank. That was far less than he had expected, but the aura that came off it was ancient, deep and endless. It gave him the feeling that this martial soul was much more than Yellow sixth rank.
 
 "Hoo… I don't know what it can do yet. First let me cultivate with it."
 
@@ -32,9 +32,9 @@ He pressed down his joy and joined his mind with the God of War Soul.
 
 At once the human-shaped soul sat down cross-legged in the air, and a terrifying, profound aura came off it. From all sides, the spiritual energy of heaven and earth came rolling in and gathered around his body as a thin white mist.
 
-"This…" Qin Nan was stunned. "This cultivation speed must be dozens of times faster than my old Yellow first martial soul!"
+"This…" Qin Nan was stunned. "This cultivation speed must be dozens of times faster than my old Yellow first rank Red Flame Blade!"
 
-A Yellow sixth martial soul was truly no small thing.
+A Yellow sixth rank martial soul was truly no small thing.
 
 He sank into cultivation and drove the God of War Soul until he forgot himself. The spiritual energy entered his body and moved through it without stopping, with a rushing sound like flowing water.
 
@@ -56,7 +56,7 @@ He shut the door of his room, sat down cross-legged on the floor and took out th
 
 He sank his mind into his body. Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand. Then the figure sat down cross-legged behind him, as he sat.
 
-At once the spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a white mist. A Yellow seventh drew spiritual energy faster than any lower grade. All of it went into him, and none of it was lost.
+At once the spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a white mist. A Yellow seventh rank martial soul drew spiritual energy faster than any lower rank. All of it went into him, and none of it was lost.
 
 He swallowed the first pill.
 
@@ -88,11 +88,11 @@ Tie San led the way.
 
 Overnight, what had happened at the ceremony had gone through the whole Qin family and out across Linshui City. In the lanes, people stopped what they were doing to watch them go.
 
-"That's him. The Shou boy."
+"That's him. Qin Yan, the under-steward's son."
 
-"Seven yellow lights, and the first level of Body Tempering on the altar itself!"
+"A Yellow seventh rank martial soul, and the first level of Body Tempering on the altar itself!"
 
-"Linshui gets a Yellow fifth once in three years. Who has ever seen a seventh?"
+"A Yellow fifth rank martial soul appears in Linshui once in three years. Who has ever seen a Yellow seventh rank?"
 
 "The Great Elder's son was first genius for half a morning."
 
@@ -118,7 +118,7 @@ Qin Yan stepped forward. Qin Tian put a hand on his shoulder and held it there f
 
 He took his hand away.
 
-"Tie San says your martial soul cut a post in two with you this morning, in the same line, without any martial skill." He was silent for a moment. "A Yellow seventh appears in Linshui once in fifty years. I never thought I would see one in my own family."
+"Tie San says your martial soul cut a post in two with you this morning, in the same line, without any martial skill." He was silent for a moment. "A Yellow seventh rank martial soul appears in Linshui once in fifty years. I never thought I would see one in my own family."
 
 "Qin Lu sent you ten pills yesterday," Qin Tian said.
 
@@ -134,7 +134,7 @@ Qin Shou opened his mouth. Qin Yan answered first.
 
 "Yan," his father said quietly.
 
-Qin Tian's face did not change. "Today the storeroom gives out this month's provision," he said. "The family has a share for a Yellow fifth. It has never had a share for a Yellow seventh. You will draw twenty today, on my order. The family meeting will settle what comes after."
+Qin Tian's face did not change. "Today the storeroom gives out this month's provision," he said. "The family has a share for a Yellow fifth rank martial soul. It has never had a share for a Yellow seventh rank. You will draw twenty today, on my order. The family meeting will settle what comes after."
 
 Qin Shou's face went pale. He kept the outer accounts.
 
@@ -162,7 +162,7 @@ Qin Tian said nothing.
 
 "Yan!" Qin Shou said.
 
-The hall was silent. Qin Tian looked at the boy for a long while.
+The hall was silent. Qin Tian looked at Qin Yan for a long while.
 
 "He doesn't need his father fussing over him," he said at last. "Go."
 
@@ -178,11 +178,11 @@ A maid came in through the red lattice door. It was Xiao Qin. Her dark hair was 
 
 In her other hand she held a jar.
 
-"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever. The whole manor is talking about the Shou boy this morning, young master. Seven yellow lights, and the first level of Body Tempering on the altar. They're calling him the first genius of the Qin family. The family head has called him to the main hall."
+"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever. The whole manor is talking about Qin Yan of the Shou yard this morning, young master. A Yellow seventh rank martial soul, and the first level of Body Tempering on the altar. They're calling him the first genius of the Qin family. The family head has called him to the main hall."
 
-Qin Nan took the jar. The Shou yard was the under-steward's house. The steward's son was the boy who had shouted across the square yesterday, "Thirty-seven to nothing, young master!"
+Qin Nan took the jar. The Shou yard was the under-steward's house. The under-steward's son, Qin Yan, was the one who had shouted across the square yesterday, "Thirty-seven to nothing, young master!"
 
-Seven yellow lights. He had beaten that boy thirty-seven times.
+A Yellow seventh rank martial soul. He had beaten Qin Yan thirty-seven times.
 
 Then he remembered. Today the family gave out its monthly cultivation resources.
 
@@ -196,7 +196,7 @@ Body Tempering Pills were extremely precious. An ordinary disciple might get onl
 
 "Father…"
 
-His nose stung. The news that he had awakened a Yellow first was surely all over Linshui City by now, and beside it the news of the Shou boy's seven lights. Overnight he had gone from genius to famous waste, and the city had a new first genius. The family elders would never give a waste this many pills. There was only one explanation. His father had forced them through and sent them himself.
+His nose stung. The news that he had awakened a Yellow first rank martial soul was surely all over Linshui City by now, and beside it the news of Qin Yan's Yellow seventh rank martial soul. Overnight he had gone from genius to famous waste, and the city had a new first genius. The family elders would never give a waste this many pills. There was only one explanation. His father had forced them through and sent them himself.
 
 His father knew his son had become a waste, and he had still sent ten. Qin Nan was still the son he loved most.
 
@@ -228,7 +228,7 @@ From the tall human-shaped soul, a seventh yellow light suddenly burst out, and 
 
 "This is…"
 
-Shock spread over his face. Seven yellow lights meant a Yellow seventh. The God of War Soul had risen a whole rank. Seven, the same as the Shou boy's.
+Shock spread over his face. Seven yellow lights meant Yellow seventh rank. The God of War Soul had risen a whole rank. Yellow seventh rank, the same as Qin Yan's martial soul.
 
 "So… the God of War Soul can devour pills and raise its grade!"
 
@@ -268,7 +268,7 @@ He paused, and deep contempt showed on his face.
 
 Qin Nan laughed in anger. "And if I don't give them?"
 
-The pride left Qin Xiao's face, and something cold took its place. "If you don't, don't blame me for being rude. Even if I have no cultivation yet, my martial soul is a Yellow third!"
+The pride left Qin Xiao's face, and something cold took its place. "If you don't, don't blame me for being rude. Even if I have no cultivation yet, my martial soul is Yellow third rank!"
 
 The long sword behind him began to fly. Its light flashed, cold and sharp.
 
@@ -276,7 +276,7 @@ The long sword behind him began to fly. Its light flashed, cold and sharp.
 
 He closed his eyes and sighed. He was angry, but he thought of their old friendship and could not bring himself to strike.
 
-Killing intent rushed out of Qin Xiao. "Qin Nan, you don't know what's good for you. Today I'll show you the gap between a Yellow third martial soul and a Yellow first!"
+Killing intent rushed out of Qin Xiao. "Qin Nan, you don't know what's good for you. Today I'll show you the gap between a Yellow third rank martial soul and a Yellow first rank martial soul!"
 
 The sword behind him hummed and turned into a streak of cold light, slashing straight at Qin Nan.
 
@@ -298,7 +298,7 @@ Before the thought had finished, there was a great boom. The sword had no streng
 
 Qin Nan watched with a cold face. "Now tell me. Who is the waste?"
 
-"You… you… you…" Qin Xiao clutched his chest. His face was deathly pale, and his pride had turned to fear. "How did you break through to the first level of Body Tempering? You're a Yellow first waste! My soul is a Yellow third. These past days I've cultivated without rest and taken a Body Tempering Pill, and I still haven't broken through! How did you?"
+"You… you… you…" Qin Xiao clutched his chest. His face was deathly pale, and his pride had turned to fear. "How did you break through to the first level of Body Tempering? You're a Yellow first rank waste! My martial soul is Yellow third rank. These past days I've cultivated without rest and taken a Body Tempering Pill, and I still haven't broken through! How did you?"
 
 "I told you. I took all the pills." Qin Nan glanced at him. "Get out!"
 
@@ -316,7 +316,7 @@ He looked at the broken gate and shook his head with a bitter smile. He did not 
 
 The Martial Skill Pavilion was a tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets. In the Qin family it was a forbidden place. No one could make noise there, and no one could fight there. Whoever broke the rule lost the right to enter it for life.
 
-The first floor held low-grade martial skills, the second middle-grade and the third high-grade. It was said that the fourth floor held a single ultimate martial skill, the treasure of the Qin family. Not even the Great Elder's son, with his Yellow fifth, had ever been allowed in.
+The first floor held low-grade martial skills, the second middle-grade and the third high-grade. It was said that the fourth floor held a single ultimate martial skill, the treasure of the Qin family. Not even the Great Elder's son, with his Yellow fifth rank martial soul, had ever been allowed in.
 
 When Qin Nan arrived, there was nobody around the pavilion at all. Usually it was crowded. But this was what he had expected. Only those at the first level of Body Tempering could go up to the second floor, and very few of the disciples who had just awakened could reach it within two days.
 
@@ -328,7 +328,7 @@ Qin Nan knew him, and they were on very good terms. He cupped his fist at once. 
 
 "The second floor?" Elder Ying's face went cold. "Qin Nan, don't think that because this elder is on good terms with you, I'll let you onto the second floor. Anyone who wants to go up must raise their cultivation to the first level of Body Tempering!"
 
-Then he remembered that Qin Nan had fallen from genius to waste, and his voice softened. "Qin Nan, your martial soul is a Yellow first, but you mustn't lose heart. As long as you work hard…"
+Then he remembered that Qin Nan had fallen from genius to waste, and his voice softened. "Qin Nan, the martial soul you awakened is Yellow first rank, but you mustn't lose heart. As long as you work hard…"
 
 Qin Nan did not know whether to laugh or cry. He stepped up to the desk and gripped its edge with one hand. When he let go, five finger marks were pressed into the wood.
 
@@ -346,11 +346,11 @@ He turned. A youth stood not far away. He had silver hair tied in a high ponytai
 
 "I didn't expect you here," Qin Nan said flatly.
 
-This was Qin Yu, Qin Xiao's elder brother. He had awakened a Yellow fourth martial soul, the Frost Bow, and the family counted him a genius.
+This was Qin Yu, Qin Xiao's elder brother. He had awakened a Yellow fourth rank martial soul, the Frost Bow, and the family counted him a genius.
 
-Qin Yu smiled mockingly. "I didn't expect it either. A waste with a mere Yellow first, and you've actually reached the first level of Body Tempering. It seems the ten pills the family head forced through for you worked very well."
+Qin Yu smiled mockingly. "I didn't expect it either. A waste with a mere Yellow first rank martial soul, and you've actually reached the first level of Body Tempering. It seems the ten pills the family head forced through for you worked very well."
 
-He was sour about those ten pills. With his Yellow fourth soul, he got only three a month, not even half of what Qin Nan had.
+He was sour about those ten pills. With his Yellow fourth rank martial soul, he got only three a month, not even half of what Qin Nan had.
 
 "They worked well," Qin Nan said. "Just now I used all of it to give your little brother a beating."
 
@@ -380,7 +380,7 @@ He turned and glared at Qin Nan. "You're lucky today. Next time, you'd better no
 
 "You… you… you…"
 
-Qin Yu shook all over and pointed at him, too angry to speak. His face turned red. Since he had awakened a Yellow fourth soul, every elder and disciple in the family had treated him with respect. Now a Yellow first waste had shamed him twice.
+Qin Yu shook all over and pointed at him, too angry to speak. His face turned red. Since he had awakened a Yellow fourth rank martial soul, every elder and disciple in the family had treated him with respect. Now a waste with a mere Yellow first rank martial soul had shamed him twice.
 
 "Just you wait!"
 
@@ -448,7 +448,7 @@ Qin Tian's eyes fell on the old book in Qin Nan's hand. He paused, then looked h
 
 "Yes." Qin Nan smiled. "I owe it to the pills Father gave me."
 
-"This…" Qin Tian still looked doubtful. Ten Body Tempering Pills were powerful, but his son's soul was only a Yellow first. Could ten pills really carry him through so fast?
+"This…" Qin Tian still looked doubtful. Ten Body Tempering Pills were powerful, but his son's martial soul was only Yellow first rank. Could ten pills really carry him through so fast?
 
 Qin Nan saw the doubt and changed the subject. "By the way, Father, why did you come today?"
 
@@ -464,9 +464,9 @@ Qin Tian nodded. With the first level of Body Tempering, his son was more than a
 
 "Nan'er, the real reason I came is to tell you this. Don't lose heart. Don't give up." His voice was full of care. "If you need pills for your cultivation, come straight to me. Your father believes in you. One day you will be strong, and stand on your own."
 
-Pride showed on his face as he said it. So what if it was a Yellow first? Qin Nan was his son, and he would always be proud of him.
+Pride showed on his face as he said it. So what if his talent was only Yellow first rank? Qin Nan was his son, and he would always be proud of him.
 
-Then he added, more gruffly, "This morning the Shou boy asked me whether I had been to see you."
+Then he added, more gruffly, "This morning Qin Yan of the Shou yard asked me whether I had been to see you."
 
 Qin Nan thought of the jar of cold tea and said nothing.
 
@@ -478,7 +478,7 @@ Qin Tian paused, then nodded. "Say it."
 
 Qin Nan chose his words carefully. "I know this is too much to ask, but I beg you to trust me… I need pills. A hundred Body Tempering Pills. If I could have two hundred, or even five hundred, that would be even better!"
 
-It was not just a hard request. It was outrageous. All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month, and that very morning twenty of them had gone to the Shou boy on the head's order. Qin Nan had asked for five hundred. And he was the first "waste" of the family now. If Qin Tian gave five hundred pills to a waste, even he would face huge pressure, and countless people would oppose him.
+It was not just a hard request. It was outrageous. All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month, and that very morning twenty of them had gone to Qin Yan on the head's order. Qin Nan had asked for five hundred. And he was the first "waste" of the family now. If Qin Tian gave five hundred pills to a waste, even he would face huge pressure, and countless people would oppose him.
 
 But Qin Nan needed them because of the God of War Soul. It could devour pills and raise its grade. If he tried to gather pills himself, it would be a cup of water on a burning cart. Only his father could get him enough to raise the God of War Soul higher in one go.
 

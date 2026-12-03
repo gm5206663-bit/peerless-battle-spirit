@@ -63,7 +63,7 @@ Qin Nan's column is canon (C007, C008, C011, C024, C031). Qin Yan's column is WO
 | 5 | — | His father is made under-steward of the outer accounts on the Fourth Elder's word. A sister is stillborn that winter (§1) | Qin Shou among the under-stewards (O021) |
 | 6 | Begins letters (C007) | Sits on the branch bench of the family school. A poor scholar of the classics and a fast one at sums, because his father drills him on ledgers at night. Draws sabers in the margins | he can read a ledger (§4) |
 | 7 | — | Learns herbs by smell at his mother's racks and in his grandfather's shop | herb lore (§4) |
-| 8 | Famous in Linshui (C007) | **The first bout.** Qin Xiao and two main-line boys mock his father's ink-stained hands. Qin Yan fights all three and loses. Qin Nan breaks it up ("Three on one is ugly"). Furious at being rescued, Qin Yan challenges *him* on the spot and loses in one exchange. "That's one." **The Tally begins** | O022; feud with Qin Xiao (C030) |
+| 8 | Famous in Linshui (C007) | **The first bout.** Qin Xiao and two main-line disciples mock his father's ink-stained hands. Qin Yan fights all three and loses. Qin Nan breaks it up ("Three on one is ugly"). Furious at being rescued, Qin Yan challenges *him* on the spot and loses in one exchange. "That's one." **The Tally begins** | O022; feud with Qin Xiao (C030) |
 | 9 | Turns to martial arts (C007) | Dawn stances begin and never stop. He gains the first floor of the martial-skill pavilion (C029) and becomes a fixture there. Tally 2–6 | Elder Ying knows him |
 | 10 | Masters the fist arts (C007) | First "saber": his grandfather's herb chopper, then a wooden saber his father carves. Elder Ying catches him moving through saber diagrams instead of reading them. Tally 7–12 | talent for the saber shows (O029) |
 | 11 | Kills a tiger barehanded in the Longhu Mountains (C007, C032) | Hears it in the yards. That night he slips out to find a tiger of his own. Tie San collars him at the north gate and carries him home under one arm. Punished. Tally 13–17 | Tie San knows his face (C034) |
@@ -81,7 +81,7 @@ Qin Nan's column is canon (C007, C008, C011, C024, C031). Qin Yan's column is WO
 
 ## §3 · Home, routine, calendar
 
-**The Shou yard** (WORKING). It is a narrow three-room courtyard on the east wall by the outer storehouses, sharing a well with two other branch households. Herb racks line the roof edge. Off the ledger room is Lin Su's herb room, which smells bitter in every season. Qin Yan's room is a box with two saber hooks. In the yard corner stands a wooden post scarred by eight years of cuts. The main line's courtyards are a short walk away, and no branch boy goes there without a reason.
+**The Shou yard** (WORKING). It is a narrow three-room courtyard on the east wall by the outer storehouses, sharing a well with two other branch households. Herb racks line the roof edge. Off the ledger room is Lin Su's herb room, which smells bitter in every season. Qin Yan's room is a box with two saber hooks. In the yard corner stands a wooden post scarred by eight years of cuts. The main line's courtyards are a short walk away, and no branch-line disciple goes there without a reason.
 
 **A day at fifteen–sixteen**
 
@@ -98,7 +98,7 @@ Qin Nan's column is canon (C007, C008, C011, C024, C031). Qin Yan's column is WO
 
 | Event | What it means to him | Row |
 |---|---|---|
-| Monthly resource-issue day | The awakened disciples queue for Body Tempering Pill out of a pool of about a hundred a month. As an unawakened branch boy he gets none, and he has watched the queue for years | C026 |
+| Monthly resource-issue day | The awakened disciples queue for Body Tempering Pill out of a pool of about a hundred a month. As an unawakened branch-line disciple he gets none, and he has watched the queue for years | C026 |
 | Monthly family meeting, council hall | His father goes and sits at the back. He comes home quieter after it | C027, O021 |
 | Rest days | Rent rounds; the south market | WORKING |
 | The awakening ceremony | The day the queue might include him | C004 |
@@ -119,7 +119,7 @@ Qin Nan's column is canon (C007, C008, C011, C024, C031). Qin Yan's column is WO
 | Ledgers and sums | Reads an account book. Notices when numbers have been made to lie | practical | WORKING | O021 |
 | The city | Linshui's streets, shops, which merchants pay late and which shops are Fang-owned | practical | WORKING | O021 |
 
-Qin Nan had ten martial skills at thirteen (C007). Qin Yan has two and a half at sixteen. That is the honest gap: Qin Nan is the prodigy of their childhood, and Qin Yan is the strong branch boy who never quits.
+Qin Nan had ten martial skills at thirteen (C007). Qin Yan has two and a half at sixteen. That is the honest gap: Qin Nan is the prodigy of their childhood, and Qin Yan is the strong branch-line disciple who never quits.
 
 ---
 
@@ -158,7 +158,7 @@ The Talent's sixteen years show in the boy who sits down on the altar, not in an
 | That the Great Elder's line wants the head's seat and leans on stewards (O021) | That nobody saw the Ledger Winter bow except the yard | The Adaptation Talent (O005) |
 | The streets, the shops, the Fang-owned ones | That the lightning was "heavenly" in the town's sense; he knows only that it was red (O023) | The Third Elder's treason (C037) |
 | Herbs, ledgers, the near slopes | — | Fang Rulong's hidden sixth rank (C035 note) |
-| **The kitchens' gossip** (DF-20): the maids feed the Shou boy and talk while they do; he hears the main line's news from the kitchens before his father hears it in the storeroom | That his face counts for nothing he would want | What Changkong thinks of a branch boy the servants call handsomer |
+| **The kitchens' gossip** (DF-20): the maids feed Qin Yan and talk while they do; he hears the main line's news from the kitchens before his father hears it in the storeroom | That his face counts for nothing he would want | What Changkong thinks of a branch-line disciple the servants call handsomer |
 | Rumour of a Xuanling selection (C012). Canon timing: announced at the meeting as five days off, a year earlier than the sect's usual three-yearly round; Bai Heng in fact comes in three, which only the Fang know (C060) | — | That Tie San guards Qin Nan in secret (C034) |
 
 The ledger rows live in `foundation/KNOWLEDGE.md` (S-03 to S-07).
@@ -183,13 +183,13 @@ Reputation is what other people have made of his **deeds**. Each row below names
 
 | Group | What they say about him | From which deeds | What it means on the morning |
 |---|---|---|---|
-| Main line youths | **"The young master's whetstone"**: the branch boy Qin Nan sharpens himself on. **"Half-Cut Yan"**: his own saber skill is half a skill, and "everyone wants to be the young master". "Hits like a smith." "Don't joke about his father." | DF-01 the Tally; DF-03 the draw cut; DF-04; DF-09 the nose | Known **by name**: eight years of open bouts with the young master make that certain. Laughed at and a little wary |
-| Qin Changkong | Knows his name. Has watched the Tally from the edge of the practice ground for years, **to read Qin Nan**, not him. Has seen the draw cut and thinks it a branch boy's vanity | DF-01, DF-03 | Contempt with attention: he has measured Qin Nan through Qin Yan, and seven rays will turn the measuring stick into a rival |
-| Great Elder's line (Qin Tiebao, Qin Lu) | "Qin Shou's whelp. The father won't bend and the son breaks noses." Qin Lu adds a newer note after bout 37: **"a branch boy who can push the young master: if he awakens well, he's worth buying."** He also knows the boy reads accounts | DF-14 Ledger Winter; DF-09; DF-02 the step back; DF-07 ledgers | A nuisance on file, and a possible purchase. The offer comes if the rays are good |
+| Main line youths | **"The young master's whetstone"**: the branch-line disciple Qin Nan sharpens himself on. **"Half-Cut Yan"**: his own saber skill is half a skill, and "everyone wants to be the young master". "Hits like a smith." "Don't joke about his father." | DF-01 the Tally; DF-03 the draw cut; DF-04; DF-09 the nose | Known **by name**: eight years of open bouts with the young master make that certain. Laughed at and a little wary |
+| Qin Changkong | Knows his name. Has watched the Tally from the edge of the practice ground for years, **to read Qin Nan**, not him. Has seen the draw cut and thinks it a branch-line disciple's vanity | DF-01, DF-03 | Contempt with attention: he has measured Qin Nan through Qin Yan, and seven rays will turn the measuring stick into a rival |
+| Great Elder's line (Qin Tiebao, Qin Lu) | "Qin Shou's whelp. The father won't bend and the son breaks noses." Qin Lu adds a newer note after bout 37: **"a branch-line disciple who can push the young master: if he awakens well, he's worth buying."** He also knows the boy reads accounts | DF-14 Ledger Winter; DF-09; DF-02 the step back; DF-07 ledgers | A nuisance on file, and a possible purchase. The offer comes if the rays are good |
 | Qin Tian | Has never spoken to him. Knows him from Tie San's reports as **"the steward's boy who keeps my son honest"**, with a draw he hasn't finished. Quietly approves of anyone who makes his son work | DF-01, DF-03 (through Tie San, C034) | A face the head can put a name to. He does not know of the Ledger Winter (S-04) |
 | Elders | The Fourth Elder likes the father and so tolerates the son. **Elder Ying**: "the first-floor ghost". He knows the boy learns by moving, and he made a promise about the draw cut (*"when it lands, and you can write it, bring it here"*) | DF-04, DF-03, DF-07 | A small reserve of goodwill and one open promise at the pavilion |
 | Branch yards | Pride and worry: "strongest of our children, the only one who keeps going back, and he'll get himself killed". "He made the young master step back." **"Count it twice, ask Yan"**: neighbours bring him their stipend slips. Boys copy his reverse grip and know his iron saber by name, **Old Notch** | DF-01, DF-02, DF-03, DF-07, DF-15 | High hopes: they expect a third rank or better, and will feel his seven rays as theirs |
-| Everyone, on his face (DF-20) | **Handsome, and the whole compound knows it.** Maids: "good to look at", "Changkong is handsome; the Shou boy is good to look at". Main line: **"the steward's pretty brawler"**, and they aim for the face. Elders: "a pretty face on a steward's son: no substance". Qin Wan: "the ugly one", in ink, on purpose. South market: "Old Lin's handsome grandson" | DF-20 (QIN_YAN_COMPLETE_DESIGN §14.1) | Attention without respect: the face gets him bread and talk, and gets him hit. Seven rays change which half wins |
+| Everyone, on his face (DF-20) | **Handsome, and the whole compound knows it.** Maids: "good to look at", "Changkong is handsome; Qin Yan is good to look at". Main line: **"the steward's pretty brawler"**, and they aim for the face. Elders: "a pretty face on a steward's son: no substance". Qin Wan: "the ugly one", in ink, on purpose. South market: "Old Lin's handsome grandson" | DF-20 (QIN_YAN_COMPLETE_DESIGN §14.1) | Attention without respect: the face gets him bread and talk, and gets him hit. Seven rays change which half wins |
 | Qin Xiao and Qin Yu | A broken nose owed. Qin Xiao mimics the reverse grip for laughs | DF-09, DF-03 | A grudge that predates the ceremony |
 | Servants | The herbalist's son, who carries her medicine to their rooms. "Generous, rude, kind." | DF-12, DF-06 | The servants' quarter talks to him (PB-02) |
 | North-gate guards | "The steward's boy goes out at night. Look the other way and his mother's salve turns up." | DF-10 | A gate that has looked away before |
@@ -237,7 +237,7 @@ The ceremony itself is designed in `foundation/MARTIAL_SOUL.md` §7.1 (restaged 
 
 Novel ch.1–60 held in full (hetushu, W-01). Each question below is closed: what the text says, or "not stated" with the chapters checked, and the WORKING value that stands in.
 
-- **Qin Nan's birth month:** not stated in ch.1–60. **Ages of Qin Xiao and Qin Yu:** not stated in ch.1–60. The text says Qin Xiao awakened Yellow third "these few days" (ch.4) and that disciples who have "just awakened" rarely reach Body Tempering level one in two days (ch.4); Qin Yu is called his elder brother (ch.4). WORKING: Qin Xiao 16, Qin Yu 17 (CAST §9.11).
+- **Qin Nan's birth month:** not stated in ch.1–60. **Ages of Qin Xiao and Qin Yu:** not stated in ch.1–60. The text says Qin Xiao awakened Yellow third rank "these few days" (ch.4) and that disciples who have "just awakened" rarely reach Body Tempering level one in two days (ch.4); Qin Yu is called his elder brother (ch.4). WORKING: Qin Xiao 16, Qin Yu 17 (CAST §9.11).
 - **The Linshui coin word:** none in ch.1–60 (C075). "Silver" is WORKING (LINSHUI §1.6).
 - **Weapons at the altar:** not stated in ch.1 (the awakening is described with no rule either way). WORKING: no weapons at the altar.
 - **The novel's Fourth Elder:** there is none. The novel's council has three elders (C056); Qin Yi is donghua-only (C054). The workshop keeps him as a donghua person (CAST §9.16) and notes the contest.

@@ -26,9 +26,9 @@ Three old men sat below him.
 
 The one in front had a ruddy face, stiff red hair that stood up from his head, and a white beard. He wore a red and black robe worked with gold, and his forearms were wrapped. He sat with his arms crossed. He paid no attention to the pressure coming from Qin Tian. From the moment he had walked into the hall, he had not once looked Qin Tian in the eye.
 
-This was Qin Tiebao, the Great Elder of the Qin family, whose son had awakened the Yellow fifth rank.
+This was Qin Tiebao, the Great Elder of the Qin family. His son had awakened a Yellow fifth rank martial soul at the ceremony.
 
-Behind him sat the Second Elder and the Third Elder. The Second Elder's long white hair hung over a blue-violet robe. The Third Elder was bald and wore a brown-orange robe with a white patterned collar. They sat carefully, their eyes moving between Qin Tian and Qin Tiebao. Since the Great Elder's son had awakened his martial soul, the quarrel between the Great Elder and the family head had come completely into the open. And since a branch boy had awakened seven yellow lights on the same day, everyone in the family had been watching to see which side he would stand on.
+Behind him sat the Second Elder and the Third Elder. The Second Elder's long white hair hung over a blue-violet robe. The Third Elder was bald and wore a brown-orange robe with a white patterned collar. They sat carefully, their eyes moving between Qin Tian and Qin Tiebao. Since the Great Elder's son had awakened his martial soul, the quarrel between the Great Elder and the family head had come completely into the open. On the same day, Qin Yan, a branch-line disciple, had awakened a Yellow seventh rank martial soul. The Great Elder and the head each wanted him on their own side.
 
 "May I ask why the head has called us here today?" Qin Tiebao picked up his teacup and asked flatly.
 
@@ -48,19 +48,19 @@ Qin Tian did not care in the least. "Since the Great Elder doesn't agree, then m
 
 What kind of step back was that? From a thousand down to five hundred, and he called that stepping back?
 
-"Qin Tian, I'm telling you, I will never agree to this!" Qin Tiebao roared. "Even my own son gets only ten pills a month! The Shou boy has a Yellow seventh rank, and you gave him twenty in a single day on your own word. I swallowed that. Now you want to give your waste son five hundred? That's wishful thinking!"
+"Qin Tian, I'm telling you, I will never agree to this!" Qin Tiebao roared. "Even my own son gets only ten pills a month! Qin Yan has a Yellow seventh rank martial soul, and you gave him twenty in a single day on your own word. I swallowed that. Now you want to give your waste son five hundred? That's wishful thinking!"
 
-The Second Elder shook his head quickly. "Head, I don't agree either. Five hundred Body Tempering Pills are five months of cultivation resources for every disciple in the Qin family. When you gave Qin Nan ten last time, none of us said anything. But five hundred is impossible! And the Shou boy's share has not even been set yet. Where would it come from?"
+The Second Elder shook his head quickly. "Head, I don't agree either. Five hundred Body Tempering Pills are five months of cultivation resources for every disciple in the Qin family. When you gave Qin Nan ten last time, none of us said anything. But five hundred is impossible! And Qin Yan's share has not even been set yet. Where would it come from?"
 
 The Third Elder agreed at once. He had not wanted to be drawn into the struggle between Qin Tian and Qin Tiebao, but this demand went too far.
 
-"The Shou boy's share will be set at the family meeting, as I told him," Qin Tian said, his face unchanged. "I didn't call you here to discuss this with you. I have already decided. Don't worry. From now on, I, Qin Tian, will not take my monthly allotment. All of it will be compensation for these pills."
+"Qin Yan's share will be set at the family meeting, as I told him," Qin Tian said, his face unchanged. "I didn't call you here to discuss this with you. I have already decided. Don't worry. From now on, I, Qin Tian, will not take my monthly allotment. All of it will be compensation for these pills."
 
 As head of the Qin family, Qin Tian received a full fifteen Body Tempering Pills a month.
 
 Over the long run, giving those up would cover the five hundred, and Qin Tian would even lose a little by it.
 
-Twenty pills in one day for a Yellow seventh rank had kept the elders talking for three days. Five hundred for a Yellow first was more than the family would spend on that seventh rank in two whole years.
+Twenty pills in one day for a disciple with a Yellow seventh rank martial soul had kept the elders talking for three days. Five hundred for a son with a Yellow first rank martial soul was more than the family would spend on Qin Yan in two whole years.
 
 "No! Absolutely not! Whatever happens, we cannot give that waste…" Qin Tiebao shrieked. He had been planning to draw a great many pills for his own son's cultivation. If Qin Tian took five hundred at once, how was he supposed to draw any for his son?
 
@@ -96,7 +96,7 @@ Qin Shou came out of the ledger room and bowed to him first. Three years before,
 
 Qin Shou's face went still.
 
-"The storeroom is five months short now," Qin Lu went on pleasantly. "When the family meeting sets your share, young man, there may be very little left to set. The Great Elder does not want a Yellow seventh rank to go hungry. From tomorrow, his own house will send you ten pills a month, whatever the meeting decides. The Great Elder's son would be glad to train with you. And the Great Elder's house has a girl of your age. He would be glad to see the two houses closer."
+"The storeroom is five months short now," Qin Lu went on pleasantly. "When the family meeting sets your share, young man, there may be very little left to set. The Great Elder does not want a disciple with a Yellow seventh rank martial soul to go hungry. From tomorrow, his own house will send you ten pills a month, whatever the meeting decides. The Great Elder's son would be glad to train with you. And the Great Elder's house has a girl of your age. He would be glad to see the two houses closer."
 
 Ten pills a month was what the Great Elder's own son drew.
 
@@ -140,7 +140,7 @@ The fourth level of Body Tempering.
 
 It settled at once, firm and whole, as if he had held it for a year.
 
-If the stewards who had stopped at the third level all their lives heard that a boy had passed through the fourth five days after his awakening, many of them would not sleep that night. His father had stopped short of this wall for seventeen years.
+If the stewards who had stopped at the third level all their lives heard that a disciple had passed through the fourth level five days after his awakening, many of them would not sleep that night. His father had stopped short of this wall for seventeen years.
 
 Outside the door he found a pot of rice and a jug of water that his mother had left there in the night. He ate all of it, cold, sitting on the step. Then he went back inside and slept until noon.
 
@@ -414,7 +414,7 @@ Qin Yu came to himself, and his fury rose to the sky. All reason left him. Only 
 
 Four yellow lights rose behind him, and inside them a long bow floated up, giving off a freezing cold.
 
-It was Qin Yu's martial soul, the Frost Bow, a Yellow fourth rank!
+It was Qin Yu's martial soul, the Frost Bow, a Yellow fourth rank martial soul!
 
 "Die!"
 
@@ -438,7 +438,7 @@ How was that possible?
 
 "Could it be… you've broken through to the third level of Body Tempering?" Qin Yu suddenly understood. He stared at Qin Nan in disbelief. "How? How could a waste with a Yellow first rank martial soul reach the third level of Body Tempering?"
 
-A Yellow first rank reaching the first level of Body Tempering within days already defied heaven. How could one reach the third? Even with countless pills, it took time to refine them and time to cultivate!
+For a Yellow first rank martial soul, reaching the first level of Body Tempering within days already defied heaven. How could it reach the third? Even with countless pills, it took time to refine them and time to cultivate!
 
 Only a few days had passed since the awakening ceremony!
 
@@ -454,13 +454,13 @@ Above all, the seven yellow lights behind it were so dazzling that they stung hi
 
 Qin Nan had a Yellow seventh rank martial soul!
 
-"This… how can this be… how can this be…" Qin Yu's face went blank, and his soul was gone from his eyes. "Weren't you a Yellow first rank? How can you have such a terrifying martial soul…"
+"This… how can this be… how can this be…" Qin Yu's face went blank, and his soul was gone from his eyes. "Wasn't your martial soul Yellow first rank? How can you have such a terrifying martial soul…"
 
 He remembered how he had mocked Qin Nan, and every threat he had made. Looking back on it now, it was beyond foolish.
 
 He had mocked a man with a Yellow seventh rank martial soul as a waste? He had threatened a man with a Yellow seventh rank martial soul?
 
-In all of Linshui City, a Yellow seventh rank martial soul appeared once in fifty years. This year the Qin family had two. He had stood among the crowd at the ceremony and watched the first one rise behind the Shou boy, and he had called the second a waste to his face.
+In all of Linshui City, a Yellow seventh rank martial soul appeared once in fifty years. This year the Qin family had two. He had stood among the crowd at the ceremony and watched the first one rise behind Qin Yan, and he had called the second a waste to his face.
 
 "It looks like you understand now," Qin Nan said calmly. "Since you understand, go and keep your brother company."
 

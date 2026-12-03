@@ -22,9 +22,9 @@ His words: "you should write in canon style (style) simple, clean and clear and 
 **How the canon writes (each seen in ch.1–2):**
 1. **States the scene:** only saw… ("He saw…" / "There, on the altar…"). Who is there, and what they are, in one plain line: This disciple, named Qin Changkong, is the son of the Qin family's Great Elder ("This disciple was Qin Changkong, the son of the Great Elder").
 2. **Names the feeling on the face:** a look of wild joy showed on his face ("his face showed wild joy"); "his face looked terrible".
-3. **Explains the stakes in narration:** You must know, a Yellow fifth rank martial soul…seen hardly once in three years ("You had to know: a Yellow fifth appeared once in three years"). after all… ("After all…").
+3. **Explains the stakes in narration:** You must know, a Yellow fifth rank martial soul…seen hardly once in three years ("You had to know: a Yellow fifth rank appeared once in three years"). after all… ("After all…").
 4. **Crowd lines stacked, then "…":** "What? A Yellow fifth rank martial soul?" / "Heavens…" / "…".
-5. **Shock as plain questions:** One yellow light? A Yellow first rank martial soul? How is that possible? ("One yellow light? A Yellow first? How was that possible?").
+5. **Shock as plain questions:** One yellow light? A Yellow first rank martial soul? How is that possible? ("One yellow light? A Yellow first rank? How was that possible?").
 6. **Thoughts in plain words:** Qin Nan said to himself ("Qin Nan thought to himself"), then the thought.
 7. **Stock comparisons only, and rarely:** just like a clap of thunder ("like a thunderclap").
 

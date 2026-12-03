@@ -9,7 +9,7 @@ Chapter 01 is drafted (2026-12-03, message 20); `tools/coverage_check.py` enforc
 | Beat | Type | Source | Status | Notes |
 |---|---|---|---|---|
 | The Qin family gathers at the black altar | retained | novel Ch.1 | read | C004; the head is not placed in the court (ch.1 names only elders and disciples) |
-| Qin Changkong awakens a Yellow fifth-rank white tiger | retained | novel Ch.1 | read | C005 |
+| Qin Changkong awakens a Yellow fifth rank-rank white tiger | retained | novel Ch.1 | read | C005 |
 | The crowd recalls Qin Nan's record and the Martial King's prophecy | retained | novel Ch.1 | read | C007, C011; the full record, six to sixteen |
 | Qin Nan awakens one yellow light: the Red Flame Blade | retained | novel Ch.1 | read | C009 |
 | Qin Nan hides a flicker of joy | altered | novel Ch.1 | read | C009; S-01. Shown only as what Qin Yan can see from the back rows: shoulders that do not drop, read by him as a hidden hurt (D01, PB-10) |

@@ -48,7 +48,7 @@ A wire is a planted thread the story owes a payoff: a hidden joy, a grudge, a pr
 | W-TEA-JAR · Lin Su's jar on Qin Nan's step | SPENT | Ch01 (D03) | Ch02 | found by Xiao Qin, drunk cold, answered in the pavilion (D07) |
 | W-QIN-LU-BOW · Qin Lu's bow to Qin Shou across the court | SPENT | Ch01 (D02) | Ch03 | the offer came on day 4 and was refused (D12, registry A1 paid) |
 | W-GREAT-ELDER-NO · the Great Elder's offer refused to Qin Lu's face; "The meeting will remember too" | ALIVE | Ch03 (D12) | Ch03 | the family meeting sets the share (registry A5); the Great Elder's line speaks against it there |
-| W-PILL-POOL · a Yellow seventh's share against a pool of about a hundred, the head's promise and the 500 in one month | ALIVE | Ch02 (D05) | Ch03 | the 500 won on day 4 empties five months; the meeting sets the seventh's share (registry A5); the jar is spent (S-08) |
+| W-PILL-POOL · a Yellow seventh rank's share against a pool of about a hundred, the head's promise and the 500 in one month | ALIVE | Ch02 (D05) | Ch03 | the 500 won on day 4 empties five months; the meeting sets the seventh's share (registry A5); the jar is spent (S-08) |
 
 Statuses: ALIVE (owed), SPENT (paid off, closed), RESTED (owed, deliberately held), DROPPED (closed by ruling; cite it).
 

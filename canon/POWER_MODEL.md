@@ -22,7 +22,7 @@ The Soul Land kit had to tear its first power model down: two load-bearing numbe
 | Mystic | 1–10 | |
 | Yellow | 1–10 | lowest; Yellow first rank is the floor (C009) |
 
-Benchmarks held: Qin Changkong, Yellow fifth (C005); the forecast for Qin Nan, Yellow fifth or higher (C011). Whether first rank or ten ranks is the higher end inside a grade: the novel's ceremony treats Qin Nan's first rank as the lowest, so **1 is low** (C009). Whether a soul can rise in grade after awakening: the common belief is no (ch.161, C078); the text shows exceptions by great causes, the God of War Soul (C079) and Gong Yang's soul, Yellow tenth rank → Mystic tenth rank → Earth first rank (C080). Light colour by grade: yellow for Yellow, cyan for Mystic, gold for Earth (C080).
+Benchmarks held: Qin Changkong, Yellow fifth rank (C005); the forecast for Qin Nan, Yellow fifth rank or higher (C011). Whether first rank or ten ranks is the higher end inside a grade: the novel's ceremony treats Qin Nan's first rank as the lowest, so **1 is low** (C009). Whether a soul can rise in grade after awakening: the common belief is no (ch.161, C078); the text shows exceptions by great causes, the God of War Soul (C079) and Gong Yang's soul, Yellow tenth rank → Mystic tenth rank → Earth first rank (C080). Light colour by grade: yellow for Yellow, cyan for Mystic, gold for Earth (C080).
 
 ## 3 · Cultivation realms (CANON, C006 provisional, S-class)
 

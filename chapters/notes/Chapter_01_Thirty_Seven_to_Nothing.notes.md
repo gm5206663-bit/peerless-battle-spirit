@@ -18,17 +18,17 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U1 · fact=C003 · "person draw in the spiritual energy of heaven and earth and cultivate."
 - U1 · fact=C004 · "Luohe Kingdom, the Qin family was holding its martial soul awakening ceremony."
 - U1 · fact=C053 · "Anyone who disturbed an awakening would be punished by house law."
-- U1 · fact=C005 · "This is a Yellow fifth rank martial soul! A Yellow fifth beast soul!"
+- U1 · fact=C005 · "This is a Yellow fifth rank martial soul! A Yellow fifth rank beast martial soul!"
 - U2 · fact=C007 · "technique of his own, and it was ranked a middle-grade martial skill."
 - U2 · fact=C011 · "called the first genius of Linshui City before he had even awakened."
 - U2 · fact=C009 · "This was the Red Flame Blade."
-- U2 · fact=C040 · "Most people got a Yellow second or higher."
+- U2 · fact=C040 · "Most people awakened a martial soul of Yellow second rank or higher."
 - U3 · fact=C033 · "He has broken through to the first level of Body Tempering. On the altar!"
 - U3 · fact=C027 · "He looked at Qin Yan for a long time without any expression."
-- U3 · fact=C011 · "The Martial King only said the young master would get a fifth or above!"
+- U3 · fact=C011 · "The Martial King only said the young master's martial soul would be Yellow fifth rank or above!"
 - U3 · fact=C060 · "my Qin family will finally have someone to send!"
-- U5 · fact=C076 · "a Yellow fifth's whole month."
-- U5 · fact=C005 · "Linshui gets a fifth once in three years!"
+- U5 · fact=C076 · "as many as the Great Elder's son drew in a whole month."
+- U5 · fact=C005 · "A Yellow fifth rank martial soul appears in Linshui only once in three years!"
 - U4 · fact=C033 · "flesh first, then sinew and bone, then the organs, then the blood."
 - U4 · fact=C024 · "Even his father did not know it."
 - U4 · fact=C023 · "It needed no spiritual energy and asked no price."
@@ -56,8 +56,8 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Five yellow lights!" · novel ch.1 five yellow lights
 - "white tiger over his head" · manhua ch1 p8
 - "gathered around his body as a thin white mist" · novel ch.3 the spiritual energy of heaven and earth came rolling in…gathered into a faint white mist (the canon's picture of a soul drawing energy); foundation/ADAPTATION_TALENT.md §2.7
-- "a tall boy watched the tiger" · foundation/OC.md Appearance (tall for sixteen)
-- "taller than the boys around him and broad in the shoulder" · foundation/OC.md Appearance
+- "a tall youth watched the tiger" · foundation/OC.md Appearance (tall for sixteen)
+- "taller than the youths around him and broad in the shoulder" · foundation/OC.md Appearance
 - "sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose" · foundation/QIN_YAN_COMPLETE_DESIGN.md §14.1
 - "His black hair was tied up high with a plain cloth tie" · foundation/OC.md Appearance
 - "pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash" · foundation/QIN_YAN_COMPLETE_DESIGN.md §14
@@ -85,9 +85,9 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "the black robe walking away" · novel ch.1 pitch-black robe
 - "shouted at the black robe" · novel ch.1 pitch-black robe
 - "his white beard shaking" · manhua ch2 p11
-- "three yellow lights and an Iron Hammer" · foundation/CAST.md §9.4
+- "Three yellow lights rose behind Qin Shi, and in them floated an Iron Hammer" · foundation/CAST.md §9.4
 - "a square-headed iron hammer as long as he was tall" · foundation/CAST.md §9.4
-- "two yellow lights and an Ink Brush, a Yellow second: a long writing brush with a black tip" · foundation/CAST.md §9.4
+- "Two yellow lights rose behind Qin Wan, and in them floated an Ink Brush, a Yellow second rank martial soul: a long writing brush with a black tip" · foundation/CAST.md §9.4
 - "cold black stone" · novel ch.1 the pitch-black altar
 - "The white light came into his body and gathered at his hands" · foundation/MARTIAL_SOUL.md §7.1
 - "A ring of yellow light rose behind Qin Yan" · foundation/MARTIAL_SOUL.md §7.1
@@ -95,7 +95,8 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back for practice" · foundation/MARTIAL_SOUL.md §1 (Form); V-018
 - "It was much bigger than he was, and he looked small sitting under it" · foundation/MARTIAL_SOUL.md §1 (Size); manhua ch1 p8
 - "The blade was scarlet and wrapped in flame" · foundation/MARTIAL_SOUL.md §3.2; V-018
-- "Seven yellow lights" · foundation/MARTIAL_SOUL.md §1
+- "seven separate yellow lights" · foundation/MARTIAL_SOUL.md §1
+- "his standing was no small thing" · novel ch.1 his standing and status were no small thing
 - "Changkong's face had gone white" · reaction
 - "and then settle at once, as steady as if he had held this level for years" · reaction; the best foundation at every level (USER, O033; foundation/ADAPTATION_TALENT.md §2.8: his breath steadies at once)
 - "The Second Elder's voice cracked on the word." · reaction (foundation/MARTIAL_SOUL.md §7.1 step 6)
@@ -143,14 +144,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 ### State
 - Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
 - Time: day 0, the awakening ceremony, morning to late night
-- Qin Nan realm: 0 (awakened, no level yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the Soul Offering Art, woke the God of War Soul and lies unconscious in his courtyard)
+- Qin Nan realm: 0 (awakened, no level yet; the hall saw the Red Flame Blade, Yellow first rank; that night he sacrificed it with the Soul Offering Art, woke the God of War Soul and lies unconscious in his courtyard)
 - Qin Yan realm: 1 (Body Tempering level one, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
 - Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 ### Butterflies shown
 - B1 Qin Yan calls the Tally aloud as Qin Nan walks out alone -> the court hears one voice that is neither sycophant nor scorner; Qin Nan's step hitches; Changkong marks him by name [D01]
-- B2 seven yellow lights from a branch boy after Qin Nan's one -> the court's verdict flips; Changkong is no longer the day's peak; Qin Lu bows to Qin Shou [D02]
-- B4 the soul draws heaven-and-earth energy the moment it wakes, and Qin Yan breaks through to Body Tempering level one on the altar -> a Yellow fifth who has not broken through stands below a branch boy in grade and realm; the elders' runners come to the Shou yard; the hall has a thing it has never seen [D04]
+- B2 a Yellow seventh rank martial soul from Qin Yan, a branch-line disciple, after Qin Nan's one -> the court's verdict flips; Changkong is no longer the day's peak; Qin Lu bows to Qin Shou [D02]
+- B4 the soul draws heaven-and-earth energy the moment it wakes, and Qin Yan breaks through to Body Tempering level one on the altar -> a Yellow fifth rank who has not broken through stands below a branch-line disciple in grade and realm; the elders' runners come to the Shou yard; the hall has a thing it has never seen [D04]
 - B3 Lin Su's tea for "the boy who got my grade" -> a jar on Qin Nan's step on the night of his sacrifice [D03]
 ### Wires
 SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK, W-SABER-HAND

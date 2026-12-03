@@ -46,7 +46,7 @@ Chapters 01 to 03 are drafted. These are the numbers true at the last page of Ch
 | Qin Yu | soul name | Frost Bow (Cold Ice Bow), counted a genius | C049 | provisional | manhua ch.5 |
 | Elder Ying | rank | an elder ("this elder"); keeps the floor-two rule at Body Tempering level one | C048 | provisional | manhua ch.5 |
 | Ordinary disciple | pills | one Body Tempering Pill a month | C026, C044 | verified | novel and manhua agree |
-| Lowest grade | reading | Yellow first rank is the lowest, a "waste soul"; most awaken Yellow second or higher | C040 | provisional | manhua ch.2; agrees with ch.1 |
+| Lowest grade | reading | Yellow first rank is the lowest, a "waste soul"; most awaken Yellow second rank or higher | C040 | provisional | manhua ch.2; agrees with ch.1 |
 | Qin Yu | martial soul, realm | Yellow fourth rank; Body Tempering level one at ch.4 | C030 | verified | Qin Xiao's elder brother |
 | Qin Hai | martial soul | Yellow fourth rank | C036 | verified | ch.21 |
 | Fang Xue's guards (three) | soul, realm | Yellow first rank, Body Tempering level three; a joint technique | C035 | verified | ch.10 |

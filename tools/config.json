@@ -1,621 +1,641 @@
 {
- "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
- "oc": {
-  "names": [
-   "Qin Yan"
+  "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
+  "oc": {
+    "names": [
+      "Qin Yan"
+    ],
+    "presence_markers": [
+      "Qin Yan",
+      "Yan ",
+      "Yan,",
+      "Yan.",
+      "Yan'",
+      "Yan!",
+      "Yan?",
+      "Yan’"
+    ],
+    "voice_min_turns": 4,
+    "presence_min_markers": 5,
+    "scene_presence_floor_pct": 0,
+    "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
+    "opening_probes": [
+      "Qin Yan",
+      "Yan"
+    ]
+  },
+  "state_lines": [
+    {
+      "name": "Location"
+    },
+    {
+      "name": "Time"
+    },
+    {
+      "name": "Qin Nan realm",
+      "monotone": true
+    },
+    {
+      "name": "Qin Yan realm",
+      "monotone": true
+    },
+    {
+      "name": "Qin Yan soul"
+    },
+    {
+      "name": "Wounds"
+    }
   ],
-  "presence_markers": [
-   "Qin Yan",
-   "Yan ",
-   "Yan,",
-   "Yan.",
-   "Yan'",
-   "Yan!",
-   "Yan?",
-   "Yan’"
+  "state_lines_note": "Canon-side lines plus Qin Yan's lines (realm, soul grade). Realm lines lead with a number when possible, e.g. '3 (Body Tempering 3)', so the monotone check can read them. Values follow the chapter footers, never the designs.",
+  "sync_docs": [
+    "STATUS.md",
+    "STORY.md",
+    "foundation/ARC_01.md",
+    "foundation/OC.md",
+    "foundation/KNOWLEDGE.md",
+    "foundation/TECHNIQUES.md",
+    "foundation/RELATIONSHIPS.md",
+    "foundation/TIMELINE.md",
+    "foundation/WORLD_STATE.md",
+    "foundation/PREWRITE_BOARD.md",
+    "foundation/BUTTERFLY_REGISTRY.md",
+    "foundation/OC_PANEL.md",
+    "canon/CHARACTER_STATS.md"
   ],
-  "voice_min_turns": 4,
-  "presence_min_markers": 5,
-  "scene_presence_floor_pct": 0,
-  "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
-  "opening_probes": [
-   "Qin Yan",
-   "Yan"
+  "ensemble": [
+    {
+      "name": "Qin Nan",
+      "probes": [
+        "Qin Nan"
+      ],
+      "window": 2
+    },
+    {
+      "name": "Xiao Qingxue",
+      "probes": [
+        "Xiao Qingxue",
+        "Qingxue"
+      ],
+      "window": 4
+    },
+    {
+      "name": "Qin Changkong",
+      "probes": [
+        "Changkong"
+      ],
+      "window": 4
+    },
+    {
+      "name": "Ouyang Jun",
+      "probes": [
+        "Ouyang Jun"
+      ],
+      "window": 8
+    },
+    {
+      "name": "Leng Feng",
+      "probes": [
+        "Leng Feng"
+      ],
+      "window": 12
+    },
+    {
+      "name": "Qin Shou",
+      "probes": [
+        "Qin Shou"
+      ],
+      "window": 4
+    },
+    {
+      "name": "Lin Su",
+      "probes": [
+        "Lin Su"
+      ],
+      "window": 6
+    }
+  ],
+  "ensemble_note": "Windows are WORKING (Sara, 2026-12-03), sized to the arc plan in foundation/ARC_01.md. Arc scope resolved under delegation (OPEN-07); retune after Chapter 01's cold read.",
+  "skills": [
+    {
+      "name": "True Self Martial Spirit (the OC)",
+      "probes": [
+        "his spirit",
+        "the figure behind him",
+        "True Self"
+      ],
+      "window": 3
+    },
+    {
+      "name": "Scarlet Flame Saber (the OC)",
+      "probes": [
+        "Scarlet Flame Saber",
+        "scarlet flame",
+        "the saber"
+      ],
+      "window": 4
+    }
+  ],
+  "skills_note": "The OC's toolkit goes here once placed (each needs a foundation/TECHNIQUES.md row). Canon techniques are tracked in TECHNIQUES.md without probes.",
+  "appearance": {
+    "probes": [
+      "crooked grin",
+      "calluses",
+      "brazier",
+      "sleeves tied"
+    ],
+    "window": 3,
+    "note": "Qin Yan's appearance probes from foundation/OC.md (O017, E11, E12)."
+  },
+  "fences": [],
+  "sentient_subjects_forbidden": [
+    "God of War Soul",
+    "War God Soul",
+    "battle soul",
+    "martial soul",
+    "Red Flame Blade",
+    "Heavenly Dao",
+    "Adaptation Talent",
+    "the Talent",
+    "True Self Martial Spirit",
+    "Scarlet Flame Saber"
+  ],
+  "locks": [
+    {
+      "pattern": "everything was about to change",
+      "reason": "banned abstract cliff (LESSONS F11)"
+    },
+    {
+      "pattern": "little did (he|she|they) know",
+      "reason": "banned abstract cliff (LESSONS F11)"
+    },
+    {
+      "pattern": "nothing would ever be the same",
+      "reason": "banned abstract cliff (LESSONS F11)"
+    },
+    {
+      "pattern": "this (was|is) not a nerf",
+      "reason": "defensive narration (LESSONS F5)"
+    },
+    {
+      "pattern": "(absolutely|completely|totally) (immune|invincible)",
+      "reason": "nothing is absolute (LESSONS E5)"
+    },
+    {
+      "pattern": "cannot ever be (harmed|hurt|defeated)",
+      "reason": "nothing is absolute (LESSONS E5)"
+    },
+    {
+      "pattern": "even an? [A-Z][a-z]+ (couldn't|could not) tell",
+      "reason": "author-wink (LESSONS F6)"
+    },
+    {
+      "pattern": "\\b(Foundation Establishment|Golden Core|Nascent Soul|Qi Condensation|Qi Refining|Core Formation|Soul Ring|Spirit Ring)\\b",
+      "reason": "a realm from another cultivation world; PBS uses its own ladder (canon C006, LESSONS L6)"
+    },
+    {
+      "pattern": "\\b(Elementary|Nascent|True|Spirit|Earth|Sky|Sovereign) Profound\\b",
+      "reason": "Against the Gods realm names do not exist in PBS (LESSONS L6)"
+    },
+    {
+      "pattern": "\\b(damage output|cooldown|DPS|skill tree|stat(s)? scaling|hit points|XP|level[- ]up|mana bar|buff|debuff)\\b",
+      "reason": "game language in a cultivation voice (LESSONS K10)"
+    },
+    {
+      "pattern": "\\b(system|interface|status screen|notification|panel) (said|chimed|appeared|announced|beeped)\\b",
+      "reason": "no system or interface exists in PBS; the God of War Soul is not one (canon C010)"
+    },
+    {
+      "pattern": "\\b(his|her|the OC's) (ultimate |final |absolute )?(limit|ceiling)\\b",
+      "reason": "no ceiling the author has not locked (LESSONS E6)"
+    },
+    {
+      "pattern": "\\bAdaptation Talent\\b",
+      "reason": "reader-facing name only; no one in PBS names the Talent and it never appears in prose (O005; foundation/ADAPTATION_TALENT.md §9)"
+    },
+    {
+      "pattern": "\\bYellow (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\\b(?! rank)",
+      "reason": "clipped grade: write 'Yellow ___ rank' (and 'martial soul' for the thing awakened or had) (rule 58, message 38, M-30: the canon says what a person has as 'a Yellow ___ rank martial soul'; yellow lights are only the sight when a soul is released; people are named)"
+    },
+    {
+      "pattern": "\\ba (fifth|sixth|seventh|eighth|ninth|tenth)\\b(?=[?!]| once| or above)",
+      "reason": "a bare ordinal used as a noun for a martial soul ('a seventh') (rule 58, message 38, M-30: the canon says what a person has as 'a Yellow ___ rank martial soul'; yellow lights are only the sight when a soul is released; people are named)"
+    },
+    {
+      "pattern": "\\b(awakened|got|had|has|with)( only| just)? (one|two|three|four|five|six|seven|eight|nine|ten)( separate)? (yellow )?lights?\\b",
+      "reason": "yellow lights used as the thing a person awakened or has (rule 58, message 38, M-30: the canon says what a person has as 'a Yellow ___ rank martial soul'; yellow lights are only the sight when a soul is released; people are named)"
+    },
+    {
+      "pattern": "'s (one |two |three |four |five |six |seven |eight |nine |ten )?(yellow )?lights\\b",
+      "reason": "yellow lights used as a possession (rule 58, message 38, M-30: the canon says what a person has as 'a Yellow ___ rank martial soul'; yellow lights are only the sight when a soul is released; people are named)"
+    },
+    {
+      "pattern": "\\b(branch|branch-family|branch-line|Shou|main-line) boys?\\b|\\bthe Shou boy\\b",
+      "reason": "a label for a person instead of his name or a canon word (disciple, youth) (rule 58, message 38, M-30: the canon says what a person has as 'a Yellow ___ rank martial soul'; yellow lights are only the sight when a soul is released; people are named)"
+    }
+  ],
+  "confession_patterns": [
+    "nobody (has )?(said|mentions?|mentioned) (his|her) name",
+    "no one (has )?(said|mentions?|mentioned) (his|her) name",
+    "nobody noticed (him|her)",
+    "as if (he|she) (was|were) not (even )?there"
+  ],
+  "lecture_fingerprints": [],
+  "style": {
+    "words_band": [
+      1800,
+      6000
+    ],
+    "camera_words": [
+      "cut to",
+      "the camera",
+      "the screen",
+      "fade in",
+      "fade out",
+      "close-up",
+      "slow motion",
+      "the shot"
+    ],
+    "negation_per_1000_warn": 14,
+    "attribution_repeat_warn": 8,
+    "sentence_cap": 70,
+    "summary_markers": [
+      "over the next few",
+      "in the following weeks",
+      "the days passed",
+      "months passed",
+      "time flew",
+      "before long"
+    ],
+    "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
+    "figurative_per_1000_fail": 3.0,
+    "canon_style_note": "Rule 47 (message 21): canon style of Peerless Battle Spirit, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (\"like\", \"as if\", \"as though\", \"seemed\") per 1000 Chinese characters, an over-count, since ordinary is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
+    "opening_oc_free_words": 60,
+    "look_words": [
+      "red",
+      "gold",
+      "golden",
+      "green",
+      "black",
+      "white",
+      "grey",
+      "gray",
+      "blue",
+      "purple",
+      "pink",
+      "lilac",
+      "yellow",
+      "scarlet",
+      "orange",
+      "silver",
+      "brown",
+      "plum",
+      "jade",
+      "khaki",
+      "pale",
+      "pitch-black",
+      "huge",
+      "giant",
+      "enormous",
+      "tall",
+      "taller",
+      "height",
+      "paces",
+      "storeys",
+      "big",
+      "bigger",
+      "small",
+      "thin",
+      "broad",
+      "old",
+      "worn",
+      "smooth",
+      "cracked",
+      "carved",
+      "ancient",
+      "faded",
+      "polished",
+      "rough",
+      "scarred",
+      "generations"
+    ],
+    "look_note": "Rule 52 (message 27, M-20: \"describe what is\"): any sentence holding one of these words must be covered by a line in the chapter notes' '## Looks' that names its source (novel ch.N, manhua chN pM, V-###, foundation/<FILE>.md, or reaction). visual_desk.py TRACE."
+  },
+  "thresholds": {
+    "world": {
+      "near": 6,
+      "object": 8,
+      "due": 4
+    },
+    "storm_clock_warn": 4,
+    "sync_lag_tolerance": 0,
+    "wire_rest_limit": 6
+  },
+  "action_profiles": {
+    "public-win-over-heir": {
+      "desc": "A public victory over a family's chosen heir or a sect favourite",
+      "questions": [
+        "Who lost face, and who must now act to recover it?",
+        "Which elder or parent saw it, and what do they owe their side?",
+        "Does the win change who the sect envoy will take?"
+      ]
+    },
+    "kill-in-public": {
+      "desc": "A killing with witnesses",
+      "questions": [
+        "Who witnessed it and what can each report?",
+        "What justified it under sect or city law, and who disputes that?",
+        "Which family, master or sworn brother survives to answer it?"
+      ]
+    },
+    "treasure-exposed": {
+      "desc": "A hidden power or treasure is seen (a soul beyond its grade, a technique too old to know)",
+      "questions": [
+        "Who saw, and what could they actually perceive at their realm?",
+        "Who would want it, and who would fear it?",
+        "What false explanation would a witness reach first?"
+      ]
+    },
+    "sect-rule-broken": {
+      "desc": "A sect rule is broken in sight of the sect",
+      "questions": [
+        "Which rule, and which hall enforces it?",
+        "Who benefits from enforcing it strictly?",
+        "What protection does the actor have, and what does it cost the protector?"
+      ]
+    },
+    "life-and-death-duel": {
+      "desc": "A Palace of Life and Death style challenge, with death allowed",
+      "questions": [
+        "Who issued it and why can't it be refused?",
+        "Who wagers on it and who is watching?",
+        "What does each side lose if they win the wrong way?"
+      ]
+    },
+    "offend-sect-power": {
+      "desc": "Offending a sect leader's line or a great family",
+      "questions": [
+        "What can they do openly, and what only in secret?",
+        "Who in the sect is glad of it?",
+        "What is the first move they would make, and when?"
+      ]
+    }
+  },
+  "thresholds_note_wires": "wire_rest_limit: an ALIVE or RESTED wire on foundation/PREWRITE_BOARD.md unused for more chapters than this warns (layer 21). WORKING value; the author may change it.",
+  "poetic_fingerprints": [
+    {
+      "pattern": "\\bseemed to\\b",
+      "reason": "impression instead of statement; canon says what happens (rule 47, LESSONS F21)"
+    },
+    {
+      "pattern": "\\ba world away\\b",
+      "reason": "literary figure (rule 47, F21)"
+    },
+    {
+      "pattern": "\\bmore \\w+ than (wood|stone|iron|flesh)\\b",
+      "reason": "literary figure (rule 47, F21)"
+    },
+    {
+      "pattern": "\\bsomething (went|stood|turned|moved|rose|broke|shifted) (up|cold|flat|inside|in him)\\b",
+      "reason": "vague inner image; name the feeling plainly as canon does (rule 47, F21)"
+    },
+    {
+      "pattern": "\\b(the )?(morning|night|darkness|silence|dawn) (seemed|swallowed|held its|breathed|went into)\\b",
+      "reason": "personified scenery (rule 47, F21)"
+    },
+    {
+      "pattern": "\\bthe way (a|an) (man|woman|boy|girl|dog|bird) \\w+s\\b",
+      "reason": "literary comparison (rule 47, F21)"
+    }
+  ],
+  "visual_subjects": [
+    {
+      "name": "the Qin hall and square",
+      "probes": [
+        "main hall",
+        "great square"
+      ],
+      "refs": [
+        "V-012",
+        "V-015"
+      ]
+    },
+    {
+      "name": "the black altar",
+      "probes": [
+        "altar"
+      ],
+      "refs": [
+        "V-012",
+        "V-015"
+      ]
+    },
+    {
+      "name": "the clan youths and elders",
+      "probes": [
+        "Second Elder",
+        "branch families"
+      ],
+      "refs": [
+        "V-013"
+      ]
+    },
+    {
+      "name": "Qin Changkong",
+      "probes": [
+        "Changkong"
+      ],
+      "refs": [
+        "V-008"
+      ]
+    },
+    {
+      "name": "Changkong's white tiger",
+      "probes": [
+        "white tiger"
+      ],
+      "refs": [
+        "V-015"
+      ]
+    },
+    {
+      "name": "Qin Nan",
+      "probes": [
+        "Qin Nan"
+      ],
+      "refs": [
+        "V-006",
+        "V-007",
+        "V-014",
+        "V-016"
+      ]
+    },
+    {
+      "name": "the Red Flame Blade",
+      "probes": [
+        "Red Flame Blade"
+      ],
+      "refs": [
+        "V-015",
+        "V-020"
+      ]
+    },
+    {
+      "name": "Qin Yan",
+      "probes": [
+        "Qin Yan"
+      ],
+      "refs": [
+        "V-017"
+      ]
+    },
+    {
+      "name": "the True Self Martial Spirit",
+      "probes": [
+        "seven rings",
+        "Yellow seventh"
+      ],
+      "refs": [
+        "V-018"
+      ]
+    },
+    {
+      "name": "Qin Nan's courtyard and gate",
+      "probes": [
+        "his own courtyard",
+        "gatehouse"
+      ],
+      "refs": [
+        "V-012"
+      ]
+    },
+    {
+      "name": "the sacrifice",
+      "probes": [
+        "Soul Offering Art"
+      ],
+      "refs": [
+        "V-020"
+      ]
+    },
+    {
+      "name": "Linshui's streets and teahouses",
+      "probes": [
+        "teahouse"
+      ],
+      "refs": [
+        "V-019"
+      ]
+    },
+    {
+      "name": "the council hall",
+      "probes": [
+        "council hall"
+      ],
+      "refs": [
+        "V-022"
+      ]
+    },
+    {
+      "name": "the Longhu demon beasts",
+      "probes": [
+        "Striped Tiger",
+        "demon ape"
+      ],
+      "refs": [
+        "V-024",
+        "V-025"
+      ]
+    },
+    {
+      "name": "the spirit pool",
+      "probes": [
+        "spirit pool"
+      ],
+      "refs": [
+        "V-026"
+      ]
+    }
+  ],
+  "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",
+  "modern_words": [
+    {
+      "pattern": "\\b(minutes?|(?<!double-)hours?|o'clock|seconds later|a few seconds|for a second|in a second|weeks? ago)\\b",
+      "reason": "clock time: the canon counts in double-hours, cups of tea, incense sticks, breaths and days"
+    },
+    {
+      "pattern": "\\b(miles?|inch(es)?|kilometres?|metres?|meters?|centimetres?|pounds?|kilos?|percent)\\b",
+      "reason": "modern unit: the canon uses feet, ten-foot lengths, li or plain comparisons"
+    },
+    {
+      "pattern": "\\b(okay|ok|guys|cool|kids?|teenagers?|weekend|bye|hello|wow|yeah|nope|hey|boss|crazy|stressed?|mood|focus(ed)?)\\b",
+      "reason": "modern word: not in the canon's voice"
+    },
+    {
+      "pattern": "\\b(half a beat|on the same page|no big deal|deal with (you|him|them|it)|for real|freak(ed)? out|make sense)\\b",
+      "reason": "modern idiom: not in the canon's voice"
+    }
+  ],
+  "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time.",
+  "house_words": [
+    {
+      "pattern": "\\bOrders? (I|II|III|IV|V|VI|VII|VIII|IX|X)\\b|\\bAdaptive Orders?\\b|\\bOrders II–X\\b",
+      "reason": "house Order ladder: the Talent has no stages with names in this world"
+    },
+    {
+      "pattern": "\\bmortal tier\\b|\\bsupernatural\\b|\\bcosmic tier\\b|\\bholder tier\\b|\\bLevel Framework\\b",
+      "reason": "house tier ladder: use the canon realms (Body Tempering, Innate …)"
+    },
+    {
+      "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[–-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
+      "reason": "house measuring words: say what changed, in plain words"
+    },
+    {
+      "pattern": "\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
+      "reason": "withdrawn non-canon gift or invented term (M-22): his seven gifts are in NATURAL_TALENTS.md (messages 29 and 31); there is no fire energy"
+    },
+    {
+      "pattern": "\\bmore of (it|the spiritual energy|each day's spiritual energy|the drawn spiritual energy) (stays|staying)\\b|\\bless of its force wasted\\b|\\bmade to go further by the Talent\\b|\\bhow much of it stays\\b|\\bsoon passes Qin Yan\\b",
+      "reason": "overruled (message 33, O032, O033): all of every pill and of the spiritual energy is taken in and fused, and every level is the best foundation; his absorption is never 'a little better than normal'"
+    },
+    {
+      "pattern": "\\bthe second level (is |was )?(still )?days away\\b|\\bthe second level not yet reached\\b|\\bthe second level comes in days\\b|\\bthe second level was no longer far away\\b|\\bstill level one, the second\\b",
+      "reason": "overruled (message 36, O034, M-28): with pills in hand he breaks through; his speed is at least canon Qin Nan's and faster with pills; no stall without a cause on the page"
+    }
+  ],
+  "canon_terms_files": [
+    "foundation/ADAPTATION_TALENT.md",
+    "foundation/NATURAL_TALENTS.md",
+    "foundation/OC_STATUS_PANEL.md",
+    "foundation/OC_PANEL.md",
+    "foundation/OC_FOUNDATIONS.md",
+    "foundation/ADAPTATION_TALENT_LOG.md",
+    "foundation/MARTIAL_SOUL.md",
+    "foundation/OC.md",
+    "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+    "foundation/TECHNIQUES.md",
+    "foundation/ADVANTAGE_LEDGER.md",
+    "foundation/OC_SUGGESTIONS.md",
+    "foundation/OC_HISTORY.md",
+    "foundation/KNOWLEDGE.md",
+    "foundation/PREWRITE_BOARD.md",
+    "foundation/CAST.md",
+    "canon/POWER_MODEL.md",
+    "canon/CHARACTER_STATS.md",
+    "STATUS.md",
+    "OPEN.md"
+  ],
+  "canon_terms_note": "Rules 54 and 55 (messages 29 and 30): the design files use only the canon's terms, written in English. No Chinese characters anywhere. House framework words and the withdrawn gifts never return.",
+  "weight_rules": [
+    {
+      "chapter": "Chapter_01",
+      "trigger": "\\bseven yellow lights\\b",
+      "requires_all": [
+        "you are the first genius",
+        "pressure, heavier than the white tiger",
+        "youths who had crowded around Changkong began to move",
+        "family head will see Qin Yan",
+        "did not go back to what it had been"
+      ],
+      "reason": "a Yellow seventh in Linshui is two ranks above the once-in-three-years top genius (C005); it gets the reaction the canon gives Changkong's fifth, larger: the first-genius title, the heavier pressure, the flatterers moving, both lines courting him, no return to normal (foundation/MARTIAL_SOUL.md §7.2)"
+    }
   ]
- },
- "state_lines": [
-  {
-   "name": "Location"
-  },
-  {
-   "name": "Time"
-  },
-  {
-   "name": "Qin Nan realm",
-   "monotone": true
-  },
-  {
-   "name": "Qin Yan realm",
-   "monotone": true
-  },
-  {
-   "name": "Qin Yan soul"
-  },
-  {
-   "name": "Wounds"
-  }
- ],
- "state_lines_note": "Canon-side lines plus Qin Yan's lines (realm, soul grade). Realm lines lead with a number when possible, e.g. '3 (Body Tempering 3)', so the monotone check can read them. Values follow the chapter footers, never the designs.",
- "sync_docs": [
-  "STATUS.md",
-  "STORY.md",
-  "foundation/ARC_01.md",
-  "foundation/OC.md",
-  "foundation/KNOWLEDGE.md",
-  "foundation/TECHNIQUES.md",
-  "foundation/RELATIONSHIPS.md",
-  "foundation/TIMELINE.md",
-  "foundation/WORLD_STATE.md",
-  "foundation/PREWRITE_BOARD.md",
-  "foundation/BUTTERFLY_REGISTRY.md",
-  "foundation/OC_PANEL.md",
-  "canon/CHARACTER_STATS.md"
- ],
- "ensemble": [
-  {
-   "name": "Qin Nan",
-   "probes": [
-    "Qin Nan"
-   ],
-   "window": 2
-  },
-  {
-   "name": "Xiao Qingxue",
-   "probes": [
-    "Xiao Qingxue",
-    "Qingxue"
-   ],
-   "window": 4
-  },
-  {
-   "name": "Qin Changkong",
-   "probes": [
-    "Changkong"
-   ],
-   "window": 4
-  },
-  {
-   "name": "Ouyang Jun",
-   "probes": [
-    "Ouyang Jun"
-   ],
-   "window": 8
-  },
-  {
-   "name": "Leng Feng",
-   "probes": [
-    "Leng Feng"
-   ],
-   "window": 12
-  },
-  {
-   "name": "Qin Shou",
-   "probes": [
-    "Qin Shou"
-   ],
-   "window": 4
-  },
-  {
-   "name": "Lin Su",
-   "probes": [
-    "Lin Su"
-   ],
-   "window": 6
-  }
- ],
- "ensemble_note": "Windows are WORKING (Sara, 2026-12-03), sized to the arc plan in foundation/ARC_01.md. Arc scope resolved under delegation (OPEN-07); retune after Chapter 01's cold read.",
- "skills": [
-  {
-   "name": "True Self Martial Spirit (the OC)",
-   "probes": [
-    "his spirit",
-    "the figure behind him",
-    "True Self"
-   ],
-   "window": 3
-  },
-  {
-   "name": "Scarlet Flame Saber (the OC)",
-   "probes": [
-    "Scarlet Flame Saber",
-    "scarlet flame",
-    "the saber"
-   ],
-   "window": 4
-  }
- ],
- "skills_note": "The OC's toolkit goes here once placed (each needs a foundation/TECHNIQUES.md row). Canon techniques are tracked in TECHNIQUES.md without probes.",
- "appearance": {
-  "probes": [
-   "crooked grin",
-   "calluses",
-   "brazier",
-   "sleeves tied"
-  ],
-  "window": 3,
-  "note": "Qin Yan's appearance probes from foundation/OC.md (O017, E11, E12)."
- },
- "fences": [],
- "sentient_subjects_forbidden": [
-  "God of War Soul",
-  "War God Soul",
-  "battle soul",
-  "martial soul",
-  "Red Flame Blade",
-  "Heavenly Dao",
-  "Adaptation Talent",
-  "the Talent",
-  "True Self Martial Spirit",
-  "Scarlet Flame Saber"
- ],
- "locks": [
-  {
-   "pattern": "everything was about to change",
-   "reason": "banned abstract cliff (LESSONS F11)"
-  },
-  {
-   "pattern": "little did (he|she|they) know",
-   "reason": "banned abstract cliff (LESSONS F11)"
-  },
-  {
-   "pattern": "nothing would ever be the same",
-   "reason": "banned abstract cliff (LESSONS F11)"
-  },
-  {
-   "pattern": "this (was|is) not a nerf",
-   "reason": "defensive narration (LESSONS F5)"
-  },
-  {
-   "pattern": "(absolutely|completely|totally) (immune|invincible)",
-   "reason": "nothing is absolute (LESSONS E5)"
-  },
-  {
-   "pattern": "cannot ever be (harmed|hurt|defeated)",
-   "reason": "nothing is absolute (LESSONS E5)"
-  },
-  {
-   "pattern": "even an? [A-Z][a-z]+ (couldn't|could not) tell",
-   "reason": "author-wink (LESSONS F6)"
-  },
-  {
-   "pattern": "\\b(Foundation Establishment|Golden Core|Nascent Soul|Qi Condensation|Qi Refining|Core Formation|Soul Ring|Spirit Ring)\\b",
-   "reason": "a realm from another cultivation world; PBS uses its own ladder (canon C006, LESSONS L6)"
-  },
-  {
-   "pattern": "\\b(Elementary|Nascent|True|Spirit|Earth|Sky|Sovereign) Profound\\b",
-   "reason": "Against the Gods realm names do not exist in PBS (LESSONS L6)"
-  },
-  {
-   "pattern": "\\b(damage output|cooldown|DPS|skill tree|stat(s)? scaling|hit points|XP|level[- ]up|mana bar|buff|debuff)\\b",
-   "reason": "game language in a cultivation voice (LESSONS K10)"
-  },
-  {
-   "pattern": "\\b(system|interface|status screen|notification|panel) (said|chimed|appeared|announced|beeped)\\b",
-   "reason": "no system or interface exists in PBS; the God of War Soul is not one (canon C010)"
-  },
-  {
-   "pattern": "\\b(his|her|the OC's) (ultimate |final |absolute )?(limit|ceiling)\\b",
-   "reason": "no ceiling the author has not locked (LESSONS E6)"
-  },
-  {
-   "pattern": "\\bAdaptation Talent\\b",
-   "reason": "reader-facing name only; no one in PBS names the Talent and it never appears in prose (O005; foundation/ADAPTATION_TALENT.md §9)"
-  }
- ],
- "confession_patterns": [
-  "nobody (has )?(said|mentions?|mentioned) (his|her) name",
-  "no one (has )?(said|mentions?|mentioned) (his|her) name",
-  "nobody noticed (him|her)",
-  "as if (he|she) (was|were) not (even )?there"
- ],
- "lecture_fingerprints": [],
- "style": {
-  "words_band": [
-   1800,
-   6000
-  ],
-  "camera_words": [
-   "cut to",
-   "the camera",
-   "the screen",
-   "fade in",
-   "fade out",
-   "close-up",
-   "slow motion",
-   "the shot"
-  ],
-  "negation_per_1000_warn": 14,
-  "attribution_repeat_warn": 8,
-  "sentence_cap": 70,
-  "summary_markers": [
-   "over the next few",
-   "in the following weeks",
-   "the days passed",
-   "months passed",
-   "time flew",
-   "before long"
-  ],
-  "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
-  "figurative_per_1000_fail": 3.0,
-  "canon_style_note": "Rule 47 (message 21): canon style of Peerless Battle Spirit, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (\"like\", \"as if\", \"as though\", \"seemed\") per 1000 Chinese characters, an over-count, since ordinary is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
-  "opening_oc_free_words": 60,
-  "look_words": [
-   "red",
-   "gold",
-   "golden",
-   "green",
-   "black",
-   "white",
-   "grey",
-   "gray",
-   "blue",
-   "purple",
-   "pink",
-   "lilac",
-   "yellow",
-   "scarlet",
-   "orange",
-   "silver",
-   "brown",
-   "plum",
-   "jade",
-   "khaki",
-   "pale",
-   "pitch-black",
-   "huge",
-   "giant",
-   "enormous",
-   "tall",
-   "taller",
-   "height",
-   "paces",
-   "storeys",
-   "big",
-   "bigger",
-   "small",
-   "thin",
-   "broad",
-   "old",
-   "worn",
-   "smooth",
-   "cracked",
-   "carved",
-   "ancient",
-   "faded",
-   "polished",
-   "rough",
-   "scarred",
-   "generations"
-  ],
-  "look_note": "Rule 52 (message 27, M-20: \"describe what is\"): any sentence holding one of these words must be covered by a line in the chapter notes' '## Looks' that names its source (novel ch.N, manhua chN pM, V-###, foundation/<FILE>.md, or reaction). visual_desk.py TRACE."
- },
- "thresholds": {
-  "world": {
-   "near": 6,
-   "object": 8,
-   "due": 4
-  },
-  "storm_clock_warn": 4,
-  "sync_lag_tolerance": 0,
-  "wire_rest_limit": 6
- },
- "action_profiles": {
-  "public-win-over-heir": {
-   "desc": "A public victory over a family's chosen heir or a sect favourite",
-   "questions": [
-    "Who lost face, and who must now act to recover it?",
-    "Which elder or parent saw it, and what do they owe their side?",
-    "Does the win change who the sect envoy will take?"
-   ]
-  },
-  "kill-in-public": {
-   "desc": "A killing with witnesses",
-   "questions": [
-    "Who witnessed it and what can each report?",
-    "What justified it under sect or city law, and who disputes that?",
-    "Which family, master or sworn brother survives to answer it?"
-   ]
-  },
-  "treasure-exposed": {
-   "desc": "A hidden power or treasure is seen (a soul beyond its grade, a technique too old to know)",
-   "questions": [
-    "Who saw, and what could they actually perceive at their realm?",
-    "Who would want it, and who would fear it?",
-    "What false explanation would a witness reach first?"
-   ]
-  },
-  "sect-rule-broken": {
-   "desc": "A sect rule is broken in sight of the sect",
-   "questions": [
-    "Which rule, and which hall enforces it?",
-    "Who benefits from enforcing it strictly?",
-    "What protection does the actor have, and what does it cost the protector?"
-   ]
-  },
-  "life-and-death-duel": {
-   "desc": "A Palace of Life and Death style challenge, with death allowed",
-   "questions": [
-    "Who issued it and why can't it be refused?",
-    "Who wagers on it and who is watching?",
-    "What does each side lose if they win the wrong way?"
-   ]
-  },
-  "offend-sect-power": {
-   "desc": "Offending a sect leader's line or a great family",
-   "questions": [
-    "What can they do openly, and what only in secret?",
-    "Who in the sect is glad of it?",
-    "What is the first move they would make, and when?"
-   ]
-  }
- },
- "thresholds_note_wires": "wire_rest_limit: an ALIVE or RESTED wire on foundation/PREWRITE_BOARD.md unused for more chapters than this warns (layer 21). WORKING value; the author may change it.",
- "poetic_fingerprints": [
-  {
-   "pattern": "\\bseemed to\\b",
-   "reason": "impression instead of statement; canon says what happens (rule 47, LESSONS F21)"
-  },
-  {
-   "pattern": "\\ba world away\\b",
-   "reason": "literary figure (rule 47, F21)"
-  },
-  {
-   "pattern": "\\bmore \\w+ than (wood|stone|iron|flesh)\\b",
-   "reason": "literary figure (rule 47, F21)"
-  },
-  {
-   "pattern": "\\bsomething (went|stood|turned|moved|rose|broke|shifted) (up|cold|flat|inside|in him)\\b",
-   "reason": "vague inner image; name the feeling plainly as canon does (rule 47, F21)"
-  },
-  {
-   "pattern": "\\b(the )?(morning|night|darkness|silence|dawn) (seemed|swallowed|held its|breathed|went into)\\b",
-   "reason": "personified scenery (rule 47, F21)"
-  },
-  {
-   "pattern": "\\bthe way (a|an) (man|woman|boy|girl|dog|bird) \\w+s\\b",
-   "reason": "literary comparison (rule 47, F21)"
-  }
- ],
- "visual_subjects": [
-  {
-   "name": "the Qin hall and square",
-   "probes": [
-    "main hall",
-    "great square"
-   ],
-   "refs": [
-    "V-012",
-    "V-015"
-   ]
-  },
-  {
-   "name": "the black altar",
-   "probes": [
-    "altar"
-   ],
-   "refs": [
-    "V-012",
-    "V-015"
-   ]
-  },
-  {
-   "name": "the clan youths and elders",
-   "probes": [
-    "Second Elder",
-    "branch families"
-   ],
-   "refs": [
-    "V-013"
-   ]
-  },
-  {
-   "name": "Qin Changkong",
-   "probes": [
-    "Changkong"
-   ],
-   "refs": [
-    "V-008"
-   ]
-  },
-  {
-   "name": "Changkong's white tiger",
-   "probes": [
-    "white tiger"
-   ],
-   "refs": [
-    "V-015"
-   ]
-  },
-  {
-   "name": "Qin Nan",
-   "probes": [
-    "Qin Nan"
-   ],
-   "refs": [
-    "V-006",
-    "V-007",
-    "V-014",
-    "V-016"
-   ]
-  },
-  {
-   "name": "the Red Flame Blade",
-   "probes": [
-    "Red Flame Blade"
-   ],
-   "refs": [
-    "V-015",
-    "V-020"
-   ]
-  },
-  {
-   "name": "Qin Yan",
-   "probes": [
-    "Qin Yan"
-   ],
-   "refs": [
-    "V-017"
-   ]
-  },
-  {
-   "name": "the True Self Martial Spirit",
-   "probes": [
-    "seven rings",
-    "Yellow seventh"
-   ],
-   "refs": [
-    "V-018"
-   ]
-  },
-  {
-   "name": "Qin Nan's courtyard and gate",
-   "probes": [
-    "his own courtyard",
-    "gatehouse"
-   ],
-   "refs": [
-    "V-012"
-   ]
-  },
-  {
-   "name": "the sacrifice",
-   "probes": [
-    "Soul Offering Art"
-   ],
-   "refs": [
-    "V-020"
-   ]
-  },
-  {
-   "name": "Linshui's streets and teahouses",
-   "probes": [
-    "teahouse"
-   ],
-   "refs": [
-    "V-019"
-   ]
-  },
-  {
-   "name": "the council hall",
-   "probes": [
-    "council hall"
-   ],
-   "refs": [
-    "V-022"
-   ]
-  },
-  {
-   "name": "the Longhu demon beasts",
-   "probes": [
-    "Striped Tiger",
-    "demon ape"
-   ],
-   "refs": [
-    "V-024",
-    "V-025"
-   ]
-  },
-  {
-   "name": "the spirit pool",
-   "probes": [
-    "spirit pool"
-   ],
-   "refs": [
-    "V-026"
-   ]
-  }
- ],
- "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",
- "modern_words": [
-  {
-   "pattern": "\\b(minutes?|(?<!double-)hours?|o'clock|seconds later|a few seconds|for a second|in a second|weeks? ago)\\b",
-   "reason": "clock time: the canon counts in double-hours, cups of tea, incense sticks, breaths and days"
-  },
-  {
-   "pattern": "\\b(miles?|inch(es)?|kilometres?|metres?|meters?|centimetres?|pounds?|kilos?|percent)\\b",
-   "reason": "modern unit: the canon uses feet, ten-foot lengths, li or plain comparisons"
-  },
-  {
-   "pattern": "\\b(okay|ok|guys|cool|kids?|teenagers?|weekend|bye|hello|wow|yeah|nope|hey|boss|crazy|stressed?|mood|focus(ed)?)\\b",
-   "reason": "modern word: not in the canon's voice"
-  },
-  {
-   "pattern": "\\b(half a beat|on the same page|no big deal|deal with (you|him|them|it)|for real|freak(ed)? out|make sense)\\b",
-   "reason": "modern idiom: not in the canon's voice"
-  }
- ],
- "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time.",
- "house_words": [
-  {
-   "pattern": "\\bOrders? (I|II|III|IV|V|VI|VII|VIII|IX|X)\\b|\\bAdaptive Orders?\\b|\\bOrders II–X\\b",
-   "reason": "house Order ladder: the Talent has no stages with names in this world"
-  },
-  {
-   "pattern": "\\bmortal tier\\b|\\bsupernatural\\b|\\bcosmic tier\\b|\\bholder tier\\b|\\bLevel Framework\\b",
-   "reason": "house tier ladder: use the canon realms (Body Tempering, Innate …)"
-  },
-  {
-   "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[–-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
-   "reason": "house measuring words: say what changed, in plain words"
-  },
-  {
-   "pattern": "\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
-   "reason": "withdrawn non-canon gift or invented term (M-22): his seven gifts are in NATURAL_TALENTS.md (messages 29 and 31); there is no fire energy"
-  },
-  {
-   "pattern": "\\bmore of (it|the spiritual energy|each day's spiritual energy|the drawn spiritual energy) (stays|staying)\\b|\\bless of its force wasted\\b|\\bmade to go further by the Talent\\b|\\bhow much of it stays\\b|\\bsoon passes Qin Yan\\b",
-   "reason": "overruled (message 33, O032, O033): all of every pill and of the spiritual energy is taken in and fused, and every level is the best foundation; his absorption is never 'a little better than normal'"
-  },
-  {
-   "pattern": "\\bthe second level (is |was )?(still )?days away\\b|\\bthe second level not yet reached\\b|\\bthe second level comes in days\\b|\\bthe second level was no longer far away\\b|\\bstill level one, the second\\b",
-   "reason": "overruled (message 36, O034, M-28): with pills in hand he breaks through; his speed is at least canon Qin Nan's and faster with pills; no stall without a cause on the page"
-  }
- ],
- "canon_terms_files": [
-  "foundation/ADAPTATION_TALENT.md",
-  "foundation/NATURAL_TALENTS.md",
-  "foundation/OC_STATUS_PANEL.md",
-  "foundation/OC_PANEL.md",
-  "foundation/OC_FOUNDATIONS.md",
-  "foundation/ADAPTATION_TALENT_LOG.md",
-  "foundation/MARTIAL_SOUL.md",
-  "foundation/OC.md",
-  "foundation/QIN_YAN_COMPLETE_DESIGN.md",
-  "foundation/TECHNIQUES.md",
-  "foundation/ADVANTAGE_LEDGER.md",
-  "foundation/OC_SUGGESTIONS.md",
-  "foundation/OC_HISTORY.md",
-  "foundation/KNOWLEDGE.md",
-  "foundation/PREWRITE_BOARD.md",
-  "foundation/CAST.md",
-  "canon/POWER_MODEL.md",
-  "canon/CHARACTER_STATS.md",
-  "STATUS.md",
-  "OPEN.md"
- ],
- "canon_terms_note": "Rules 54 and 55 (messages 29 and 30): the design files use only the canon's terms, written in English. No Chinese characters anywhere. House framework words and the withdrawn gifts never return.",
- "weight_rules": [
-  {
-   "chapter": "Chapter_01",
-   "trigger": "\\bseven yellow lights\\b",
-   "requires_all": [
-    "you are the first genius",
-    "pressure, heavier than the white tiger",
-    "youths who had crowded around Changkong began to move",
-    "family head will see Qin Yan",
-    "did not go back to what it had been"
-   ],
-   "reason": "a Yellow seventh in Linshui is two ranks above the once-in-three-years top genius (C005); it gets the reaction the canon gives Changkong's fifth, larger: the first-genius title, the heavier pressure, the flatterers moving, both lines courting him, no return to normal (foundation/MARTIAL_SOUL.md §7.2)"
-  }
- ]
 }

@@ -12,7 +12,7 @@ Learned from the DBZ craft file: before the first real chapter, a writer practis
 
 **SCALE:** one family courtyard; under a minute of story time.
 
-**WHO IS WHO:** Qin Nan (C007–C011); Qin Changkong, already read at Yellow fifth (C005); the watching family.
+**WHO IS WHO:** Qin Nan (C007–C011); Qin Changkong, already read at Yellow fifth rank (C005); the watching family.
 
 **IN PLAIN WORDS:** the altar shows one yellow light. The crowd, which had a forecast to measure him by, goes quiet, then loud. Qin Nan's face gives almost nothing away; something in it is wrong for despair.
 

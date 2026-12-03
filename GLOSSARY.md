@@ -9,7 +9,8 @@
 | martial soul | the power a youth awakens at sixteen at the family ceremony. Only through it can a person draw in spiritual energy and cultivate |
 | grade | the four grades of martial souls, from highest to lowest: **Heaven, Earth, Mystic, Yellow** |
 | rank | each grade has ten ranks, first (lowest) to tenth (highest). "Yellow seventh rank" means the Yellow grade, seventh rank |
-| yellow lights | at the awakening a soul shows one light per rank: seven yellow lights is a Yellow seventh rank. Mystic souls show cyan light, Earth souls gold |
+| yellow lights | the sight when a martial soul comes out: one light per rank rises behind its owner (seven yellow lights for a Yellow seventh rank). Used only for that sight, at that moment. What a person awakens or has is always "a Yellow ___ rank martial soul", never "seven yellow lights" and never "a seventh" (rule 58). Mystic souls show cyan light, Earth souls gold |
+| how a martial soul is named | the canon's full words: "awakened a Yellow fifth rank martial soul", "has a Yellow seventh rank martial soul", "my martial soul is Yellow third rank"; in an insult, "a Yellow first rank waste". People are called by name, or by the canon's words disciple, youth, young master; never by a label like "the Shou boy" (rule 58) |
 | beast soul, weapon soul | kinds of martial soul: Changkong's white tiger is a beast soul; Qin Nan's Red Flame Blade is a weapon soul |
 | God of War Soul | the ancient soul Qin Nan wakes in secret by sacrificing his own martial soul; it can devour pills to raise its rank |
 | Soul Offering Art | the incantation Qin Nan uses to sacrifice his own martial soul |

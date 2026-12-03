@@ -16,8 +16,8 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 
 | He is called | When | Who he is then |
 |---|---|---|
-| **Young master Qin Nan**, Linshui's first genius | to the ceremony | the Qin head's son. Letters at six, famous at eight, fists at ten, a tiger barehanded at eleven, the blade at twelve, ten martial skills at thirteen, struck by lightning at fourteen and unhurt, a saber technique of his own at sixteen (C007, C008, C031). A Martial King predicted Yellow fifth or higher (C011). CANON |
-| **"Waste"** | from the ceremony | awakens the Red Flame Blade, Yellow first, and hides a flicker of joy (C009). That night he sacrifices it and wakes the God of War Soul in secret (C023, C024). CANON |
+| **Young master Qin Nan**, Linshui's first genius | to the ceremony | the Qin head's son. Letters at six, famous at eight, fists at ten, a tiger barehanded at eleven, the blade at twelve, ten martial skills at thirteen, struck by lightning at fourteen and unhurt, a saber technique of his own at sixteen (C007, C008, C031). A Martial King predicted Yellow fifth rank or higher (C011). CANON |
+| **"Waste"** | from the ceremony | awakens the Red Flame Blade, Yellow first rank, and hides a flicker of joy (C009). That night he sacrifices it and wakes the God of War Soul in secret (C023, C024). CANON |
 | the boy with 500 pills | ch.5–16 | his father gives up his own allotment; the Great Elder's line moves to impeach; he kicks in the hall door at Body Tempering level four and breaks Changkong with one cut of Startling Thunder Saber (C028; ch.13–16). CANON |
 | **"Young master" again, then the Xuanling disciple** | ch.17–33 | Body Tempering level five, man and saber as one great success (ch.19–20); kills four Fang geniuses in round one (ch.24–26); shows eight yellow lights and takes the single place; exiles the traitors (C069). CANON |
 
@@ -33,7 +33,7 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
   - the Tally, 0–37, since he was eight (DF-01);
   - the first live use of his new technique was on Qin Yan, who made him step back once (DF-02);
   - he has seen Qin Yan's draw cut eight times (DF-03);
-  - on the ceremony day the hall has a second boy to compare him with: the branch boy with the face and the seven rays (DF-20, PB-14);
+  - on the ceremony day the hall has a second boy to compare him with: the branch-line disciple with the face and the seven rays (DF-20, PB-14);
   - **none of his canon causes is removed** (`OC_HISTORY.md` §2).
 - **Contested staging, never averaged:** the sacrifice in his courtyard that night (novel) or under a daylight sky (manhua) (C042); the ten pills reasoned as his father's, "forced through by the head", or from Qin Tian's own stipend (C045).
 - Rows: C007, C008, C009, C011, C023–C025, C028, C031, C032, C042, C045, C069, C074.
@@ -43,7 +43,7 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 | Field | Value |
 |---|---|
 | Age | 16 at the ceremony by the novel (ch.1: "until the age of sixteen"); the donghua's ceremony age is contested (C039) |
-| Martial soul | Red Flame Blade, Yellow first (C009); sacrificed that night; the God of War Soul reads Yellow sixth, then seventh, then eighth by the selection (C025, ch.18, ch.31); Mystic grade by ch.190 |
+| Martial soul | Red Flame Blade, Yellow first rank (C009); sacrificed that night; the God of War Soul reads Yellow sixth rank, then seventh, then eighth by the selection (C025, ch.18, ch.31); Mystic grade by ch.190 |
 | Realm | Body Tempering level one the morning after (C025); level three by ch.8; level four at the meeting (ch.14); level five three days before the selection (ch.19); Innate level six three months later (ch.190) |
 | Income | ten pills from his father (C026), then the 500 bought with his father's allotment (C028); twenty-odd taken from Fang Xue (ch.11) |
 | Residence | his own courtyard (compound) in the main compound, gate kicked in by Qin Xiao (ch.3) |
@@ -57,15 +57,15 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 
 | He is called | When | Who he is then |
 |---|---|---|
-| **The Great Elder's son**, second only to Qin Nan | to the ceremony | awakens first: a Yellow fifth white tiger beast soul with five yellow lights (C005). CANON |
+| **The Great Elder's son**, second only to Qin Nan | to the ceremony | awakens first: a Yellow fifth rank white tiger beast soul with five yellow lights (C005). CANON |
 | the family's new first, "pre-chosen" for Xuanling | ch.3–16 | ten pills a month, up to twenty (C026); Body Tempering level three in ten-odd days (ch.12); announced chosen in advance for Xuanling (C060); broken by Qin Nan's single cut (ch.16). CANON |
 | **the kneeling traitor** | ch.28–33 | kneels to Fang Rulong, joins the Fang, then cheers Qin Nan; cripples himself and leaves Linshui (C067, C069). CANON |
 
 - **Wants (read):** to surpass Qin Nan and make him "not even worthy to look up at me" (ch.13). He prays Qin Nan's soul comes in below his own (ch.1). His place in Xuanling.
 - **Voice (read):** cold and gloating. *"The soul is fate; nothing else counts"* (ch.1). *"you're the trash"*-style mockery; *"I'll kill him, I'll definitely kill him"* after the defeat (ch.17); fawning stammer to Bai Heng (ch.23); begging on his knees: *"Big brother Fang, young master Fang Rulong, please don't kill me"* (ch.28); shameless cheering of Qin Nan (ch.32). In the manhua: "I am the Qin family's first genius" (C053).
-- **Looks:** novel: **handsome face**, handsome and proud of it (ch.1), white robe with gold-trimmed cuffs (ch.12). Manhua (V-008): long purple hair, white robe with black trim under a dark open over-coat, black belt with a silver clasp; always at the centre of blue-robed youths (C051). 3D donghua: not seen in the key art held (P-003). **How the looks land:** his face is part of his pride; the youths gather round the handsome heir. A branch boy whom the servants call handsomer is an insult he never says aloud (DF-20).
+- **Looks:** novel: **handsome face**, handsome and proud of it (ch.1), white robe with gold-trimmed cuffs (ch.12). Manhua (V-008): long purple hair, white robe with black trim under a dark open over-coat, black belt with a silver clasp; always at the centre of blue-robed youths (C051). 3D donghua: not seen in the key art held (P-003). **How the looks land:** his face is part of his pride; the youths gather round the handsome heir. A branch-line disciple whom the servants call handsomer is an insult he never says aloud (DF-20).
 - **Canon end:** *Arc 1 end:* cripples his own cultivation and leaves Linshui with his father and the Fang (ch.32–33). *Later:* not stated in what is held (ch.1–60, 165–200, 228–240; his name does not recur after ch.32).
-- **What Qin Yan has done to him (WORKING):** Changkong has **watched the Tally from the edge of the practice ground for years** to read Qin Nan. He knows Qin Yan's name and the draw cut's line, and thinks of the branch boy as a measuring stick (DF-01, DF-03). Seven rays make the measuring stick a rival with a better soul and, by the servants' word, a better face (DF-20). The same morning the branch boy breaks through to Body Tempering level one on the altar while Changkong, a Yellow fifth, has not broken through (O028, D04).
+- **What Qin Yan has done to him (WORKING):** Changkong has **watched the Tally from the edge of the practice ground for years** to read Qin Nan. He knows Qin Yan's name and the draw cut's line, and thinks of the branch-line disciple as a measuring stick (DF-01, DF-03). Seven rays make the measuring stick a rival with a better soul and, by the servants' word, a better face (DF-20). The same morning the branch-line disciple breaks through to Body Tempering level one on the altar while Changkong, a Yellow fifth rank, has not broken through (O028, D04).
 - Rows: C005, C019, C026, C060, C067, C069, C074.
 
 ### 2.1 Card
@@ -73,13 +73,13 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 | Field | Value |
 |---|---|
 | Age | awakens at the same ceremony as Qin Nan, so 16 by the novel's count (ch.1); his birth is not stated in ch.1–60 |
-| Martial soul | white tiger, beast soul, Yellow fifth (C005); with a high-grade skill he and the tiger move as one (ch.15) |
+| Martial soul | white tiger, beast soul, Yellow fifth rank (C005); with a high-grade skill he and the tiger move as one (ch.15) |
 | Realm | Body Tempering level three by ch.12; "a shade above level three" at the selection (ch.20) |
 | Income | ten Body Tempering Pills a month, up to twenty with favour (C026) |
 | Residence | the Great Elder's quarter (WORKING location; the novel places him with his father) |
 | Routine | cultivation on his father's pills; the monthly meeting as first genius (C027) |
 | History | the ceremony (C005); the meeting (ch.12–16); the selection and the defection (ch.20–33) |
-| To Qin Yan | the main-line heir who never fights branch boys and has watched the Tally for years (DF-01) |
+| To Qin Yan | the main-line heir who never fights branch-line disciples and has watched the Tally for years (DF-01) |
 | What others say | elders and stewards: "the young master" after Qin Nan's fall (ch.14); Fang Rulong: "trash" (ch.27); after ch.28: a byword for kneeling |
 | Looks | handsome, white robe with gold cuffs (novel); purple hair (manhua) |
 
@@ -96,7 +96,7 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 - **What Qin Yan has done to him (WORKING):**
   - He knows the boy only from **Tie San's reports**: "the steward's boy who keeps your son honest" (DF-01).
   - He does not know the Ledger Winter was fought partly over his own spending (S-04).
-  - After seven rays: the first soul above Yellow fifth the Qin family has had (the crowd's words in Ch01; WORKING), born in a branch house whose father the Great Elder's line tried to break (PB-03). He sends Tie San the same evening: he will see Qin Yan and his father the next morning (Ch01 U5; `MARTIAL_SOUL.md` §7.1).
+  - After seven rays: the first soul above Yellow fifth rank the Qin family has had (the crowd's words in Ch01; WORKING), born in a branch house whose father the Great Elder's line tried to break (PB-03). He sends Tie San the same evening: he will see Qin Yan and his father the next morning (Ch01 U5; `MARTIAL_SOUL.md` §7.1).
 - Rows: C019, C027, C028, C037, C057, C068, C069, C070.
 
 ### 3.1 Card
@@ -128,7 +128,7 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 - **What Qin Yan has done to him (WORKING):**
   - His steward lost the Ledger Winter to Qin Shou (PB-03).
   - Since bout 37, the steward has had a stipend offer ready for Qin Shou's son (PB-11).
-  - After seven rays, the Great Elder's line both needs the boy (a Yellow seventh in their camp would make Changkong's Xuanling place certain) and fears him (a Yellow seventh outranks Changkong) (§13 of the design).
+  - After seven rays, the Great Elder's line both needs the boy (a Yellow seventh rank in their camp would make Changkong's Xuanling place certain) and fears him (a Yellow seventh rank outranks Changkong) (§13 of the design).
 - Rows: C027, C028, C037, C056, C068, C069, C074.
 
 ### 4.1 Card
@@ -161,23 +161,23 @@ House model: Naagin `CHARACTERS.md` (one section per person: what they are calle
 
 | Person | Who | Wants | Voice | Looks | Canon end | Qin Yan has done | Label | Rows |
 |---|---|---|---|---|---|---|---|---|
-| Qin Xiao | main-line youth; Yellow third sword soul; one pill, no breakthrough for days; smashes Qin Nan's gate (ch.3); Body Tempering level one, new middle-grade Autumn Water Sword by ch.8 (§9.11) | to trample the fallen genius | sneering, then frightened (ch.3); "Qin Nan, what are you doing here?" (ch.8) | novel: a gorgeous robe, a five-chi green sword soul with three yellow lights (ch.3); manhua: long pale silver-blue hair, grey-green robe, soul Green Flame Sword (V-010) | killed by Qin Nan's punch in the Longhu (ch.8); his disappearance is never raised again in ch.9–60 | the three-on-one at eight; the **broken nose** at fourteen; mimics the draw cut (DF-03, DF-09, PB-05); his vanishing points at Qin Yan (PB-15) | CANON | C030, C046 |
-| Qin Yu | Qin Xiao's elder brother; Yellow fourth bow soul Frost Bow; Body Tempering level one at ch.4, level two at ch.8; three pills a month (ch.4) (§9.11) | Qin Nan's pills; revenge for his brother | "I'll break your limbs and ruin your dantian" (ch.4); "there's a road to heaven and you won't take it" (ch.8) | novel: white gold-trimmed robe (ch.4); manhua: silver high ponytail with a jade ornament, olive vest over a cream robe (V-010) | kneels and is killed by Qin Nan in the Longhu (ch.8) | contempt on his brother's behalf since the nose (DF-09); the vanishing (PB-15) | CANON | C030, C049 |
-| Qin Hai | Yellow fourth, the Qin's second genius after Changkong; Body Tempering level two at the selection (C061) | a Xuanling place: "this is my one chance in life" (ch.21) | gloating rumour-monger (ch.17); wheedling, then contemptuous, then begging (ch.21–22) | not stated in ch.1–33 (ch.17, 20, 21, 22 checked). WORKING: a narrow, pleased face that is always the first to laugh; dressed above his rank | Arc 1 end: forfeits to Qin Nan in bout one (ch.22); among the defectors or the loyal is not stated by name; as a disciple who was not among the "ten-odd" named loyal, WORKING: he defected and was exiled | none before the ceremony; after seven rays he is no longer second (§13) | CANON + WORKING | C061 |
-| Qin Li | Qin disciple, Yellow third, peak Body Tempering level one; crippled by Fang Rulong after surrendering; speaks for the loyal (C066; §9.14) | to live, then to stand | "In one life, I don't ask to stand between heaven and earth, only to have a clear conscience!" (ch.29) | not stated in ch.1–33. WORKING: a square, ordinary branch face; after ch.22 grey and bandaged | Arc 1 end: crippled, loyal, in the hall with the ten-odd after the verdict (ch.29, 33) | an older branch boy who laughed at the Tally (§9.14) | CANON + WORKING | C066 |
+| Qin Xiao | main-line youth; Yellow third rank sword soul; one pill, no breakthrough for days; smashes Qin Nan's gate (ch.3); Body Tempering level one, new middle-grade Autumn Water Sword by ch.8 (§9.11) | to trample the fallen genius | sneering, then frightened (ch.3); "Qin Nan, what are you doing here?" (ch.8) | novel: a gorgeous robe, a five-chi green sword soul with three yellow lights (ch.3); manhua: long pale silver-blue hair, grey-green robe, soul Green Flame Sword (V-010) | killed by Qin Nan's punch in the Longhu (ch.8); his disappearance is never raised again in ch.9–60 | the three-on-one at eight; the **broken nose** at fourteen; mimics the draw cut (DF-03, DF-09, PB-05); his vanishing points at Qin Yan (PB-15) | CANON | C030, C046 |
+| Qin Yu | Qin Xiao's elder brother; Yellow fourth rank bow soul Frost Bow; Body Tempering level one at ch.4, level two at ch.8; three pills a month (ch.4) (§9.11) | Qin Nan's pills; revenge for his brother | "I'll break your limbs and ruin your dantian" (ch.4); "there's a road to heaven and you won't take it" (ch.8) | novel: white gold-trimmed robe (ch.4); manhua: silver high ponytail with a jade ornament, olive vest over a cream robe (V-010) | kneels and is killed by Qin Nan in the Longhu (ch.8) | contempt on his brother's behalf since the nose (DF-09); the vanishing (PB-15) | CANON | C030, C049 |
+| Qin Hai | Yellow fourth rank, the Qin's second genius after Changkong; Body Tempering level two at the selection (C061) | a Xuanling place: "this is my one chance in life" (ch.21) | gloating rumour-monger (ch.17); wheedling, then contemptuous, then begging (ch.21–22) | not stated in ch.1–33 (ch.17, 20, 21, 22 checked). WORKING: a narrow, pleased face that is always the first to laugh; dressed above his rank | Arc 1 end: forfeits to Qin Nan in bout one (ch.22); among the defectors or the loyal is not stated by name; as a disciple who was not among the "ten-odd" named loyal, WORKING: he defected and was exiled | none before the ceremony; after seven rays he is no longer second (§13) | CANON + WORKING | C061 |
+| Qin Li | Qin disciple, Yellow third rank, peak Body Tempering level one; crippled by Fang Rulong after surrendering; speaks for the loyal (C066; §9.14) | to live, then to stand | "In one life, I don't ask to stand between heaven and earth, only to have a clear conscience!" (ch.29) | not stated in ch.1–33. WORKING: a square, ordinary branch face; after ch.22 grey and bandaged | Arc 1 end: crippled, loyal, in the hall with the ten-odd after the verdict (ch.29, 33) | an older branch-line disciple who laughed at the Tally (§9.14) | CANON + WORKING | C066 |
 
 ## 7 · The Fang, the sect and later
 
 | Person | Who | Wants | Voice | Looks | Canon end | Qin Yan has done | Label | Rows |
 |---|---|---|---|---|---|---|---|---|
 | Fang Xue | the Fang head's **youngest** daughter (C059); arrogant, cruel by habit; three guards who fight as one | treasure from an old map; obedience | "Kneel and apologise" (ch.10); begs, threatens with her brother (ch.11) | white fur cape, ice-blue long skirt, pointed fair face, "full of energy" (ch.9) | killed by Qin Nan in the Longhu (ch.11) | none: strangers. Her death is never pinned on anyone in ch.12–33 | CANON | C035, C059 |
-| Fang Rulong | Fang heir; hidden Yellow sixth golden-hammer weapon soul (C067) | the Xuanling place; the Qin crushed | "trash has no right to surrender" (ch.22); "Yes, I just won't accept it! You're trash!" (ch.31) | very tall like his father, white robe (ch.20); manhua (likely, V-005): spiky violet hair, white robe over red collar | crippled by his own hand, exiled with the Fang (ch.32–33) | none before the ceremony; after seven rays the Fang must deal with a known Yellow seventh (§13) | CANON | C062, C067 |
+| Fang Rulong | Fang heir; hidden Yellow sixth rank golden-hammer weapon soul (C067) | the Xuanling place; the Qin crushed | "trash has no right to surrender" (ch.22); "Yes, I just won't accept it! You're trash!" (ch.31) | very tall like his father, white robe (ch.20); manhua (likely, V-005): spiky violet hair, white robe over red collar | crippled by his own hand, exiled with the Fang (ch.32–33) | none before the ceremony; after seven rays the Fang must deal with a known Yellow seventh rank (§13) | CANON | C062, C067 |
 | Fang Li | Fang head, Innate; hosts the selection; colluded with Bai Heng (C062) | the Qin destroyed to the last disciple: "what is wanted is the Qin family wiped out completely" (ch.17) | smiling host, then gloating: "So this is the Qin family you worked so hard to build for ten years" (ch.29) | tall, imposing, white tiger-skin robe (ch.17, 20) | crippled, exiled (ch.32–33) | none directly; Lin Bai sells to his pill house (PB-08) | CANON | C062 |
 | Fang Xing | a name in the donghua's voice list only (Baike, W-09) | not stated: the name does not occur in novel ch.1–60 or the donghua recaps held | not stated (same sources) | not stated (same sources) | not stated (same sources) | none | CANON (name only) | W-09 |
-| Bai Heng | Xuanling outer-court figure, **peak of the Innate realm**, Yellow sixth soul (C063); leans to the Fang | his own comfort, pride and the Fang's payment | lordly: "ordinary mortals; if they die, they die" (ch.30); then fawning: "junior brother Qin" (ch.32–36) | middle-aged; white robe, gold cuffs, three gold dragons on the chest (ch.21) | Arc 1 end: shamed, fawns on Qin Nan, escorts him to the sect (ch.33–37) | none; his soul is a grade below Qin Yan's (§13) | CANON | C063 |
-| Xiao Qingxue | Xuanling outer-court elder, Martial King realm, Yellow eighth soul (C064); judges fairly; protects the Qin | the upright rewarded; talent found | cool, clipped; "Bai Heng, have you made enough trouble?" (ch.25); "you really hid it deep" (ch.32) | fair face, crescent brows, brush-drawn eyes, fitted purple dress that glows (ch.21); donghua (identity not corroborated): black hair under a silver crown, white and pale-cyan gown (V-006) | Arc 1 end: takes Qin Nan to the sect (ch.33); later: adopted daughter of the sect leader, betrothed by his order to Ouyang Jun (ch.172) | none. Respect, no romance (USER ★: no pairing in Arc 1); faces buy nothing with her (DF-20) | CANON | C012, C013, C064 |
+| Bai Heng | Xuanling outer-court figure, **peak of the Innate realm**, Yellow sixth rank soul (C063); leans to the Fang | his own comfort, pride and the Fang's payment | lordly: "ordinary mortals; if they die, they die" (ch.30); then fawning: "junior brother Qin" (ch.32–36) | middle-aged; white robe, gold cuffs, three gold dragons on the chest (ch.21) | Arc 1 end: shamed, fawns on Qin Nan, escorts him to the sect (ch.33–37) | none; his soul is a grade below Qin Yan's (§13) | CANON | C063 |
+| Xiao Qingxue | Xuanling outer-court elder, Martial King realm, Yellow eighth rank soul (C064); judges fairly; protects the Qin | the upright rewarded; talent found | cool, clipped; "Bai Heng, have you made enough trouble?" (ch.25); "you really hid it deep" (ch.32) | fair face, crescent brows, brush-drawn eyes, fitted purple dress that glows (ch.21); donghua (identity not corroborated): black hair under a silver crown, white and pale-cyan gown (V-006) | Arc 1 end: takes Qin Nan to the sect (ch.33); later: adopted daughter of the sect leader, betrothed by his order to Ouyang Jun (ch.172) | none. Respect, no romance (USER ★: no pairing in Arc 1); faces buy nothing with her (DF-20) | CANON | C012, C013, C064 |
 | Ouyang Jun | son of the Xuanling sect leader; first of the inner court; founder of Lord's Alliance (C071) | geniuses in his league; Xiao Qingxue | "is your honour and your chance" (ch.171) | face like jade, white clothes, gold-dragon jade pendant, "like a handsome youth" (ch.171) | comes to hate Qin Nan; later fate not stated in what is held past ch.240 | none: far beyond Arc 1 | CANON | C013, C071 |
-| Leng Feng | inner-court top ten; Innate level seven; Yellow tenth soul (C072) | the saber set Seven Deadly Sins | "Come out at once and meet me!" (ch.173) | a youth in black, long saber on his back, face like ice (ch.173) | fights Qin Nan by appointment in the Hall of Life and Death (C014; ch.238–240) | none: far beyond Arc 1 | CANON | C014, C072 |
+| Leng Feng | inner-court top ten; Innate level seven; Yellow tenth rank soul (C072) | the saber set Seven Deadly Sins | "Come out at once and meet me!" (ch.173) | a youth in black, long saber on his back, face like ice (ch.173) | fights Qin Nan by appointment in the Hall of Life and Death (C014; ch.238–240) | none: far beyond Arc 1 | CANON | C014, C072 |
 | Gong Yang | inner disciple; a "super genius" soul; Qin Nan's sworn brother; later inherits the Nine-Character Mantra (C017, C073) | a worthy friend and rival | frank: "I'm a straightforward man" (ch.47) | **a plain-looking youth** (an ordinary young man, ch.46) | later fate per C017; nothing further in what is held | a possible future friend in the sect | CANON | C017, C073 |
 | Princess Miaomiao, Jiang Bilan, Empress Feiyue | later arcs; Qin Nan's dao companions at the novel's end | not stated in Arc 1 | not stated in Arc 1 | Princess Miaomiao: a small girl of noble air, "beauty to topple a kingdom" in the making (ch.190); the others not met in what is held | per the Baike novel entry | none: far beyond Arc 1 | CANON | Baike novel entry |
 
@@ -330,7 +330,7 @@ Canon now gives: Qin Tiebao **Body Tempering level ten** (ch.14); every council 
 | Residence | WORKING: the elders' row west of the council hall |
 | Routine | the council, behind the Great Elder (ch.6, 12, 13); **presides at the awakening** (novel ch.1 "presiding elder"; manhua C053). The novel does not say which elder presides; Sara identifies him with the Second Elder so that the reading voice of ceremony day is a person with a side |
 | History | refuses the 500 ("five hundred Body Tempering Pills: that is five months of cultivation resources for every disciple in the Qin family", ch.6); stands first with the Third Elder to unseat Qin Tian (ch.13); cries "man and saber as one?" at the duel (ch.15) |
-| To Qin Yan | the voice that reads seven rays aloud to the hall; he was hoping for Qin Nan and gets a branch boy (MARTIAL_SOUL §7.1) |
+| To Qin Yan | the voice that reads seven rays aloud to the hall; he was hoping for Qin Nan and gets a branch-line disciple (MARTIAL_SOUL §7.1) |
 | What others say | WORKING: the hall calls him "the second", and knows he votes with the first |
 | Looks | an old man (ch.6); manhua reading elder: long white hair and beard, white robe with gold trim (C053). **What it does:** the robe and the beard make his reading sound like fate; that is why the hall believes "trash" when he says it |
 | Canon end | defects with Tiebao; cripples himself and leaves Linshui (C068, C069) |
@@ -346,7 +346,7 @@ Canon now gives: Qin Tiebao **Body Tempering level ten** (ch.14); every council 
 | Residence | WORKING: the servants' rooms behind the kitchens; her mother's room two doors down |
 | Routine | brings the young master's monthly provision on an orange cloth (manhua, C044); the novel's unnamed maid brings the ten pills on a tray (ch.3, C055) |
 | History | WORKING: daughter of **Aunt Liu** (42, laundress, unawakened) and the late **Zhou Da**, a groom kicked by a horse when she was ten. Aunt Liu's lung fever two winters ago was cured by Lin Su, for nothing (PB-02) |
-| To Qin Yan | the boy who carries his mother's medicine to her mother's door; rude, kind, generous (DF-12). The kitchen girls, her among them, feed the handsome Shou boy and talk while they do: that is how the main line's news reaches him (DF-20). She teases him as she teases her young master; no pairing (USER ★) |
+| To Qin Yan | the boy who carries his mother's medicine to her mother's door; rude, kind, generous (DF-12). The kitchen girls, her among them, feed the handsome Qin Yan and talk while they do: that is how the main line's news reaches him (DF-20). She teases him as she teases her young master; no pairing (USER ★) |
 | What others say | servants: "the young master's girl", meaning his maid; she hates it |
 | Looks | manhua: twin side buns with pink ribbons, amber eyes, white robe with blue butterflies over pink, dark-blue sash (V-009). Pretty and quick. **What it does:** the main-line youths notice her, which is why Qin Xiao's trio stops her on the path in the donghua (C054) |
 | Names | Xiao Qin (manhua), Xiao Qing (donghua), unnamed (novel): never averaged (C038). The page picks one per medium |
@@ -356,7 +356,7 @@ Canon now gives: Qin Tiebao **Body Tempering level ten** (ch.14); every council 
 | Field | Value |
 |---|---|
 | Age | Qin Yu WORKING 17, Qin Xiao 16 (they awaken at the same ceremony in canon, ch.4 "just awakened"). Their father **Qin Hong** WORKING 46; mother **Lady Wu** WORKING 43 |
-| Martial soul | Qin Xiao: sword soul, Yellow third, three yellow lights (ch.3); Qin Yu: Frost Bow, bow soul, Yellow fourth (ch.4, 8). Qin Hong: WORKING **Iron Spear, Yellow fourth** |
+| Martial soul | Qin Xiao: sword soul, Yellow third rank, three yellow lights (ch.3); Qin Yu: Frost Bow, bow soul, Yellow fourth rank (ch.4, 8). Qin Hong: WORKING **Iron Spear, Yellow fourth rank** |
 | Realm | Qin Xiao Body Tempering level one, Qin Yu level two by ch.8. Qin Hong WORKING **Body Tempering level six**, a council steward (C076) |
 | Income | Qin Yu: three pills a month (ch.4); Qin Xiao: one (C030). Qin Hong WORKING: 16 silver and a steward's pill, steward of the guard roster |
 | Residence | WORKING: a main-line courtyard south of the Great Elder's quarter |
@@ -366,7 +366,7 @@ Canon now gives: Qin Tiebao **Body Tempering level ten** (ch.14); every council 
 | What others say | Qin Xiao fawned on Qin Nan while he was the genius (ch.3); Qin Yu was "genius level" with every elder deferring (ch.4–5) |
 | Looks | Qin Xiao: a gorgeous robe (ch.3); manhua long pale silver-blue hair (V-010). Qin Yu: white gold-trimmed robe (ch.4); manhua silver ponytail with jade (V-010). Qin Hong WORKING: heavy-jawed, a spearman's shoulders. **What it does:** the brothers dress richer than their grades; the branch yards laugh at the robes behind their backs |
 | Canon end | both killed by Qin Nan in the Longhu (ch.8); their disappearance is never raised again in ch.9–60. Qin Hong, as a council steward, defects and is exiled (C068, C069) |
-| **The vanishing (PB-15)** | Two main-line boys go into the Longhu and never come back. Canon never asks. **This story does:** Qin Hong asks, and the first name on his lips is the branch boy who broke his son's nose and is known to go out the north gate at night. Qin Nan, at Yellow first rank in everyone's eyes, is not suspected at all |
+| **The vanishing (PB-15)** | Two main-line disciples go into the Longhu and never come back. Canon never asks. **This story does:** Qin Hong asks, and the first name on his lips is the branch-line disciple who broke his son's nose and is known to go out the north gate at night. Qin Nan, at Yellow first rank in everyone's eyes, is not suspected at all |
 
 ### 9.12 Qin Gang, the branch smith
 
@@ -403,13 +403,13 @@ Canon now gives: Qin Tiebao **Body Tempering level ten** (ch.14); every council 
 | Field | Value |
 |---|---|
 | Age | not stated in ch.1–33; WORKING 18 (two years older than Qin Yan) |
-| Martial soul | Yellow third (ch.22); its form is not stated in ch.22–29 |
+| Martial soul | Yellow third rank (ch.22); its form is not stated in ch.22–29 |
 | Realm | peak Body Tempering level one (ch.22); crippled by Fang Rulong (ch.22) |
 | Income | an ordinary disciple's one pill (C026) and 1 silver (WORKING) |
 | Residence | WORKING: the guard row, his father a gate guard |
 | Routine | "backbone" among the disciples (ch.22): the drills, the practice ground |
 | History | surrenders and is crippled before the word is out (ch.22); in the collapse leads the ten-odd: "the Qin family has been kind to me…should live and die together!" (ch.29) |
-| To Qin Yan | WORKING: an older branch boy who laughed at the Tally from the fence for years; the one whose courage at the collapse Qin Yan will not forget |
+| To Qin Yan | WORKING: an older branch-line disciple who laughed at the Tally from the fence for years; the one whose courage at the collapse Qin Yan will not forget |
 | What others say | Qin Nan: no friendship between them, and perhaps Qin Li mocked him in private (ch.25) |
 | Looks | not stated in ch.1–33. WORKING: square, ordinary, a guard's son's cropped hair. **What it does:** nothing, until ch.29, when the ordinary face is the one the hall remembers |
 | Canon end | crippled, loyal, in the hall with the ten-odd after the verdict (ch.29, 33) |

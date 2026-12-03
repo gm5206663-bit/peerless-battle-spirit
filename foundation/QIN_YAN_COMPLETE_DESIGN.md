@@ -34,7 +34,7 @@ Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts
 Full design: `MARTIAL_SOUL.md`. In short:
 - **Form (USER).** His own shape in martial form, holding Scarlet Flame Saber, which is part of the soul.
 - **Grade (USER).** Yellow seventh rank, no fixed element; the martial soul and he answer each other (owner and soul in accord, O013).
-- **What it can do at entry.** The moment it woke it drew energy and took him to Body Tempering level one on the altar (O028). It can be called out behind him, which costs him strength and will. It draws spiritual energy at a Yellow seventh's speed, as every martial soul draws by its grade (C003, C078). Because it is himself (O013), it does a little more than its rank suggests when he is whole and of one mind.
+- **What it can do at entry.** The moment it woke it drew energy and took him to Body Tempering level one on the altar (O028). It can be called out behind him, which costs him strength and will. It draws spiritual energy at a Yellow seventh rank's speed, as every martial soul draws by its grade (C003, C078). Because it is himself (O013), it does a little more than its rank suggests when he is whole and of one mind.
 - **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no fixed element; the flame belongs to the Scarlet Flame Saber, and burns because of his fire affinity (`MARTIAL_SOUL.md` §3, `NATURAL_TALENTS.md` §3a). It does not grow without real causes.
 - **Future.** Bring the saber into his own hand, then strike as one with the martial soul (owner and soul as one, C079) (`MARTIAL_SOUL.md` §5). A change of grade only by a cause on the scale canon shows (Gong Yang's inheritance, C080), never in Arc 1, or his ruling.
 
@@ -73,7 +73,7 @@ Every technique here **has already left marks in other people's minds**. The mar
 
 | Technique | Function | Boundary | Who has seen it / marks it left |
 |---|---|---|---|
-| **Wood-Cleaving Saber** (first floor, low grade, major) | heavy downward cuts that break a guard; his habit is to chain two | no inner force before awakening; a skilled sidestep beats the second cut | the whole practice ground. Elder Ying caught him learning it by moving, not reading (ten). Branch boys learn it from him in the yard. Main-line youths: **"hits like a smith"** |
+| **Wood-Cleaving Saber** (first floor, low grade, major) | heavy downward cuts that break a guard; his habit is to chain two | no inner force before awakening; a skilled sidestep beats the second cut | the whole practice ground. Elder Ying caught him learning it by moving, not reading (ten). Branch-line disciples learn it from him in the yard. Main-line youths: **"hits like a smith"** |
 | **Drifting Step** (first floor, low grade, major) | sidesteps and turns that keep the saber arm free | flat ground; wet slope rock has thrown him | Qin Nan, every bout. Qin Shi, who can never catch him in the yard |
 | **The draw cut** (his own; half-made; glimpsed) | from a saber worn reversed, a draw that turns into a rising cut along the opponent's lead arm, built over eight years **to beat one person** | **It has never landed on Qin Nan.** It was first tried in bout 30 and used in eight bouts since, so **Qin Nan has seen it eight times and knows its line**. As it stands, it cannot surprise him. To land on anyone who has seen it, it must change. It is not yet a martial skill: it cannot be written down so another man could learn it | see the next table: this is the fact that went unpropagated in M-13 |
 
@@ -83,10 +83,10 @@ Every technique here **has already left marks in other people's minds**. The mar
 |---|---|---|
 | **Qin Nan** | Has met it eight times. Knows the reversed grip means it is coming. | The Tally is his too (CANON never says otherwise). His own technique was created at sixteen (C007); he knows what making one costs. His inner view is never written as canon by Sara |
 | **Elder Ying** | At fifteen, Qin Yan asked him if a move of his own could go into the pavilion. Answer: *"A move that has never landed is a wish. When it lands, and you can write it so another boy can learn it, bring it here and the pavilion will grade it."* | The pavilion grades skills (C029); Qin Nan's self-made technique was graded middle-grade (C031, contested). Making a technique is a public matter in Linshui ("shook Linshui City", ch.1), so asking the keeper is what a boy would do |
-| **Main line youths** | **"Half-Cut Yan"**: the boy whose own saber skill is half a skill. The joke: *"Everyone wants to be the young master."* | In the same year Qin Nan's self-made technique "shook Linshui". A branch boy's half-made one is measured against it and laughed at |
+| **Main line youths** | **"Half-Cut Yan"**: the boy whose own saber skill is half a skill. The joke: *"Everyone wants to be the young master."* | In the same year Qin Nan's self-made technique "shook Linshui". A branch-line disciple's half-made one is measured against it and laughed at |
 | **Qin Changkong** | Has watched it from the practice ground's edge. He watches Qin Nan's bouts to read Qin Nan, and Qin Yan is how he reads him (§16 DF-01) | Changkong lives to surpass Qin Nan (C005, C019). He would never miss a chance to study him |
 | **Qin Xiao** | Mimics the reversed grip to get a laugh | the feud (C030, O022) |
-| **Branch boys** | Copy the reversed grip in the yards; three of them have cut themselves | a branch hero's habit is copied |
+| **Branch-line disciples** | Copy the reversed grip in the yards; three of them have cut themselves | a branch hero's habit is copied |
 | **Qin Wan** | Records it in the Tally as **"the ugly one"** and logs each miss | the scorekeeper (O019) |
 | **Qin Shou and Lin Su** | Know their son is "making a cut". His father thinks it is a boy's game, and his mother thinks it is why his left forearm is always bruised | household |
 | **Qin Tian** | Knows of it only as part of Tie San's reports: "the steward's boy has a draw he hasn't finished" | Tie San guards Qin Nan in secret (C034) and watches who fights him |
@@ -114,11 +114,11 @@ Every technique here **has already left marks in other people's minds**. The mar
 | Person | Before awakening | First weeks after |
 |---|---|---|
 | **Qin Nan** (pre-sacrifice, canon prodigy) | **0–37.** He lost every bout. In bout 37 he made Qin Nan step back once | Qin Nan's soul reads Yellow seventh rank after his first night (C025) and devours pills. Qin Yan has the same grade and a branch ration. **The gap widens fast, and that is correct.** No law of this story makes them equal (O011) |
-| **Qin Changkong** (Yellow fifth rank, white tiger) | They have never fought. Changkong would not fight a branch boy | Changkong has the main line's pills (ten a month, C026). Qin Yan has two grades more and eight years of saber against the best |
+| **Qin Changkong** (Yellow fifth rank, white tiger) | They have never fought. Changkong would not fight a branch-line disciple | Changkong has the main line's pills (ten a month, C026). Qin Yan has two grades more and eight years of saber against the best |
 | **Qin Xiao** (Yellow third rank) | beats him: the nose at fourteen | Qin Xiao takes one pill and has no breakthrough for days (C030). Qin Yan beats him unless the page changes that |
 | **Qin Yu** (Yellow fourth rank, Body Tempering level one at ch.4) | loses: inner force against a trained body | about even on force from day 0 (both level one); Qin Yan ahead on skill |
 | **Qin Hai** (Yellow fourth rank; Body Tempering level two at the selection, C061) | — | a two-level gap at the selection unless Qin Yan climbs faster than a branch ration allows; with seven rays and eight years of saber, Qin Yan beats him if he reaches level two (WORKING). In canon Qin Hai forfeits to Qin Nan (ch.22) |
-| **Fang Xue's three guards** | — | a joint formation of three (C035): a branch boy at level one loses alone |
+| **Fang Xue's three guards** | — | a joint formation of three (C035): a branch-line disciple at level one loses alone |
 | **Tie San, the Elders, Qin Tian (Innate)** | no contest | no contest |
 
 ## 10. Senses, movement, defence, recovery
@@ -189,7 +189,7 @@ Read `canon/VISUAL_STYLE.md` first. Facts from `OC.md` §Appearance; style from 
 |---|---|---|
 | Qin Changkong | **handsome face** and proud of it; white robe, gold cuffs (ch.1, ch.12; C074) | refined, fair, cold; a main-line heir's handsomeness, polished |
 | Qin Nan | **plain-looking, ordinary-looking**, pale and slight (ch.1; C074) | nobody looks at his face; they look at his legend, then at his grade |
-| **Qin Yan** (WORKING) | — | the handsome one nobody polished: cloth tie, darned robe, the grin first. "Changkong is handsome; the Shou boy is good to look at" (kitchen saying) |
+| **Qin Yan** (WORKING) | — | the handsome one nobody polished: cloth tie, darned robe, the grin first. "Changkong is handsome; Qin Yan is good to look at" (kitchen saying) |
 
 **Where it comes from (derived, O017).** His mother's bones; the slopes' sun; a body built by eight years of saber. Nothing about it is a bloodline or a power (USER ★: no bloodline). The Talent heals cuts to fine pale lines (§14 Marks), which keeps the face whole after fights it should not have survived whole; that is a result, never a beauty power.
 
@@ -201,14 +201,14 @@ Read `canon/VISUAL_STYLE.md` first. Facts from `OC.md` §Appearance; style from 
 |---|---|---|
 | Maids and kitchen servants | an extra bowl, a held-back bun, and talk: he hears the main line's news from the kitchens before his father hears it in the storeroom | OC_HISTORY §7, §9; CAST §9.10 |
 | Main-line youths | an extra reason to hit him. "The steward's pretty brawler"; they aim for the face, and it is still whole, which makes it worse | OC_HISTORY §9 |
-| Qin Changkong | a sore point he never says aloud: a branch boy the servants call handsomer. Before seven rays, beneath notice; after, a rival in grade and in face | CAST §2; OC_HISTORY §9 |
+| Qin Changkong | a sore point he never says aloud: a branch-line disciple the servants call handsomer. Before seven rays, beneath notice; after, a rival in grade and in face | CAST §2; OC_HISTORY §9 |
 | Qin Wan | writes **"the ugly one"** against his name in the Tally book precisely because every maid calls him handsome | CAST §9.4 |
 | Qin Lu and the Great Elder's line | "a handsome boy is a saleable boy": the offer after seven rays will carry a match into the Great Elder's line as a sweetener. Refused | CAST §9.5; BUTTERFLY PB-14 |
 | Elders and the hall | before the ceremony, a pretty face on a steward's son is taken as no substance: they expect a low grade and a soft life. Seven rays break that in one breath | OC_HISTORY §11 |
 | South-market traders | traders' daughters give better weights; Old Lin says the boy costs him nothing at market | CAST §9.3 |
 | Qin Nan | nothing. Qin Nan treats men by how they treat him (ch.4: respect him a foot); a face buys nothing from him, which is one reason Qin Yan respects him | CAST §1 |
 | Xiao Qingxue, Bai Heng | nothing. Bai Heng values grade only (ch.25); Xiao values the upright (ch.25). The face is worth nothing at the selection | CAST §7 |
-| The ceremony hall | the hall that has just watched the plain fallen genius read Yellow first rank then watches a handsome branch boy read seven rays: the gossip has a picture to hang on, and it will be unkind to Qin Nan | MARTIAL_SOUL §7.1; BUTTERFLY PB-14 |
+| The ceremony hall | the hall that has just watched the plain fallen genius read Yellow first rank then watches a handsome branch-line disciple read seven rays: the gossip has a picture to hang on, and it will be unkind to Qin Nan | MARTIAL_SOUL §7.1; BUTTERFLY PB-14 |
 
 **On screen (VISUAL_STYLE §4).** In the donghua's 3D world he is drawn handsome in the house way, but not prettier than the canon leads: the donghua already draws Qin Nan handsome (V-006), so the difference is in **grooming and status**, not in a sharper face: no crown, cloth tie, browned skin, a grin, a darn.
 
@@ -238,9 +238,9 @@ This is the M-13 machine. Each designed fact (DF) about him lists its consequenc
 | DF | Fact | Reputation | Relationships | Knowledge | Butterflies |
 |---|---|---|---|---|---|
 | DF-01 | **The Tally, 0–37**, fought in the open on the practice ground for eight years | main line: **"the young master's whetstone"**; branch yards: "the only one who keeps going back" | Changkong **knows his name** and watches the bouts to read Qin Nan; Qin Tian knows him from Tie San's reports | he knows Qin Nan's style; Changkong knows his | PB-01, PB-10 |
-| DF-02 | **Bout 37: Qin Nan stepped back once** | branch yards: "made the young master step back"; main line: "the young master was trying his new technique and gave ground" | the Great Elder's steward Qin Lu took note: a branch boy who can push Qin Nan is worth buying if he awakens well | Qin Wan's book holds it; the whole ground saw it | PB-11 |
+| DF-02 | **Bout 37: Qin Nan stepped back once** | branch yards: "made the young master step back"; main line: "the young master was trying his new technique and gave ground" | the Great Elder's steward Qin Lu took note: a branch-line disciple who can push Qin Nan is worth buying if he awakens well | Qin Wan's book holds it; the whole ground saw it | PB-11 |
 | DF-03 | **The draw cut**, his own, half-made, seen eight times | **"Half-Cut Yan" Qin Bandao** in the main line; copied in the branch yards | Elder Ying's promise; Qin Xiao's mimicry | Qin Nan and Changkong know its line | PB-12 |
-| DF-04 | Wood-Cleaving Saber, major | "hits like a smith" | branch boys learn from him | — | none: no canon person displaced |
+| DF-04 | Wood-Cleaving Saber, major | "hits like a smith" | branch-line disciples learn from him | — | none: no canon person displaced |
 | DF-05 | Drifting Step, major | — (folded into DF-01) | Qin Shi can never catch him | — | none: a first-floor skill anyone may learn |
 | DF-06 | Herb lore; smells pill freshness | servants and south market: "the herbalist's boy" | Lin Bai; the servants' quarter | can smell a stale Body Tempering Pill; does not know why it matters | PB-02 (seed only) |
 | DF-07 | Reads ledgers, sees false numbers | branch yards: **"count it twice, ask Yan"**: neighbours bring him their stipend slips | Qin Lu knows the steward's son reads accounts; the Fourth Elder knows too | the Ledger Winter (S-04) | PB-03 |
@@ -251,7 +251,7 @@ This is the M-13 machine. Each designed fact (DF) about him lists its consequenc
 | DF-12 | Carries his mother's medicine to the servants | servants: "generous, rude, kind" | Xiaoqin through her mother | kitchen news | PB-02 |
 | DF-13 | The Talent's results: clean, fast healing | "a hardy boy" | **Lin Su has noticed, and credits her teas** | nobody knows the cause | none: results only, nothing for any canon person to see |
 | DF-14 | Saw his father bow (the Ledger Winter) | Great Elder's line: "the father won't bend and the son breaks noses" | the wound; Qin Lu | S-04 | PB-03 |
-| DF-15 | Old Notch, bought with herb money | branch boys know Old Notch by name | the stall-keeper in the south market | — | none: a common blade from a stall |
+| DF-15 | Old Notch, bought with herb money | branch-line disciples know Old Notch by name | the stall-keeper in the south market | — | none: a common blade from a stall |
 | DF-16 | **His father: Iron Abacus Yellow second rank, Body Tempering level three for seventeen years**, stopped because organ tempering killed Qin Mu (CAST §9.1) | the Shou house: "a third-level under-steward"; not in the hall, so not in canon's mass defection (C068) | Qin Shou and Qin Lu: Body Tempering level three against Body Tempering level six | S-08 (why the pill was never swallowed) | §G thread 2 |
 | DF-17 | **His mother: Green Vine Yellow first rank, Body Tempering level one**, a "waste soul" (CAST §9.2) | main line: "the weed-soul wife" | Lin Su and Qin Nan: the tea jar on the ceremony night | — (public) | §G thread 4 |
 | DF-18 | **The pill jar**: twelve under-steward's pills saved for his first month (S-08) | none yet | Qin Shou and Qin Lu: a charge waiting | S-08 | §G thread 3 |

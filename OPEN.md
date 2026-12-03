@@ -73,7 +73,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 **Earlier record:**
 **Needed:** how the OC enters PBS (born into it, there from the start, arriving at a beat), and the first scene.
 **Sara suggests (WORKING):** decide with OPEN-01. If the OC is in Linshui City, the awakening ceremony (C004, C009) is the natural first stage: the whole city is present, every soul is graded in public, and Qin Nan's hidden joy is a secret someone could notice.
-**★ Sara's pick (updated after message 6):** the OC is native (no foreknowledge). Page one is the ceremony morning from his eyes. Qin Changkong's five lights (C005) and Qin Nan's single light (C009) run in canon order, untouched. **Then the OC awakens: seven rays** (O009), rising into a hall still laughing at its young master. The first divergence is what the hall does next and what he does about Qin Nan: a bend with its cause on the page (`foundation/MARTIAL_SOUL.md` §7).
+**★ Sara's pick (updated after message 6):** the OC is native (no foreknowledge). Page one is the ceremony morning from his eyes. Qin Changkong's Yellow fifth rank martial soul (C005) and Qin Nan's Yellow first rank martial soul (C009) run in canon order, untouched. **Then the OC awakens: seven rays** (O009), rising into a hall still laughing at its young master. The first divergence is what the hall does next and what he does about Qin Nan: a bend with its cause on the page (`foundation/MARTIAL_SOUL.md` §7).
 
 ### OPEN-05 — Power law for the OC [RESOLVED 2026-12-03]
 

@@ -380,3 +380,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the chapter where Qin Yan gets ahead for a while, with every step paid for by something on the page: a father's twelve pills saved for sixteen years' worth of fear.
 - **Owed to him:** his reading of Chapters 01, 02 and 03; whether "parents around him" was read right.
 
+### 2026-12-03 (thirty-second session)
+
+- **Read:** his message 38, serious: "seven yellow lights" and "a branch boy" are not canon style, in many places.
+- **Logged:** message 38 verbatim; M-30; LESSONS F35; rule 58, gate 37.
+- **What the mistake truly was:** not the term but its use. The canon shows yellow lights only when a soul comes out, and names what a person has in full: a Yellow seventh rank martial soul. I made the lights and the clipped ordinals into nicknames, and called people by labels.
+- **Done:** 81 paragraphs fixed across Chapters 01–03; 32 design files cleared; five lint locks; the GLOSSARY usage line.
+- **Owed to him:** his reading of Chapters 01–03; whether "parents around him" was read right.
+

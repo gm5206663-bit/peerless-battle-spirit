@@ -29,7 +29,7 @@ The novel's version of the same scene is held in part (W-01, the ceremony). Wher
 
 ## Beats (recap evidence)
 
-Recap summary of ep.1–4 as held (C054): ep.1 the ceremony, the Xuanling place talk, the soul sacrificed that night; ep.2 Yellow sixth and Body Tempering level one, Qin Xiao's trio stopping Xiao Qin, the Fourth Elder Qin Yi at the storehouse; ep.3 one punch ends the trio, the pills from Qin Tian's own stipend, Yellow seventh, Startling Thunder Saber and the map; ep.4 the family head's order, the 500 pills, Fang Xue's ambush. How the ceremony runs on the page is the manhua's staging (C053): the reading elder calls each youth, the youth sits on the circular platform, a pillar of light rises over the roofs, the soul appears overhead and the elder counts the yellow lights aloud.
+Recap summary of ep.1–4 as held (C054): ep.1 the ceremony, the Xuanling place talk, the soul sacrificed that night; ep.2 Yellow sixth rank and Body Tempering level one, Qin Xiao's trio stopping Xiao Qin, the Fourth Elder Qin Yi at the storehouse; ep.3 one punch ends the trio, the pills from Qin Tian's own stipend, Yellow seventh rank, Startling Thunder Saber and the map; ep.4 the family head's order, the 500 pills, Fang Xue's ambush. How the ceremony runs on the page is the manhua's staging (C053): the reading elder calls each youth, the youth sits on the circular platform, a pillar of light rises over the roofs, the soul appears overhead and the elder counts the yellow lights aloud.
 
 ### B01 · The ceremony (R)
 What the source carries: the Qin family's awakening ceremony; Changkong, the Great Elder's son, awakens a fifth-rank white tiger, with a sign on the platform and the clan cheering.

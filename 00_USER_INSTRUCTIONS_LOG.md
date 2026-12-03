@@ -583,3 +583,26 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** manhua ch.7–10 viewed page by page (kanman; images deleted after reading, rule 10) and recorded in `canon/MANHUA_COVERAGE_CH1-5.md`; V-022–V-027; C094–C096. `chapters/Chapter_03_Five_Hundred_and_Twelve.md`, eight titled scenes, novel ch.6–8 whole; its notes; `canon/SCENE_COVERAGE_003.md`; D11–D15; registry A1 and A6 paid; W-QIN-LU-BOW spent, W-GREAT-ELDER-NO planted; S-08 spent. Qin Yan: Body Tempering level four before dawn of day 5 (the jar's twelve after three days and nights of drawing), ahead of Qin Nan's pool (about day 11) with the cause on the page. Every tracking file synced; the pool's day corrected from 9 to about 11 in `CULTIVATION_PACE.md` and `MARTIAL_SOUL.md` §5.5 (M-29).
 
+## 2026-12-03 — message 38 (verbatim)
+
+> And since a branch boy had awakened seven yellow lights on the same day, .
+>
+> This is one of serious problem and you do many places
+>
+> It's completely not canon style,
+>
+> What even this manner
+>
+> What yellow light's (i know what is this) but what is this what this canon style check understand
+>
+> This type of mistakes (Frist understand what is truly mistake) many places you need to correct
+
+**Sara's reading (serious; M-30):** he quotes Chapter 03 U2. The fault is not the yellow lights themselves but how I used them. I checked the canon text (novel ch.1–8, every use):
+1. **"N yellow lights" is only the sight when a martial soul comes out** ("five yellow lights rose behind him"; "seven yellow lights blazed out"), and the reading follows at once ("Five yellow lights! A Yellow fifth rank martial soul!"; "seven yellow lights meant Yellow seventh rank"). The canon never says anyone "awakened" lights, never uses lights in gossip, thought or summary.
+2. **What a person awakens or has is always "a Yellow ___ rank martial soul", in full** ("Changkong awakened a Yellow fifth rank martial soul"; "has a Yellow seventh rank martial soul"; "my martial soul is Yellow third rank"). I had clipped it into my own shorthand: "a Yellow seventh", "a seventh", "a fifth", "a Yellow fifth's whole month".
+3. **People are called by name**, or by the canon's words disciple, youth, young master. "A branch boy", "the Shou boy", "that boy" were my labels; the canon never talks like that.
+
+**Rule 58 (message 38):** the canon's words for a martial soul, used the way the canon uses them (above). Gate 37.
+
+**Done:** every case fixed in Chapters 01, 02 and 03 (81 paragraphs), each rewritten in the canon's own words; scene titles "One Yellow Light" and "Seven Yellow Lights" renamed "The First Genius of Linshui" and "Qin Yan's Martial Soul"; Chapter 03's sentence now reads: "On the same day, Qin Yan, a branch-line disciple, had awakened a Yellow seventh rank martial soul. The Great Elder and the head each wanted him on their own side." The same shorthand cleared from 32 design and tracking files. Five lint locks now fail any return of it. GLOSSARY gives the canon usage. M-30; LESSONS F35.
+

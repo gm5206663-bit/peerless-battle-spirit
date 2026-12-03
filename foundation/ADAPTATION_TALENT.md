@@ -120,7 +120,7 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 | What he has | Before the awakening | From the awakening on |
 |---|---|---|
 | martial soul | none | True Self Martial Spirit, Yellow seventh rank, one with him from the first moment: what he knows with his hands, it knows (`MARTIAL_SOUL.md` R1–R2) |
-| spiritual energy | he could not draw any | drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; §2.8). So the same day's cultivation does more in him than in anyone else of his grade |
+| spiritual energy | he could not draw any | drawn through his martial soul at a Yellow seventh rank's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; §2.8). So the same day's cultivation does more in him than in anyone else of his grade |
 | physique | strong and sound for sixteen (`NATURAL_TALENTS.md` §3, gift 1) | skin and flesh tempered: Body Tempering level one. sinew and bone, internal organs and blood not yet |
 | Realm | none | Body Tempering level one |
 | martial skill | the branch yard's two saber martial skill and the family's basic fist (`TECHNIQUES.md`) | the same martial skill, now with spiritual energy behind them; floor two of the pavilion opens to him (C029, C048: Body Tempering level one needed) |
@@ -131,18 +131,18 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 | Pressure | he had never stood under a martial soul's pressure | the white tiger's sense of pressure that morning was his first. The next time, he bears it a little better (§5.2) |
 | Mind and heart | his own | still his own: no voice, nothing he can see, no knowledge he has not learned |
 
-**4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one, and that level is **the best foundation it can be** (USER, O033): his skin and flesh tempered completely. He climbs from there at a Yellow seventh's speed, with all of each day's spiritual energy and every pill fused into him (O032). The pace after Chapter 01 comes only from chapter footers.
+**4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one, and that level is **the best foundation it can be** (USER, O033): his skin and flesh tempered completely. He climbs from there at a Yellow seventh rank's speed, with all of each day's spiritual energy and every pill fused into him (O032). The pace after Chapter 01 comes only from chapter footers.
 
 **5. The cost.** The spiritual energy is real and the change is real, so the cost is real: that day he is hungrier than he has ever been, his whole body aches, and he sleeps hard.
 
 **6. How the world reads it.** Nobody in Linshui has seen a youth break through on the altar. The elders see it happen; nobody sees why. The hall explains it wrongly: "a martial soul with his own face takes to his body at once"; "eight years of saber tempered him already"; "heaven favours him". The Talent stays unnamed (S-02).
 
 **7. What it changes (D04).**
-- **The hall:** Changkong, a Yellow fifth, has not broken through. The branch boy now stands above him in grade and in realm.
-- **The Great Elder's line:** a Yellow seventh at Body Tempering level one on the day of his awakening is worth more and is more dangerous. Qin Lu bows to Qin Shou in front of the whole family for that reason.
-- **Qin Tian:** learns, on the day his son falls, that a branch boy broke through on the altar.
+- **The hall:** Changkong, a Yellow fifth rank, has not broken through. The branch-line disciple now stands above him in grade and in realm.
+- **The Great Elder's line:** a Yellow seventh rank at Body Tempering level one on the day of his awakening is worth more and is more dangerous. Qin Lu bows to Qin Shou in front of the whole family for that reason.
+- **Qin Tian:** learns, on the day his son falls, that a branch-line disciple broke through on the altar.
 - **Elder Ying:** floor two of the pavilion is open to Qin Yan from the next day (C029, C048).
-- **Qin Xiao:** a Yellow third who took a pill and had no breakthrough for days (C030). The boy who broke his nose is now ahead of him.
+- **Qin Xiao:** a Yellow third rank who took a pill and had no breakthrough for days (C030). The boy who broke his nose is now ahead of him.
 - **Qin Nan:** keeps every canon cause. He reaches Body Tempering level one the next morning (C025) and climbs fast through the God of War Soul. Who stands ahead after that is decided by causes on the page, never fixed in advance (O011, "things go naturally").
 - **Reputation:** "the boy who broke through on the altar".
 
@@ -257,7 +257,7 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 - **Now (Body Tempering level four):** level five on the pills he can get, the family meeting's share first (A5; `MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029).
 - **What makes him grow:** cultivation, pills, fighting stronger people, teachers, the Xuanling Sect (C012), meeting pressure again, hardship.
-- **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch boy's purse.
+- **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch-line disciple's purse.
 - **Further on:** his own martial skill (canon: Qin Nan made his own middle-grade martial skill at sixteen, C007); saber intent (canon: ch.158, 173); a grade change only by a cause like Gong Yang's.
 - **Never:** learning a martial skill at a glance; the God of War Soul; free pills; a hidden ancient martial soul of his own (that is Qin Nan's story); a voice inside him. His martial soul is himself (O008), and there is nothing behind it.
 - **Gains stay.** Every settled gain shows in later fights and costs. Nothing resets after a fight.

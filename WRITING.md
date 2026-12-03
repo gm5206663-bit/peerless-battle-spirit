@@ -20,7 +20,7 @@ The rules here are craft, not quotas. A tool can count words; only a reading can
 - **Register: the canon style (rule 47, his words: "simple, clean and clear and readable and understandable"; M-15).** Write the way Jipin Yaonie writes Peerless Battle Spirit, in plain English:
   - Say what happens, in order, in plain words. Short paragraphs of one to three sentences.
   - Say what people feel and why, straight out: "Changkong's face was full of wild joy." "Qin Yan's heart went cold." The canon names feelings and shows them on faces.
-  - The narrator explains stakes and world rules plainly when they matter ("A Yellow fifth appeared in Linshui only once in three years").
+  - The narrator explains stakes and world rules plainly when they matter ("A Yellow fifth rank appeared in Linshui only once in three years").
   - Crowds speak in a stack of short quoted lines, often ending with "…".
   - Thoughts are written plainly, as a thought in quotes or a plain sentence.
   - No poetic narration: no images for their own sake, no metaphors, no personified scenery, no meaning hidden between the lines. At most a rare plain simile (`lint_prose.py` POETIC, FIGURATIVE: cap 3 per 1000 narration words).

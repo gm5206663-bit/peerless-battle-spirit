@@ -57,7 +57,7 @@ The **main line** is the head's line and the elders' lines. The **branch lines**
 | Qin Nan after the ceremony | 10 (forced through by his father, C026, C045; the manhua shows Xiao Qin bringing them to his room in a celadon bottle, C044) |
 | The family head himself | 15, which he gives up for good to buy Qin Nan 500 (ch.6, ch.12) |
 
-**What this means once Qin Yan has seven rays (INFERENCE from C076, C026; `MARTIAL_SOUL.md` §7.2).** A Yellow fourth draws three pills, a Yellow fifth ten to twenty (C076). A Yellow seventh's claim is **above Changkong's**, and the Second Elder promises on day 0 to speak for it at the family meeting. The pool is fixed at about a hundred. Every pill he gets is a pill someone else doesn't. And the head's 500 for a Yellow first rank now has a living comparison in the same month: *"Why feed a cripple when the family has a seventh rank?"* The Great Elder's line will say it at the meeting (C028). The registry carries this as a forward line.
+**What this means once Qin Yan has seven rays (INFERENCE from C076, C026; `MARTIAL_SOUL.md` §7.2).** A Yellow fourth rank draws three pills, a Yellow fifth rank ten to twenty (C076). A Yellow seventh rank's claim is **above Changkong's**, and the Second Elder promises on day 0 to speak for it at the family meeting. The pool is fixed at about a hundred. Every pill he gets is a pill someone else doesn't. And the head's 500 for a Yellow first rank now has a living comparison in the same month: *"Why feed a cripple when the family has a seventh rank?"* The Great Elder's line will say it at the meeting (C028). The registry carries this as a forward line.
 
 ### 1.5 Rules and customs
 
@@ -77,7 +77,7 @@ The **main line** is the head's line and the elders' lines. The **branch lines**
 
 ### 1.6 Strength, rank and money in the household (sweep of 2026-12-03, rule 41)
 
-Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator (C027); Tie San is second (C034); Qin Tiebao is at Body Tempering level ten (ch.14, C056); stewards number more than thirty (C027), every one at Body Tempering level five or above (ch.15, C076); a Yellow fourth disciple gets three pills, a Yellow fifth ten (C076); disciples share about a hundred Body Tempering Pills a month (C026); an ordinary disciple gets one (C026, C044); cultivation begins only after awakening (C029, C033, C046). Everything else in this table is **designed** so that no adult in Arc 1 is left without a realm, an income and a place, and no authored adult without a soul. **The souls of canon people the novel does not give (Qin Tian, Tiebao, Tie San, the elders, Elder Ying) are written "not stated in ch.1–60, 165–200, 228–240" and are not invented** (CAST §9.6). Each designed number is held until a read contradicts it, and then the read wins and the number is rewritten wherever it went.
+Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator (C027); Tie San is second (C034); Qin Tiebao is at Body Tempering level ten (ch.14, C056); stewards number more than thirty (C027), every one at Body Tempering level five or above (ch.15, C076); a Yellow fourth rank disciple gets three pills, a Yellow fifth rank ten (C076); disciples share about a hundred Body Tempering Pills a month (C026); an ordinary disciple gets one (C026, C044); cultivation begins only after awakening (C029, C033, C046). Everything else in this table is **designed** so that no adult in Arc 1 is left without a realm, an income and a place, and no authored adult without a soul. **The souls of canon people the novel does not give (Qin Tian, Tiebao, Tie San, the elders, Elder Ying) are written "not stated in ch.1–60, 165–200, 228–240" and are not invented** (CAST §9.6). Each designed number is held until a read contradicts it, and then the read wins and the number is rewritten wherever it went.
 
 **Tiers of strength.** INFERENCE from C027 and C034: if Qin Tian is the only Innate and Tie San is second, every elder is at most Body Tempering level ten. Canon confirms the Great Elder at exactly ten levels (ch.14).
 
@@ -91,7 +91,7 @@ Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator 
 | Stewards of the council (30+) | Qin Lu, Qin Hong and the rest of the council | Body Tempering level five to level seven (canon: every one level five or above, ch.15) | 1 each (the stewards' share, separate from the disciples' hundred) | 14 to 20 by post | CANON (floor) + WORKING | C027, C076 |
 | Under-stewards steward | Qin Shou and the heads of the clerks, kitchens and stables | Body Tempering level two to level four | 1 each | 8 to 12 by post | WORKING | C076 |
 | Guards | the compound and gate guards | Body Tempering level two to level five | 1 each | 6 | WORKING | O019 |
-| Awakened disciples | Changkong, Qin Xiao, Qin Yu and the rest | from no level of Body Tempering up | 1 ordinary; 10 to 20 for Changkong; 10 for Qin Nan after the ceremony; Qin Yan (Yellow seventh) above Changkong's, to be settled at the meeting (WORKING, `MARTIAL_SOUL.md` §7.2) | 1 allowance | CANON (pills) + WORKING (silver) | C026, C044 |
+| Awakened disciples | Changkong, Qin Xiao, Qin Yu and the rest | from no level of Body Tempering up | 1 ordinary; 10 to 20 for Changkong; 10 for Qin Nan after the ceremony; Qin Yan (Yellow seventh rank) above Changkong's, to be settled at the meeting (WORKING, `MARTIAL_SOUL.md` §7.2) | 1 allowance | CANON (pills) + WORKING (silver) | C026, C044 |
 | Unawakened children | Qin Yan, Qin Shi, Qin Wan before the ceremony | none: no realm before awakening | none | none | CANON | C029 |
 | Servants | maids, cooks, grooms (Xiao Qin among them) | mostly unawakened, or awakened with no pills to cultivate | none | 2, with board | WORKING | C038 |
 
@@ -117,7 +117,7 @@ Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator 
 
 | Person | What | Label | Row |
 |---|---|---|---|
-| Fang Rulong | Heir. A hidden Yellow sixth-rank hammer soul, revealed in selection round two | CANON (donghua) | C035 note |
+| Fang Rulong | Heir. A hidden Yellow sixth rank-rank hammer soul, revealed in selection round two | CANON (donghua) | C035 note |
 | Fang Xue | The Fang head's youngest daughter (younger daughter, ch.11; C059). Arrogant, orders limbs broken. Three guards: Yellow first rank, Body Tempering level three, a joint technique | CANON | C035 |
 | Fang Li | Hosts the selection | CANON | C036 |
 | The Fang's game | Win the Xuanling place, buy Qin stewards, use the Qin Third Elder | CANON (donghua) | C012, C037 |
@@ -125,7 +125,7 @@ Canon gives only a few anchors: Qin Tian is the family's only Innate cultivator 
 
 ## 4 · The Xuanling Sect in Linshui
 
-The Xuanling Sect leads the four great sects. It gives Linshui a rare single disciple place (donghua). Its envoys are Xiao Qingxue (fair; Martial King realm, Yellow eighth, C064) and Bai Heng (peak of the Innate realm, one step short of Martial King, Yellow sixth; leans to the Fang, C063). The sect normally selects every three years; this one comes a year early, and Bai Heng arrives in three days, not the five the Qin were told (C060). Rows: C012, C036, C060, C063, C064.
+The Xuanling Sect leads the four great sects. It gives Linshui a rare single disciple place (donghua). Its envoys are Xiao Qingxue (fair; Martial King realm, Yellow eighth rank, C064) and Bai Heng (peak of the Innate realm, one step short of Martial King, Yellow sixth rank; leans to the Fang, C063). The sect normally selects every three years; this one comes a year early, and Bai Heng arrives in three days, not the five the Qin were told (C060). Rows: C012, C036, C060, C063, C064.
 
 ## 5 · What a native boy of the Shou yard would know of all this
 

@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-03 — The canon's words for a martial soul (Sara; message 38, M-30)
+
+**Why:** his words: "And since a branch boy had awakened seven yellow lights on the same day … It's completely not canon style … What yellow light's … This type of mistakes many places you need to correct".
+**Done:** every use of the terms checked in novel ch.1–8. Chapters 01–03: 81 paragraphs rewritten (lights only when a soul comes out; "a Yellow ___ rank martial soul" in full; people named); two scene titles renamed; notes anchors and Looks lines updated. 32 design and tracking files cleared of the same shorthand. Rule 58, gate 37 (five `config.locks` patterns); GLOSSARY usage line; M-30; LESSONS F35; SARA thirty-second session.
+
 ## 2026-12-03 — Chapter 03 drafted (Sara; message 37, "Next chapter")
 
 **Why:** his word for the next chapter (B4). Chapters 01 and 02 are still unaccepted.
