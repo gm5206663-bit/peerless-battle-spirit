@@ -349,7 +349,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 34: "Next chapter".
 - **Logged:** message 34 verbatim.
 - **Read for it:** novel ch.3–5 in full (QQ abook, a new and easier route); manhua ch.6 pages 28–38 for Qin Tian's look (C087, V-021).
-- **Done:** Chapter 02 "Ten Pills and Fifteen", 5,952 words, seven titled scenes: Qin Nan's canon day whole (the six rays, the ten pills and the seventh, Qin Xiao, the pavilion, Qin Yu, Startling Thunder Saber, his father and the five hundred), and Qin Yan's day beside it (Qin Lu's bottle returned, the head's audience, floor two and Prairie Fire Saber, his father's jar and fifteen pills fused with nothing lost). Notes, coverage, D05–D09, and every synced file. CANON_ACCESS was stale since day one; rebuilt.
+- **Done:** Chapter 02 "Ten Pills and Twenty", 5,952 words, seven titled scenes: Qin Nan's canon day whole (the six rays, the ten pills and the seventh, Qin Xiao, the pavilion, Qin Yu, Startling Thunder Saber, his father and the five hundred), and Qin Yan's day beside it (Qin Lu's bottle returned, the head's audience, floor two and Prairie Fire Saber, his father's jar and fifteen pills fused with nothing lost). Notes, coverage, D05–D09, and every synced file. CANON_ACCESS was stale since day one; rebuilt.
 - **What I checked against his rulings:** no quip at the seventh (rule 56); full absorption, not "a little better" (O032); the head feels the foundation (O033); no house words, no Chinese, no invented looks (Qin Tian from the manhua page, not memory).
 - **Owed to him:** his reading of Chapters 01 and 02.
 - **Owed by me:** P-003 (a donghua frame); P-008; the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; WORKSHOP_SYNC; the old MARTIAL_SOUL Drive duplicate.
@@ -362,4 +362,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** Chapter 02 U2, U3 and U5 as logged; the notes; the chapter still under 6,000 words with no canon beat cut.
 - **What I feel:** every canon line about Qin Nan is a ruler. I hold it up to Qin Yan now, every time.
 - **Owed to him:** his reading of Chapters 01 and 02.
+
+### 2026-12-03 (thirtieth session)
+
+- **Read:** his message 36, serious: speed, the three pills, the parents, the martial soul not designed, no butterflies.
+- **Logged:** message 36 verbatim; M-28; LESSONS F34; rule 57, gate 36.
+- **Why it was needed:** I never measured Qin Yan's climb against the canon's. Qin Nan at the same seventh rank reached level two in three days with no pill; I held Qin Yan at level one with fifteen.
+- **Done:** the canon pace file; the martial soul's speed, forms, limits, signs and butterflies; Chapter 02 reworked (level two before dawn, the split post, the head's twenty, level three by midnight); every tracking file.
+- **What I feel:** a power without a speed law gets written slow. Now the law is written and the canon is the floor.
+- **Owed to him:** his reading of Chapters 01 and 02; whether "parents around him" was read right.
 

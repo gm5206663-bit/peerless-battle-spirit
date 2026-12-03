@@ -21,7 +21,7 @@ Chapters 01 and 02 are drafted. These are the numbers true at the last page of C
 | Qin Xiao | Green Flame Sword Yellow third rank; soul struck by Collapsing Fist on day 1 | none (one pill taken, no breakthrough, C030) | 1 | C030, C046, C047 |
 | Qin Yu | Frost Bow Yellow fourth rank | Body Tempering level one by ch.4 | 3 (ch.4, C076) | C030, C049, C076 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | Innate, the only one; Innate level five by ch.189 | 15 | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level one**, broken through on the altar the moment the soul awoke (O028); the best foundation the level can have (O033) | share held until the family meeting, "not less than Changkong's" (D05); day 1: the Second Elder's 3 and his father's 12 refined, whole force fused, none lost (D08, O032) | O009, O024, O028, O032, O033, D02, D04, D05, D08 |
+| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level three** at the end of day 1 (level one on the altar, O028; level two before dawn; level three by midnight); the best foundation at every level (O033) | the Second Elder's 3 (night of day 0); the head's 20 on day 1 (D05); whole force fused, none lost (D08, O032) | O009, O024, O028, O032, O033, O034, D02, D04, D05, D08 |
 | Qin Shi (AU) | Iron Hammer Yellow third rank | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush ink Yellow second rank | none | none yet | O019 |
 

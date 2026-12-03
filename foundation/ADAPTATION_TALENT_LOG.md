@@ -30,11 +30,11 @@ His words (message 28): "the moment he Awaken his martial soul, adaption telent 
 5. **Cost:** four bowls of rice and still hungry; aching all over; a sweat-soaked robe; a hard night's sleep.
 6. **Now:** `OC_FOUNDATIONS.md` §1; `OC_STATUS_PANEL.md` (rebuilt message 29).
 7. **Changed:** realm none → Body Tempering level one; comprehension good → one step higher. **Not changed:** grade Yellow seventh rank; no voice, nothing he can see; sinew and bone untempered.
-8. **Proof on the page:** Chapter 01 shows the breakthrough on the altar and its cost. Next: floor two of the pavilion opens to him (C029, C048); Body Tempering level two comes only through cultivation and pills.
+8. **Proof on the page:** Chapter 01 shows the breakthrough on the altar and its cost. Next: floor two of the pavilion opens to him (C029, C048); Body Tempering level two and three come on day 1 through a night's drawing and the pills (O034).
 
 ## Chapter notes
 
 | Chapter | What changed | Cause on the page | Cost |
 |---|---|---|---|
 | Ch01 | Body Tempering level one on the altar; comprehension one step higher; the white tiger's pressure met once (that pressure only) | the awakening; Changkong's tiger | four bowls of rice, aches, sleep |
-| Ch02 | no evolution (no entry): fifteen Body Tempering Pills refined in one night, the whole force of each fused into sinew and bone, none lost (O032); still level one, the second days away; the seven lights unchanged (§2.8 limits) | his father's jar and the Second Elder's three, refined with his martial soul out (U7) | hands shaking with hunger, three bowls of cold rice, every bone aching, sleep |
+| Ch02 | no evolution (no entry): the Second Elder's three and a night's drawing take him to level two before dawn; the head's twenty take him to level three by midnight; the whole force of each pill fused, none lost (O032, O034); the seven lights unchanged (§2.8 limits) | his father's jar and the Second Elder's three, refined with his martial soul out (U7) | hands shaking with hunger, three bowls of cold rice, every bone aching, sleep |

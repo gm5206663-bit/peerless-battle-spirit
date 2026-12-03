@@ -33,7 +33,7 @@ LEAVING (for Chapter 02): day 0 late night. Qin Nan Yellow first rank by the hal
 ```
 
 
-## Chapter 02 (draft, `Chapter_02_Ten_Pills_and_Fifteen.md`)
+## Chapter 02 (draft, `Chapter_02_Ten_Pills_and_Twenty.md`)
 
 ```
 CANON ANCHOR: novel ch.3–5 (W-01, read in full message 34), day 1 from Qin Nan's waking to Qin Tian's "Good!"; manhua ch.3–6 staging and looks (W-10; C044–C049, C087); C024, C025, C026, C029, C030, C047, C048, C049, C088
@@ -48,5 +48,5 @@ ACTIVE CHARACTER STATE (entering):
 - Elder Ying: keeps floor two shut below the first level (C048); has watched Qin Yan on the first floor for years (PB-07)
 CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW; debts owed A2 (the jar), A4 (the share) by Ch02, A1 by Ch03, A3 by Ch04
 CANON BEATS (novel ch.3–5, in order): waking and the ancient voice · six yellow lights · white mist, level one in three double-hours · the dream of the continent · the provision, ten pills, "Father…" · the pull, the third pill with the soul out, all ten, the seventh light · "calm" · the gate smashed · Qin Xiao's demand, Collapsing Fist, "who is the waste" · the pavilion's rules and floors · Elder Ying, the five finger marks · floor two, Qin Yu's taunt, Elder Ying's warning, the threats · the floor-two skills, Startling Thunder Saber · the gate repaired · Qin Tian: "Nobody dares to bully my son", "come to me for pills" · one hundred, two hundred, five hundred · "Good!"
-LEAVING (for Chapter 03): day 1 midnight. Qin Nan Body Tempering level one, the God of War Soul Yellow seventh rank (secret), Startling Thunder Saber in hand, his father pledged to find up to five hundred pills (the meeting is ch.6). Qin Yan Body Tempering level one with fifteen pills' force fused into sinew and bone, the second level days away; share held until the meeting; Prairie Fire Saber chosen, not learned; asleep. Qin Shou's jar empty; Lin Su knows. Qin Xiao beaten and humiliated; Qin Yu sworn against Qin Nan. A1 still owed by Ch03
+LEAVING (for Chapter 03): day 1 midnight. Qin Nan Body Tempering level one, the God of War Soul Yellow seventh rank (secret), Startling Thunder Saber in hand, his father pledged to find up to five hundred pills (the meeting is ch.6). Qin Yan Body Tempering level three (level two before dawn, three by midnight on the head's twenty); the scarred post split; the meeting to settle his share after; Prairie Fire Saber chosen, not learned; asleep. Qin Shou's jar still under the floor (S-08). Qin Xiao beaten and humiliated; Qin Yu sworn against Qin Nan. A1 still owed by Ch03
 ```

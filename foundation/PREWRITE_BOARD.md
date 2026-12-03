@@ -27,7 +27,7 @@ Learned from the Soul Land manifest: a chapter goes wrong when its writer starts
 **Qin Yan** (`foundation/OC.md`): sixteen, Qin branch line, male.
 - **Voice:** playful · bold · ruthless when angered and pushed · adaptive · extremely loyal. Never a watcher.
 - **Kit:** the True Self Martial Spirit (Yellow seventh rank, seven rays), the Scarlet Flame Saber as part of it, and the Talent, unnamed. Gifts: physique, talent for the saber, comprehension (O029); fire affinity (O030); bone root, saber sense, combat instinct (O031). Full absorption and the best foundation at every level (O032, O033).
-- **After Ch02:** Body Tempering level one, fifteen pills' force fused into sinew and bone, the second level days away; share held until the meeting.
+- **After Ch02:** Body Tempering level three (level two before dawn, three by midnight on the head's twenty); the meeting settles the share after.
 - **Pushes:** anyone who bends his father or touches his people.
 - **Want:** Xuanling, then up. **Wound:** his father's bow. **Flaw:** doesn't stop at enough.
 

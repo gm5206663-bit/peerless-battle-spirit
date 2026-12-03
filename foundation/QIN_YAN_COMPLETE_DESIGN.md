@@ -23,7 +23,7 @@ He gave Sara a standing delegation (message 7) and two corrections: Yan "is not 
 | Age 0–16 | **no cultivation realm** | In canon, cultivation starts at the awakened soul (C002). A trained body is not Body Tempering level one (C033) | CANON rule + WORKING |
 | Ceremony | True Self Martial Spirit, **Yellow seventh rank**, seven rays; Scarlet Flame Saber in the spirit's hand | after Qin Nan (O020) | USER |
 | Ceremony, on the altar | **Body Tempering level one**: the Talent evolves with the awakening and the soul draws energy at once (USER, O028; `ADAPTATION_TALENT.md` §2.7) | USER |
-| First weeks after | Body Tempering level two and on when the page earns it: a Yellow seventh's draw with all of it taken in and fused, every pill's whole force, the best foundation at every level (USER, O032, O033), and time | The pace enters only from chapter footers. Qin Nan's soul reads Yellow seventh rank after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
+| First weeks after | level two before dawn of day 1, level three by its midnight, and on at least at canon Qin Nan's pace, faster with pills, never stalled without a cause (USER, O032, O033, O034; `MARTIAL_SOUL.md` §5.5) | The pace enters only from chapter footers. Qin Nan's soul reads Yellow seventh rank after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
 
 ## 2. Foundation: the body he brings to the altar
 

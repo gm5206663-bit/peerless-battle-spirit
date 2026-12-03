@@ -1,13 +1,13 @@
-# Chapter 02 — Ten Pills and Fifteen · workshop notes
+# Chapter 02 — Ten Pills and Twenty · workshop notes
 
-**Owns: the workshop record of `chapters/Chapter_02_Ten_Pills_and_Fifteen.md`: its card, its canon claims, its looks and its footer.** The chapter file holds the reader's text only (rule 50). The tools read both files as one chapter.
+**Owns: the workshop record of `chapters/Chapter_02_Ten_Pills_and_Twenty.md`: its card, its canon claims, its looks and its footer.** The chapter file holds the reader's text only (rule 50). The tools read both files as one chapter.
 
 ```card
 STATUS: draft
 CANON BASE: novel ch.3–5 (read in full, QQ abook, message 34); manhua ch.3–6 staging and looks (C044–C049, C087); donghua ep.1–2 recaps only (W-09)
 EVIDENCE: I
 WITNESS: W-01, W-10
-STAGING: O028, O032, O033, D05, D06, D07, D08, D09 (WORKING; MARTIAL_SOUL.md §7.1 step 8; CAST §9.1 the pill jar S-08; BUTTERFLY_REGISTRY A2, A4; PB-02, PB-05, PB-07); U1, U3, U4, U5, U6 borrowed canon panels in Qin Nan's courtyard and the pavilion (novel ch.3–5, WRITING §6.3)
+STAGING: O028, O032, O033, O034, O035, O036, D05, D06, D07, D08, D09, D10 (WORKING; MARTIAL_SOUL.md §7.1 step 8; CAST §9.1 the pill jar S-08; BUTTERFLY_REGISTRY A2, A4; PB-02, PB-05, PB-07); U1, U3, U4, U5, U6 borrowed canon panels in Qin Nan's courtyard and the pavilion (novel ch.3–5, WRITING §6.3)
 OC PRESENT: yes (Qin Yan)
 ```
 
@@ -43,7 +43,9 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U6 · fact=C088 · "Nobody dares to bully my son, Qin Tian's son!"
 - U6 · fact=C026 · "All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month"
 - U6 · fact=C088 · "A hundred Body Tempering Pills. If I could have two hundred, or even five hundred, that would be even better!"
-- U7 · fact=C033 · "The first level had tempered his skin and flesh. The second level tempered sinew and bone."
+- U2 · fact=C033 · "The first level of Body Tempering tempered skin and flesh. The second tempered sinew and bone."
+- U2 · fact=C090 · "A Yellow seventh appears in Linshui once in fifty years."
+- U7 · fact=C033 · "The fourth level tempered the organs."
 
 ## Looks
 
@@ -64,7 +66,19 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "truly no small thing" · novel ch.3 a Yellow sixth martial soul is truly no small matter
 - "first genius of Linshui since he was small" · novel ch.3 Qin Nan became Linshui's first genius when young
 - "Qin Lu's jade bottle" · foundation/MARTIAL_SOUL.md §7.1 step 7 (a jade bottle, novel ch.3's vessel)
-- "the scarred post in the corner of the Shou yard" · foundation/OC_HISTORY.md §1 (the post scarred by eight years of saber cuts)
+- "the scarred post in the corner of the yard" · foundation/OC_HISTORY.md §1 (the post scarred by eight years of saber cuts)
+- "Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand." · V-018; foundation/MARTIAL_SOUL.md §1, §3.2
+- "Then the figure sat down cross-legged behind him, as he sat." · foundation/MARTIAL_SOUL.md §5.6 (the sitting form)
+- "gathered around him as a white mist" · novel ch.3 gathered into a faint white mist
+- "a string of crackling sounds ran through his bones, like beans frying in a pan" · novel ch.9 dull drum-like bursts inside him at a breakthrough (C091); foundation/MARTIAL_SOUL.md §5.8
+- "The flame on its saber flared as his strength went in." · foundation/NATURAL_TALENTS.md §3a (fire affinity: the flame grows with his strength, O030)
+- "The post split from top to bottom." · foundation/MARTIAL_SOUL.md §5.6 (the moving form, first shown here)
+- "Both halves were scorched black along the cut." · foundation/MARTIAL_SOUL.md §5.6; foundation/NATURAL_TALENTS.md §3a (the saber's flame, O030)
+- "the white mist gathered around him" · novel ch.3 gathered into a faint white mist
+- "Tie San came to the gate with a jade bottle from the storeroom" · novel ch.3 a jade bottle (the provision's vessel); novel ch.18 Tie San (C058)
+- "His arms were heavy and his breath was short" · foundation/MARTIAL_SOUL.md §5.6 (the cost of the moving form, R6)
+- "Two of Qin Lu's men stood at the storeroom door" · foundation/BUTTERFLY_REGISTRY.md (the climb on day 0 and day 1: the Great Elder's line counts the twenty, D08)
+- "a second string of crackling ran through his bones, louder than the one at dawn" · novel ch.9 (C091); foundation/MARTIAL_SOUL.md §5.8
 - "Tie San came to the gate in his black clothes" · novel ch.18 a middle-aged man in black (C058)
 - "the tall hall of red and gold with the dark green tiled roof" · V-015 (multi-tier red-and-gold palace, dark green tiled roof, plaque Qin Manor)
 - "He was a tall man." · novel ch.6 Qin Tian tall
@@ -105,9 +119,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "The old man downstairs" · novel ch.4 the old man (a person, not a look)
 - "the old book in Qin Nan's hand" · novel ch.5 the ancient book in Qin Nan's hand
 - "face huge pressure" · novel ch.5 would face huge pressure
-- "beside the scarred post" · foundation/OC_HISTORY.md §1
-- "The figure rose behind him in seven yellow lights, his own shape with the Scarlet Flame Saber in its hand." · V-018
-- "gathered around him as a thin white mist" · novel ch.3 gathered into a faint white mist; foundation/ADAPTATION_TALENT.md §2.8 (the canon's signs stay the same)
+- "The figure rose behind him in seven yellow lights." · V-018
 - "Seven yellow lights, and the first level of Body Tempering on the altar itself!" · V-018; chapters/Chapter_01_Thirty_Seven_to_Nothing.md (the reading and the breakthrough, D02, D04); foundation/MARTIAL_SOUL.md §7.2 (the city's talk)
 - "Seven yellow lights, and the first level of Body Tempering on the altar." · V-018; chapters/Chapter_01_Thirty_Seven_to_Nothing.md (D02, D04)
 - "Seven yellow lights." · V-018 (Qin Nan hears of the reading from Xiao Qin; he left the square before it)
@@ -117,37 +129,42 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 - **The city's talk on day 1 (message 35, M-27).** The canon's Qin Nan thinks his fall is "all over Linshui City" (novel ch.3). The same night carried Qin Yan's seven lights and his breakthrough on the altar (Ch01, D02, D04), bigger news by the canon's own measure (a fifth is "once in three years", C005; `MARTIAL_SOUL.md` §7.2). So the lanes talk of him, main-line youths stand aside, his father is bowed to, and disciples of both lines stand on the hall steps (the canon's crowd flocking to Changkong's fifth, ch.1). Xiao Qin, who brings the provision and the tea, tells Qin Nan what the manor is saying: that is how Qin Nan knows of the reading at the pavilion. His seventh light is "the same as the Shou boy's": a fact, not a ranking (O011).
 - **Qin Lu's bottle goes back at first light** because Qin Yan said so on day 0 ("Send it back tomorrow", Ch01). The servant's line, "the Great Elder's door stays open", keeps A1 (the offer) owed for Chapter 03.
-- **The audience (D05).** The head summoned them on day 0 (Ch01 U5). He feels Qin Yan's breath with a hand on his shoulder: he is the only Innate, and Tie San told him the night before (O033 on the page: steadier than a man a year at the level). The share: the storeroom has a scale up to a Yellow fifth (C076) and none above, so the share is held until the family meeting (C027: shares are settled there); the head promises not less than the Great Elder's son's. Qin Shou, keeper of the outer accounts, names the pool (C026), and the head cuts him off: the strain on the pool is now spoken in the head's own hall, ahead of the 500 (C028). Qin Yan's question, "Has the family head seen him since?", comes from his voice (loyal, bold) and from Ch01's lesson that nobody walked out with Qin Nan; it does not cause Qin Tian's visit, whose canon cause (the smashed gate) stays.
+- **The audience (D05).** The head summoned them on day 0 (Ch01 U5). He feels Qin Yan's breath with a hand on his shoulder: he is the only Innate (O033 on the page: a second level as steady as one held a year). Tie San saw the split post and told him. He names the canon's own measure, once in fifty years (C090). The share: see "The head's twenty" below; shares for the months after are settled at the meeting (C027). Qin Shou, keeper of the outer accounts, names the pool (C026), and the head cuts him off: the strain on the pool is now spoken in the head's own hall, ahead of the 500 (C028). Qin Yan's question, "Has the family head seen him since?", comes from his voice (loyal, bold) and from Ch01's lesson that nobody walked out with Qin Nan; it does not cause Qin Tian's visit, whose canon cause (the smashed gate) stays.
 - **The jar answered (D07; registry A2).** Xiao Qin carries it in with the tray, because it stands on the step of the gate she comes through. She knows Lin Su's tea because Lin Su treated her mother's lung fever (PB-02, CAST §9.10). Qin Nan connects the Shou yard with the shout he heard at the gate (Ch01). He drinks it cold while forcing himself calm. In the pavilion he says "The tea was good"; Qin Tian passes on Qin Yan's question. Nothing of the God of War Soul moves: it stays his secret (C024).
 - **Qin Xiao still goes for Qin Nan's gate (D06; PB-05).** The cause is on the page: the whole family is courting the seventh rank, and a Yellow third with no cultivation does not touch him; a fallen first rank with ten pills is the easy mark. One spoken line carries it; every canon beat of the fight stays.
 - **Qin Yan on floor two (D09; PB-07).** Floor two opened to him with Body Tempering level one (C029, C048). Elder Ying lets him up with one line, having seen two first-levels in one day. He arrives after Qin Nan has chosen Startling Thunder Saber, so the canon choice is untouched. He takes Prairie Fire Saber, the designed pick (`TECHNIQUES.md`; `QIN_YAN_COMPLETE_DESIGN.md`, "Second floor at Body Tempering level one": not Qin Nan's saber, because copying it would prove the main line's joke right; his line says so). Chosen, not learned: entry is earned on a later page. His father told him to stay away from Qin Nan (Ch01); he speaks to him in front of the disciples anyway.
-- **The pill jar (D08; S-08 discovered).** His father gives it the night the head's share is held, which is the cause the design left open (S-08: "on the first night after seven rays" was not used in Ch01). Twelve pills plus the elder's three: fifteen.
-- **Fifteen pills refined (O032, O033; `ADAPTATION_TALENT.md` §2.8).** Every pill's whole force goes into his sinew and bone; none is lost; the seven yellow lights stay seven (pills never raise his grade: that is the God of War Soul's road, shown in U3 in the same chapter). He does not reach the second level on day 1: level two needs days of cultivation and pills (§2.7 point 4), and the text says "the second level was no longer far away". Canon measure for what fifteen pills mean: Qin Nan expected ten to carry him from the first level to the second in one go (novel ch.3, C088); Qin Xiao took one and had no breakthrough after days (C030). The cost (hunger, aches, deep sleep) is §2.7.5.
+- **The climb (message 36, M-28; O034; `MARTIAL_SOUL.md` §5.5; `canon/CULTIVATION_PACE.md`).** The first draft held him at level one through a night with fifteen pills. Canon's Qin Nan, with the God of War Soul at the same seventh rank, doubled his speed and reached level two in three days without a pill (C089). Qin Yan draws at a seventh's rate with none lost, and every pill goes into his body (O032). So: on the night of day 0 (after the tea at Qin Nan's gate, Ch01) his drawing and the Second Elder's three pills take him to level two before first light; on day 1's night the head's twenty take him to level three. Each settles at once (O033). Level four (organs, C033) waits for about fifty pills' worth (C091), which is the meeting's business. The hunger is the cost (§5.8).
+- **He cultivates alone, behind a shut door (message 36).** The first draft had his parents around him while he cultivated, while canon's Qin Nan cultivates alone. Now he shuts his door, as Qin Nan does; his father appears only with the bottle return and the twenty.
+- **The split post (D10; `MARTIAL_SOUL.md` §5.6).** His soul is his own shape, so when he moves with it out, it moves with him: a mirror, not a martial skill, and costly. Tie San, sent to fetch him, sees it; that is how the head knows. It is the first time anyone sees what a self-form soul does.
+- **The head's twenty (D05).** A Yellow fifth draws ten to twenty with favour (C076); the head gives a seventh twenty on his own order the same day, the meeting to settle the rest. Qin Shou names the pool's limit; the Great Elder's men count the pills at the storeroom (the Great Elder's line presses the head's, C019). In U6 the narrator counts those twenty against Qin Nan's five hundred: the head's cost is larger.
+- **Elder Ying and Qin Nan hear it.** "The second level? The day after your awakening?" is said aloud in the pavilion, so Qin Nan learns it there, and the disciples with him.
+- **The jar under the floor (S-08) stays unspent.** The twenty came from the head, so Qin Shou's twelve stay hidden; S-08 is still KNOWN PARTLY.
 
 ## Footer
 ### State
 - Location: the Qin compound, Linshui City (Qin Nan's courtyard; the Shou yard; the main hall; the Martial Skill Pavilion)
 - Time: day 1, the monthly resource day, first light to midnight
 - Qin Nan realm: 1 (Body Tempering level one in three double-hours that morning; the God of War Soul read six rays, then rose to Yellow seventh rank after devouring the ten pills; secret; Startling Thunder Saber in hand; his father has agreed to find him pills, up to five hundred)
-- Qin Yan realm: 1 (Body Tempering level one; fifteen Body Tempering Pills refined in one night, all of their force fused into his sinew and bone, none lost; the second level not yet reached; O032, O033)
+- Qin Yan realm: 3 (Body Tempering level two before first light from a night of drawing and the Second Elder's three pills; level three by midnight from the head's twenty; every pill fused whole, each level settled at once; O032, O033, O034)
 - Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights; unchanged by the pills; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 ### Butterflies shown
-- B5 the head's summons from day 0 -> the audience: the head feels a breath steadier than a year at the level, holds the share until the family meeting, promises not less than the Great Elder's son's, and silences his own steward on the pool [D05]
+- B5 the head's summons from day 0 -> the audience: the head feels a second level the day after awakening, hears of the split post, names the once-in-fifty-years seventh, orders twenty pills that day and silences his own steward on the pool [D05]
 - B6 a seventh rank in the family that no one dares touch -> Qin Xiao names the steward's son as the reason he goes for the fallen genius instead; the canon fight runs whole [D06]
 - B7 Lin Su's tea on the step -> Xiao Qin knows it by smell, Qin Nan drinks it cold, says "The tea was good" in the pavilion, and hears from his father that the Shou boy asked about him [D07]
-- B8 the share held until the meeting -> Qin Shou lifts the floor board: twelve saved pills, S-08 out; with the elder's three, fifteen refined in one night with nothing lost [D08]
-- B9 Body Tempering level one on the altar -> floor two opens to Qin Yan on day 1; Elder Ying sees a second first-level youth that day; he meets Qin Nan before the disciples against his father's warning and takes Prairie Fire Saber, not Qin Nan's saber [D09]
+- B8 the Second Elder's three and the head's twenty -> level two before first light, level three by midnight; the Great Elder's men count the twenty at the storeroom [D08]
+- B9 a second level the day after awakening -> Elder Ying says it aloud before Qin Nan; Qin Yan meets Qin Nan before the disciples against his father's warning and takes Prairie Fire Saber, not Qin Nan's saber [D09]
+- B10 the soul released at the scarred post -> the figure cuts with him and the post splits, scorched; Tie San sees it and the head names it [D10]
 ### Wires
 SPENT: W-TEA-JAR | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-QIN-LU-BOW, W-PILL-POOL | RESTED: W-SECT-CLOCK, W-SABER-HAND
 ### Panels
 - U1 Qin Nan — canon: novel ch.3 / C025, C088
-- U2 Qin Yan — home | AU: D05 / O033
+- U2 Qin Yan — home | AU: D05, D08, D10 / O033, O034
 - U3 Qin Nan — canon: novel ch.3 / C025, C044, C088; AU: D07
 - U4 Qin Nan — canon: novel ch.3–4 / C030, C047; AU: D06
 - U5 Qin Nan — canon: novel ch.4–5 / C029, C048, C049, C088; AU: D09
 - U6 Qin Nan — canon: novel ch.5 / C026, C088; AU: D07
-- U7 Qin Yan — home | AU: D08 / O032, O033
+- U7 Qin Yan — home | AU: D08 / O032, O033, O034
 ### Discoveries
-- S-08 Qin Yan -> discovered: his father's twelve saved pills under the ledger-room floor, and that he never swallowed one since stalling at the third level; Lin Su sees it too (KNOWN PARTLY -> KNOWN)
+- none (S-08 stays under the floor; the twenty came from the head)
 SPECTATOR TEST: PASS

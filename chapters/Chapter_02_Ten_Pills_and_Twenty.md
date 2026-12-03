@@ -1,4 +1,4 @@
-# Chapter 02 — Ten Pills and Fifteen
+# Chapter 02 — Ten Pills and Twenty
 
 ## The God of War Soul
 
@@ -50,21 +50,41 @@ The Canglan continent had no edge. Linshui City, and even the whole Luohe Kingdo
 
 ## The Family Head
 
-At first light, Qin Shou carried Qin Lu's jade bottle back himself. He came home with empty hands.
+That night, when Qin Yan came back from the young master's gate, he did not go to bed.
 
-Qin Yan was at the scarred post in the corner of the Shou yard, running his saber stances, as he had every morning for eight years. He stopped.
+He shut the door of his room, sat down cross-legged on the floor and took out the bottle the elder had brought that day. Three Body Tempering Pills lay inside.
 
-"What did Qin Lu say?"
+He sank his mind into his body. Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand. Then the figure sat down cross-legged behind him, as he sat.
 
-"He wasn't up. His servant took it." Qin Shou washed his hands at the well. "The servant said the Great Elder's door stays open."
+At once the spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a white mist. A Yellow seventh drew spiritual energy faster than any lower grade. All of it went into him, and none of it was lost.
 
-"Then they can leave it open," Qin Yan said. "We'll keep ours shut."
+He swallowed the first pill.
 
-Tie San came to the gate in his black clothes.
+A dense spiritual energy spread through him. The first level of Body Tempering tempered skin and flesh. The second tempered sinew and bone. He led the pill's force down into his sinew and bone, and the whole of it went in and fused there. He swallowed the second, then the third. The rushing inside him grew louder and louder.
+
+Before first light, a string of crackling sounds ran through his bones, like beans frying in a pan.
+
+The second level of Body Tempering.
+
+He opened his eyes. His breath settled at once, as steady as if he had held this level for years. Then the hunger came, and he ate cold rice in the kitchen until the pot was empty.
+
+At grey light he took Old Notch out to the scarred post in the corner of the yard and released his martial soul.
+
+The figure rose behind him in seven yellow lights. He raised his saber, and it raised the Scarlet Flame Saber with him. He cut, and it cut in the same line at the same moment. The flame on its saber flared as his strength went in.
+
+The post split from top to bottom. Both halves were scorched black along the cut.
+
+He had learned no martial skill for this. The figure had simply moved when he moved.
+
+He withdrew his martial soul. His arms were heavy and his breath was short, as if he had made his strongest cut ten times over.
+
+Tie San came to the gate in his black clothes. He had seen it. He looked at the scorched halves of the post, then at Qin Yan.
 
 "The family head is waiting."
 
-He led the way.
+Qin Shou came up the lane behind him with empty hands. At first light he had carried Qin Lu's jade bottle back himself, and the Great Elder's servant had said their door stayed open.
+
+Tie San led the way.
 
 Overnight, what had happened at the ceremony had gone through the whole Qin family and out across Linshui City. In the lanes, people stopped what they were doing to watch them go.
 
@@ -94,7 +114,11 @@ Qin Tian looked at Qin Yan for a long time.
 
 Qin Yan stepped forward. Qin Tian put a hand on his shoulder and held it there for a few breaths.
 
-"Tie San told me last night that your breath was steady. I didn't believe him. One night at the first level of Body Tempering, and it sits steadier than a man who has stayed at that level for a year."
+"The second level of Body Tempering," he said slowly. "The day after your awakening. And it sits as steady as if you had held it for a year."
+
+He took his hand away.
+
+"Tie San says your martial soul cut a post in two with you this morning, in the same line, without any martial skill." He was silent for a moment. "A Yellow seventh appears in Linshui once in fifty years. I never thought I would see one in my own family."
 
 "Qin Lu sent you ten pills yesterday," Qin Tian said.
 
@@ -110,19 +134,13 @@ Qin Shou opened his mouth. Qin Yan answered first.
 
 "Yan," his father said quietly.
 
-Qin Tian's face did not change. "Today the storeroom gives out this month's provision," he said. "The family has a share for a Yellow fifth. It has never had a share for a Yellow seventh. It has never needed one. Your share will be set at the family meeting. Until then, it is held."
+Qin Tian's face did not change. "Today the storeroom gives out this month's provision," he said. "The family has a share for a Yellow fifth. It has never had a share for a Yellow seventh. You will draw twenty today, on my order. The family meeting will settle what comes after."
 
-He paused.
-
-"When it is set, it will not be less than the Great Elder's son's. I will see to that myself."
-
-Qin Shou's face went pale. He kept the outer accounts. He knew the numbers better than anyone in the hall.
+Qin Shou's face went pale. He kept the outer accounts.
 
 "Family head," he said carefully, "the whole family's disciples draw about a hundred pills a month. The Great Elder's son alone takes ten, sometimes twenty, and the young master…"
 
 "I know how many pills this family has, steward," Qin Tian said.
-
-Qin Shou bowed and said no more.
 
 "The Qin family has never sent a single disciple into the Xuanling Sect," Qin Tian said to Qin Yan. "Now it has a real chance. Cultivate. If anyone in this family makes trouble for you, tell Tie San."
 
@@ -138,7 +156,7 @@ Qin Tian was quiet for a moment.
 
 "Because the count is mine," Qin Yan said. "I'm not letting a rock settle it."
 
-Qin Tian's eyes moved slightly. He said nothing.
+Qin Tian said nothing.
 
 "Has the family head seen him since?" Qin Yan asked.
 
@@ -148,19 +166,7 @@ The hall was silent. Qin Tian looked at the boy for a long while.
 
 "He doesn't need his father fussing over him," he said at last. "Go."
 
-Outside, Qin Shou did not speak until they had turned the first corner.
-
-"You asked the family head whether he had seen his own son."
-
-"He hadn't."
-
-"That is not a thing you say to him."
-
-"Yesterday nobody walked out with the young master. Somebody has to say it."
-
-His father looked at him and did not answer.
-
-"Floor two of the pavilion is open to me now," Qin Yan said. "I'm going to look."
+Outside, Qin Yan said, "Floor two of the pavilion is open to me now. I'm going to look."
 
 "Come home before dark."
 
@@ -172,13 +178,11 @@ A maid came in through the red lattice door. It was Xiao Qin. Her dark hair was 
 
 In her other hand she held a jar.
 
-"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever." "The whole manor is talking about the Shou boy this morning, young master. Seven yellow lights, and the first level of Body Tempering on the altar. They're calling him the first genius of the Qin family. The family head has called him to the main hall."
+"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever. The whole manor is talking about the Shou boy this morning, young master. Seven yellow lights, and the first level of Body Tempering on the altar. They're calling him the first genius of the Qin family. The family head has called him to the main hall."
 
 Qin Nan took the jar. The Shou yard was the under-steward's house. The steward's son was the boy who had shouted across the square yesterday, "Thirty-seven to nothing, young master!"
 
 Seven yellow lights. He had beaten that boy thirty-seven times.
-
-He set the jar down beside him and said nothing.
 
 Then he remembered. Today the family gave out its monthly cultivation resources.
 
@@ -406,7 +410,7 @@ He had always loved the saber, and this book was exactly what he wanted.
 
 By now there were a few more people in the pavilion, geniuses of the Qin family who had reached the first level of Body Tempering and had come to choose martial skills.
 
-From below came Elder Ying's voice again. "Qin Yan. Seven lights, and the first level on the altar. I heard. Go up."
+From below came Elder Ying's voice again. "Qin Yan." There was a pause. "The second level? The day after your awakening?" Another pause. "Go up."
 
 Feet came up the stairs two at a time. Qin Yan stepped onto the second floor, tall and broad in the shoulder, his black hair tied up high with a plain cloth tie, and saw the yellowed book in Qin Nan's hand.
 
@@ -414,11 +418,11 @@ Feet came up the stairs two at a time. Qin Yan stepped onto the second floor, ta
 
 "You're late," Qin Nan said.
 
-Qin Yan grinned. "Then I'll take another. If I took your saber too, the main line would say it again: everyone wants to be the young master." His eyes went over Qin Nan once, from his face to his feet. "The old man downstairs says you're at the first level too."
+Qin Yan grinned. "Then I'll take another. If I took your saber too, the main line would say it again: everyone wants to be the young master." His eyes went over Qin Nan once, from his face to his feet. "The old man downstairs says you've reached the first level."
 
-"So are you. At the ceremony, I heard."
+"And you the second. I heard him."
 
-"Then thirty-eight will be worth something."
+"Since this morning," Qin Yan said. "Then thirty-eight will be worth something."
 
 The disciples around them had stopped reading. The first waste of the Qin family and its new first genius stood face to face, and none of them could tell what they were seeing.
 
@@ -474,17 +478,17 @@ Qin Tian paused, then nodded. "Say it."
 
 Qin Nan chose his words carefully. "I know this is too much to ask, but I beg you to trust me… I need pills. A hundred Body Tempering Pills. If I could have two hundred, or even five hundred, that would be even better!"
 
-It was not just a hard request. It was outrageous. All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month, and he had asked for five hundred. And he was the first "waste" of the family now. If Qin Tian gave five hundred pills to a waste, even he would face huge pressure, and countless people would oppose him.
+It was not just a hard request. It was outrageous. All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month, and that very morning twenty of them had gone to the Shou boy on the head's order. Qin Nan had asked for five hundred. And he was the first "waste" of the family now. If Qin Tian gave five hundred pills to a waste, even he would face huge pressure, and countless people would oppose him.
 
 But Qin Nan needed them because of the God of War Soul. It could devour pills and raise its grade. If he tried to gather pills himself, it would be a cup of water on a burning cart. Only his father could get him enough to raise the God of War Soul higher in one go.
 
 He could not say why. It was not that his father would not believe him. It was simply too shocking. If he told the truth about the God of War Soul, his father would find a way to get him a thousand pills, even ten thousand.
 
-Shock showed on Qin Tian's face. He had never expected his son to ask for so much. He was silent for several breaths. Then he nodded heavily.
+Shock showed on Qin Tian's face. He had never expected his son to ask for so much. He was silent for a long time. Then he nodded heavily.
 
 "Good!"
 
-## Fifteen Pills
+## Twenty Pills
 
 Qin Yan came home before dark with a manual under his arm: Prairie Fire Saber, a middle-grade saber skill of wide, sweeping cuts, each rolling into the next.
 
@@ -492,48 +496,26 @@ Qin Yan came home before dark with a manual under his arm: Prairie Fire Saber, a
 
 "He took the thunder," Qin Yan said. "I took the fire."
 
-After the evening meal, Qin Shou moved the table in the ledger room, knelt, and lifted one of the floor boards. From under it he took a herb jar sealed with wax.
+After the evening meal, Tie San came to the gate with a jade bottle from the storeroom.
 
-Lin Su stood in the doorway and watched. She had known for years that he was saving something. She had never known what.
+"Twenty," he said. "The Great Elder's son drew ten this morning. Two of Qin Lu's men stood at the storeroom door and counted every one of yours." He set the bottle on the table and left.
 
-Qin Shou broke the seal and poured the jar out on the table. Twelve Body Tempering Pills rolled out.
+Qin Shou looked at it for a long time. "The Great Elder's side counts what it means to take back," he said.
 
-"An under-steward draws one pill a month. Since I stopped at the third level, I haven't swallowed mine. I kept them for your first month. In the winter of the shortfall I had to sell some. These are what's left."
+"Then they'll find nothing left to take," Qin Yan said.
 
-Qin Yan looked at the twelve pills for a long time. He knew why his father had stopped at the third level. His grandfather had tried for the fourth and died of it.
+He took the bottle to his room and shut the door. He released his martial soul, and the white mist gathered around him.
 
-"The family head's share is held until the meeting," Qin Shou said. "The three the elder brought yesterday won't carry you far. These were issued to me by the storeroom. Nobody can call them stolen."
+He swallowed the pills one after another. Each went the same way. Its whole force went into his sinew and bone and fused there, and nothing was lost. Behind him, the seven yellow lights stayed seven. The pills went into him, not into his martial soul.
 
-"You didn't swallow one in all those years," Qin Yan said.
+By the tenth pill, the rushing inside him had become a roar. By the fifteenth, every bone in his body ached.
 
-"I didn't need them. You do."
+Near midnight, as the twentieth pill melted away, a second string of crackling ran through his bones, louder than the one at dawn.
 
-Qin Yan put the twelve pills beside the elder's three. Then he looked up at his father and grinned, the same dry crease at the corner of his mouth as his father's.
+The third level of Body Tempering.
 
-"Write it down in your ledger. I'll pay every one back. With interest."
+It settled at once, firm and whole.
 
-That night he sat down cross-legged in the yard beside the scarred post. The figure rose behind him in seven yellow lights, his own shape with the Scarlet Flame Saber in its hand. The spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a thin white mist.
+The fourth level tempered the organs. His grandfather had died trying to reach it. That would take more than twenty pills and more than one night.
 
-He swallowed the first of the elder's three pills.
-
-A dense spiritual energy spread through him. The first level had tempered his skin and flesh. The second level tempered sinew and bone. He led the pill's force down into his sinew and bone, and all of it went in. None of it was lost.
-
-He swallowed the second, then the third. Then he began on his father's twelve.
-
-Each one went the same way. The whole of each pill went into his body and fused there. Behind him, the seven yellow lights stayed seven. The figure did not change.
-
-His mother came to the door twice and went away again. His father stood at the window of the ledger room and did not go to bed.
-
-Before midnight, all fifteen pills were gone. Qin Yan opened his eyes.
-
-He was still at the first level of Body Tempering. But his sinew and bone had taken in the whole force of fifteen pills and kept all of it, and he could feel that the second level was no longer far away.
-
-Then the cost came. He was so hungry his hands shook, and every bone in his body ached. He went into the kitchen and ate three bowls of cold rice standing up.
-
-His father came in and looked at the empty herb jar on the table.
-
-"Fifteen," Qin Shou said. "In one night."
-
-"Twelve from you," Qin Yan said with his mouth full. "Three from the elder. Write them in separate columns."
-
-His father almost smiled. Then he went to bed, and Qin Yan lay down and slept until morning.
+Then the hunger came again. He ate three bowls of cold rice standing up and slept until morning.

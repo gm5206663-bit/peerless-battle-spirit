@@ -10,10 +10,10 @@
 |---|---|---|---|---|---|
 | Qin Changkong | Qin Nan | envy of the second-best; wants him to fail at the ceremony | CANON | the ceremony's outcome; family politics | C005 |
 | Qin Tian | Qin Nan | father and son; the head rarely sees him and cares from a distance; buys him 500 Body Tempering Pills with his own allotment | CANON | the Great Elder's pressure | C019, C026, C028 |
-| Qin Tian | Qin Yan | first audience (Ch02): feels his breath, holds his share until the meeting, promises not less than Changkong's; hears the boy ask whether he has seen his son, and passes the question on | WORKING (D05, D07) | the meeting; the Great Elder's line | D05 |
+| Qin Tian | Qin Yan | first audience (Ch02): feels his second level the day after awakening, hears of the split post, orders him twenty pills that day; hears the boy ask whether he has seen his son, and passes the question on | WORKING (D05, D07) | the meeting; the Great Elder's line | D05 |
 | Qin Nan | Qin Yan | the tea answered (Ch02): he drank it cold; on floor two, "The tea was good"; knows the Shou boy asked after him; thirty-eight still owed | WORKING (D07, D09) | bout thirty-eight; the God of War Soul stays his secret | D07, D09 |
 | Qin Xiao | Qin Yan | fear spoken aloud (Ch02): "The whole family is crawling to the steward's brat today" | WORKING (D06) | the Longhu (PB-15) | D06 |
-| Elder Ying | Qin Yan | lets him onto floor two on day 1, the second first-level youth that day | WORKING (D09) | his learning of Prairie Fire Saber | D09 |
+| Elder Ying | Qin Yan | lets him onto floor two on day 1, surprised aloud at a second level the day after awakening | WORKING (D09) | his learning of Prairie Fire Saber | D09 |
 | Tie San | Qin Nan | guarded him in secret; resents him after the awakening | CANON | the boy's rise | C034 |
 | Qin Xiao, Qin Yu | Qin Nan | contempt for the fallen genius; the smashed gate, the pavilion, the spirit pool | CANON | each defeat | C030 |
 | Fourth Elder Qin Yi | Qin Nan | on the head's side; passes him the map (donghua) | CANON | the crisis | C027 |

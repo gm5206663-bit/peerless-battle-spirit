@@ -31,7 +31,7 @@ Chapter 02 is drafted (2026-12-03, message 34); `tools/coverage_check.py` enforc
 | Qin Tian passes on Qin Yan's question | altered | Chapter 02 U6 (design) | read | D07; D05 |
 | One hundred, two hundred, five hundred pills; the hundred-a-month pool; the secret kept; "Good!" | retained | novel Ch.5 | read | C026, C088 |
 | Qin Lu's bottle returned; the head's audience | altered | `foundation/MARTIAL_SOUL.md` §7.1 step 8 | read | D05; O033; C034, C060, C076 |
-| The pill jar under the floor; fifteen pills refined, nothing lost | altered | `foundation/CAST.md` §9.1; `foundation/ADAPTATION_TALENT.md` §2.8 | read | D08; O032, O033; C033 |
+| Level two before dawn on the elder's three; the split post; the head's twenty; level three by midnight | altered | `foundation/MARTIAL_SOUL.md` §5.5–§5.6; `canon/CULTIVATION_PACE.md` | read | D05, D08, D10; O032–O034; C033, C089–C093 |
 | The same span on screen | deferred | donghua ep.1–3 | recaps only; video not viewed | C054, P-003 |
 
 ## Adaptation inventory

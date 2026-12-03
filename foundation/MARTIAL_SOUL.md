@@ -83,9 +83,84 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 - **A grade change: the canon routes, now read.** The common belief is that grade is inborn and cannot change (ch.161). The text shows two exceptions, each from a great cause: the God of War Soul, which feeds on chaos energy from pills (ch.307), and **Gong Yang**, whose ordinary soul rose Yellow tenth rank → Mystic tenth rank → Earth first rank through an inheritance at the Nine-Storey Underworld Tower with the weapon spirit with the character "Lin" (ch.276, 471; C080). So a rise for True Self Martial Spirit is canon-possible, only through a cause on that scale, earned on the page, and never in Arc 1. No ceiling is written either way (house power law, OPEN-05 resolved).
 - **Mastery stages (WORKING, possibilities, not a schedule):**
   1. Awakening: the figure and the saber stand behind him, and the soul draws energy at once: Body Tempering level one on the altar (O028).
+  1b. From day 1: the figure sits as he sits and moves as he moves, a rough mirror that costs breath fast (§5.6); not a skill.
   2. The saber drawn into his hand (canon precedent: Huang Que's man and sword as one with his own soul weapon, C078).
   3. The spirit striking in step with him: the novel's **owner and soul as one**, owner and soul fused for one blow (Young Master Yinsha, ch.66; Changkong's White Tiger Pounces syncs man and tiger, ch.15; C079).
   4. Anything further only through real causes on the page, as canon shows them.
+
+### 5.5 Cultivation speed and the breakthrough schedule (message 36; O034)
+
+> **The author, 2026-12-03 (message 36):** "What the hell you even think coultivation speed of 7th grade martial soul and his natural telents and adaption telent with and pills … why don't he breakthrough with 3 pills already"
+
+**The law (USER, O034).** His speed is at least canon Qin Nan's at every step, and faster wherever pills are in his hands. He never stalls at a level without a cause on the page. The canon numbers are in `canon/CULTIVATION_PACE.md`.
+
+**Why it is so (each part does one thing):**
+
+| Part | What it gives his speed | Row |
+|---|---|---|
+| Yellow seventh | the draw of a Yellow seventh, the same rank at which the God of War Soul "doubled" Qin Nan's speed (ch.6) | O009, C089 |
+| True Self Martial Spirit is himself | what it draws has no gap to cross; none is lost | O008, O032 |
+| Physique and bone root | the body takes each tempering and holds it; no level comes loose | O029, O031 |
+| Comprehension | he finds the way through the body fast: where the force has to go for this level | O029 |
+| Adaptation Talent | full absorption and fusion; the best foundation at every level | O032, O033 |
+| Pills | every pill goes into **his body**; Qin Nan's first ten went to his soul (C025) | O032 |
+
+**What one sitting does.** He sits cross-legged and releases his martial soul; the figure sits behind him as he sits (§5.6). Spiritual energy comes in from all sides and gathers as a white mist (novel ch.3's sign). In one night of drawing alone he does what Qin Nan's doubled speed does in about a day. Each level is harder than the last (C089), so the same night does less at level three than at level one.
+
+**What one pill does.** A pill's whole force goes into the part being tempered (O032). Canon measures: ten pills were expected to carry Qin Nan from level one to level two "in one go" (C088); fifty pills' worth carried him from level three to level four (C091). Pills taken one after another in one sitting: as many as he has, as long as each is refined before the next. The cost grows with the count (§5.8).
+
+**The schedule (WORKING, derived; his to override).** "Day" counts from the awakening (day 0).
+
+| Level | What it tempers | Qin Yan | Cause on the page | Canon Qin Nan |
+|---|---|---|---|---|
+| 1 | skin and flesh | day 0, on the altar | the soul draws at once (O028) | day 1, three double-hours |
+| 2 | sinew and bone | **night of day 0, before first light of day 1** | one night of a seventh's draw, plus the Second Elder's three pills, all of it fused | about day 4, three days, no pills |
+| 3 | sinew and bone, further | **night of day 1** | the head's twenty pills, all fused | within days, before ch.8 |
+| 4 | the organs | **not before the family meeting's share or another source of about fifty pills' worth** | the organ wall kills the unlucky (C033); his grandfather died at it (O019). The best foundation (O033) means he goes in with nothing loose; he still needs the energy | about day 9, the spirit pool |
+| 5 | all of it again, one step higher | after 4, on the pills he can get | | within half a month |
+
+**Stalls.** He stops only for a cause: no pills left and the day's drawing already spent on a harder level; no time to sit (a fight, a journey, the meeting); a wound; the organ wall. When he stops, the page says why.
+
+**He stays behind no one by accident.** When the canon's Qin Nan surges (the 500 pills, the Yellow eighth, ch.18), that surge is the God of War Soul's and stays his (C025); it is never cut down to keep Qin Yan level, and Qin Yan is never written to fall behind without a cause either (O011: who leads is never fixed in advance).
+
+### 5.6 The sitting form and the moving form (WORKING; message 36)
+
+- **Sitting.** In cultivation the figure sits cross-legged behind him in the seven yellow lights, as he sits (R1 mirror). The canon's souls float behind their owners while they draw (ch.3, ch.6); his has his own shape, so it sits as he sits.
+- **Moving.** When he moves with the soul out, it moves with him: the same cut, at the same moment, the Scarlet Flame Saber along the same line (R1, R5). This is not a martial skill and not the canon's **owner and soul as one** (§5 mastery stage 3): it is a mirror, rough and costly. He learns nothing new from it; it does what his hands already know (R2).
+- **First shown:** dawn of day 1, at the scarred post (Ch02 U2). The post splits and both halves are scorched along the cut (fire affinity, O030: the flame grows with his strength).
+- **Cost.** Moving with the soul out spends breath fast: one cut feels like ten of his strongest (R6). At level two he can hold it for a few cuts.
+
+### 5.7 What it does at each level (WORKING; every row needs its page)
+
+| Level | The soul in use | Limit |
+|---|---|---|
+| 1–2 | sits and draws; mirrors a few cuts; the saber's flame grows with his strength | the saber stays in the figure's hand (§3) |
+| 3 | mirrors longer; its pressure is felt by those near him when it is out | still no skill joins man and soul |
+| 4 and after | with a martial skill learned to entry or beyond, stage 2 (the saber into his hand) or stage 3 (owner and soul as one, as Changkong's White Tiger Pounces, ch.15) can be earned | earned on a page, never given |
+
+### 5.8 Limits, costs and visible signs
+
+- **Limits:** never more than a pill holds; no skipped level; pills never raise its grade (O032, O033). A Yellow tenth draws faster than he does (C078).
+- **Costs:** after many pills, deep hunger, aching bones and heavy sleep (`ADAPTATION_TALENT.md` §2.7.5). Moving with the soul out spends breath fast (§5.6).
+- **Visible signs, all canon's own:** the white mist (ch.3); crackling in the bones at a breakthrough (the canon's drum-like bursts, ch.9); a breath that settles at once (O033). No sign is invented beyond these.
+
+### 5.9 How others read his speed
+
+| Who | What they see | What they think |
+|---|---|---|
+| The family head (Innate) | a hand on his shoulder: the level and how steady it is | "as steady as if held for a year"; the once-in-fifty-years seventh in his own family (C090) |
+| Elder Ying | the breath of a second level the day after awakening | says it aloud, twice surprised |
+| Tie San | the split post | reports it to the head |
+| Disciples and the city | the news | "a seventh" explains everything; the Talent stays unnamed (§8) |
+| The Great Elder's line | twenty pills on the head's order | counts them; means to take them back at the meeting |
+
+### 5.10 The butterflies of speed (O036)
+
+Each one has its cause; each is at least canon size (rule 56):
+1. **The head's twenty pills** on day 1 (he gives a Yellow seventh what Changkong gets with favour, C076) → the Great Elder's men count them at the storeroom → the meeting's fight over the pool is sharper (C026, C028).
+2. **Level two the day after awakening** → Elder Ying, the head and the disciples know a seventh is climbing faster than anyone has seen; Changkong's level three in ten-odd days (C093) is no longer the family's best pace.
+3. **Level three on day 1's night** → he goes into the family meeting (novel ch.6) at level three while Changkong is still below it: the Great Elder's argument that the pills should go to his son loses its ground.
+4. **The pool strained** → Qin Nan's 500 (C028) now stands beside a seventh who already draws twenty: the head's cost at the meeting is larger, never smaller.
 
 ## 6. How the parts of him fit together
 
@@ -149,7 +224,7 @@ His words (message 32): "qin yan awakening 7th grade is like joke, like he go ba
 - He is **the first genius of the Qin family** and, in the city's talk, of Linshui. The title passes to him the way it passed to Changkong (novel ch.1).
 - **Both lines court him at once:** the Great Elder's line with a bow and pills, the elders with visits and gifts, the family head with a summons.
 - **He does not go back to an ordinary life.** His pill share, his seat at the council, his Xuanling chance and his danger all change on day one, and every later chapter carries them.
-- **What his grade does not do:** it does not make him invincible. He is at Body Tempering level one at sixteen, the Talent stays unnamed, and every level after the first still needs spiritual energy, pills and time (`ADAPTATION_TALENT.md` §2.7). A Yellow tenth would draw faster than him (C078). But in Linshui, in Arc 1, no youth has a higher soul than his in the open.
+- **What his grade does not do:** it does not make him invincible. The Talent stays unnamed, and every level still needs its spiritual energy, pills or time; he climbs at least at canon Qin Nan's pace and faster with pills, never stalled without a cause (§5.5, O034). A Yellow tenth would draw faster than him (C078). But in Linshui, in Arc 1, no youth has a higher soul than his in the open.
 - **On the page:** never treated as a joke, never answered with a quip, never followed by a return to normal life. Measure every reaction against the canon's reaction to Changkong's fifth and to Qin Nan's eighth ray (rule 56).
 
 ## 8. Page rules
@@ -162,4 +237,4 @@ His words (message 32): "qin yan awakening 7th grade is like joke, like he go ba
 
 ## 9. Rows
 
-`TECHNIQUES.md`: True Self Martial Spirit; Scarlet Flame Saber. Facts: O008, O009, O013, O015, O027, C020, C022, C040, C041, C078–C082.
+`TECHNIQUES.md`: True Self Martial Spirit; Scarlet Flame Saber. Facts: O008, O009, O013, O015, O027, O034, O035, O036, C089–C093, C020, C022, C040, C041, C078–C082.

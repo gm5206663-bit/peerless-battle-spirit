@@ -1300,6 +1300,89 @@
    "owner": "canon/SCENE_COVERAGE_002.md",
    "status": "canon",
    "note": "Read in full on QQ abook (book 1034404667, ch.3-5) in message 34; agrees with the hetushu text held since message 12."
+  },
+  {
+   "id": "C089",
+   "claim": "Novel ch.6: after the God of War Soul rose to Yellow seventh, Qin Nan's cultivation speed was 'a full double' what it had been; even so it took him three full days to raise his cultivation to Body Tempering level two. Body Tempering has ten levels; each level strengthens the body once, and each is harder than the last.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Read on QQ abook (book 1034404667) in message 36; wording checked against the fetched text."
+  },
+  {
+   "id": "C090",
+   "claim": "Novel ch.8: Qin Yu says a Yellow first reaching Body Tempering level one within days 'already defies heaven', and that even countless pills need time to refine and cultivate; Qin Nan is at level three days after the ceremony and kills Qin Xiao (level one) with one punch. 'A Yellow seventh martial soul appears once in fifty years in all Linshui City.'",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Read on QQ abook (book 1034404667) in message 36; wording checked against the fetched text."
+  },
+  {
+   "id": "C091",
+   "claim": "Novel ch.7 and ch.9: a spirit pool about three metres across holds about fifty Body Tempering Pills' worth of spiritual energy; when Qin Nan has drawn it dry, dull drum-like bursts sound inside him and he breaks through to Body Tempering level four.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Read on QQ abook (book 1034404667) in message 36; wording checked against the fetched text."
+  },
+  {
+   "id": "C092",
+   "claim": "Novel ch.19: after his Yellow eighth, Qin Nan cultivates three days and nights without moving and, with the pill force left in him, breaks through to Body Tempering level five, only half a month after his awakening. Level four tempers the organs; level five raises skin and flesh, sinew and bone and organs all one more step.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Read on QQ abook (book 1034404667) in message 36; wording checked against the fetched text."
+  },
+  {
+   "id": "C093",
+   "claim": "Novel ch.12: Qin Changkong is at Body Tempering level three ten-odd days after awakening; with a Yellow fifth's aptitude alone that is impossible, but as first genius his pills are extremely abundant. So pills carry a cultivator past what his grade alone allows.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Read on QQ abook (book 1034404667) in message 36; wording checked against the fetched text."
+  },
+  {
+   "id": "O034",
+   "claim": "Qin Yan's cultivation speed is at least canon Qin Nan's at every step and faster wherever pills are in his hands: his Yellow seventh draws at the God of War Soul's seventh-rank rate (C089) with none lost (O032), and every pill goes into his body whole, where Qin Nan's went to his soul (C025). He never stalls at a level without a cause shown on the page (foundation/MARTIAL_SOUL.md §5.5).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "foundation/MARTIAL_SOUL.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 36: \"What the hell you even think coultivation speed of 7th grade martial soul and his natural telents and adaption telent with and pills / There many places said day's passed , what he don't breakthrough, why don't he breakthrough with 3 pills already\""
+  },
+  {
+   "id": "O035",
+   "claim": "True Self Martial Spirit is designed in full: its draw, its sitting form, how pills go through it, its breakthrough schedule against canon, what it does at each level, its limits, costs and visible signs, and how others read it (foundation/MARTIAL_SOUL.md §5.5–§5.10).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "foundation/MARTIAL_SOUL.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 36: \"Biggest problem you don't even design his martial soul fully yet, learn and do\""
+  },
+  {
+   "id": "O036",
+   "claim": "A Yellow seventh changes the days that follow it: the family, the head, the elders, the Great Elder's line, Changkong, the storeroom, the meeting and the city react to it on the page, each at least at canon size, and each reaction has its cause (foundation/BUTTERFLY_REGISTRY.md, foundation/MARTIAL_SOUL.md §5.10).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "foundation/BUTTERFLY_REGISTRY.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 36: \"Like it's make like nothing yan having 7th grade martial soul, there is no naturally, there is no butterfly effects\""
   }
  ],
  "authored_facts": []

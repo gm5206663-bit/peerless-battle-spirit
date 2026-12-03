@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-03 — Speed, the martial soul in full, and the butterflies of day 1 (Sara; message 36, M-28)
+
+**Why:** his words: "What the hell you even think coultivation speed of 7th grade martial soul … why don't he breakthrough with 3 pills already" · "you don't even design his martial soul fully yet" · "there is no naturally, there is no butterfly effects".
+**Done:** `canon/CULTIVATION_PACE.md` (C089–C093); `MARTIAL_SOUL.md` §5.5–§5.10 (O034–O036); Chapter 02 reworked and renamed `Chapter_02_Ten_Pills_and_Twenty.md` (was "Ten Pills and Fifteen"): level two before dawn on the elder's three, the split post (D10), the head's twenty, level three by midnight; all tracking files; rule 57, gate 36; M-28; F34; SARA thirtieth session.
+
 ## 2026-12-03 — Qin Yan's news given its weight on day 1 (Sara; message 35, M-27)
 
 **Why:** his words: "awakened a Yellow first was surely all over Linshui City by now · So what about yan when this is Nan".
@@ -13,7 +18,7 @@
 
 **Why:** his word for the next chapter (B4). Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.
 **Canon read for it:** novel ch.3–5 in full (QQ abook); manhua ch.6 page by page for Qin Tian's look (C087, V-021; images deleted after viewing); C088 for the day's canon details.
-**Done:** `chapters/Chapter_02_Ten_Pills_and_Fifteen.md` (seven titled scenes, novel ch.3–5 whole); its notes (card, claims, looks, design notes, footer); `canon/SCENE_COVERAGE_002.md`; D05–D09 in the ledger; registry A2 and A4 paid, A5 (the meeting's share) and A6 (Prairie Fire Saber to entry) owed; W-TEA-JAR spent, W-PILL-POOL planted; S-08 discovered. O032 and O033 on the page: the head feels a breath steadier than a year at the level; fifteen pills refined with nothing lost, the seven lights unchanged, the second level days away (§2.7 point 4).
+**Done:** `chapters/Chapter_02_Ten_Pills_and_Twenty.md` (seven titled scenes, novel ch.3–5 whole); its notes (card, claims, looks, design notes, footer); `canon/SCENE_COVERAGE_002.md`; D05–D09 in the ledger; registry A2 and A4 paid, A5 (the meeting's share) and A6 (Prairie Fire Saber to entry) owed; W-TEA-JAR spent, W-PILL-POOL planted; S-08 discovered. O032 and O033 on the page: the head feels a breath steadier than a year at the level; fifteen pills refined with nothing lost, the seven lights unchanged, the second level days away (§2.7 point 4).
 **Synced:** STATUS, STORY, ARC_01, OC, OC_PANEL, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, BUTTERFLY_REGISTRY, CONTINUITY_NOTES, CHARACTER_STATS (Qin Yu's three pills corrected from "1"), CANON index, the logs.
 
 ## 2026-12-03 — Full absorption and the best foundation (Sara; message 33, O032, O033, M-26)

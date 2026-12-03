@@ -529,7 +529,7 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Read as:** his word for Chapter 02 (B4): day 1, through the full pipeline. Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.
 
-**Done:** `chapters/Chapter_02_Ten_Pills_and_Fifteen.md`, seven titled scenes, novel ch.3–5 on the page in full; the notes file; `canon/SCENE_COVERAGE_002.md`; C087 (Qin Tian's look, manhua ch.6), C088 (the day's canon details), V-021; D05–D09; the registry, the board, the continuity notes and every synced file moved to Chapter 02; `canon/CANON_ACCESS.md` brought up to date (abook, hetushu, kanman). His rulings on the page: full absorption (O032, fifteen pills, nothing lost) and the best foundation (O033, the head feels it); the seventh rank given its weight (rule 56: the head receives him, his share not less than Changkong's).
+**Done:** `chapters/Chapter_02_Ten_Pills_and_Twenty.md`, seven titled scenes, novel ch.3–5 on the page in full; the notes file; `canon/SCENE_COVERAGE_002.md`; C087 (Qin Tian's look, manhua ch.6), C088 (the day's canon details), V-021; D05–D09; the registry, the board, the continuity notes and every synced file moved to Chapter 02; `canon/CANON_ACCESS.md` brought up to date (abook, hetushu, kanman). His rulings on the page: full absorption (O032, fifteen pills, nothing lost) and the best foundation (O033, the head feels it); the seventh rank given its weight (rule 56: the head receives him, his share not less than Changkong's).
 
 ## 2026-12-03 — message 35 (verbatim)
 
@@ -540,3 +540,37 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Sara's reading:** a correction to Chapter 02 (M-27). He quotes Qin Nan's canon thought in U3: his fall is all over the city. Qin Yan's seventh rank and his breakthrough on the altar are bigger news by the canon's own measure (a fifth is "once in three years"), yet the chapter gave them two youths bowing in a lane.
 
 **Done:** U2: the news of the ceremony through the whole family and the city; the talk in the lanes ("Who has ever seen a seventh?"); main-line youths stand aside; servants call him young master; his father bowed to for the first time in sixteen years; disciples of both lines on the hall steps. U3: Xiao Qin tells Qin Nan what the manor is saying (the visible cause for "At the ceremony, I heard"); his thought sets the Shou boy's seven lights beside his own fall; his seventh light is "the same as the Shou boy's". U5: Elder Ying names the reading. Trimmed repeats elsewhere to keep the chapter under 6,000 words (rule 51); no canon beat cut. LESSONS F33.
+
+
+## 2026-12-03 — message 36 (verbatim)
+
+> This is the serious problem, for example yan parents around him when cultivating while nan,
+>
+> See difference and your mistakes,
+>
+> What the hell you even think coultivation speed of 7th grade martial soul and his natural telents and adaption telent with and pills
+>
+> There many places said day's passed , what he don't breakthrough, why don't he breakthrough with 3 pills already,
+>
+> Sara you need understand, learn and correct,
+>
+> And what about
+>
+> Biggest problem you don't even design his martial soul fully yet, learn and do
+>
+> Sara please do everything that you don't do this point, all' of my word's you note
+>
+> Like it's make like nothing yan having 7th grade martial soul, there is no naturally, there is no butterfly effects, there is too many problems and mistakes,
+>
+> You literally what are you doing, where natural
+
+**Sara's reading (SERIOUS; M-28):** five faults, each noted.
+1. **"yan parents around him when cultivating while nan … See difference":** Qin Nan cultivates alone; the draft had Qin Yan's parents around him while he cultivated. Read as: unnatural; he cultivates alone behind a shut door, as canon's cultivators do. (If he meant something else, Sara asks.)
+2. **Cultivation speed:** canon Qin Nan's God of War Soul at Yellow seventh "doubled" his speed and took him to level two in three days with no pill (novel ch.6). Qin Yan has a Yellow seventh, seven gifts, the Adaptation Talent and full absorption, and every pill goes into his body. He must be at least that fast and faster with pills (O034).
+3. **"why don't he breakthrough with 3 pills already":** the Second Elder's three pills plus a night's drawing finish level two. No "days passed" without a breakthrough unless a cause is on the page (rule 57).
+4. **"you don't even design his martial soul fully yet, learn and do":** `MARTIAL_SOUL.md` §5.5–§5.10 written from canon (O035).
+5. **"there is no naturally, there is no butterfly effects":** every day after the seventh carries its reactions with causes (O036).
+
+**Rule 57 (message 36):** Qin Yan's cultivation speed is at least canon Qin Nan's at every step and faster with pills; he never stalls at a level without a cause shown on the page. Gate 36.
+
+**Done:** `canon/CULTIVATION_PACE.md` (new; C089–C093 from novel ch.6, 7–9, 12, 19); `MARTIAL_SOUL.md` §5.5 speed and schedule, §5.6 sitting and moving form, §5.7 by level, §5.8 limits, costs, signs, §5.9 how others read it, §5.10 butterflies; O034–O036; `POWER_MODEL.md` §6 speed row. Chapter 02 reworked and renamed "Ten Pills and Twenty": level two before first light on the elder's three; the split post (D10); the head names the once-in-fifty-years seventh and orders twenty pills; Elder Ying says "the second level" aloud before Qin Nan; the Great Elder's men count the twenty; level three by midnight. Every tracking file synced; the jar (S-08) stays unspent.

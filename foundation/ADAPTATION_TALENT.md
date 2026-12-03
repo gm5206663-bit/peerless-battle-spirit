@@ -29,7 +29,7 @@ On the Canglan Continent, a person becomes a cultivator by awakening a martial s
 | Age | Qin Nan's age: sixteen at the Qin family awakening ceremony | USER + INFERENCE | O002, O003 |
 | World | Canglan Continent, Luohe Kingdom, Linshui City, the Qin family | CANON | C002, C004 |
 | Where the story leaves canon | the Linshui ceremony, after Qin Nan's reading | USER | O016 |
-| Now | end of Chapter 02 (draft): True Self Martial Spirit, Yellow seventh rank; Body Tempering level one, reached on the altar; fifteen pills' whole force fused into sinew and bone on day 1, the second level days away | USER + WORKING | O009, O028, O032, O033 |
+| Now | end of Chapter 02 (draft): True Self Martial Spirit, Yellow seventh rank; Body Tempering level one, reached on the altar; level two before dawn of day 1 and level three by its midnight, every pill fused whole (O034) | USER + WORKING | O009, O028, O032, O033 |
 | What he started with | the Talent; the Qin branch line; no special bloodline; his voice; his name; his family | USER | O007–O010, O014, O017 |
 
 ## 2. This world, and what the Talent does in it
@@ -255,7 +255,7 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 ## 8. How it grows from here (laws, never plot)
 
-- **Now (Body Tempering level one):** Body Tempering level two (sinew and bone) through cultivation and Body Tempering Pill; the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029).
+- **Now (Body Tempering level three):** level four (the organs) once about fifty pills' worth is in his hands (`MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029).
 - **What makes him grow:** cultivation, pills, fighting stronger people, teachers, the Xuanling Sect (C012), meeting pressure again, hardship.
 - **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch boy's purse.
 - **Further on:** his own martial skill (canon: Qin Nan made his own middle-grade martial skill at sixteen, C007); saber intent (canon: ch.158, 173); a grade change only by a cause like Gong Yang's.

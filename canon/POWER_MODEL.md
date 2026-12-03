@@ -51,6 +51,7 @@ What is held: it is from the remote past, it can devour pills and resources to g
 | Realm at entry | none before the ceremony; **Body Tempering level one on the altar** (USER, O028); the canon ladder applies from there | C002, O028 |
 | Growth | performance above grade by resonance and the Talent; a grade change only by a cause on the scale canon shows (Gong Yang, C080) | O013 |
 | Absorption and foundation | **every pill's whole force and all the spiritual energy he draws taken in and fused; every level the best foundation it can be** (USER, message 33); never more than a pill holds, never a skipped level; pills never raise his soul's grade | O032, O033 |
+| Speed | **at least canon Qin Nan's at every step, faster with pills; never a stall without a cause on the page** (USER, message 36); timetable in `canon/CULTIVATION_PACE.md`, schedule in `foundation/MARTIAL_SOUL.md` §5.5 | O034, C089–C093 |
 | Ceiling | none written, either way | — |
 | God of War Soul | never copied; suppression is real; he bears it a little better each time, never immune | O006 |
 

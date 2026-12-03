@@ -546,6 +546,10 @@
   {
    "pattern": "\\bmore of (it|the spiritual energy|each day's spiritual energy|the drawn spiritual energy) (stays|staying)\\b|\\bless of its force wasted\\b|\\bmade to go further by the Talent\\b|\\bhow much of it stays\\b|\\bsoon passes Qin Yan\\b",
    "reason": "overruled (message 33, O032, O033): all of every pill and of the spiritual energy is taken in and fused, and every level is the best foundation; his absorption is never 'a little better than normal'"
+  },
+  {
+   "pattern": "\\bthe second level (is |was )?(still )?days away\\b|\\bthe second level not yet reached\\b|\\bthe second level comes in days\\b|\\bthe second level was no longer far away\\b|\\bstill level one, the second\\b",
+   "reason": "overruled (message 36, O034, M-28): with pills in hand he breaks through; his speed is at least canon Qin Nan's and faster with pills; no stall without a cause on the page"
   }
  ],
  "canon_terms_files": [

@@ -9,12 +9,12 @@
 ## Who and where
 
 1. **Who:** Qin Yan (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
-2. **When:** end of Chapter 02, day 1, midnight, asleep in the Shou yard after refining fifteen pills (D08). He awakened after Qin Nan (USER, O016).
+2. **When:** end of Chapter 02, day 1, midnight, asleep in the Shou yard after refining the head's twenty pills (D08). He awakened after Qin Nan (USER, O016).
 3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
 
 ## Cultivation
 
-4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); sinew and bone not yet tempered, but the whole force of fifteen Body Tempering Pills is fused into them (Ch02 U7; USER, O032); the second level is days away. internal organs and blood not yet (C033).
+4. **Realm:** **Body Tempering level three** (level one reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); **Body Tempering level two** before first light of day 1 (a night's drawing and the Second Elder's three pills) and **level three** by midnight (the head's twenty): sinew and bone tempered, every pill fused whole, each level settled at once (Ch02 U2, U7; USER, O032, O033, O034). Internal organs (level four) and blood not yet (C033); level four waits on about fifty pills' worth (`MARTIAL_SOUL.md` §5.5).
 5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
 6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; his martial soul, his gifts and the Talent together; `ADAPTATION_TALENT.md` §2.8). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
 7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Received by the family head on day 1, who felt his breath and said it was steadier than a year at the level (D05). Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
@@ -22,12 +22,12 @@
 ## The Talent
 
 8. **What it works on now:** his body, his mind, and since the altar his martial soul, the spiritual energy it draws, each level of Body Tempering, pills and martial skill (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
-9. **What it leans toward now (unknown to him):** Body Tempering level two (sinew and bone), the fifteen pills' force already in place; Prairie Fire Saber to entry; the Scarlet Flame Saber toward his own hand (WORKING).
+9. **What it leans toward now (unknown to him):** Body Tempering level four (the organs) when about fifty pills' worth is in his hands; Prairie Fire Saber to entry; the Scarlet Flame Saber toward his own hand (WORKING).
 
 ## Body
 
 10. **Physique:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); Body Tempering level one since the altar.
-11. **Now:** healthy; asleep after three bowls of cold rice, hands that shook with hunger and every bone aching (the cost of fifteen pills, `ADAPTATION_TALENT.md` §2.8).
+11. **Now:** healthy; asleep after three bowls of cold rice, every bone aching (the cost of twenty pills, `MARTIAL_SOUL.md` §5.8).
 12. **Wounds:** none open. The demon-wolf bite on the left forearm healed in nine days at fifteen (S-05); thin pale lines remain (OC_HISTORY §5–§6).
 13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
 14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
@@ -43,7 +43,7 @@
 
 19. **Things:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not used); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe (OC_HISTORY §6).
 20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). His father's jar of twelve pills was opened for him on day 1 and is empty (S-08, D08).
-21. **Pills:** none left. Day 1: Qin Lu's ten returned at first light; the Second Elder's three and his father's twelve refined that night, fifteen in all, each giving its whole force, all of it fused, nothing lost (USER, O032; D08). His monthly share is held by the head for the family meeting: "not less than Changkong's" (D05; C076; `MARTIAL_SOUL.md` §7.2; registry A5).
+21. **Pills:** none left. Night of day 0: the Second Elder's three. Day 1: Qin Lu's ten returned at first light; the head's twenty on his own order, counted by the Great Elder's men, refined that night; each giving its whole force, all of it fused, nothing lost (USER, O032; D05, D08). The months after: the family meeting (registry A5). His father's twelve stay under the floor (S-08).
 22. **Debts:** bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). A promise: Elder Ying's, about the draw cut (PB-12).
 
 ## Mind and people
