@@ -677,3 +677,10 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** `ADAPTATION_TALENT.md` §0, §2.2 (fights row, pressure row), §2.4 point 4 (new), §2.7, §5.2, §6, §7, §9, §10; OC_STATUS_PANEL 18; OC_FOUNDATIONS; OPEN; MARTIAL_SOUL R7; NATURAL_TALENTS (combat instinct); QIN_YAN_COMPLETE_DESIGN; ARC_01; TECHNIQUES (Prairie Fire Saber at small success, day 8). Chapter 03: the wolf fight rewritten (pinned and bitten he goes cold, reads its pull, the soul comes out at once, the chain runs from four to six; small success in the fight). Chapter 01: by his third breath he stands up under the white tiger's pressure.
 
+## 2026-12-03 — message 43 (verbatim)
+
+> Next chapter
+
+**Sara's reading:** draft Chapter 04 through the HANDOFF §3 pipeline, with Qin Yan driving (rule 59) and every standing rule in force; decide the design myself (message 39).
+
+**Done:** Chapter 04 "The Drained Pool" (novel ch.9–11), unaccepted until his word. Qin Yan goes to Qin Hong's door, takes Changkong's answer (A3), leads the steward up the stream bed, and at the drained pool, attacked at the edge of death, reaches Body Tempering level five and a Yellow eighth rank martial soul; the joined cut lands. C097–C100, O043–O045 (WORKING), D22–D25, W-EIGHTH; `canon/SCENE_COVERAGE_004.md`.

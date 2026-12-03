@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — Chapter 04 "The Drained Pool" drafted (Sara; message 43)
+
+**Why:** his word: "Next chapter".
+**Plan (decided, not asked; message 39):** Qin Yan drives (rule 59): he goes to Qin Hong's door himself, because the hall would otherwise hear his name next to two dead boys at the family meeting that sets his share. Novel ch.9–11 carried whole in three short Qin Nan panels. The first rise of his martial soul, planned in ARC_01 for Chapters 04–05 "when his body's next wall and a fight at the edge come together", comes in Qin Hong's attack at the drained pool (O042, O043), with Body Tempering level five (O044) and the joined cut landing (O045). Changkong's answer (A3) paid in the lane. The chapter ends on a line (the last two ended on an image, F12).
+**Done:** `chapters/Chapter_04_The_Drained_Pool.md` and its notes; `canon/SCENE_COVERAGE_004.md`; C097–C100 and O043–O045 in `canon/facts.json`; D22–D25 in the ledger and §B; A3 paid; W-EIGHTH planted; the continuity header; ARC_01 row 04; the state files synced to Chapter 04.
+
 ## 2026-12-03 — He grows stronger under pressure, in fights and at the edge of death (Sara; message 42, M-35)
 
 **Why:** his words: "Well this was the mistake because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation, check and understand".

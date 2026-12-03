@@ -119,7 +119,7 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 | 2 | sinew and bone | **night of day 0, before first light of day 1** | one night of a seventh's draw, plus the Second Elder's three pills, all of it fused | about day 4, three days, no pills |
 | 3 | sinew and bone, further | **night of day 1** | the head's twenty pills, all fused | within days, before ch.8 |
 | 4 | the organs | **before dawn of day 5 (Ch03, D13)**, after three days and nights of drawing filled sinew and bone; the share waited on the family meeting, so the source was his father's twelve saved pills (S-08) | the organ wall kills the unlucky (C033); his grandfather died at it (O019). The best foundation (O033) means he goes in with nothing loose; he still needs the energy | about day 11, the spirit pool (out on day 7; two days at the waterfall, two of fighting) |
-| 5 | all of it again, one step higher | after 4, on the pills he can get | | within half a month |
+| 5 | all of it again, one step higher | **day 13 (Ch04, D24, O044)**: a week of drawing at a seventh's rate filled the organs; the wall gave at the edge of death in Qin Hong's attack at the drained pool, and his martial soul rose to a Yellow eighth rank martial soul in the same fight (O043) | the edge of death (O042) | within half a month |
 
 **Stalls.** He stops only for a cause: no pills left and the day's drawing already spent on a harder level; no time to sit (a fight, a journey, the meeting); a wound; the organ wall. When he stops, the page says why.
 

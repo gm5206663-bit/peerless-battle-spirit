@@ -131,7 +131,7 @@ Every row is a part of him. Each says what the Talent does there, what it needs,
 
 **Arc 1 (WORKING, planned from his line; `foundation/ARC_01.md`).**
 - **Already on the page:** the awakening (level one on the altar; comprehension one step higher; Ch01); full absorption, the best foundation (Ch02–03); **the first great wall** (level four, dawn of day 5): the shadows gone from under his eyes, his face leaner and sharper, his eyes clear and steady, still his own face and older than sixteen; his mother looks twice (Ch03, O041); **in the fight with the fourth-tier wolf, Prairie Fire Saber from entry to small success (O042)**; after it, the soul's lights brighter and the draw faster; Wood-Cleaving Saber at perfection running on into the draw cut (Ch03).
-- **The first rise**, Yellow eighth rank, in the span of Chapters 04–05, when the next wall of his body and a fight at the edge come together; the family sees eight yellow lights when it comes out.
+- **The first rise**, Yellow eighth rank: **on the page in Chapter 04** (day 13, the drained pool), when the next wall of his body (level five, O044) and a fight at the edge of death (Qin Hong's attack, O042) came together; Qin Hong and two guards of the roster saw eight yellow lights when it came out (O043); the family meeting hears it in Chapter 05.
 - **His own middle-grade saber martial skill**: Wood-Cleaving Saber joined with the draw cut, landing in a real fight; Elder Ying's promise and the pavilion's grading fall due (PB-12).
 - **Prairie Fire Saber** climbs its mastery; at its peak, later, it rises to high-grade in his hands.
 - **His gifts:** saber sense reaching the Scarlet Flame Saber (since the awakening) and, as it evolves, any edge; comprehension raised again at the next great wall; fire affinity's flame onto the saber in his own hand.
@@ -316,7 +316,7 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 ## 8. How it grows from here (laws, never plot)
 
-- **Now (Body Tempering level four):** level five on the pills he can get, the family meeting's share first (A5; `MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029); Wood-Cleaving Saber past perfection into his own skill; the first rise of his martial soul (§2.4).
+- **Now (Body Tempering level five since day 13, Chapter 04; a Yellow eighth rank martial soul):** level six on the pills he can get, the family meeting's share first (A5; `MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029); Wood-Cleaving Saber with the draw cut, landed in a real fight on day 13 (O045), written down and graded by the pavilion as his own skill (PB-12); the next rise of his martial soul (§2.4).
 - **What makes him grow, rise and evolve:** cultivation, pills, fighting stronger people, teachers, the Xuanling Sect (C012), meeting pressure again, hardship, his people at stake, his own want.
 - **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); each grade rise needs its cause on the page (§2.4); a sixteen-year-old branch-line disciple's purse.
 - **Further on:** his martial soul rising rank by rank as he outgrows it (§2.4, O037); his martial skills rising grade by grade at their peak, his own middle-grade saber martial skill first (O038; canon: Qin Nan made his own at sixteen, C007); saber intent (canon: ch.158, 173).

@@ -2,7 +2,7 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 03 -->
+<!-- SYNC: Chapter 04 -->
 
 ## Ledger
 
@@ -13,6 +13,8 @@
 | Qin Tian | Qin Yan | first audience (Ch02): feels his second level the day after awakening, hears of the split post, orders him twenty pills that day; hears the boy ask whether he has seen his son, and passes the question on | WORKING (D05, D07) | the meeting; the Great Elder's line | D05 |
 | Qin Nan | Qin Yan | the tea answered (Ch02): he drank it cold; on floor two, "The tea was good"; knows Qin Yan asked after him. Day 7 (Ch03): passes the practice ground on his way to the Longhu, sees Prairie Fire roll, refuses company ("Alone"; the God of War Soul is his secret); thirty-eight still owed | WORKING (D07, D09, D14) | bout thirty-eight; the God of War Soul stays his secret | D07, D09 |
 | Qin Xiao | Qin Yan | fear spoken aloud (Ch02): "The whole family is crawling to the steward's brat today". Dead in the Longhu by Qin Nan's fist (Ch03, ch.8); Qin Yu's last thought counted Qin Yan's seventh (D15) | WORKING (D06, D15) | Qin Hong's suspicion (PB-15, S-09) | D06 |
+| Qin Hong | Qin Yan | from suspicion to a debt (Ch04): Qin Yan comes to his door and leads him up the stream bed; at the drained pool he attacks and is stopped by a Yellow eighth rank martial soul and a burned arm; "Then who?"; has the gate book write "Found by Qin Yan" and will tell the hall all of it | WORKING (D23, D24, D25) | the family meeting; S-09 | D25 |
+| Qin Changkong | Qin Yan | his answer to the altar steps (Ch04): the missing brothers and the family meeting, "the first part of it" | WORKING (D22) | the family meeting (ch.12–16) | D22 |
 | Qin Lu | Qin Yan | the Great Elder's offer on day 4 (Ch03): ten pills a month, his son's company, a girl of his house; refused with the counted twenty and the Ledger Winter bow: "The Shou house doesn't bow twice"; Qin Lu: "The meeting will remember too" | WORKING (D12) | the family meeting (A5) | D12 |
 | Qin Shou | Qin Yan | the jar (Ch03): gives the twelve saved pills on day 4's night, with his father's death at the fourth level; goes back to his own room and shuts the door | WORKING (D13) | the meeting; his fear of each level | D13 |
 | Elder Ying | Qin Yan | lets him onto floor two on day 1, surprised aloud at a second level the day after awakening | WORKING (D09) | his learning of Prairie Fire Saber | D09 |

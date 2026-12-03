@@ -69,3 +69,20 @@ CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATH
 CANON BEATS (novel ch.6–8, in order): three days at doubled speed to level two · the council hall: one thousand, five hundred, the tea, five months, the fifteen given up, the Innate shout · skin and flesh, sinew and bone, organs, blood; level three three days later; "cultivation alone is not enough"; the Longhu and its name · the black iron saber and five days of rations · the waterfall; two days; the soul comes out by itself; the flash; the cut stays open · the Striped Tiger halved; small success · two days of fighting; the demon ape; badly wounded · the spirit pool · the brothers' voices · Qin Xiao killed by Collapsing Fist · the ice arrow at half strength · seven yellow lights; once in fifty years · Qin Yu kneels and is killed
 LEAVING (for Chapter 04): about day 11. Qin Nan at the spirit pool, Body Tempering level three, Startling Thunder Saber at small success, badly wounded and partly eased, Qin Xiao and Qin Yu dead; the pool not yet drawn (ch.9); the five hundred won, not delivered. Qin Yan in Linshui at Body Tempering level four since before dawn of day 5, the jar spent; Prairie Fire Saber at entry; the Great Elder's offer refused (W-GREAT-ELDER-NO); his share for the family meeting (A5). A3 owed by Ch04
 ```
+
+## Chapter 04 (draft, `Chapter_04_The_Drained_Pool.md`)
+
+```
+CANON ANCHOR: novel ch.9–11 (W-01, read in full message 43), from the spirit pool drawn dry to the palm print and home as the meeting opens; the opening of ch.12 (Changkong's look and level); C028, C033, C059, C091, C096, C097, C098, C099, C100
+TIMELINE: day 11 (evening) to day 13 (dusk); Qin Nan home before dawn of day 14, the morning the family meeting opens
+LOCATION: the Longhu Mountains (the spirit pool; the Fang cave; the stream bed; the drained pool); the Qin compound (the Shou yard; the lane; Qin Hong's courtyard); the north gate
+ACTIVE CHARACTER STATE (entering):
+- Qin Nan: at the spirit pool, Body Tempering level three, badly wounded and partly eased; Qin Xiao and Qin Yu dead at his feet; Startling Thunder Saber at small success; the God of War Soul Yellow seventh rank (secret, C024)
+- Qin Yan: back first through the north gate on the evening of day 11; Body Tempering level four since dawn of day 5; Prairie Fire Saber at small success; Wood-Cleaving Saber at perfection, the draw cut running out of it; his martial soul a Yellow seventh rank martial soul, brighter since the wolf (O037); left forearm torn and bound; two pills in the jar, ten to go
+- Qin Hong: at the guardhouse; heard from Qin Yan that Qin Yu drew on him; his sons out since day 8
+- Qin Shou and Lin Su: the jar spent; Qin Lu's threat to the accounts
+- Changkong: Body Tempering level three (novel ch.12); owes Qin Yan an answer (A3)
+CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO; debts owed A3 by Ch04, A5 by Ch05
+CANON BEATS (novel ch.9–11, in order): the pool, a third to the wounds, the rest to the organs over three double-hours, level four · Collapsing Fist's hidden force; sharper senses · the five hundred need time; he stays to hone · the Fang family and the rumour · Fang Xue, three guards, the old map, the broken cave · Mist Grass · "Kneel and apologise" · three souls joined, one cut · her brother's Yellow sixth rank martial soul; "who would know?" · twenty-odd pills and the map · the palm print, the Martial King's will, a day of will-tempering, man and saber as one · home as the meeting opens
+LEAVING (for Chapter 05): dusk of day 13. Qin Nan on his way home, Body Tempering level four, man and saber first stepped into, twenty-odd pills of Fang Xue's. Qin Yan at the north gate: Body Tempering level five, a Yellow eighth rank martial soul since the drained pool (seen by Qin Hong and two guards of the roster), a rib broken and the left shoulder pierced; Qin Hong will tell the family meeting all of it; A5 owed by Ch05
+```

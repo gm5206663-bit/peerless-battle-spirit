@@ -90,6 +90,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/SCENE_COVERAGE_001.md` | beat-by-beat coverage behind Chapter 01. One per chapter |
 | `canon/SCENE_COVERAGE_002.md` | beat-by-beat coverage behind Chapter 02 (novel ch.3–5) |
 | `canon/SCENE_COVERAGE_003.md` | beat-by-beat coverage behind Chapter 03 (novel ch.6–8) |
+| `canon/SCENE_COVERAGE_004.md` | beat-by-beat coverage behind Chapter 04 (novel ch.9–11) |
 | `canon/CANON_AUDIT_2026-12-03.md` | the dated founding canon audit (a record) |
 | `canon/episodes.json` | the donghua episode map, checked by `tools/index_eps.py` |
 | `canon/EPISODES.md` | the readable episode guide and arc mapping, with what has been viewed |

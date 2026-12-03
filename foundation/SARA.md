@@ -397,6 +397,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-seventh session)
+
+- **Read:** his message 43, "Next chapter".
+- **Decided, not asked (message 39):** Chapter 04 from Qin Yan's line: he goes to Qin Hong himself; Changkong's answer (A3) in the lane; the stream bed; the drained pool, where the first rise of his martial soul comes as ARC_01 planned, at the edge of death, with level five (O042–O045); the gate book. Novel ch.9–11 whole in three short Qin Nan panels.
+- **Done:** `chapters/Chapter_04_The_Drained_Pool.md` (eight titled scenes, Qin Yan's panels 73%), notes, SCENE_COVERAGE_004, C097–C100, O043–O045, D22–D25, the state files synced; every gate green, selftest clean.
+- **Owed to him:** his reading of Chapters 01–04.
+
 ### 2026-12-03 (thirty-sixth session)
 
 - **Read:** his message 42: because of the Talent, everything of his and his martial soul, he naturally grows stronger under pressure, in fighting and in life-and-death danger.

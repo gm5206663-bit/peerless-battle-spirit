@@ -1479,6 +1479,79 @@
    "status": "authored",
    "authority": "USER",
    "ruling": "USER-CONFIRMED 2026-12-03 message 42: \"because of adaption telent and others All things and his martial soul he naturally go stronger in under pressure and fighting and life and death situation\". WORKING within it: the during/after/edge-of-death law, Prairie Fire Saber to small success in the wolf fight (Ch03), the Ch01 tiger breath."
+  },
+  {
+   "id": "C097",
+   "claim": "Novel ch.9: Qin Nan sits in the spirit pool with the God of War Soul standing behind him and draws its spiritual energy; with about a third of it he heals the hidden wounds from the demon ape (his face turns rosy, the pallor between his brows gone); with the rest, in three double-hours, he tempers his organs, the pool drawn dry, and breaks through to Body Tempering level four with dull drum-like bursts. Organ tempering is dangerous: a rogue cultivator of Linshui once burst his body doing it. At level four his Collapsing Fist carries inner force, a low-grade skill at a middle grade's power; his sight and hearing sharpen so that he catches any stir within about twenty metres. He stays to hone himself, kills fourth-tier and even fifth-tier demon beasts, and wonders whether the God of War Soul raises comprehension.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "canon",
+   "note": "Novel ch.9–11 read in full from the saved QQ abook text (work_tmp/nov), message 43."
+  },
+  {
+   "id": "C098",
+   "claim": "Novel ch.9–10: in the Longhu, Qin Nan comes on Fang Xue, the Fang head's youngest daughter (white fur cape, ice-blue long skirt), with three middle-aged guards at Body Tempering level three, all Yellow first rank, hunting treasure on an old map she bought; it has led only to a broken stone cave. One guard's martial soul, Mist Grass, senses everything within about ten metres and finds him. She calls him a waste and demands he kneel and apologise; when he refuses she orders his limbs broken and his dantian smashed. He lets out a fourth level's momentum; the three guards' souls and strikes join into one; one Startling Thunder cut kills all three.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "foundation/CAST.md",
+   "status": "canon",
+   "note": "Novel ch.9–11 read in full from the saved QQ abook text (work_tmp/nov), message 43."
+  },
+  {
+   "id": "C099",
+   "claim": "Novel ch.11: Fang Xue begs, then threatens: her father, and her brother Fang Rulong, who she says awakened a Yellow sixth rank martial soul (Qin Nan notes the Fang family never announced it, though a sixth appears once in ten years in Linshui). 'This is the Longhu Mountains; if I kill you, who would know?' He kills her, takes twenty-odd Body Tempering Pills and the old map from her waist.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "foundation/CAST.md",
+   "status": "canon",
+   "note": "Novel ch.9–11 read in full from the saved QQ abook text (work_tmp/nov), message 43."
+  },
+  {
+   "id": "C100",
+   "claim": "Novel ch.11: in the cave from the map, fifteen-odd feet deep, a five-fingered palm print sunk in the rock gives off cold; the God of War Soul rises from his back by itself and shields him as a Martial King's will bursts out of the print. He sits before it a whole day, tempering his will; then Startling Thunder Saber cuts a deep gash in the rock and he has first entered the state of man and saber as one. He has been five days in the Longhu and goes home; that day the Qin family's monthly family meeting opens.",
+   "class": "P",
+   "witness": "W-01",
+   "grade": "verified",
+   "owner": "foundation/TECHNIQUES.md",
+   "status": "canon",
+   "note": "Novel ch.9–11 read in full from the saved QQ abook text (work_tmp/nov), message 43."
+  },
+  {
+   "id": "O043",
+   "claim": "Qin Yan's martial soul rises to Yellow eighth rank on day 13 at the drained spirit pool, in Qin Hong's attack: the next wall of his body (Body Tempering level five, broken in the fight) and a fight at the edge of death come together (O037, O042). When it comes out, eight yellow lights rise and the figure stands taller. Seen by Qin Hong and two guards of the roster.",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "foundation/MARTIAL_SOUL.md",
+   "status": "authored",
+   "authority": "WORKING",
+   "ruling": "OPEN-05 (power law delegated, message 5) within USER O037 (message 40) and O042 (message 42); the cause chain and the timing are WORKING (message 39: \"you should understand yourself\")."
+  },
+  {
+   "id": "O044",
+   "claim": "Qin Yan reaches Body Tempering level five on day 13, in the fight at the spirit pool: seven nights of drawing at a seventh's rate, all fused, had filled his organs; at the edge of death the wall gives (drum-like bursts inside him).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "canon/CULTIVATION_PACE.md",
+   "status": "authored",
+   "authority": "WORKING",
+   "ruling": "OPEN-05 (power law delegated, message 5) within USER O037 (message 40) and O042 (message 42); the cause chain and the timing are WORKING (message 39: \"you should understand yourself\")."
+  },
+  {
+   "id": "O045",
+   "claim": "Qin Yan's joined cut (Wood-Cleaving Saber's downward cut running on, the wrist turned over, his draw cut rising from a reversed grip) lands for the first time in a real fight on day 13, against Qin Hong's spear: his own saber movement, not yet graded by the pavilion (O038; PB-12).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "provisional",
+   "owner": "foundation/TECHNIQUES.md",
+   "status": "authored",
+   "authority": "WORKING",
+   "ruling": "OPEN-05 (power law delegated, message 5) within USER O037 (message 40) and O042 (message 42); the cause chain and the timing are WORKING (message 39: \"you should understand yourself\")."
   }
  ],
  "authored_facts": []
