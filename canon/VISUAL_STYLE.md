@@ -96,6 +96,8 @@ A giant red-armoured warrior behind him. The armour has gold trim, a horned and 
 
 ## 5 · What is still owed (P-003)
 
+**Searched again 2026-12-03 (message 26):** Bilibili, iQIYI, Baike and image search for 3D episode 1 frames of the ceremony. Found only key art and later-episode stills (V-016: Qin Nan with the silver crown piece; ep.166 thumbnail). Episode 1's ceremony, the altar light, Changkong's 3D look and branch dress are still unseen in the donghua. Chapter 01 therefore describes the ceremony from the novel's own words and the manhua's ch.1–2 pages (V-012, V-013, V-015, V-019, V-020), Qin Nan's crown piece from the donghua (V-016), and Qin Yan and his soul from their designs (V-017, V-018). Every description is tied to its row in `visual_registry.json` reviews.
+
 **Done 2026-12-03 (message 11):** manhua chapters 1–5 viewed page by page, 164 pages (`canon/MANHUA_COVERAGE_CH1-5.md`, V-007 to V-013, V-015); donghua stills (V-014). Places seen in the manhua: the awakening platform, Qin Nan's courtyard and gatehouse, the pavilion and its second floor (V-012).
 
 - **Donghua episodes 1–3 as frames**: no episode frame was reachable (stills only, episode unverified). Still unseen in the donghua: the ceremony hall, the altar light, the Qin compound, branch and servant dress, the Elders' dress, Changkong's 3D look.

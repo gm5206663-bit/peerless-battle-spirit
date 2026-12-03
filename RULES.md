@@ -39,6 +39,7 @@ A chapter is never "done" because a tool printed green. Green is a claim about t
 | 27 | **Canon opening (rule 49, M-16):** a chapter opens the way the canon opens (world rule, place, time, or the canon event and cast); Qin Yan enters inside the scene and is never named in the first 60 words. **Scene titles (rule 48):** every scene opens with a `## ` title | `lint_prose.py` (OPENING), `pov_check.py` (TITLE) |
 | 28 | **The whole canon span on the page (M-17):** every `retained` canon beat in the chapter's coverage file is lived in the chapter (one of its C### rows is CLAIMed; never "off the page"). The canon protagonist's own beats are staged in borrowed canon panels when Qin Yan is not there (WRITING §6.3). The chapter's designed life (history, family, the Tally) is used, not left in the files | `coverage_check.py` (ONPAGE) |
 | 29 | **The chapter file is the reader's text only (rule 50, M-18):** title and titled scenes. No `<!-- -->` comment, card, footer, row ID or SPECTATOR line. The card, the claims (each anchored to its exact words in its scene) and the footer live in `chapters/notes/<stem>.notes.md` | `claim_gate.py` (CLEAN, NOTES, ANCHOR) |
+| 30 | **Everything shown is described from its source look (rule 51, M-19):** each place, person, soul and object in `config.visual_subjects` that a chapter shows has a `met` review tying its description to a V-row (donghua first, manhua where the donghua is unseen; an original design for authored things) | `visual_desk.py` (SEEN) |
 
 ## 2 · The pass (one chapter)
 

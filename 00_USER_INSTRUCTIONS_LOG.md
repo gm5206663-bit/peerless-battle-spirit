@@ -384,3 +384,19 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Rule 50 (USER):** the chapter file holds the reader's text only: the title and the titled scenes. The card, the claims and the footer live in `chapters/notes/<stem>.notes.md`. Enforced by `claim_gate.py` CLEAN, NOTES and ANCHOR; `RULES.md` gate 29; `WRITING.md` §1.
 
 **Done:** all 13 claim comments and the card and footer removed from `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`. They now sit in `chapters/notes/Chapter_01_Thirty_Seven_to_Nothing.notes.md`, each claim tied to its exact words in its scene. The prose words are unchanged.
+
+---
+
+## 2026-12-03 — message 26
+
+> "Suddenly a tiger's roar came out of him?
+>
+> This is the problem , you don't deserving things fully, how i know how Big and others All things, you should use manuha donghua about this both,
+>
+> I want you to properly describe naturally everything"
+
+**Sara's reading:** the chapter names things without showing them. A reader cannot see how big the tiger is, what it looks like, what the altar, the hall, the people, the saber and the soul look like. Use both the manhua and the donghua for looks, and describe everything fully and naturally (still canon-plain, rule 47). "Describing" (he wrote "deserving").
+
+**Rule 51 (USER):** every place, person, soul and object a chapter shows is described plainly and fully from its source look: donghua first, manhua where the donghua is unseen, the novel's own words always; authored things from their designs. Each is tied to its V-row (`visual_desk.py` SEEN; `RULES.md` gate 30; `WRITING.md` §1). Band widened to 1,800–6,000.
+
+**Done:** Chapter 01 redescribed throughout (5,542 words): the Qin hall, the square and the altar with sizes; the crowd's dress; the elders; Changkong; the white tiger (size, colour, eyes, teeth, the five gold rings, the pressure); Qin Nan with the donghua's silver crown piece; the Red Flame Blade (size, steel, guard, flame, script); the pillar of light; Qin Yan and his friends; the spirit with his face and the Scarlet Flame Saber; Qin Nan's courtyard and the sacrifice from the manhua; the teahouse street; the Shou yard; Lin Su; the dark gatehouse. Fixed: the Great Elder is an old, ruddy man in gold (novel ch.6), not "big with a heavy face". The donghua episode 1 frames were searched again and are still not reachable; recorded in `canon/VISUAL_STYLE.md` §5.

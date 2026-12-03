@@ -12,6 +12,10 @@ Registry: canon/visual_registry.json
           'not_established'; original_au carries NO url (an original is never passed off as a frame)
   SEQ     a donghua_sequence names a locator (episode + time); no invented timestamps
   REVIEW  a review quote occurs verbatim in that chapter; its ref exists
+  SEEN    every subject in config 'visual_subjects' that a chapter shows (a probe in its
+          prose) has at least one 'met' review for that chapter citing one of the subject's
+          V-rows: the place, person or soul is described from its source look, not named
+          bare (rule 51, M-19: "Suddenly a tiger's roar came out of him?")
   MEDIA   no image/video files anywhere in the project tree (references are text only;
           pictures live on Drive, never in the workshop: USER rule 36, M-13)
 Also writes canon/VISUAL_REVIEW.md with --write.
@@ -67,6 +71,15 @@ def run():
             rep.bad(f"REVIEW quote not found verbatim in {v.get('chapter')}: {v.get('quote', '')[:40]}")
         if v.get("ref") not in ids:
             rep.bad(f"REVIEW cites unknown reference {v.get('ref')}")
+    subjects = C.config().get("visual_subjects", [])
+    for ch in C.chapters(include_skeletons=False):
+        met = {v.get("ref") for v in reg.get("reviews", []) if v.get("chapter") == ch.name and v.get("verdict") == "met"}
+        for sj in subjects:
+            if any(pr in ch.prose for pr in sj.get("probes", [])):
+                if not met & set(sj.get("refs", [])):
+                    rep.bad(f"SEEN {ch.name} shows {sj.get('name')} but no 'met' review ties its description to {', '.join(sj.get('refs', []))} (rule 51)")
+                else:
+                    rep.ok(f"SEEN {ch.name}: {sj.get('name')}")
     for p in C.root().rglob("*"):
         if p.suffix.lower() in MEDIA and ".git" not in p.parts:
             rep.bad(f"MEDIA {p.relative_to(C.root())} — references are text; delete media after inspection")

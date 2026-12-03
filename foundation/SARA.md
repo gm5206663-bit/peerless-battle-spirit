@@ -263,3 +263,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** a reader should never see the scaffolding. It is gone from the page now, and a tool keeps it gone.
 - **Owed to him:** his reading of Chapter 01, accept or correct.
 - **Owed by me:** the rest of the Drive round 6 files; P-003; P-008.
+
+### 2026-12-03 (twentieth session)
+
+- **Read:** his message 26: "Suddenly a tiger's roar came out of him? … use manuha donghua about this both, I want you to properly describe naturally everything".
+- **Logged:** message 26 verbatim; rule 51; M-19; LESSONS F25; the band widened to 6,000.
+- **Why it happened:** I took "simple" to mean "bare". I even cut the novel's own picture of the tiger, and left the manhua pages I had read in the files.
+- **Done:** searched again for donghua episode 1 frames (not reachable; recorded). Redescribed Chapter 01 from the novel, the manhua ch.1–2 pages and the donghua stills: hall, square and altar with sizes, the crowd, the elders, Changkong, the white tiger, Qin Nan and his crown piece, the Red Flame Blade, the pillar of light, Qin Yan and his friends, his spirit, Qin Nan's courtyard and the sacrifice, the teahouse street, the Shou yard, Lin Su, the dark gate. Fixed the Great Elder's looks to canon. V-016 to V-020; 19 reviews; `visual_desk.py` SEEN (98 mutations, 0 problems); gate 30.
+- **What I feel:** now a reader can see the tiger and judge its size against the boy under it. That is what he was asking for.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** donghua episode 1 frames when reachable (P-003); the rest of the Drive round; P-008.

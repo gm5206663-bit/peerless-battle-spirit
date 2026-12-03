@@ -225,7 +225,7 @@
  "style": {
   "words_band": [
    1800,
-   4500
+   6000
   ],
   "camera_words": [
    "cut to",
@@ -339,5 +339,127 @@
    "pattern": "\\bthe way (a|an) (man|woman|boy|girl|dog|bird) \\w+s\\b",
    "reason": "literary comparison (rule 47, F21)"
   }
- ]
+ ],
+ "visual_subjects": [
+  {
+   "name": "the Qin hall and square",
+   "probes": [
+    "main hall",
+    "great square"
+   ],
+   "refs": [
+    "V-012",
+    "V-015"
+   ]
+  },
+  {
+   "name": "the black altar",
+   "probes": [
+    "altar"
+   ],
+   "refs": [
+    "V-012",
+    "V-015"
+   ]
+  },
+  {
+   "name": "the clan youths and elders",
+   "probes": [
+    "Second Elder",
+    "branch families"
+   ],
+   "refs": [
+    "V-013"
+   ]
+  },
+  {
+   "name": "Qin Changkong",
+   "probes": [
+    "Changkong"
+   ],
+   "refs": [
+    "V-008"
+   ]
+  },
+  {
+   "name": "Changkong's white tiger",
+   "probes": [
+    "white tiger"
+   ],
+   "refs": [
+    "V-015"
+   ]
+  },
+  {
+   "name": "Qin Nan",
+   "probes": [
+    "Qin Nan"
+   ],
+   "refs": [
+    "V-006",
+    "V-007",
+    "V-014",
+    "V-016"
+   ]
+  },
+  {
+   "name": "the Red Flame Blade",
+   "probes": [
+    "Red Flame Blade"
+   ],
+   "refs": [
+    "V-015",
+    "V-020"
+   ]
+  },
+  {
+   "name": "Qin Yan",
+   "probes": [
+    "Qin Yan"
+   ],
+   "refs": [
+    "V-017"
+   ]
+  },
+  {
+   "name": "the True Self Martial Spirit",
+   "probes": [
+    "seven rings",
+    "Yellow seventh"
+   ],
+   "refs": [
+    "V-018"
+   ]
+  },
+  {
+   "name": "Qin Nan's courtyard and gate",
+   "probes": [
+    "his own courtyard",
+    "young master's lit gate"
+   ],
+   "refs": [
+    "V-012"
+   ]
+  },
+  {
+   "name": "the sacrifice",
+   "probes": [
+    "Soul Offering Art",
+    "献魂术"
+   ],
+   "refs": [
+    "V-020"
+   ]
+  },
+  {
+   "name": "Linshui's streets and teahouses",
+   "probes": [
+    "teahouse"
+   ],
+   "refs": [
+    "V-019"
+   ]
+  }
+ ],
+ "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one."
 }

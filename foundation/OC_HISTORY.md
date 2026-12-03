@@ -81,7 +81,7 @@ Qin Nan's column is canon (C007, C008, C011, C024, C031). Qin Yan's column is WO
 
 ## §3 · Home, routine, calendar
 
-**The Shou yard** (WORKING). It is a narrow three-room courtyard on the east wall by the outer storehouses, sharing a well with two other branch households. Herb racks line the roof edge. Off the ledger room is Lin Su's herb room, which smells bitter in every season. Qin Yan's room is a box with two saber hooks. In the yard corner stands a wooden post scarred by eight years of cuts. The main line's courtyards are a ten-minute walk and a world away.
+**The Shou yard** (WORKING). It is a narrow three-room courtyard on the east wall by the outer storehouses, sharing a well with two other branch households. Herb racks line the roof edge. Off the ledger room is Lin Su's herb room, which smells bitter in every season. Qin Yan's room is a box with two saber hooks. In the yard corner stands a wooden post scarred by eight years of cuts. The main line's courtyards are a short walk away, and no branch boy goes there without a reason.
 
 **A day at fifteen–sixteen**
 

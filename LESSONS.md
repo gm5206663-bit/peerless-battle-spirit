@@ -143,6 +143,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F22 | Open each chapter the way the canon opens its chapters (world, place, time, the canon event); the OC enters inside the scene, never in the first line. When studying a source's style, study its openings too | PBS M-16 (message 23: "chapter should never start with yan") | `lint_prose.py` OPENING; `WRITING.md` §6.7 |
 | F23 | A chapter carries its whole canon span on the page: every canon beat it covers is lived, and the canon protagonist's own scenes are staged from his panel when the OC is not there. Do not summarise canon away, and do not leave the designed life in the files | PBS M-17 (message 24: "it too much lacking") | `coverage_check.py` ONPAGE; `RULES.md` gate 28 |
 | F24 | The chapter file is for the reader. Every workshop mark (comment, tag, card, footer, row ID) lives in a separate notes file, even when a renderer would hide it. He reads raw files | PBS M-18 (message 25) | `claim_gate.py` CLEAN / NOTES / ANCHOR; `RULES.md` gate 29 |
+| F25 | Plain is not bare. Canon-plain prose still shows every place, person and soul: size, shape, colour, clothes, what it does to the watchers. Take the look from the donghua, then the manhua, and keep the novel's own pictures | PBS M-19 (message 26) | `visual_desk.py` SEEN; `RULES.md` gate 30 |
 
 ## G · State, sync and records
 
