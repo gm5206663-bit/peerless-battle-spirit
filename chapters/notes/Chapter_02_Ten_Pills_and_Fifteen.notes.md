@@ -22,7 +22,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U1 · fact=C025 · "They stopped only when there were six."
 - U1 · fact=C088 · "In those three double-hours, he had broken straight through to the first level of Body Tempering."
 - U1 · fact=C024 · "The God of War Soul had come to him in a mysterious way"
-- U2 · fact=C034 · "Soon after, Tie San came to the gate in his black clothes."
+- U2 · fact=C034 · "Tie San came to the gate in his black clothes."
 - U2 · fact=C087 · "He wore a long blue over-robe with gold borders and a darker blue pattern of clouds"
 - U2 · fact=C027 · "He was the only man in the Qin family who had reached the Innate realm."
 - U2 · fact=C076 · "The family has a share for a Yellow fifth."
@@ -108,10 +108,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "beside the scarred post" · foundation/OC_HISTORY.md §1
 - "The figure rose behind him in seven yellow lights, his own shape with the Scarlet Flame Saber in its hand." · V-018
 - "gathered around him as a thin white mist" · novel ch.3 gathered into a faint white mist; foundation/ADAPTATION_TALENT.md §2.8 (the canon's signs stay the same)
+- "Seven yellow lights, and the first level of Body Tempering on the altar itself!" · V-018; chapters/Chapter_01_Thirty_Seven_to_Nothing.md (the reading and the breakthrough, D02, D04); foundation/MARTIAL_SOUL.md §7.2 (the city's talk)
+- "Seven yellow lights, and the first level of Body Tempering on the altar." · V-018; chapters/Chapter_01_Thirty_Seven_to_Nothing.md (D02, D04)
+- "Seven yellow lights." · V-018 (Qin Nan hears of the reading from Xiao Qin; he left the square before it)
 - "the seven yellow lights stayed seven" · V-018; foundation/ADAPTATION_TALENT.md §2.8 (pills never raise his soul's grade)
 
 ## Design notes (why each new thing happens)
 
+- **The city's talk on day 1 (message 35, M-27).** The canon's Qin Nan thinks his fall is "all over Linshui City" (novel ch.3). The same night carried Qin Yan's seven lights and his breakthrough on the altar (Ch01, D02, D04), bigger news by the canon's own measure (a fifth is "once in three years", C005; `MARTIAL_SOUL.md` §7.2). So the lanes talk of him, main-line youths stand aside, his father is bowed to, and disciples of both lines stand on the hall steps (the canon's crowd flocking to Changkong's fifth, ch.1). Xiao Qin, who brings the provision and the tea, tells Qin Nan what the manor is saying: that is how Qin Nan knows of the reading at the pavilion. His seventh light is "the same as the Shou boy's": a fact, not a ranking (O011).
 - **Qin Lu's bottle goes back at first light** because Qin Yan said so on day 0 ("Send it back tomorrow", Ch01). The servant's line, "the Great Elder's door stays open", keeps A1 (the offer) owed for Chapter 03.
 - **The audience (D05).** The head summoned them on day 0 (Ch01 U5). He feels Qin Yan's breath with a hand on his shoulder: he is the only Innate, and Tie San told him the night before (O033 on the page: steadier than a man a year at the level). The share: the storeroom has a scale up to a Yellow fifth (C076) and none above, so the share is held until the family meeting (C027: shares are settled there); the head promises not less than the Great Elder's son's. Qin Shou, keeper of the outer accounts, names the pool (C026), and the head cuts him off: the strain on the pool is now spoken in the head's own hall, ahead of the 500 (C028). Qin Yan's question, "Has the family head seen him since?", comes from his voice (loyal, bold) and from Ch01's lesson that nobody walked out with Qin Nan; it does not cause Qin Tian's visit, whose canon cause (the smashed gate) stays.
 - **The jar answered (D07; registry A2).** Xiao Qin carries it in with the tray, because it stands on the step of the gate she comes through. She knows Lin Su's tea because Lin Su treated her mother's lung fever (PB-02, CAST §9.10). Qin Nan connects the Shou yard with the shout he heard at the gate (Ch01). He drinks it cold while forcing himself calm. In the pavilion he says "The tea was good"; Qin Tian passes on Qin Yan's question. Nothing of the God of War Soul moves: it stays his secret (C024).

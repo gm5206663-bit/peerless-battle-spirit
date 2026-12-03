@@ -354,3 +354,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Owed to him:** his reading of Chapters 01 and 02.
 - **Owed by me:** P-003 (a donghua frame); P-008; the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; WORKSHOP_SYNC; the old MARTIAL_SOUL Drive duplicate.
 
+### 2026-12-03 (twenty-ninth session)
+
+- **Read:** his message 35: "awakened a Yellow first was surely all over Linshui City by now · So what about yan when this is Nan".
+- **Logged:** message 35 verbatim; M-27; LESSONS F33.
+- **Why it was needed:** I let the canon line measure Qin Nan's news and gave Qin Yan's larger news two bows in a lane. Rule 56 again, from another side.
+- **Done:** Chapter 02 U2, U3 and U5 as logged; the notes; the chapter still under 6,000 words with no canon beat cut.
+- **What I feel:** every canon line about Qin Nan is a ruler. I hold it up to Qin Yan now, every time.
+- **Owed to him:** his reading of Chapters 01 and 02.
+

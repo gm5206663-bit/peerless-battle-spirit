@@ -530,3 +530,13 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** his word for Chapter 02 (B4): day 1, through the full pipeline. Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.
 
 **Done:** `chapters/Chapter_02_Ten_Pills_and_Fifteen.md`, seven titled scenes, novel ch.3–5 on the page in full; the notes file; `canon/SCENE_COVERAGE_002.md`; C087 (Qin Tian's look, manhua ch.6), C088 (the day's canon details), V-021; D05–D09; the registry, the board, the continuity notes and every synced file moved to Chapter 02; `canon/CANON_ACCESS.md` brought up to date (abook, hetushu, kanman). His rulings on the page: full absorption (O032, fifteen pills, nothing lost) and the best foundation (O033, the head feels it); the seventh rank given its weight (rule 56: the head receives him, his share not less than Changkong's).
+
+## 2026-12-03 — message 35 (verbatim)
+
+> awakened a Yellow first was surely all over Linshui City by now
+>
+> So what about yan when this is Nan
+
+**Sara's reading:** a correction to Chapter 02 (M-27). He quotes Qin Nan's canon thought in U3: his fall is all over the city. Qin Yan's seventh rank and his breakthrough on the altar are bigger news by the canon's own measure (a fifth is "once in three years"), yet the chapter gave them two youths bowing in a lane.
+
+**Done:** U2: the news of the ceremony through the whole family and the city; the talk in the lanes ("Who has ever seen a seventh?"); main-line youths stand aside; servants call him young master; his father bowed to for the first time in sixteen years; disciples of both lines on the hall steps. U3: Xiao Qin tells Qin Nan what the manor is saying (the visible cause for "At the ceremony, I heard"); his thought sets the Shou boy's seven lights beside his own fall; his seventh light is "the same as the Shou boy's". U5: Elder Ying names the reading. Trimmed repeats elsewhere to keep the chapter under 6,000 words (rule 51); no canon beat cut. LESSONS F33.

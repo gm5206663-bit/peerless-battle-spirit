@@ -151,6 +151,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F30 | When he calls something wrong, find exactly what he pointed at: the thing, or the words used for it. Fix that and only that. If a correction could reach further, ask before cutting what he did not name | PBS M-24 (message 31) | `NATURAL_TALENTS.md` §3a; O030 |
 | F31 | Measure every OC rank, realm and feat against the canon's own parallel before writing it: how the canon reacts to a lesser version is the floor. A design that says "earthquake" must be checked on the page. A peak moment is never answered with a quip, and life never goes back to normal without a cause | PBS M-25 (message 32) | `MARTIAL_SOUL.md` §7.2; `lint_prose.py` WEIGHT |
 | F32 | When he rules that the OC is "not like others", carry it all the way through: no "a little more", no "slightly better", and no fixed future where others pass him. Keep only the limits he has not lifted, and keep them named | PBS M-26 (message 33) | `ADAPTATION_TALENT.md` §2.8; HOUSE overruled wording |
+| F33 | When a canon line measures Qin Nan (his news, his fame, his fall, a crowd's reaction), write Qin Yan's matching measure on the same page, at least as large as the canon's parallel; and every character who knows of Qin Yan must have heard it from a visible cause | PBS M-27 (message 35) | `foundation/MARTIAL_SOUL.md` §7.2; Chapter 02 U2, U3 |
 
 ## G · State, sync and records
 

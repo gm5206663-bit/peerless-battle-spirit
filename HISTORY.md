@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-03 — Qin Yan's news given its weight on day 1 (Sara; message 35, M-27)
+
+**Why:** his words: "awakened a Yellow first was surely all over Linshui City by now · So what about yan when this is Nan".
+**Done:** Chapter 02 U2 (the city's talk, the lanes, the hall steps, his father bowed to), U3 (Xiao Qin tells Qin Nan; his thought and his seventh light set beside the Shou boy's), U5 (Elder Ying names the reading); notes; M-27; F33; SARA twenty-ninth session.
+
 ## 2026-12-03 — Chapter 02 drafted (Sara; message 34, "Next chapter")
 
 **Why:** his word for the next chapter (B4). Chapter 01 is still unaccepted; his reading of it is asked for, not waited on.

@@ -60,15 +60,27 @@ Qin Yan was at the scarred post in the corner of the Shou yard, running his sabe
 
 "Then they can leave it open," Qin Yan said. "We'll keep ours shut."
 
-Soon after, Tie San came to the gate in his black clothes.
+Tie San came to the gate in his black clothes.
 
 "The family head is waiting."
 
-He looked at Qin Yan a moment, then led the way.
+He led the way.
 
-In the lanes, people stopped to watch them go. Two branch youths bowed to Qin Yan as he passed. Yesterday morning they would not have moved out of his way.
+Overnight, what had happened at the ceremony had gone through the whole Qin family and out across Linshui City. In the lanes, people stopped what they were doing to watch them go.
 
-Tie San led them to the main hall, the tall hall of red and gold with the dark green tiled roof, and in under the plaque that read "Qin Manor".
+"That's him. The Shou boy."
+
+"Seven yellow lights, and the first level of Body Tempering on the altar itself!"
+
+"Linshui gets a Yellow fifth once in three years. Who has ever seen a seventh?"
+
+"The Great Elder's son was first genius for half a morning."
+
+Branch youths cupped their fists and bowed as he passed. Main-line youths who had called him the young master's whetstone for eight years stepped aside and said nothing. Servants who had never used his name called him young master.
+
+Qin Shou had walked these lanes with his eyes down for sixteen years. Today people bowed to him too. He did not know what to do with his hands.
+
+Tie San led them to the main hall, the tall hall of red and gold with the dark green tiled roof. Disciples of both lines stood on its steps to see him go in. Tie San took them in under the plaque that read "Qin Manor".
 
 The family head, Qin Tian, stood in the hall with his hands behind his back. He was a tall man. His long silver-white hair was swept back and hung loose behind him. He had thick white brows, a white moustache and a pointed white beard, and his face was stern and lined. His eyes were amber. He wore a long blue over-robe with gold borders and a darker blue pattern of clouds, over a white robe with a black crossed collar, and black boots.
 
@@ -83,8 +95,6 @@ Qin Tian looked at Qin Yan for a long time.
 Qin Yan stepped forward. Qin Tian put a hand on his shoulder and held it there for a few breaths.
 
 "Tie San told me last night that your breath was steady. I didn't believe him. One night at the first level of Body Tempering, and it sits steadier than a man who has stayed at that level for a year."
-
-He took his hand away. Behind him, Tie San said nothing.
 
 "Qin Lu sent you ten pills yesterday," Qin Tian said.
 
@@ -162,27 +172,29 @@ A maid came in through the red lattice door. It was Xiao Qin. Her dark hair was 
 
 In her other hand she held a jar.
 
-"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever."
+"This was on the step outside your gate, young master," she said, and held it out. She smelled it once. "It's Aunt Lin's tea, from the Shou yard. She gave my mother the same when my mother had the lung fever." "The whole manor is talking about the Shou boy this morning, young master. Seven yellow lights, and the first level of Body Tempering on the altar. They're calling him the first genius of the Qin family. The family head has called him to the main hall."
 
 Qin Nan took the jar. The Shou yard was the under-steward's house. The steward's son was the boy who had shouted across the square yesterday, "Thirty-seven to nothing, young master!"
 
+Seven yellow lights. He had beaten that boy thirty-seven times.
+
 He set the jar down beside him and said nothing.
 
-Then he remembered. Today was the day the family gave out cultivation resources. On this day every month, the Qin family gave its disciples resources to cultivate with.
+Then he remembered. Today the family gave out its monthly cultivation resources.
 
 He took the bottle, sent the maid away, and opened it. Then he froze.
 
-Ten small red pills lay inside. A thick, dense spiritual energy came from them.
+Ten small red pills lay inside.
 
-He knew these pills. They were Body Tempering Pills, made only for cultivating the Body Tempering realm.
+They were Body Tempering Pills, made only for the Body Tempering realm.
 
 Body Tempering Pills were extremely precious. An ordinary disciple might get only one to cultivate with. Qin Nan had ten.
 
 "Father…"
 
-His nose stung. The news that he had awakened a Yellow first was surely all over Linshui City by now. Overnight he had gone from genius to famous waste. The family elders would never give a waste this many pills. There was only one explanation. His father had forced them through and sent them himself.
+His nose stung. The news that he had awakened a Yellow first was surely all over Linshui City by now, and beside it the news of the Shou boy's seven lights. Overnight he had gone from genius to famous waste, and the city had a new first genius. The family elders would never give a waste this many pills. There was only one explanation. His father had forced them through and sent them himself.
 
-His father, Qin Tian, was the head of the Qin family. When the head gave out ten Body Tempering Pills, nobody dared to stop him. And though Qin Tian knew his son had become a waste, he had still sent ten. Qin Nan was still the son he loved most.
+His father knew his son had become a waste, and he had still sent ten. Qin Nan was still the son he loved most.
 
 "Father, I will never let you down… Now I'll use your pills to break through to the second level of Body Tempering in one go!"
 
@@ -212,7 +224,7 @@ From the tall human-shaped soul, a seventh yellow light suddenly burst out, and 
 
 "This is…"
 
-Shock spread over his face. Seven yellow lights meant a Yellow seventh. The God of War Soul had risen a whole rank.
+Shock spread over his face. Seven yellow lights meant a Yellow seventh. The God of War Soul had risen a whole rank. Seven, the same as the Shou boy's.
 
 "So… the God of War Soul can devour pills and raise its grade!"
 
@@ -226,7 +238,7 @@ A Heaven grade martial soul. He could not even begin to imagine how terrifying t
 
 He took several deep breaths and forced the storm in his heart down. Then he picked up the jar from the Shou yard and drank. The tea was cold and bitter.
 
-Even so, his face could not hide its excitement. Its first grade had been a Yellow sixth, and he had expected more. Now it could rise. That alone might make it stronger than the legendary Mystic or even Earth grade souls. Its potential had no end.
+Even so, his face could not hide its excitement. A martial soul that could rise had no end to its potential.
 
 ## The Broken Gate
 
@@ -256,7 +268,7 @@ The pride left Qin Xiao's face, and something cold took its place. "If you don't
 
 The long sword behind him began to fly. Its light flashed, cold and sharp.
 
-"Qin Xiao, it seems you really want to break with me," Qin Nan said calmly. He showed no fear at all. "I've already taken the pills. Go."
+"Qin Xiao, it seems you really want to break with me," Qin Nan said calmly. "I've already taken the pills. Go."
 
 He closed his eyes and sighed. He was angry, but he thought of their old friendship and could not bring himself to strike.
 
@@ -288,8 +300,6 @@ Qin Nan watched with a cold face. "Now tell me. Who is the waste?"
 
 Qin Xiao did not care about his pain at all. He scrambled out of the courtyard and did not dare look back once.
 
-The courtyard went quiet. Qin Nan stood still for a while and sighed. Then his heart settled.
-
 If someone respected him a foot, he respected them ten. For an ungrateful bully like Qin Xiao, he felt nothing left but pity. If Qin Xiao crossed him again and still had not changed, Qin Nan would not hold back.
 
 "It looks like I can't cultivate here today."
@@ -302,7 +312,7 @@ He looked at the broken gate and shook his head with a bitter smile. He did not 
 
 The Martial Skill Pavilion was a tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets. In the Qin family it was a forbidden place. No one could make noise there, and no one could fight there. Whoever broke the rule lost the right to enter it for life.
 
-The first floor held low-grade martial skills, the second middle-grade and the third high-grade. It was said that the fourth floor held a single ultimate martial skill, the treasure of the Qin family. Not even the Great Elder's son, with his Yellow fifth, had ever been allowed in. Nobody knew if the story was true.
+The first floor held low-grade martial skills, the second middle-grade and the third high-grade. It was said that the fourth floor held a single ultimate martial skill, the treasure of the Qin family. Not even the Great Elder's son, with his Yellow fifth, had ever been allowed in.
 
 When Qin Nan arrived, there was nobody around the pavilion at all. Usually it was crowded. But this was what he had expected. Only those at the first level of Body Tempering could go up to the second floor, and very few of the disciples who had just awakened could reach it within two days.
 
@@ -332,7 +342,7 @@ He turned. A youth stood not far away. He had silver hair tied in a high ponytai
 
 "I didn't expect you here," Qin Nan said flatly.
 
-This was Qin Yu, Qin Xiao's elder brother. He had awakened a Yellow fourth martial soul, the Frost Bow, and the family counted him a genius. He had just beaten the younger brother, and now he had met the elder.
+This was Qin Yu, Qin Xiao's elder brother. He had awakened a Yellow fourth martial soul, the Frost Bow, and the family counted him a genius.
 
 Qin Yu smiled mockingly. "I didn't expect it either. A waste with a mere Yellow first, and you've actually reached the first level of Body Tempering. It seems the ten pills the family head forced through for you worked very well."
 
@@ -396,7 +406,7 @@ He had always loved the saber, and this book was exactly what he wanted.
 
 By now there were a few more people in the pavilion, geniuses of the Qin family who had reached the first level of Body Tempering and had come to choose martial skills.
 
-From below came Elder Ying's voice again. "Qin Yan. Yesterday at the ceremony, I know. Go up."
+From below came Elder Ying's voice again. "Qin Yan. Seven lights, and the first level on the altar. I heard. Go up."
 
 Feet came up the stairs two at a time. Qin Yan stepped onto the second floor, tall and broad in the shoulder, his black hair tied up high with a plain cloth tie, and saw the yellowed book in Qin Nan's hand.
 
@@ -464,8 +474,6 @@ Qin Tian paused, then nodded. "Say it."
 
 Qin Nan chose his words carefully. "I know this is too much to ask, but I beg you to trust me… I need pills. A hundred Body Tempering Pills. If I could have two hundred, or even five hundred, that would be even better!"
 
-He watched his father closely.
-
 It was not just a hard request. It was outrageous. All the disciples of the Qin family together drew only about a hundred Body Tempering Pills a month, and he had asked for five hundred. And he was the first "waste" of the family now. If Qin Tian gave five hundred pills to a waste, even he would face huge pressure, and countless people would oppose him.
 
 But Qin Nan needed them because of the God of War Soul. It could devour pills and raise its grade. If he tried to gather pills himself, it would be a cup of water on a burning cart. Only his father could get him enough to raise the God of War Soul higher in one go.
@@ -508,11 +516,11 @@ That night he sat down cross-legged in the yard beside the scarred post. The fig
 
 He swallowed the first of the elder's three pills.
 
-A dense spiritual energy spread through him. The first level had tempered his skin and flesh. The second level tempered sinew and bone. He led the pill's force down into his sinew and bone, and all of it went in. None of it was lost. When the pill was gone, nothing of it was left in him that had not been fused into his body.
+A dense spiritual energy spread through him. The first level had tempered his skin and flesh. The second level tempered sinew and bone. He led the pill's force down into his sinew and bone, and all of it went in. None of it was lost.
 
 He swallowed the second, then the third. Then he began on his father's twelve.
 
-Each one went the same way. The whole of each pill went into his body and fused there. Behind him, the seven yellow lights stayed seven. The figure did not change. Everything the pills held went into him and into his cultivation.
+Each one went the same way. The whole of each pill went into his body and fused there. Behind him, the seven yellow lights stayed seven. The figure did not change.
 
 His mother came to the door twice and went away again. His father stood at the window of the ledger room and did not go to bed.
 
