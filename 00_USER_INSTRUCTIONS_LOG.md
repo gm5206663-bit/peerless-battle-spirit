@@ -692,3 +692,12 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Sara's reading:** draft Chapter 05 through the HANDOFF §3 pipeline, with Qin Yan driving (rule 59) and every standing rule in force; decide the design myself (message 39).
 
 **Done:** Chapter 05 "Wall-Grass" (novel ch.12–16), unaccepted until his word. Qin Hong tells the family meeting all of it; the Great Elder calls on Qin Yan to say the five hundred were his by right, and he walks up the red carpet and refuses, facing the hall; Qin Nan's doors, duel and wall-grass speech whole; the share set at twenty a month from next month (A5); his saber sense knows Startling Thunder's line as the cut across Qin Yu's back. C101–C105, O046–O047 (WORKING), D26–D28; `canon/SCENE_COVERAGE_005.md`.
+
+## 2026-12-03 — message 45 (verbatim)
+
+> Next chapter
+> Hey i advice you to check everything
+
+**Sara's reading:** before the next chapter, check every chapter, design file and the tools' own blind spots, and fix what is wrong; then draft Chapter 06 through the HANDOFF §3 pipeline with Qin Yan driving (rule 59) and every standing rule in force. A standing instruction: verify thoroughly, before and alongside each chapter.
+
+**Done:** gates and selftest rerun; a hand search of all chapters for message 38's manner where the gate cannot see (a grade standing alone for a martial soul in dialogue, a grade as a person, "most at the fifth"), fixed in Ch01, Ch02 and Ch05 (eleven lines); an invented "first day of the month" in Ch05 fixed; the same manner fixed in the design files (twenty-four places); two wire Planted values and one ledger Last paid corrected. Chapter 06 "A Cut Without a Name" (novel ch.17–20), unaccepted until his word: the strap changes Qin Yan's draw and Elder Ying grades it middle grade with the name blank; he takes Changkong's palm on the rib to be written in as the thirtieth; he stands behind the head at dawn; the Fang mark him. C106–C109, O048–O051 (WORKING), D29–D32; `canon/SCENE_COVERAGE_006.md`.

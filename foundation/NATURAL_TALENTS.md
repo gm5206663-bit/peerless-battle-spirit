@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's natural gifts: what a natural gift is in the world of Peerless Battle Spirit, the gifts canon itself names, the seven he has and why, what each one was before his awakening and what it became after, and how each shows on the page. He delegated the design (message 6, OPEN-14). The set is WORKING (O029, replacing O012): his to override.**
 
-<!-- SYNC: Chapter 05 -->
+<!-- SYNC: Chapter 06 -->
 
 > **The author, 2026-12-03 (message 5):** "… and also natural telents file and others many"
 >
@@ -152,7 +152,7 @@ His words: "In everything natural telents also … not just grow, evolve and upg
 | saber sense | reads more sabers, faster | reaches the Scarlet Flame Saber (the awakening), then any edge, then the line of a blade before it moves | fights against blades | he is out of reach before the cut starts |
 | combat instinct | answers sooner with every fight | evolves fastest in fights and at the edge of death (O042): in danger he goes cold and reads the opponent's next move before it comes; an opponent fought twice is read better the second time | every fight, every loss, every danger survived | he is already moving; Ch03, pinned by the wolf, he knew which way it would pull before it pulled |
 
-**On the page so far (Chapter 05).** Saber sense first reached another man's blade outside a fight on day 14 (O047). The cause: Qin Nan's Startling Thunder at the first glimpse of man and saber as one puts a man's will into the black iron saber, so the blade hums of itself (ch.15); saber sense already reached the Scarlet Flame Saber in his own soul's hand, a blade that is part of a man, and so it caught this one for one heartbeat and knew the line of its cut before it landed. A first touch, not a settled step: he cannot call it, and it told him nothing but a line. It warned him of nothing (§3b) and it named no secret (S-01).
+**On the page so far (Chapter 06).** The strap on his arm changed his draw in two days (comprehension under a wound, O042, O048), and on dawn of day 19 his saber sense felt Qin Nan's black iron saber lie heavy and still after saber intent (C109): still the edge only, never the soul. **Chapter 05.** Saber sense first reached another man's blade outside a fight on day 14 (O047). The cause: Qin Nan's Startling Thunder at the first glimpse of man and saber as one puts a man's will into the black iron saber, so the blade hums of itself (ch.15); saber sense already reached the Scarlet Flame Saber in his own soul's hand, a blade that is part of a man, and so it caught this one for one heartbeat and knew the line of its cut before it landed. A first touch, not a settled step: he cannot call it, and it told him nothing but a line. It warned him of nothing (§3b) and it named no secret (S-01).
 
 **New gifts (brought forth).** A gift he did not have can come forth only from causes he really lived, never from the sky (his doctrine §25). The book does not choose one in advance; each is opened by a fight, a wall or a teacher on the page, recorded here and in `OC_FOUNDATIONS.md` before it shows. Never born martial fanatic (§2), never a sense written for the watcher voice (§6).
 

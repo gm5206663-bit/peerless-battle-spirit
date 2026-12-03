@@ -119,7 +119,7 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 | 2 | sinew and bone | **night of day 0, before first light of day 1** | one night of a seventh's draw, plus the Second Elder's three pills, all of it fused | about day 4, three days, no pills |
 | 3 | sinew and bone, further | **night of day 1** | the head's twenty pills, all fused | within days, before ch.8 |
 | 4 | the organs | **before dawn of day 5 (Ch03, D13)**, after three days and nights of drawing filled sinew and bone; the share waited on the family meeting, so the source was his father's twelve saved pills (S-08) | the organ wall kills the unlucky (C033); his grandfather died at it (O019). The best foundation (O033) means he goes in with nothing loose; he still needs the energy | about day 11, the spirit pool (out on day 7; two days at the waterfall, two of fighting) |
-| 5 | all of it again, one step higher | **day 13 (Ch04, D24, O044)**: a week of drawing at a seventh's rate filled the organs; the wall gave at the edge of death in Qin Hong's attack at the drained pool, and his martial soul rose to a Yellow eighth rank martial soul in the same fight (O043) | the edge of death (O042) | within half a month |
+| 5 | all of it again, one step higher | **day 13 (Ch04, D24, O044)**: a week of drawing at the rate of a Yellow seventh rank martial soul filled the organs; the wall gave at the edge of death in Qin Hong's attack at the drained pool, and his martial soul rose to a Yellow eighth rank martial soul in the same fight (O043) | the edge of death (O042) | within half a month |
 
 **Stalls.** He stops only for a cause: no pills left and the day's drawing already spent on a harder level; no time to sit (a fight, a journey, the meeting); a wound; the organ wall. When he stops, the page says why.
 
@@ -150,7 +150,7 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 
 | Who | What they see | What they think |
 |---|---|---|
-| The family head (Innate) | a hand on his shoulder: the level and how steady it is | "as steady as if held for a year"; the once-in-fifty-years seventh in his own family (C090) |
+| The family head (Innate) | a hand on his shoulder: the level and how steady it is | "as steady as if held for a year"; the once-in-fifty-years Yellow seventh rank martial soul in his own family (C090) |
 | Elder Ying | the breath of a second level the day after awakening | says it aloud, twice surprised |
 | Tie San | the split post | reports it to the head |
 | Disciples and the city | the news | "a seventh" explains everything; the Talent stays unnamed (§8) |
@@ -160,9 +160,9 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 
 Each one has its cause; each is at least canon size (rule 56):
 1. **The head's twenty pills** on day 1 (he gives a Yellow seventh rank what Changkong gets with favour, C076) → the Great Elder's men count them at the storeroom → the meeting's fight over the pool is sharper (C026, C028).
-2. **Level two the day after awakening** → Elder Ying, the head and the disciples know a seventh is climbing faster than anyone has seen; Changkong's level three in ten-odd days (C093) is no longer the family's best pace.
+2. **Level two the day after awakening** → Elder Ying, the head and the disciples know a Yellow seventh rank martial soul is climbing faster than anyone has seen; Changkong's level three in ten-odd days (C093) is no longer the family's best pace.
 3. **Level three on day 1's night** → he goes into the family meeting (novel ch.6) at level three while Changkong is still below it: the Great Elder's argument that the pills should go to his son loses its ground.
-4. **The pool strained** → Qin Nan's 500 (C028) now stands beside a seventh who already draws twenty: the head's cost at the meeting is larger, never smaller.
+4. **The pool strained** → Qin Nan's 500 (C028) now stands beside a Yellow seventh rank martial soul who already draws twenty: the head's cost at the meeting is larger, never smaller.
 
 ## 6. How the parts of him fit together
 
@@ -184,7 +184,7 @@ In Linshui a Yellow fifth rank is a top genius, "once in three years" (C005). **
 | Order | Effect |
 |---|---|
 | 1st (the hall) | the hall's verdict flips in seconds. Qin Changkong's Yellow fifth rank martial soul (C005) stops being the day's peak |
-| 2nd (the family, days) | the pill pool is fixed at about a hundred a month (C026), so every pill a seventh rank gets is someone else's, and the head's 500 for a first rank (C028) now has a living comparison. The Great Elder's line, which presses the head's line (C019) and failed to break Qin Shou in the Ledger Winter (PB-03), now faces a branch-line seventh rank. Qin Tian gains a second asset on the very day Qin Nan falls in the city's eyes (C009). Both lines court the OC, and his loyalty decides where he stands |
+| 2nd (the family, days) | the pill pool is fixed at about a hundred a month (C026), so every pill a Yellow seventh rank martial soul gets is someone else's, and the head's 500 for a first rank (C028) now has a living comparison. The Great Elder's line, which presses the head's line (C019) and failed to break Qin Shou in the Ledger Winter (PB-03), now faces a Yellow seventh rank martial soul from a branch line. Qin Tian gains a second asset on the very day Qin Nan falls in the city's eyes (C009). Both lines court the OC, and his loyalty decides where he stands |
 | 3rd (the city, weeks) | the Xuanling selection (C012) has a new candidate. The Fang family takes notice |
 | 4th (the road) | Qin Changkong's enmity sharpens early. Qin Nan's arc keeps every canon cause, but the room he rises in has changed |
 
@@ -234,7 +234,7 @@ His words (message 32): "qin yan awakening 7th grade is like joke, like he go ba
 - **Never a separate voice.** It is him, so it never speaks, warns or chooses.
 - **Shown through action and through others' eyes.** Seven rays are counted aloud by the presiding elder, as canon counts five (C005). The rays are yellow; cyan and gold belong to higher grades (C080).
 - **One soul, always.** Nothing on the page lets a reader or a character count the Talent as a second soul (C082).
-- **The Talent stays unnamed.** The spirit's above-grade strength is seen as "a seventh rank that fights like a higher one", and everyone explains it wrongly.
+- **The Talent stays unnamed.** The spirit's above-grade strength is seen as "a Yellow seventh rank martial soul that fights like a higher one", and everyone explains it wrongly.
 - **Costs are real** (R6). Gains persist.
 
 ## 9. Rows

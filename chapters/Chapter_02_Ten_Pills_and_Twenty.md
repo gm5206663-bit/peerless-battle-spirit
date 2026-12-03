@@ -76,7 +76,7 @@ Overnight, what had happened at the ceremony had gone through the whole Qin fami
 
 "A Yellow seventh rank martial soul, and the first level of Body Tempering on the altar itself!"
 
-"A Yellow fifth rank martial soul appears in Linshui once in three years. Who has ever seen a Yellow seventh rank?"
+"A Yellow fifth rank martial soul appears in Linshui once in three years. Who has ever seen a Yellow seventh rank martial soul?"
 
 Branch youths cupped their fists and bowed as he passed. Main-line youths who had called him the young master's whetstone for eight years stepped aside and said nothing. Servants who had never used his name called him young master.
 
@@ -112,7 +112,7 @@ Qin Shou opened his mouth. Qin Yan answered first.
 
 "Yan," his father said quietly.
 
-Qin Tian's face did not change. "Today the storeroom gives out this month's provision. The family has a share for a Yellow fifth rank martial soul. It has never had a share for a Yellow seventh rank. You will draw twenty today, on my order. The family meeting will settle what comes after."
+Qin Tian's face did not change. "Today the storeroom gives out this month's provision. The family has a share for a Yellow fifth rank martial soul. It has never had a share for a Yellow seventh rank martial soul. You will draw twenty today, on my order. The family meeting will settle what comes after."
 
 Qin Shou's face went pale. He kept the outer accounts.
 
@@ -216,7 +216,7 @@ Qin Yan let go and stepped back. The sword soul sank away. Qin Xiao slid halfway
 
 He walked on. Behind him Qin Xiao spat on the paving.
 
-"Fine. You're the seventh. There's still one in this house who's lower than me."
+"Fine. Keep your Yellow seventh rank martial soul. There's still one in this house who's lower than me."
 
 Qin Yan did not turn round. Only at the corner did he understand which way Qin Xiao's feet had gone. Toward the young master's courtyard.
 

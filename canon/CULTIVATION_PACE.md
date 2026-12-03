@@ -41,7 +41,7 @@ Qin Yan is held to the canon's fastest climber, and never below him:
 
 1. **His engine is at least Qin Nan's.** A Yellow seventh rank from the altar, so the same draw as the God of War Soul at seventh (C089), and none of it lost (O032).
 2. **His pills are not swallowed by his soul.** Qin Nan's ten went to the God of War Soul (C025) and he climbed on drawn energy alone. Every pill Qin Yan takes goes into his body whole (O032). So with pills he climbs faster than Qin Nan's three days.
-3. **What a pill is worth, from canon:** Qin Nan expected ten pills to carry him from level one to level two "in one go" (ch.3, C088). Fifty pills' worth took him from level three to four (ch.9). With full absorption, three pills on top of a seventh's night of drawing finish level two; twenty more finish level three. Level four is organs and kills the unlucky (C033), and needs about fifty pills' worth (the pool's measure).
+3. **What a pill is worth, from canon:** Qin Nan expected ten pills to carry him from level one to level two "in one go" (ch.3, C088). Fifty pills' worth took him from level three to four (ch.9). With full absorption, three pills on top of a night of drawing with a Yellow seventh rank martial soul finish level two; twenty more finish level three. Level four is organs and kills the unlucky (C033), and needs about fifty pills' worth (the pool's measure).
 4. **No stall without a cause.** If a page holds him at a level, the cause is on the page: no pills, no time to sit, a wound, the organ wall at level four. "Days passed and he did not break through" is never written without one.
 
 The schedule this gives is in `foundation/MARTIAL_SOUL.md` §5.5.

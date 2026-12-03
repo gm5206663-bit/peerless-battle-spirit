@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
-<!-- SYNC: Chapter 05 -->
+<!-- SYNC: Chapter 06 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 >
@@ -88,7 +88,9 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-Live from Chapter 05 (draft): day 14, the family meeting. His level five and his Yellow eighth rank martial soul are known to the whole council hall through Qin Hong (not shown there); he refused the Great Elder's call to say the five hundred were his by right, facing the hall from the foot of the head's seat; his share is set at twenty a month from next month (O046); his saber sense reached another man's blade outside a fight and knew Startling Thunder's line as the cut across Qin Yu's back (O047; a suspicion only). Rib broken, shoulder scabbed, arm strapped.
+Live from Chapter 06 (draft): dawn of day 19, the Fang family's practice ground, before the lots. He forbade his father to bow again; left the jar's two pills in the jar; the strap changed his draw (from above, down then rising) and Elder Ying graded it a middle-grade saber martial skill of his own making, name left blank until it lands on someone who has watched it start (O048); he took Changkong's full palm on the rib without moving his feet and made Qin Lu write him in as the thirtieth (O050); at dawn he crossed the practice ground and stood behind the family head before Qin Nan came; Fang Li named him at the gate (O051). Level five, full to the brim; no breakthrough, four nights of drawing went to the wounds (O049). Shoulder closed, rib knit and aching. He chose not to name Qin Nan to Qin Hong on one heartbeat of saber sense: he will ask with a saber at bout thirty-eight.
+
+Earlier, from Chapter 05 (draft): day 14, the family meeting. His level five and his Yellow eighth rank martial soul are known to the whole council hall through Qin Hong (not shown there); he refused the Great Elder's call to say the five hundred were his by right, facing the hall from the foot of the head's seat; his share is set at twenty a month from next month (O046); his saber sense reached another man's blade outside a fight and knew Startling Thunder's line as the cut across Qin Yu's back (O047; a suspicion only). Rib broken, shoulder scabbed, arm strapped.
 
 Earlier, from Chapter 04 (draft): Body Tempering level five on day 13, at the edge of death in Qin Hong's attack at the drained pool (O044); his martial soul a Yellow eighth rank martial soul since that fight, the figure taller, its face his own (O043); the joined cut landed in a real fight (O045); a rib broken and the left shoulder pierced, bound; the forearm healed to a pink line in three days. Seen by Qin Hong and two guards of the roster; the family meeting opens on day 14.
 

@@ -11,7 +11,7 @@ Chapter 03 is drafted (2026-12-03, message 37) and rebuilt with Qin Yan driving 
 | Three days at doubled speed; the God of War Soul behind him; level two; ten levels, each harder | retained | novel Ch.6 | read | C089 |
 | The council hall: Qin Tian in the head's seat; the Great Elder who never looks at him; the Second and Third Elders behind | retained | novel Ch.6 | read | C094; looks from manhua ch.7 (V-022, V-023) |
 | One thousand pills; the tea sprayed; "Have you lost your mind?"; five hundred as a step back | retained | novel Ch.6 | read | C094, C028 |
-| The Great Elder names the head's twenty for the seventh; the Second Elder asks where the seventh's share would come from; the head leaves it to the family meeting | altered | Chapter 03 U1 (design) | read | D11; O036; C076 |
+| The Great Elder names the head's twenty for the seventh; the Second Elder asks where the share for a Yellow seventh rank martial soul would come from; the head leaves it to the family meeting | altered | Chapter 03 U1 (design) | read | D11; O036; C076 |
 | His son gets ten a month; five months of every disciple's resources; the ten last time let pass; the Third Elder agrees | retained | novel Ch.6 | read | C028, C076 |
 | The head's fifteen a month given up for good; the Innate shout; the elders afraid; the only Innate | retained | novel Ch.6 | read | C028, C027 |
 | Qin Lu's offer to the Shou yard, refused; Qin Lu's answer is the accounts | altered | Chapter 03 U3 (design) | read | D12; PB-11 |

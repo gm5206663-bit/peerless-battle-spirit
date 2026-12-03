@@ -2,7 +2,7 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 05 -->
+<!-- SYNC: Chapter 06 -->
 
 Learned from the Soul Land manifest: a chapter goes wrong when its writer starts from the last chapter instead of from the whole board. The board is short on purpose; everything on it points to the file that owns it.
 
@@ -39,17 +39,17 @@ A wire is a planted thread the story owes a payoff: a hidden joy, a grudge, a pr
 |---|---|---|---|---|
 | W-QN-JOY · Qin Nan's hidden joy at a "trash" soul | ALIVE | canon Ch.1 (C009) | Ch02 | who could notice it: `foundation/KNOWLEDGE.md` S-01 |
 | W-FORECAST · the Martial King forecast against the reading | ALIVE | canon (C011) | Ch01 | the height of his fall |
-| W-SECT-CLOCK · the Xuanling selection | ALIVE | canon (C012) | Ch05 | the Great Elder's news in the hall (C103): Changkong chosen in advance, the selection on day 19; no Qin disciple has ever entered |
-| W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | Ch05 | the council hall: the five hundred and the seventh's twenty in one quarrel (D11) |
-| W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | design (O017) | Ch05 | Qin Yan's wound; the push |
-| W-SEVEN-RAYS · what a branch-line seventh rank does to the family | ALIVE | design (O009, `MARTIAL_SOUL.md` §7) | Ch05 | both lines court him on day 0; first genius of the Qin family; the head's summons (§7.2) |
+| W-SECT-CLOCK · the Xuanling selection | ALIVE | canon (C012) | Ch06 | the Great Elder's news in the hall (C103): Changkong chosen in advance, the selection on day 19; no Qin disciple has ever entered; Ch06: the selection on day 19 at the Fang; thirty a side, lots, five to round two (C108); Bai Heng early at the Fang (C106) |
+| W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | Ch06 | the council hall: the five hundred and the twenty for a Yellow seventh rank martial soul in one quarrel (D11); Ch06: Qin Lu keeps the thirtieth place in the Great Elder's hand (D30); every elder and steward stands with the Great Elder at dawn |
+| W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | Ch01 (D02; O017) | Ch06 | Qin Yan's wound; the push; Ch06: "No more bowing"; at the gate Qin Shou nods to Qin Lu and does not bow (D32) |
+| W-SEVEN-RAYS · what a Yellow seventh rank martial soul from a branch line does to the family | ALIVE | Ch01 (O009; `MARTIAL_SOUL.md` §7) | Ch05 | both lines court him on day 0; first genius of the Qin family; the head's summons (§7.2) |
 | W-SABER-HAND · drawing the Scarlet Flame Saber into his own hand | RESTED | design (O008, `TECHNIQUES.md`) | — | an early technique to earn |
-| W-TALLY-38 · bout thirty-eight, owed since the ceremony ("Thirty-eight is still owed") | ALIVE | Ch01 (D01) | Ch05 | Qin Nan now fights with a changed soul; Qin Yan's body notices before his mind (PB-10); Ch05: "When your shoulder's closed" (D28) |
+| W-TALLY-38 · bout thirty-eight, owed since the ceremony ("Thirty-eight is still owed") | ALIVE | Ch01 (D01) | Ch06 | Qin Nan now fights with a changed soul; Qin Yan's body notices before his mind (PB-10); Ch05: "When your shoulder's closed" (D28); Ch06: "After the selection, then" |
 | W-TEA-JAR · Lin Su's jar on Qin Nan's step | SPENT | Ch01 (D03) | Ch02 | found by Xiao Qin, drunk cold, answered in the pavilion (D07) |
 | W-QIN-LU-BOW · Qin Lu's bow to Qin Shou across the court | SPENT | Ch01 (D02) | Ch03 | the offer came on day 4 and was refused (D12, registry A1 paid) |
 | W-GREAT-ELDER-NO · the Great Elder's offer refused to Qin Lu's face; "The meeting will remember too" | SPENT | Ch03 (D12) | Ch05 | the meeting remembered: the Great Elder called on him to say the pills were his by right; he refused again, facing the hall, and named the offer (D26) |
 | W-PILL-POOL · a Yellow seventh rank's share against a pool of about a hundred, the head's promise and the 500 in one month | SPENT | Ch02 (D05) | Ch05 | the meeting set it: twenty a month from next month (D27, A5 paid) |
-| W-EIGHTH · a Yellow eighth rank martial soul seen at the drained pool by a Great Elder's steward and two guards of the roster | ALIVE | Ch04 (D24, O043) | Ch05 | told to the whole hall on day 14 (D26), not shown there; Qin Hong tells the family meeting all of it (D25); the Great Elder hears it first; what a Yellow eighth rank does to the family, the Fang and the city (`MARTIAL_SOUL.md` §5.10) |
+| W-EIGHTH · a Yellow eighth rank martial soul seen at the drained pool by a Great Elder's steward and two guards of the roster | ALIVE | Ch04 (D24, O043) | Ch06 | told to the whole hall on day 14 (D26), not shown there; Qin Hong tells the family meeting all of it (D25); the Great Elder hears it first; what a Yellow eighth rank does to the family, the Fang and the city (`MARTIAL_SOUL.md` §5.10); Ch06: the roster (D30); Fang Li names him at the gate (D31) |
 
 Statuses: ALIVE (owed), SPENT (paid off, closed), RESTED (owed, deliberately held), DROPPED (closed by ruling; cite it).
 

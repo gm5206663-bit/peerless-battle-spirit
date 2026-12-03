@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-03 — Chapter 06 "A Cut Without a Name" drafted, and the check of everything before it (Sara; message 45)
+
+**Why:** his words: "Next chapter" and "Hey i advice you to check everything".
+**Check (before drafting):** all twenty-three layers and the selftest rerun; every chapter searched by hand for the manner of message 38 that the gate does not catch. Fixed in prose: a grade standing alone for a martial soul in dialogue (Ch01 "A Yellow seventh rank? You're dreaming."; Ch02 "Who has ever seen a Yellow seventh rank?", "a share for a Yellow seventh rank", "You're the seventh"; Ch05 "A Yellow eighth rank? In our Qin family?" and five lines found earlier this message), "most at the fifth" (Ch05), and an invented "first day of the month" (Ch05, twice). Canon's own bare forms, where the martial soul is already the subject ("the martial soul … would be Yellow fifth rank"), are kept, as the novel keeps them. The same manner fixed in the design files ("the seventh's twenty", "a seventh's rate", "a branch boy" and others; twenty-four places). PREWRITE_BOARD Planted for W-FATHER-BOW and W-SEVEN-RAYS set to Ch01; D25 Last paid set to Ch05.
+**Plan (decided, not asked; message 39):** novel ch.17–20 is Qin Nan's quiet climb (the eighth rank, the fifth level, saber intent), carried whole in two short panels. Qin Yan drives the five days around it toward the selection: no more bowing; the strap changes his draw and Elder Ying grades it (PB-12 in part); the Great Elder keeps the thirtieth place and Qin Yan takes Changkong's palm on the rib to win it; at dawn he stands behind the head; the Fang mark him. No breakthrough, with the cause on the page (O049).
+**Done:** `chapters/Chapter_06_A_Cut_Without_a_Name.md` and its notes; `canon/SCENE_COVERAGE_006.md`; C106–C109 and O048–O051 in `canon/facts.json`; D29–D32 in the ledger and §B; four visual reviews (V-008, V-016, V-017, V-022); the state files synced to Chapter 06.
+
 ## 2026-12-03 — Chapter 05 "Wall-Grass" drafted (Sara; message 44)
 
 **Why:** his word: "Next chapter".

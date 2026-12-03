@@ -64,9 +64,9 @@ A murmur went along the tables.
 
 For three breaths the hall was silent. Then it was not.
 
-Every head turned to the back wall at once. The stewards who had looked through Qin Yan on the first day of the month were all looking at him now, and their faces were changing as he watched: shock, then calculation, then warmth.
+Every head turned to the back wall at once. The stewards who had walked past Qin Yan in the yards all his life were all looking at him now, and their faces were changing as he watched: shock, then calculation, then warmth.
 
-"A Yellow eighth rank? In our Qin family?"
+"A Yellow eighth rank martial soul? In our Qin family?"
 
 "The fifth level, half a month after the ceremony!"
 
@@ -98,7 +98,7 @@ The words went through the hall like thunder.
 
 "Impeach me?" Qin Tian said into the silence. A faint smile came to his face. "Over this? Then let me see what power you have to do it, Great Elder."
 
-His true energy rose. It came off him in a flood, and every man in the hall felt it at once, a weight on the chest that made breathing hard. Qin Yan felt his ribs creak under it, and set his feet. He had stood under a sixth level's momentum yesterday at the edge of death. This was more, far more, and it was not aimed at him. He found he could breathe under it.
+His true energy rose. It came off him in a flood, and every man in the hall felt it at once, a weight on the chest that made breathing hard. Qin Yan felt his ribs creak under it, and set his feet. Yesterday, at the edge of death, he had stood under the momentum of a man at the sixth level of Body Tempering. This was more, far more, and it was not aimed at him. He found he could breathe under it.
 
 The Body Tempering realm tempered the body. The Innate realm drew in the spiritual energy of heaven and earth and turned it into a man's own true energy. Between them was a difference in kind.
 
@@ -114,7 +114,7 @@ The Xuanling Sect. One of the four great sects of the Luohe Kingdom, above the w
 
 "This time it comes early," the Great Elder said.
 
-Qin Yan watched the hall turn a second time in one morning. The warmth that had come his way drained off the stewards' faces and flowed toward Changkong, and Changkong stood in it like a man standing in sunlight. A Yellow eighth rank was a rumour from a steward's mouth. A Xuanling disciple was a door to the whole kingdom.
+Qin Yan watched the hall turn a second time in one morning. The warmth that had come his way drained off the stewards' faces and flowed toward Changkong, and Changkong stood in it like a man standing in sunlight. A Yellow eighth rank martial soul was a rumour from a steward's mouth. A Xuanling disciple was a door to the whole kingdom.
 
 Five days. Qin Yan put that away carefully, where he could find it again.
 
@@ -142,7 +142,7 @@ He walked slowly, because of the rib, past the stewards' tables and the three el
 
 The Great Elder's face did not change. His eyes did.
 
-"On the first day of the month," Qin Yan said, "the family head gave me twenty pills on his own word, while the Great Elder's men stood in the storeroom counting them. On the fourth day the Great Elder sent me an offer: ten a month, if my house would bow to his. I said no then. I'm saying it again in front of all of you." He looked along the tables. "I won't be the reason this hall throws out its family head. If the storeroom is short, set my share at nothing this month. I'll bring hides out of the Longhu until it isn't."
+"The day after my awakening," Qin Yan said, "the family head gave me twenty pills on his own word, while the Great Elder's men stood in the storeroom counting them. On the fourth day the Great Elder sent me an offer: ten a month, if my house would bow to his. I said no then. I'm saying it again in front of all of you." He looked along the tables. "I won't be the reason this hall throws out its family head. If the storeroom is short, set my share at nothing this month. I'll bring hides out of the Longhu until it isn't."
 
 Behind him he heard Qin Tian let out a breath.
 
@@ -204,7 +204,7 @@ Qin Nan took one step forward, and the momentum of the fourth level of Body Temp
 
 The stewards and the elders stared. Half a month after the ceremony, with a Yellow first rank martial soul, Qin Nan stood at the fourth level of Body Tempering.
 
-"Impossible!" the Great Elder shrieked. "A Yellow first rank piece of trash at the fourth level?"
+"Impossible!" the Great Elder shrieked. "Trash with a Yellow first rank martial soul, at the fourth level?"
 
 Qin Nan cupped his fists to his father. "Father, a few days ago I had a fortunate encounter while training in the Longhu Mountains, and my cultivation broke through. I hadn't had time to tell you."
 
@@ -236,13 +236,13 @@ Qin Tian's face was iron. If anything went wrong, he would step in with everythi
 
 Qin Nan slowly drew the black iron saber from his waist.
 
-"You won't release your martial soul?" Changkong licked his lips. "That Flame Blade of yours is Yellow first rank trash, but it's still better than that broken saber."
+"You won't release your martial soul?" Changkong licked his lips. "That Flame Blade of yours is only a Yellow first rank martial soul, trash, but with it you'd still be better off than with that broken saber."
 
 "Trash like you isn't worth my martial soul."
 
 Changkong shook with rage and sprang. The white tiger sprang with him, and the two of them came down on Qin Nan as one, claws tearing.
 
-Qin Nan's body went taut. A man who could do that could kill anyone at the fourth level of Body Tempering in one move, and most at the fifth. But it was not enough.
+Qin Nan's body went taut. A man who could do that could kill anyone at the fourth level of Body Tempering in one move, and most men at the fifth level. But it was not enough.
 
 He closed his eyes. The black iron saber began to tremble in his hand by itself and gave out a low hum.
 
@@ -324,7 +324,7 @@ For a moment neither of them said anything. Down at the bottom of the steps, Tie
 
 "Thirty-eight is still owed," Qin Yan said.
 
-"I know." Qin Nan looked at him, at the level that came off him now, the fifth, one above his own. Something moved behind his eyes and was put away. "When your shoulder's closed."
+"I know." Qin Nan looked at him, at the fifth level of Body Tempering that came off him now, one level above his own. Something moved behind his eyes and was put away. "When your shoulder's closed."
 
 He went on down the steps. The black iron saber swung at his hip, plain and unremarkable, and Qin Yan watched it go.
 

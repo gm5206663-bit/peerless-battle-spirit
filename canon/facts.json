@@ -353,7 +353,7 @@
       "grade": "provisional",
       "owner": "foundation/TECHNIQUES.md",
       "status": "canon",
-      "note": "Collapsing Fist is a first-floor, low-grade skill: a skill a branch boy could also hold."
+      "note": "Collapsing Fist is a first-floor, low-grade skill: a skill any branch-line disciple could also hold."
     },
     {
       "id": "C048",
@@ -1533,7 +1533,7 @@
     },
     {
       "id": "O044",
-      "claim": "Qin Yan reaches Body Tempering level five on day 13, in the fight at the spirit pool: seven nights of drawing at a seventh's rate, all fused, had filled his organs; at the edge of death the wall gives (drum-like bursts inside him).",
+      "claim": "Qin Yan reaches Body Tempering level five on day 13, in the fight at the spirit pool: seven nights of drawing at the rate of a Yellow seventh rank martial soul, all fused, had filled his organs; at the edge of death the wall gives (drum-like bursts inside him).",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -1624,6 +1624,90 @@
       "status": "authored",
       "authority": "WORKING",
       "ruling": "OPEN-05 (power law delegated, message 5) within USER O031 (message 31) and O039 (message 41); PB-10 (the body notices before the mind)."
+    },
+    {
+      "id": "C106",
+      "claim": "Novel ch.17: on the Qin practice ground Qin Hai (Yellow fourth rank martial soul, second only to Changkong) tells the disciples Changkong is impeaching Qin Tian and has been chosen in advance by the Xuanling Sect, which comes in five days; the disciples cheer, then a runner brings word that Qin Nan reached the fourth level and beat Changkong's strongest attack in one move, and they shiver. Tiebao calms Changkong: Bai Heng comes in five days. In a Fang secret room Fang Li (white tiger skin) hears from Fang Rulong that Bai Heng arrives in three days, not the five he told the Qin, leaving two days to arrange the plan; Fang Li wants the Qin wiped out clean because their Yellow fifth and fourth rank martial souls can grow; Rulong scorns Changkong and Qin Nan; Fang Xue is missing ('grows wilder').",
+      "class": "P",
+      "witness": "W-01",
+      "grade": "verified",
+      "owner": "foundation/ARC_01.md",
+      "status": "canon",
+      "note": "Novel ch.17–20 read in full from the QQ abook save (message 45)."
+    },
+    {
+      "id": "C107",
+      "claim": "Novel ch.18: in the head's yard Tie San ('Big Brother'/'Little Third'; Qin Nan calls him Third Uncle) apologises; Qin Tian says the seat is lost in five days and urges flight; Qin Nan refuses and keeps his suspicion of the Fang (Fang Rulong's unannounced Yellow sixth rank martial soul) to himself; servants and disciples fawn. That night he swallows the five hundred pills: 490 do nothing, the last ten raise the God of War Soul to a Yellow eighth rank martial soul with another yellow light; the outline of two eyes appears on its head and his sight sharpens tenfold (ten metres, novel; written as thirty feet); he resolves to enter the Xuanling Sect.",
+      "class": "P",
+      "witness": "W-01",
+      "grade": "verified",
+      "owner": "foundation/ARC_01.md",
+      "status": "canon",
+      "note": "Novel ch.17–20 read in full from the QQ abook save (message 45)."
+    },
+    {
+      "id": "C108",
+      "claim": "Novel ch.19: three days and nights of cultivation and five double-hours of pain take Qin Nan to the fifth level of Body Tempering (blades cannot pierce, water and fire cannot harm); he tells his father it was a spirit herb. Qin Tian: the selection is tomorrow at the Fang; each family fields thirty disciples, lots are drawn and they fight, the top five go to round two, where martial souls are shown. Tie San gives him his Startling Thunder Saber notes (man and saber as one held for decades); after three double-hours a storm comes and his saber intent holds the rain off ten cun.",
+      "class": "P",
+      "witness": "W-01",
+      "grade": "verified",
+      "owner": "foundation/TECHNIQUES.md",
+      "status": "canon",
+      "note": "Novel ch.17–20 read in full from the QQ abook save (message 45)."
+    },
+    {
+      "id": "C109",
+      "claim": "Novel ch.20: after seven double-hours Qin Nan's man and saber as one reaches great success (stages: initial, great, perfect, then the subtle realm). At dawn Tiebao stands with every elder and steward, Qin Tian alone; Qin Nan and Tie San join him to contemptuous looks, Qin Hai sneering; Changkong past the third level. The Fang gate: red wood, gold plaque, five rows of servants in red, a third-level servant announces the Qin; Fang Li in a white tiger robe greets only Qin Tian and ignores Tiebao, asks after Qin Nan. The Fang practice ground: a white jade platform, an arena fifty metres (novel) across, written as a hundred and fifty feet ringed with seats; Fang Rulong in white, very tall, shows only the third level (hiding more); Qin Nan's gaze meets one from the platform and his face changes.",
+      "class": "P",
+      "witness": "W-01",
+      "grade": "verified",
+      "owner": "foundation/ARC_01.md",
+      "status": "canon",
+      "note": "Novel ch.17–20 read in full from the QQ abook save (message 45)."
+    },
+    {
+      "id": "O048",
+      "claim": "Qin Yan's draw cut changes under the strap (days 15–16): with the left arm bound, the saber comes over the right shoulder, down as Wood-Cleaving Saber comes down, then the grip turns and the same edge rises along the same line: two strokes, one line, the known rising draw now last. On day 17 Elder Ying tries it on the ironwood post behind the pavilion and writes it in the pavilion book as a saber martial skill of his own making, middle grade ('a cut with a road in it'); he notes that one other disciple brought a self-made saber at sixteen, middle grade by road and low by power (C031). The name is left blank until it lands on someone who has watched it start. PB-12 paid in part.",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/TECHNIQUES.md",
+      "status": "authored",
+      "authority": "WORKING",
+      "ruling": "USER O038 (message 40, skills grow low to middle to high and beyond) and O042 (message 42, pressure); PB-12; OPEN-01 (delegation; O018)."
+    },
+    {
+      "id": "O049",
+      "claim": "Qin Yan's wounds and drawing, days 14–18: the drawing goes to the rib and shoulder first each night; the shoulder scab comes away on day 17, the rib holds a full palm from Changkong on day 18; by that night the fifth level of Body Tempering is full to the brim and the sixth needs more than the one night left. No breakthrough in Chapter 06, with the cause on the page (O034).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/MARTIAL_SOUL.md",
+      "status": "authored",
+      "authority": "WORKING",
+      "ruling": "OPEN-05 (power law delegated, message 5) within USER O034 (message 36, no stall without a cause), O040 (gifts: wounds heal fast and clean, never at once) and O042 (walls break under pressure)."
+    },
+    {
+      "id": "O050",
+      "claim": "The Qin roster for the selection, day 18: Qin Lu reads twenty-nine names by the Great Elder's word and keeps the thirtieth 'in the Great Elder's hand', holding Qin Yan back for his wound; Qin Yan drops the strap, takes Changkong's full palm on the broken rib without moving his feet, and makes Qin Lu write him in as the thirtieth. Changkong: 'In the arena I'll hit it again.'",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/BUTTERFLY_REGISTRY.md",
+      "status": "authored",
+      "authority": "WORKING",
+      "ruling": "OPEN-01 (delegation; O018); message 39 (he drives)."
+    },
+    {
+      "id": "O051",
+      "claim": "The Fang know Qin Yan's name before the selection: the gate gossip and their own pill house's purchase of his fourth-tier demon wolf hide (D19). Fang Li: if the gossip is true, he does not walk out of the arena. At the Fang gate Fang Li names him 'the young man with the Yellow eighth rank martial soul', and Fang Rulong's eyes rest on him longest.",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/BUTTERFLY_REGISTRY.md",
+      "status": "authored",
+      "authority": "WORKING",
+      "ruling": "OPEN-01 (delegation; O018); canon cause C106 (the Fang want every Qin talent gone) and C062."
     }
   ],
   "authored_facts": []

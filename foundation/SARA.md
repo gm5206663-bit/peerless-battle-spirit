@@ -397,6 +397,14 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-ninth session)
+
+- **Read:** his message 45, "Next chapter" and "Hey i advice you to check everything"; novel ch.17–20 in full.
+- **Checked:** the gate catches "seven yellow lights" as a possession but not a grade standing alone for a martial soul. I searched every chapter by hand against the novel: canon keeps a bare grade only where the martial soul is already the subject; everywhere else it says "a Yellow X rank martial soul". Eleven lines fixed in Ch01, Ch02 and Ch05, and the same shorthand in twenty-four places in my own design files. One invented date ("the first day of the month") taken out of Ch05.
+- **Decided, not asked (message 39):** Chapter 06 from Qin Yan's line: no more bowing; the wound changes his draw and Elder Ying keeps his promise; the Great Elder keeps the thirtieth place and Qin Yan wins it with his body; at dawn he stands behind the head; the Fang mark him. No breakthrough, with its cause on the page.
+- **Done:** `chapters/Chapter_06_A_Cut_Without_a_Name.md` (eight titled scenes, Qin Yan's panels 63%), notes, SCENE_COVERAGE_006, C106–C109, O048–O051, D29–D32, the state files synced; every gate green.
+- **Owed to him:** his reading of Chapters 01–06.
+
 ### 2026-12-03 (thirty-eighth session)
 
 - **Read:** his message 44, "Next chapter"; novel ch.12–16 in full.

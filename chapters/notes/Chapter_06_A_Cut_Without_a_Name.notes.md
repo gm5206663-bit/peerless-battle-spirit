@@ -1,0 +1,135 @@
+# Chapter 06 — A Cut Without a Name · workshop notes
+
+**Owns: the workshop record of `chapters/Chapter_06_A_Cut_Without_a_Name.md`: its card, its canon claims, its looks and its footer.** The chapter file holds the reader's text only (rule 50). The tools read both files as one chapter.
+
+```card
+STATUS: draft
+CANON BASE: novel ch.17–20 (read in full, QQ abook text saved in message 37, read message 45); manhua and donghua for this span not viewed (P-003)
+EVIDENCE: I
+WITNESS: W-01
+STAGING: O043, O048, O049, O050, O051, D29, D30, D31, D32 (WORKING; BUTTERFLY_REGISTRY PB-12, PB-10, PB-11; TECHNIQUES Qin Yan's draw cut; MARTIAL_SOUL §5.5); U1, U3, U4, U7 short borrowed canon panels (novel ch.17–20, WRITING §6.3, STORY_LAWS L1)
+OC PRESENT: yes (Qin Yan)
+QIN YAN DRIVES: want="If the Xuanling Sect opens a door in Linshui, I'm walking through it." · against="And the thirtieth place the Great Elder keeps in his own hand." · choice="Qin Yan did not lift a hand and did not step back." · deed="He walked across the practice ground."
+```
+
+## Canon span and how it was carried
+
+Novel ch.17 (on the practice ground Qin Hai, a Yellow fourth rank martial soul and second only to Changkong, tells the disciples of the impeachment and of Changkong chosen in advance by the Xuanling Sect, due in five days; the cheering; the runner with Qin Nan's fourth level and one-move win; the shiver; Tiebao and Changkong vowing revenge when Bai Heng comes in five days, carried only as Qin Lu's "by the Great Elder's word"; the Fang secret room: Fang Li in a white tiger skin, Fang Rulong, Bai Heng in three days, two days to arrange it, the Qin wiped out clean, Rulong's scorn, Fang Xue missing), ch.18 (the head's yard: Tie San's apology, "Big Brother", "Little Third"; Qin Tian urges flight; Qin Nan refuses and keeps the Fang suspicion to himself; the fawning servants; five hundred pills, 490 for nothing, the last ten raise the God of War Soul to a Yellow eighth rank martial soul; the outline of the eyes; tenfold sight; the resolve to enter the Xuanling Sect), ch.19 (three days and nights and five double-hours of pain to the fifth level; "a spirit herb"; Qin Tian on the selection and its rules; Tie San's Startling Thunder notes; the storm; rain held off ten cun), ch.20 (seven double-hours to man and saber as one at great success; the dawn practice ground, Tiebao with every elder and steward, Qin Tian alone, Qin Nan and Tie San joining him under contempt, Qin Hai's sneer; the Fang gate, gold plaque, five rows of servants in red; Fang Li greets only Qin Tian; the white jade platform, the arena a hundred and fifty feet across; Fang Rulong in white at the third level; Qin Nan's face changes at a gaze from the platform).
+
+**Time.** Day 14 afternoon (U1–U4), days 15–17 (U5), day 18 (U6, U7), dawn of day 19 (U7's end, U8). Bai Heng reaches the Fang on day 17 (C060, C106); the selection is on day 19, as the Qin were told.
+
+## Claims
+
+Each line: the unit (scene), the fact row, and the exact words in that scene that spend it. `claim_gate.py` ANCHOR checks the words stand in that scene.
+
+- U1 · fact=C106 · "At this family meeting, Brother Changkong is impeaching Qin Tian."
+- U1 · fact=C106 · "In five days the Xuanling Sect comes to Linshui City to take him."
+- U1 · fact=C106 · "He fought Qin Changkong and beat his strongest attack, martial soul and all, in one move!"
+- U1 · fact=C036 · "Qin Hai had awakened a Yellow fourth rank martial soul."
+- U3 · fact=C106 · "Elder Bai Heng told the Qin five. That leaves two days."
+- U3 · fact=C106 · "We want the Qin family wiped out clean, with nothing left behind to trouble us later."
+- U3 · fact=O051 · "If the gossip is true, he does not walk out of the arena."
+- U4 · fact=C107 · "Little Third, I have a good son."
+- U4 · fact=C107 · "Four hundred and ninety, and the God of War Soul did not stir."
+- U4 · fact=C107 · "Five hundred Body Tempering Pills had raised it to a Yellow eighth rank martial soul."
+- U4 · fact=C107 · "Every blade of grass for thirty feet around was as clear to him as if it lay in his hand."
+- U5 · fact=O048 · "Two strokes and one line."
+- U5 · fact=O048 · "Qin Yan, sixteen years, a saber martial skill of his own making. Middle grade."
+- U5 · fact=O048 · "His was middle grade too, by its road"
+- U5 · fact=C029 · "There was no noise and no fighting allowed inside the pavilion."
+- U6 · fact=O050 · "And the thirtieth place the Great Elder keeps in his own hand."
+- U6 · fact=O050 · "His feet had not moved."
+- U6 · fact=O049 · "he felt the fifth level fill to its brim and stop"
+- U6 · fact=C108 · "The Qin and the Fang each send thirty disciples."
+- U7 · fact=C108 · "blades could not pierce it, water and fire could not harm it."
+- U7 · fact=C108 · "A spirit herb from the Longhu"
+- U7 · fact=C108 · "stopped ten cun from his body"
+- U7 · fact=C109 · "Man and saber as one, at great success."
+- U8 · fact=C109 · "On the other side Qin Tian stood alone."
+- U8 · fact=C109 · "His smile was warm, and his eyes never once went to the Great Elder."
+- U8 · fact=C109 · "Below it lay an arena a hundred and fifty feet across, with rows of seats all round."
+- U8 · fact=O051 · "And this must be the young man with the Yellow eighth rank martial soul."
+
+## Looks
+
+Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
+
+- "The runner caught his breath, his face red." · reaction
+- "called him up the red carpet in front of the whole hall" · V-022
+- "Eight yellow lights rose behind him, and the figure sat behind him as he sat, taller and heavier than it had been before the drained pool" · foundation/ADAPTATION_TALENT.md §2.4; O043 (the sight when his soul comes out; the figure grew with the eighth rank)
+- "gathered around him as a faint white mist" · novel ch.3 text (spiritual energy gathers as white mist); foundation/MARTIAL_SOUL.md §5.8
+- "a tall man sat at the head of the table" · novel ch.17 text (Fang Li tall, imposing)
+- "He wore a tiger skin over his shoulders, white from end to end" · novel ch.17 text (a white tiger skin)
+- "Big Brother, how did it go?" · novel ch.18 text (Tie San calls Qin Tian elder brother)
+- "Tie San's face went red" · reaction
+- "Seven yellow lights shone, and the tall, blurred human-shaped soul rose behind him." · novel ch.18 text (seven yellow lights, the tall blurred human-shaped soul)
+- "Another yellow light burst out above it" · novel ch.18 text (another yellow light, the soul's rise)
+- "left a ridge of new pink skin" · foundation/ADAPTATION_TALENT.md §2.7 (wounds heal fast and clean, never at once); O049
+- "his white hair loose over his shoulders" · novel ch.4 text (Elder Ying white-haired); C029
+- "the old man had the pavilion's book open on his knees" · novel ch.4 text (Elder Ying white-haired, old)
+- "a roll of paper in his smooth hands" · foundation/CAST.md §9.5 (Qin Lu sleek, well-fed)
+- "Big Qin Shi stood on his other side" · foundation/CAST.md §9.4 (Qin Shi big, square)
+- "The pink ridge showed through the torn sleeve." · foundation/ADAPTATION_TALENT.md §2.7; O049 (the shoulder closed to new skin)
+- "the whole practice ground saw his face go white" · reaction
+- "put an old book into his hands" · novel ch.19 text (Tie San's notes, an old book)
+- "the black iron saber across his knees" · novel ch.7 text (a big saber forged of black iron stone); novel ch.19 text
+- "the black iron saber hung at his hip" · novel ch.7 text (a big saber forged of black iron stone)
+- "Qin Shou stood among them in his grey robe." · foundation/OC.md; foundation/CAST.md §9.1 (a steward's plain grey robe)
+- "Qin Lu's smooth face twitched" · foundation/CAST.md §9.5 (Qin Lu sleek, handsome in an oiled way)
+- "a grand gate of red wood rose ahead of them, with a gold plaque above it" · novel ch.20 text (a red-wood gate, a gold plaque, "Fang Family")
+- "Five rows of servants in red robes stood before it." · novel ch.20 text (five rows of servants in red robes)
+- "a tall man in a robe of tiger hide, white from collar to hem, strode out" · novel ch.20 text (a tall man in a white tiger robe)
+- "our place is small, forgive us" · novel ch.20 text (Fang Li's courtesy)
+- "Beside him stood Qin Changkong, in white with gold at the cuffs, his long purple hair loose down his back." · novel ch.12 text (a white robe, cuffs inlaid with gold); V-008
+- "His black hair was tied up high with the small silver crown piece" · V-016
+- "the plain cloth tie in his black hair" · V-017; foundation/OC.md
+- "a high platform paved with white jade" · novel ch.20 text (a high platform paved with white jade)
+- "One young man in a white robe stood a head taller than the rest, built like his father" · novel ch.20 text (Fang Rulong in white, very tall, like Fang Li)
+- "looking up at the white jade platform" · novel ch.20 text
+
+## Design notes (why each new thing happens)
+
+- **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The span is Qin Nan's quiet climb before the selection: the eighth rank, the fifth level, saber intent. Each of those stays his, whole and short (U4, U7). Qin Yan drives everything around them. He wants one thing the whole way: the Xuanling place, the one door out of the Great Elder's reach for his house (OC outer want, C012). People act on him (his father wants to bow again; Qin Lu keeps him off the roster; Changkong tests the rib; the Fang mark him). He chooses (no more bowing; the jar stays shut; the strap makes the cut; he takes the palm; he crosses the practice ground). His deeds change things: the pavilion book has his skill in it, the roster has his name, and at dawn the family head is not alone for the first time.
+- **No more bowing (W-FATHER-BOW).** Qin Shou's instinct is to bow to Qin Lu before the Great Elder moves. Qin Yan forbids it, and at the compound gate on day 19 his father nods to Qin Lu instead of bowing. The bow from the Ledger Winter has its answer.
+- **The jar (D19, A8).** Two pills from the wolf hides are in it. He will not spend them on himself before the ten are back. "Ten to go" stays the jar's count.
+- **The cut and the silence (S-09, PB-10).** He chooses not to tell Qin Hong. One heartbeat of saber sense is not a witness, and naming Qin Nan would hand the Great Elder the meeting he lost. He will ask with a saber, at bout thirty-eight. Nothing of the God of War Soul reaches him (S-01).
+- **The cut changes (D29; O048; PB-12).** PB-12 said the draw had to change before it could land on anyone who had seen it. The wound changes it: the left arm is bound, so the scabbard cannot be held at the hip, so the draw comes from above, down first and rising last. This is O042's law (he grows under what presses him) on a small scale, with the cause on the page. Elder Ying keeps his promise: he grades it middle grade, as O038 allows (low to middle and beyond), and sets it beside canon's only other self-made saber at sixteen, Qin Nan's (C031). The name stays blank: the nickname "Half-Cut Yan" dies only when a cut of his own lands on someone who has watched it start.
+- **The roster (D30; O050).** The canon gives thirty disciples to each family (ch.19) and gives the Great Elder the real power in the family (ch.20). So the Great Elder's steward reads the roster, and the Great Elder keeps the thirtieth place in hand with a kind face: a Yellow eighth rank martial soul with a broken rib should wait three years. That is the Great Elder's way (smile, eyes flat). Qin Yan answers in the open, with his body. Changkong at the third level and more strikes the rib in front of everyone; the rib holds because four nights of drawing went into it (O049). Changkong's "In the arena I'll hit it again" is owed to the lots.
+- **No breakthrough this chapter, and why (O034, O049).** Four nights of drawing went to the bone and the skin first. By day 18's night the fifth level is full and the sixth needs more than one night. The page says so. His last two walls broke in a shut room with twelve pills and under a spear at the edge of death; tomorrow is an arena (O042).
+- **The Fang mark him (D31; O051).** Canon's Fang want every Qin talent gone (ch.17). A Yellow eighth rank martial soul in the Qin family is the largest of them. They know his name from the gate gossip and from their own pill house, which bought his wolf hide (D19). Fang Li's line is the canon Fang's logic carried one step: "he does not walk out of the arena."
+- **Dawn on the practice ground (D32).** In canon Qin Tian stands alone until his son and Tie San come. Here Qin Yan crosses first. It is the refusal of day 14 (D26) made visible to every steward. The head says only "Your rib?" and his shoulders ease.
+- **The head on the boy (U4).** When Tie San says "If the sect looks at souls, Qin Yan—", Qin Tian refuses to use him for the seat. The canon cause of the urge to flee stands (the sect has given its word for Changkong), and A5's "I won't forget it" gets its echo.
+- **Qin Nan's thought (U4).** At his own eighth rank he thinks of the strapped arm and the question about the Longhu. He knows Qin Yan felt something; he knows no more. S-09 for Qin Nan: he suspects that Qin Yan suspects.
+- **What Qin Yan does not get.** No pills, no sixth level, no saber intent, no rules from the head, no Xuanling place yet, no sight of what Qin Nan saw on the platform. The eighth rank, the fifth level and great success stay Qin Nan's.
+- **Looks.** Fang Li, the Fang gate, the platform and Fang Rulong are the novel's (ch.17, ch.20). Elder Ying's white hair is the novel's (ch.4). Qin Shou's grey robe is `foundation/OC.md` and CAST §9.1.
+
+## Footer
+### State
+- Location: the Qin compound and the Fang family, Linshui City (the Shou yard; the martial-skill pavilion; the Qin practice ground; the Fang gate and practice ground)
+- Time: dawn of day 19 (the Xuanling selection at the Fang family, before the lots)
+- Qin Nan realm: 5 (since day 18, three days and nights and five double-hours of pain; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19)
+- Qin Yan realm: 5 (full to the brim since day 18's night; no breakthrough, the drawing went to the wounds first); Prairie Fire Saber at small success; his own saber martial skill, middle grade, graded by Elder Ying on day 17 and unnamed (O048)
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
+- Wounds: Qin Yan's shoulder closed to new skin (day 17) and the rib knit, struck by Changkong on day 18 and holding, still aching; Qin Hong's right arm burned
+### Butterflies shown
+- B29 the strap on the left arm and PB-12 (the draw must change before it lands on those who know it) -> the cut comes from above, down first, rising last; Elder Ying grades it middle grade and leaves the name blank [D29]
+- B30 the refusal in the hall and the Great Elder's real power over the family -> Qin Lu keeps the thirtieth place in hand; Qin Yan takes Changkong's palm on the rib and is written in [D30]
+- B31 the Yellow eighth rank martial soul and the hide sold to the Fang pill house -> Fang Li knows his name and means him not to leave the arena; at the gate he names him [D31]
+- B32 the refusal in the hall and the head's "I won't forget it" -> at dawn Qin Yan crosses the practice ground and stands behind the family head before Qin Nan comes; his father nods to Qin Lu instead of bowing [D32]
+### Wires
+SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: W-SABER-HAND
+### Panels
+- U1 Qin Hai — canon: novel ch.17 / C106
+- U2 Qin Yan — home | AU: D29 / O049
+- U3 Fang Li — canon: novel ch.17 / C106, O051
+- U4 Qin Nan — canon: novel ch.18 / C107
+- U5 Qin Yan — home | AU: D29 / O048
+- U6 Qin Yan — home | AU: D30 / O050, O049
+- U7 Qin Nan — canon: novel ch.19–20 / C108, C109
+- U8 Qin Yan — home | AU: D31, D32 / C109, O051
+### Discoveries
+- O048 his own saber martial skill, middle grade: KNOWN by Elder Ying (the pavilion book) since day 17; its line unseen by Qin Nan and Changkong
+- O050 the roster: KNOWN by every Qin disciple since day 18; Changkong knows the rib was broken
+- O051 the Fang's intent: Fang Li and Fang Rulong only; Qin Yan knows nothing of it
+- Qin Nan's Yellow eighth rank martial soul and fifth level: Qin Nan alone knows the soul; Qin Tian and Tie San know the fifth level ("a spirit herb") (canon ch.18–19)
+SPECTATOR TEST: PASS

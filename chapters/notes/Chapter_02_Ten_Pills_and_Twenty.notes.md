@@ -136,7 +136,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - Qin Yan soul: True Self Martial Spirit, Yellow seventh rank, seven yellow lights; unchanged by the pills; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 ### Butterflies shown
-- B5 the head's summons from day 0 -> the audience: the head feels a second level the day after awakening, hears of the split post, names the once-in-fifty-years seventh, orders twenty pills on his own order, not from anyone's bowl, after Qin Yan asks [D05]
+- B5 the head's summons from day 0 -> the audience: the head feels a second level the day after awakening, hears of the split post, names the once-in-fifty-years Yellow seventh rank martial soul, orders twenty pills on his own order, not from anyone's bowl, after Qin Yan asks [D05]
 - B6 a seventh rank in the family that no one dares touch -> Qin Xiao names the steward's son as the reason he goes for the fallen genius instead; the canon fight runs whole [D06]
 - B7 Lin Su's tea on the step -> Xiao Qin knows it, Qin Nan drinks it cold, says "The tea was good" in the pavilion, and hears from his father that Qin Yan asked about him [D07]
 - B8 the Second Elder's three and the head's twenty -> level two before first light, level three by midnight, all twenty in one night against his father's "five tonight" [D08]

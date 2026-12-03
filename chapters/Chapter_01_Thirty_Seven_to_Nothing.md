@@ -430,7 +430,7 @@ On the street, a banner with the word "Tea" hung outside a teahouse under a stri
 
 "But that's not all! Qin Yan, a branch-line disciple of the Qin family, awakened a Yellow seventh rank martial soul!"
 
-"A Yellow seventh rank? You're dreaming. A Yellow fifth rank martial soul appears in Linshui only once in three years!"
+"A Yellow seventh rank martial soul? You're dreaming. A Yellow fifth rank martial soul appears in Linshui only once in three years!"
 
 "I'm not dreaming! The whole ceremony saw it! A Yellow seventh rank martial soul, and it has his own face! And he broke through to the first level of Body Tempering right there on the altar!"
 
