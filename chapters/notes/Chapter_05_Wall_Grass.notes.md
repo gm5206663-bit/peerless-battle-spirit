@@ -45,7 +45,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=C104 · "Man and saber as one?"
 - U5 · fact=C105 · "Is that Startling Thunder Saber? The middle-grade martial skill?"
 - U5 · fact=C105 · "then a mouthful of blood burst from his lips"
-- U5 · fact=C105 · "You are wall-grass."
+- U5 · fact=C105 · "And you are wall-grass."
 - U6 · fact=O046 · "Twenty a month from the storeroom, the same as Changkong's at most, beginning next month"
 - U6 · fact=O047 · "For one heartbeat another man's blade had been inside his saber sense as plainly as his own"
 
