@@ -97,6 +97,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "The blade was scarlet and wrapped in flame" · foundation/MARTIAL_SOUL.md §3.2; V-018
 - "Seven yellow lights" · foundation/MARTIAL_SOUL.md §1
 - "Changkong's face had gone white" · reaction
+- "and then settle at once, as steady as if he had held this level for years" · reaction; the best foundation at every level (USER, O033; foundation/ADAPTATION_TALENT.md §2.8: his breath steadies at once)
 - "The Second Elder's voice cracked on the word." · reaction (foundation/MARTIAL_SOUL.md §7.1 step 6)
 - "At that moment, every elder and disciple in the square felt a pressure, heavier than the white tiger's had been" · novel ch.1 felt a huge sense of pressure (the tiger); a higher grade, a heavier pressure (C003; foundation/MARTIAL_SOUL.md §7.2)
 - "The Second Elder's white beard was shaking, and his face was full of a wild excitement" · manhua ch2 p11 (white beard); novel ch.1 his face filled with excitement (for Changkong); foundation/MARTIAL_SOUL.md §7.1 step 6

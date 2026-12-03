@@ -63,7 +63,7 @@ House lesson (SL3 `LIN_HAO_PANELS` §2): cultivation speed is a progression line
 | Measure | Value | Source |
 |---|---|---|
 | Realm at awakening | none before the ceremony (C033); **Body Tempering level one on the altar**, the moment his martial soul woke (USER, O028) | C033, O024, O028 |
-| What sets his speed | soul grade (a higher grade means faster cultivation, C003); a Yellow seventh rank's draw (C078); more of the drawn spiritual energy staying in him (the Talent; `ADAPTATION_TALENT.md` §2.7); pills and pools available to a branch youth (D2); time and danger | C003, O009, O001 |
+| What sets his speed | soul grade (a higher grade means faster cultivation, C003); a Yellow seventh rank's draw (C078); all the drawn spiritual energy and every pill's whole force taken in and fused, and the best foundation at every level (USER, O032, O033; `ADAPTATION_TALENT.md` §2.8); pills and pools available to a branch youth (D2); time and danger | C003, O009, O001 |
 | Canon comparison | Qin Nan: Body Tempering level one in three hours the morning after the sacrifice; Yellow seventh rank doubles his speed; Body Tempering level five by the selection (C025, C036). The God of War Soul devours resources (C010), which is a mechanism Qin Yan does not have | C010, C025, C036 |
 | Qin Yan's rate | **unwritten. Each level enters from a chapter footer with its cause.** Never typed ahead of the page; never set from Qin Nan's rate | footers → OC_PANEL |
 | Rule | a fast step needs a named cause (a pool, a fight, a breakthrough insight, pills); a slow stretch is allowed and is not a failure | L5, L7 |

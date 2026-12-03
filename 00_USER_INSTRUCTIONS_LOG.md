@@ -506,3 +506,19 @@ His answer: "Bring all three back" (bone root, saber sense and combat instinct r
 - Chapter 01 U3 rewritten: the count rises to a cracked "Seven!"; a pressure heavier than the tiger's; the Second Elder's excitement far beyond Changkong's; after the breakthrough he names Qin Yan "the first genius of my Qin family" and the Qin family's hope for the Xuanling Sect; the crowd says what a seventh means; the flatterers leave Changkong for him and he walks through them without a smile; the Great Elder rises; the square does not go back to what it was.
 - Chapter 01 U5 rewritten: the teahouse talks of the seventh as much as of the fall; the Second Elder comes in person with three pills and a promise for the family meeting; stewards who ignored Qin Shou come; Qin Lu sends ten pills, a Yellow fifth's month, and Qin Yan sends them back; Tie San brings the family head's summons for the morning.
 - `MARTIAL_SOUL.md` §7.1 steps 6–8 and new §7.2 (the canon measures of a Yellow seventh in Linshui); `OC_STATUS_PANEL.md` row 7 (first genius of the Qin family) and row 27; `OC.md`, `CONTINUITY_NOTES.md`, `WORLD_STATE.md` (stale "realm 0" corrected to Body Tempering level one); `LINSHUI.md` (his pill claim above Changkong's); `ADVANTAGE_LEDGER.md` D5; `BUTTERFLY_REGISTRY.md` A4; `CAST.md` (Qin Tian); `ADAPTATION_LOG.md` D02; `PREWRITE_BOARD.md`. Notes: four new claims, nine new looks with sources.
+
+## 2026-12-03 — message 33 (verbatim)
+
+"One thing Pills absorption and others All things is not normal for Yan his martial soul and natural telents effect and adaption telent helps him perfectly, Fully absorb and fuse,
+
+One more thing his every level is best' foundation it could be not normal because of his everything and adaption telent"
+
+**Sara's reading:** two rulings (USER), and a correction to the design. My files said only "more of it stays in him" and "less of a pill's force wasted": a little better than normal. He says it is not normal at all.
+
+**O032 (USER): full absorption and full fusion.** Every pill Qin Yan takes gives him its whole force; all the spiritual energy his martial soul draws goes into him; none is lost; all of it fuses into the part being tempered (the canon's fusion, novel ch.6). The causes are his martial soul (it is himself), his natural gifts (physique and bone root take tempering firmly; comprehension) and the Adaptation Talent.
+
+**O033 (USER): the best foundation at every level.** Each level he reaches is the most complete that level can be: finished in full and settled the moment he reaches it, never thin, loose or rushed, no weakness carried up; at every level of Body Tempering and in every realm after.
+
+**Kept, from the laws already in force:** never more than a pill holds; never a skipped level (each level still needs its spiritual energy, pills and time, and later levels need more, novel ch.6); pills never raise his martial soul's grade (that is the God of War Soul's road); a cost in hunger, aches and sleep.
+
+**Done:** `ADAPTATION_TALENT.md` new §2.8 (what the canon shows, the two rulings, why, how it shows on the page, what it never does) and §2.2, §2.7 rows; `OC_STATUS_PANEL.md` rows 4, 6, 21; `MARTIAL_SOUL.md` §5, §6; `NATURAL_TALENTS.md` §5; `OC_FOUNDATIONS.md`; `QIN_YAN_COMPLETE_DESIGN.md`; `ADVANTAGE_LEDGER.md`; `ADAPTATION_TALENT_LOG.md`; `canon/POWER_MODEL.md` §6; `canon/CHARACTER_STATS.md`; `canon/facts.json` (O032, O033). Chapter 01: after the breakthrough the Second Elder feels the boy's breath change "and then settle at once, as steady as if he had held this level for years". The line "Qin Nan soon passes Qin Yan" removed: who leads is decided by causes on the page (O011). The HOUSE check now rejects the overruled wording ("more of it stays", "less of its force wasted").

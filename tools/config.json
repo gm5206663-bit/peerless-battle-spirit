@@ -542,6 +542,10 @@
   {
    "pattern": "\\bfire[- ]natured energy\\b|\\bfire energy\\b|\\bowner-soul fusion\\b|\\bheat control\\b",
    "reason": "withdrawn non-canon gift or invented term (M-22): his seven gifts are in NATURAL_TALENTS.md (messages 29 and 31); there is no fire energy"
+  },
+  {
+   "pattern": "\\bmore of (it|the spiritual energy|each day's spiritual energy|the drawn spiritual energy) (stays|staying)\\b|\\bless of its force wasted\\b|\\bmade to go further by the Talent\\b|\\bhow much of it stays\\b|\\bsoon passes Qin Yan\\b",
+   "reason": "overruled (message 33, O032, O033): all of every pill and of the spiritual energy is taken in and fused, and every level is the best foundation; his absorption is never 'a little better than normal'"
   }
  ],
  "canon_terms_files": [

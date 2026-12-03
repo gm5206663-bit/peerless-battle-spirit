@@ -21,7 +21,7 @@ Chapter 01 is drafted. These are the numbers true at its last page. They move on
 | Qin Xiao | unawakened at this ceremony (INFERENCE) → Green Flame Sword Yellow third rank | none | none yet | C030, C046 |
 | Qin Yu | Frost Bow Yellow fourth rank (already awakened) | Body Tempering level one by ch.4 | 1 (ordinary) | C030, C049 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | Innate, the only one; Innate level five by ch.189 | 15 | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level one**, broken through on the altar the moment the soul awoke (O028) | none yet | O009, O024, O028, D02, D04 |
+| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court | **Body Tempering level one**, broken through on the altar the moment the soul awoke (O028); the best foundation the level can have (O033) | three Body Tempering Pills from the Second Elder (Ch01) | O009, O024, O028, D02, D04 |
 | Qin Shi (AU) | Iron Hammer Yellow third rank | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush ink Yellow second rank | none | none yet | O019 |
 

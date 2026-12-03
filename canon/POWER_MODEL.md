@@ -48,9 +48,10 @@ What is held: it is from the remote past, it can devour pills and resources to g
 | Line | Value | Row |
 |---|---|---|
 | Soul | True Self Martial Spirit with the Scarlet Flame Saber; Yellow seventh rank (USER) | O008, O009, O015 |
-| Realm at entry | none (awakening day); the canon ladder Body Tempering onward applies | C002 |
+| Realm at entry | none before the ceremony; **Body Tempering level one on the altar** (USER, O028); the canon ladder applies from there | C002, O028 |
 | Growth | performance above grade by resonance and the Talent; a grade change only by a cause on the scale canon shows (Gong Yang, C080) | O013 |
-| Ceiling | none written, either way (house E6) | — |
+| Absorption and foundation | **every pill's whole force and all the spiritual energy he draws taken in and fused; every level the best foundation it can be** (USER, message 33); never more than a pill holds, never a skipped level; pills never raise his soul's grade | O032, O033 |
+| Ceiling | none written, either way | — |
 | God of War Soul | never copied; suppression is real; he bears it a little better each time, never immune | O006 |
 
 Full law in `foundation/MARTIAL_SOUL.md` §4–§5 and `foundation/ADAPTATION_TALENT.md`.

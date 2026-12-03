@@ -460,7 +460,7 @@
     },
     {
       "id": "O004",
-      "claim": "The Adaptation Talent in the world of Peerless Battle Spirit (foundation/ADAPTATION_TALENT.md §2): it makes his physique, his martial soul, the spiritual energy his martial soul draws, the pills he refining's, the martial skill he learns, his healing and his steadiness count for more. It never gives a martial soul, never sets the ceremony grade, never raises the martial soul's draw speed, and never replaces cultivation or pills. Written only in the canon's words (rule 54).",
+      "claim": "The Adaptation Talent in the world of Peerless Battle Spirit (foundation/ADAPTATION_TALENT.md §2): it makes his physique, his martial soul, the spiritual energy his martial soul draws, the pills he refines, the martial skill he learns, his healing and his steadiness count for more. It never gives a martial soul, never sets the ceremony grade, never raises the martial soul's draw speed, and never replaces cultivation or pills. Written only in the canon's words (rule 54).",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
@@ -938,6 +938,28 @@
       "status": "authored",
       "authority": "USER",
       "ruling": "USER-CONFIRMED 2026-12-03 message 31, his answer to Sara's question: \"Bring all three back\""
+    },
+    {
+      "id": "O032",
+      "claim": "Full absorption and full fusion: every pill Qin Yan takes gives him its whole force, and all the spiritual energy his martial soul draws goes into him; none is lost, and all of it fuses into the part being tempered (the canon's fusion, ch.6). Causes: his martial soul is himself (O008), physique and bone root, comprehension, and the Adaptation Talent. Never more than a pill holds; pills never raise his martial soul's grade (foundation/ADAPTATION_TALENT.md §2.8).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/ADAPTATION_TALENT.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-03 message 33: \"Pills absorption and others All things is not normal for Yan his martial soul and natural telents effect and adaption telent helps him perfectly, Fully absorb and fuse\""
+    },
+    {
+      "id": "O033",
+      "claim": "The best foundation at every level: each level Qin Yan reaches is the most complete that level can be, its tempering finished in full and settled the moment he reaches it; no level is thin, loose or rushed, and no weakness is carried up. Holds at every level of Body Tempering and in every realm after. It never skips a level; each level still needs its spiritual energy, pills and time (ch.6) (foundation/ADAPTATION_TALENT.md §2.8).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/ADAPTATION_TALENT.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-03 message 33: \"his every level is best' foundation it could be not normal because of his everything and adaption telent\""
     },
     {
       "id": "C055",

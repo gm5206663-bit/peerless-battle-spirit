@@ -44,7 +44,7 @@ On the Canglan Continent, a person becomes a cultivator by awakening a martial s
 - **Innate realm turns spiritual energy into true energy:** "the Innate realm means drawing in the spiritual energy of heaven and earth, making it one's own and turning it into true energy" (ch.13).
 - **The realms named in what has been read:** Body Tempering realm, Innate realm, Martial King realm, Martial Master realm, Martial Sovereign realm (ch.13, 37, 166, 180, 191, 228). The full list is C006 (provisional).
 - **Martial skills have grades and mastery.** Low, middle and high grade (C029); mastery is entry, small success, great success, perfection, and subtle mastery above (ch.158). A martial skill can carry saber intent (ch.158, 173).
-- **Pills are refining'd** (refined in the body) after they are swallowed (ch.3, ch.8). The Body Tempering Pill is the family's pill (C026).
+- **Pills are refined** in the body after they are swallowed, sitting cross-legged (ch.3, ch.8). A Body Tempering Pill gives off "an extremely dense spiritual energy" (ch.3). In cultivation the spiritual energy is led through the part being tempered and "all of it fused into the sinew and bone" (ch.6); "every level raised strengthens the physique once; the further up, the harder, and the more spiritual energy it needs" (ch.6). The Body Tempering Pill is the family's pill (C026).
 - **One martial soul can press on another.** Changkong's white tiger came with a sense of pressure over the hall (ch.1). The God of War Soul can suppress other martial soul (C010, provisional).
 
 ### 2.2 What the Talent may and may not do here
@@ -52,12 +52,12 @@ On the Canglan Continent, a person becomes a cultivator by awakening a martial s
 | Part of him | The Talent may | The Talent may not | What it costs |
 |---|---|---|---|
 | **physique, before the awakening** | make his body grow sound: strong bones, quick healing, good eating and sleeping, a body that learns movements fast | give him any power before he has a martial soul | food, sleep, training, time |
-| **physique, from the awakening on** | let the spiritual energy temper his skin and flesh, sinew and bone, internal organs and blood cleanly, so each level he reaches is solid | skip a level, or temper his body without spiritual energy | spiritual energy, pills, time |
+| **physique, from the awakening on** | let the spiritual energy temper his skin and flesh, sinew and bone, internal organs and blood **completely**, so each level he reaches is **the best foundation that level can have** (USER, O033; §2.8) | skip a level, or temper his body without spiritual energy | spiritual energy, pills, time |
 | **The ceremony** | have shaped the boy who sits on the altar for sixteen years; take his martial soul in at once; let it draw spiritual energy while he is still on the altar (§2.7) | **change the light.** The grade the elders count is honest | — |
 | **His martial soul** | make it one with him from the first moment; make it stronger, steadier and more exact in use than its rank suggests | change its grade (§2.4) | cultivation, use, time |
-| **spiritual energy** | let more of the spiritual energy his martial soul draws reach his body and stay there | make the martial soul draw faster than its grade allows (C078); make spiritual energy from nothing | a place with spiritual energy, time, a method |
+| **spiritual energy** | let **all** the spiritual energy his martial soul draws reach his body and fuse there, none lost (USER, O032; §2.8) | make the martial soul draw faster than its grade allows (C078); make spiritual energy from nothing | a place with spiritual energy, time, a method |
 | **Breakthroughs** | make each breakthrough clean and the level solid afterward | skip a realm; fake a realm. A strong strike never proves a higher realm | the level's own requirement |
-| **Pills** | let his body refining a pill more fully, with less of its force wasted | make a pill unneeded, or one pill do the work of ten | the pill itself, and rest |
+| **Pills** | let his body take in **the whole of a pill's force and fuse all of it** (USER, O032; §2.8) | make a pill unneeded, or give him more than the pill holds | the pill itself, and rest |
 | **martial skill** | let him reach entry, small success and great success faster than his comprehension alone would; fix the flaws in his forms by practice | let him learn a martial skill by watching it once | practice, the manual |
 | **Wounds** | heal him faster and cleaner; old cuts close to thin pale lines | heal instantly; grow back what is lost | blood, food, rest |
 | **Mind** | sharpen what he learns by doing; keep him steady under pressure | give him knowledge he never learned | study, experience |
@@ -84,7 +84,7 @@ The Talent has no stages of its own. It grows with him: whatever his body and hi
 | Where he is | What the Talent works on |
 |---|---|
 | Before the awakening | his body and his mind only: health, healing, how fast he learns movements, steadiness |
-| From the awakening (Body Tempering realm) | also his martial soul, the spiritual energy it draws, each level of Body Tempering, the pills he refining's, the martial skill he practises, the pressure of other martial soul |
+| From the awakening (Body Tempering realm) | also his martial soul, the spiritual energy it draws, each level of Body Tempering, the pills he refines, the martial skill he practises, the pressure of other martial soul |
 | Innate realm | also his true energy: how much spiritual energy becomes true energy, and how cleanly it moves (ch.13) |
 | Martial King realm, Martial Master realm, Martial Sovereign realm and above | also whatever each realm brings, as the novel shows it. Nothing is written here before the text is read (C006 provisional) |
 
@@ -120,18 +120,18 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 | What he has | Before the awakening | From the awakening on |
 |---|---|---|
 | martial soul | none | True Self Martial Spirit, Yellow seventh rank, one with him from the first moment: what he knows with his hands, it knows (`MARTIAL_SOUL.md` R1–R2) |
-| spiritual energy | he could not draw any | drawn through his martial soul at a Yellow seventh's speed (C078). The speed is the grade's; the Talent does not raise it. What the Talent changes is how much of it stays in his body |
+| spiritual energy | he could not draw any | drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; §2.8). So the same day's cultivation does more in him than in anyone else of his grade |
 | physique | strong and sound for sixteen (`NATURAL_TALENTS.md` §3, gift 1) | skin and flesh tempered: Body Tempering level one. sinew and bone, internal organs and blood not yet |
 | Realm | none | Body Tempering level one |
 | martial skill | the branch yard's two saber martial skill and the family's basic fist (`TECHNIQUES.md`) | the same martial skill, now with spiritual energy behind them; floor two of the pavilion opens to him (C029, C048: Body Tempering level one needed) |
 | comprehension | good, not extraordinary (`NATURAL_TALENTS.md` §3, gift 3) | one step higher: the Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's |
 | talent for the saber | eight years of saber (`NATURAL_TALENTS.md` §3, gift 2) | carried into the Scarlet Flame Saber in his martial soul's hand: the saber forms his hands know, his martial soul knows (R2) |
-| Pills | none (unawakened youths get none, C026) | his body is ready to refining a Body Tempering Pill fully; he still needs every one |
+| Pills | none (unawakened youths get none, C026) | he takes in the whole force of a Body Tempering Pill and fuses all of it (USER, O032); he still needs every one |
 | Wounds | heal fast and clean | heal fast and clean, now helped by spiritual energy. Never instantly |
 | Pressure | he had never stood under a martial soul's pressure | the white tiger's sense of pressure that morning was his first. The next time, he bears it a little better (§5.2) |
 | Mind and heart | his own | still his own: no voice, nothing he can see, no knowledge he has not learned |
 
-**4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one and climbs from there at a Yellow seventh's speed, with more of each day's spiritual energy staying in him. The pace after Chapter 01 comes only from chapter footers.
+**4. Why only one level.** Body Tempering level one tempers skin and flesh, and sixteen years had already made his skin and flesh ready. level two tempers sinew and bone with spiritual energy itself (C033). That needs days of cultivation and pills, the same as anyone. So he leaves the altar at Body Tempering level one, and that level is **the best foundation it can be** (USER, O033): his skin and flesh tempered completely. He climbs from there at a Yellow seventh's speed, with all of each day's spiritual energy and every pill fused into him (O032). The pace after Chapter 01 comes only from chapter footers.
 
 **5. The cost.** The spiritual energy is real and the change is real, so the cost is real: that day he is hungrier than he has ever been, his whole body aches, and he sleeps hard.
 
@@ -143,8 +143,43 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 - **Qin Tian:** learns, on the day his son falls, that a branch boy broke through on the altar.
 - **Elder Ying:** floor two of the pavilion is open to Qin Yan from the next day (C029, C048).
 - **Qin Xiao:** a Yellow third who took a pill and had no breakthrough for days (C030). The boy who broke his nose is now ahead of him.
-- **Qin Nan:** keeps every canon cause. He reaches Body Tempering level one the next morning (C025) and soon passes Qin Yan through the God of War Soul. Qin Yan is one night ahead, no more.
+- **Qin Nan:** keeps every canon cause. He reaches Body Tempering level one the next morning (C025) and climbs fast through the God of War Soul. Who stands ahead after that is decided by causes on the page, never fixed in advance (O011, "things go naturally").
 - **Reputation:** "the boy who broke through on the altar".
+
+### 2.8 Full absorption and the best foundation (USER, message 33; O032, O033)
+
+> **The author, 2026-12-03 (message 33):** "One thing Pills absorption and others All things is not normal for Yan his martial soul and natural telents effect and adaption telent helps him perfectly, Fully absorb and fuse," · "One more thing his every level is best' foundation it could be not normal because of his everything and adaption telent"
+
+**What the canon shows (the floor).** A pill gives off dense spiritual energy and is refined sitting cross-legged (ch.3). In cultivation the spiritual energy is led through the part being tempered and fuses into it (ch.6). Each level of Body Tempering strengthens the physique once, and each is harder and needs more spiritual energy than the last (ch.6). The canon shows refining as slow, hard work for everyone (ch.3, ch.6; Qin Xiao took a pill and had no breakthrough for days, C030).
+
+**What is true for Qin Yan (USER).**
+
+| Ruling | What it means |
+|---|---|
+| **Full absorption (O032)** | Every pill he swallows gives him **its whole force**. All the spiritual energy his martial soul draws **goes into him**. None is lost, none is left unrefined |
+| **Full fusion (O032)** | All of it **fuses** into the part being tempered (skin and flesh, then sinew and bone, internal organs, blood), the way the canon describes fusion (ch.6), completely and with nothing left loose |
+| **The best foundation at every level (O033)** | Each level he reaches is **the most complete that level can be**: that level's tempering finished in full and settled the moment he reaches it. No level of his is ever thin, loose or rushed, and he carries no weakness up to the next. This holds at every level of Body Tempering and in every realm after it |
+
+**Why (his words: "his martial soul and natural telents effect and adaption telent").**
+
+| Cause | What it adds |
+|---|---|
+| **His martial soul is himself** (O008) | what it draws has no gap to cross into him; it is his own |
+| **physique and bone root** (`NATURAL_TALENTS.md` §3, §3b) | a body that takes tempering firmly; each level settles and holds |
+| **comprehension** (raised at the awakening) | he understands where the spiritual energy must go as he cultivates |
+| **The Adaptation Talent** (O001, O028) | adapts his body to each pill and to the spiritual energy perfectly, so the whole of it is taken and fused |
+
+**On the page (shown, never named).**
+- He refines a Body Tempering Pill faster than others and **nothing of it is left**; the pill's force goes **into his body and his cultivation**, not into his martial soul. His martial soul's grade does **not** rise from pills: that is the God of War Soul's road (C025, O006), never his.
+- When he breaks through, his breath **steadies at once**, as if he had held that level for a long time. People who can feel a cultivator's breath (an elder, Tie San) notice it.
+- At any level he is **stronger than others at the same level**, and the gap shows in a fight.
+- The canon's signs stay the same (white mist, rushing like water, crackling like frying beans, ch.3); only what they leave behind is more.
+
+**What it never does (the laws in §2.2 and §2.6 stand).**
+- It never gives more than a pill holds, and never makes a pill or spiritual energy unneeded.
+- It never skips a level. Each level still needs its spiritual energy, its pills and its time; later levels still need more (ch.6). What changes is that nothing he takes is wasted and every level is complete.
+- It never raises his martial soul's grade.
+- It has a cost: after a large intake he is very hungry, aches all over and sleeps hard (§2.7.5).
 
 ## 3. Before the awakening: sixteen years (WORKING)
 

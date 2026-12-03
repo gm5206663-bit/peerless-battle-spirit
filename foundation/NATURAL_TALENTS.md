@@ -118,6 +118,7 @@ His answer (message 31): "Bring all three back". They were removed in message 29
 ## 5. How the Talent and the martial soul meet the gifts
 
 - The Talent makes each gift count for more. It never gives him a new one.
+- **Together (USER, message 33; O032, O033):** his martial soul (himself), physique and bone root (a body that takes tempering firmly), comprehension and the Talent make him take in the whole of every pill and all the spiritual energy he draws, fuse all of it, and reach every level with the best foundation it can have (`ADAPTATION_TALENT.md` §2.8).
 - His martial soul is himself (O008), so each gift lives in it too (`MARTIAL_SOUL.md` R1–R2).
 - Each gift has its own row in `OC_FOUNDATIONS.md`.
 

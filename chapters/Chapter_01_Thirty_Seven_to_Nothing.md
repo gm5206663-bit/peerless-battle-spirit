@@ -280,7 +280,7 @@ The energy went into him. Inside his body there was a rushing sound, like flowin
 
 In the time it takes to drink a cup of tea, the rushing stopped. Then a string of crackling sounds came from inside his body, like beans frying in a pan.
 
-The Second Elder's mouth fell open. He could feel the boy's breath change.
+The Second Elder's mouth fell open. He could feel the boy's breath change, and then settle at once, as steady as if he had held this level for years.
 
 "The first level of Body Tempering…" he said. "He has broken through to the first level of Body Tempering. On the altar!"
 
@@ -318,7 +318,7 @@ He did not smile.
 
 "You said that to Changkong," he said. "And before him, for years, to the young master."
 
-He came down the steps and walked through them, and they had to move out of his way.
+He came down the steps and walked through them. They had to move out of his way.
 
 Behind them, Changkong stood with far fewer people around him than before.
 

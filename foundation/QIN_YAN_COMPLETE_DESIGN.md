@@ -23,7 +23,7 @@ He gave Sara a standing delegation (message 7) and two corrections: Yan "is not 
 | Age 0–16 | **no cultivation realm** | In canon, cultivation starts at the awakened soul (C002). A trained body is not Body Tempering level one (C033) | CANON rule + WORKING |
 | Ceremony | True Self Martial Spirit, **Yellow seventh rank**, seven rays; Scarlet Flame Saber in the spirit's hand | after Qin Nan (O020) | USER |
 | Ceremony, on the altar | **Body Tempering level one**: the Talent evolves with the awakening and the soul draws energy at once (USER, O028; `ADAPTATION_TALENT.md` §2.7) | USER |
-| First weeks after | Body Tempering level two and on when the page earns it: a Yellow seventh's draw, made to go further by the Talent, the family's ration of pills, time | The pace enters only from chapter footers. Qin Nan's soul reads Yellow seventh rank after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
+| First weeks after | Body Tempering level two and on when the page earns it: a Yellow seventh's draw with all of it taken in and fused, every pill's whole force, the best foundation at every level (USER, O032, O033), and time | The pace enters only from chapter footers. Qin Nan's soul reads Yellow seventh rank after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
 
 ## 2. Foundation: the body he brings to the altar
 
@@ -178,7 +178,7 @@ Pattern from the Hmm project's XUAN_YUAN design: this section is **not current s
 Read `canon/VISUAL_STYLE.md` first. Facts from `OC.md` §Appearance; style from V-002 to V-014 (manhua ch.2–5 pages: `canon/MANHUA_COVERAGE_CH1-5.md`).
 
 - **Medium.** Drawn as a 3D-donghua-style youth standing beside V-006 Qin Nan, with the manhua as the fallback. Never generic anime.
-- **Build and face.** Tall and broad. He fills more of the frame than the slender young master (Qin Nan: 180 cm, slender, V-003). Open, handsome face. The grin arrives first. When angry, the face is still and flat.
+- **Build and face.** Tall and broad. He fills more of the frame than the slender young master (Qin Nan: tall and slender, V-003). Open, handsome face. The grin arrives first. When angry, the face is still and flat.
 - **Hair.** Black, tied high and roughly with a **plain cloth tie**, strands loose. No crown piece and no silver: the young master's metal crown (V-006) is status, and Qin Yan has none.
 - **Dress.** Plain cloth robe with a crossed collar, as every PBS youth wears) and sleeves tied back for practice. His mother's darned patch is below the left shoulder blade. Brown leather belt and medicine pouch. **Colour (WORKING, manhua-anchored 2026-12-03):** the clan youths in the manhua wear pale blue with black sashes and cloth-tied topknots (V-013); heirs add gold bands or a silver crown (V-007, V-014). Qin Yan wears the same disciple blue, **washed to grey-blue** from years of yard work, a brown leather belt in place of the black sash, and no gold. He reads as one of the youths, only poorer and more worn. Re-checked when a donghua frame of branch dress is seen (P-003).
 ### 14.1 The face, and what it does (DF-20; rule 43, message 12)

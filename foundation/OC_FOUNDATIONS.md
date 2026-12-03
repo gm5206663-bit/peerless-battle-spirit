@@ -24,7 +24,7 @@ House law, carried from ATG's Jiang Yuan: *the foundations are separate, influen
 
 | Acts on → | physique | Natural gifts | martial soul | spiritual energy | martial skill |
 |---|---|---|---|---|---|
-| **Adaptation Talent** | heals, strengthens, makes training stick; since the awakening, lets each level settle solid | makes each gift count for more; never adds one | one with him from the first moment; does more than its rank suggests; a grade change only by a cause like Gong Yang's (C080) | more of the drawn spiritual energy stays in him; never a faster draw | entry → great success faster by practice; never at a glance |
+| **Adaptation Talent** | heals, strengthens, makes training stick; since the awakening, takes in and fuses every pill and all the spiritual energy in full, and makes every level the best foundation (USER, O032, O033) | makes each gift count for more; never adds one | one with him from the first moment; does more than its rank suggests; a grade change only by a cause like Gong Yang's (C080) | all of the drawn spiritual energy and every pill's whole force taken in and fused, the best foundation at every level (USER, O032, O033); the draw itself is the grade's | entry → great success faster by practice; never at a glance |
 | **Natural gifts** | physique is the body itself | — | talent for the saber is the saber forms the Scarlet Flame Saber moves in (`MARTIAL_SOUL.md` R2) | — | talent for the saber and comprehension make saber martial skill come faster |
 | **martial soul** | it is him: it mirrors him and what it learns, his body learns (R1, R2) | carries his saber forms | — | draws the spiritual energy at its grade's speed (C078) | he and it fight as one person |
 

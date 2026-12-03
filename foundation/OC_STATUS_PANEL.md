@@ -14,9 +14,9 @@
 
 ## Cultivation
 
-4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered; sinew and bone, internal organs and blood not yet (C033).
+4. **Realm:** **Body Tempering level one**, reached on the altar the moment his martial soul woke (USER, O028). skin and flesh tempered **completely: the best foundation the level can have** (USER, O033); sinew and bone, internal organs and blood not yet (C033).
 5. **Martial soul:** True Self Martial Spirit, a figure with his own face holding the Scarlet Flame Saber; Yellow seventh rank, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
-6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). More of it stays in his body than in other people's (the Talent; `ADAPTATION_TALENT.md` §2.7.3). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
+6. **Spiritual energy:** drawn through his martial soul at a Yellow seventh's speed (C078). **All of it is taken in and fused; none is lost** (USER, O032; his martial soul, his gifts and the Talent together; `ADAPTATION_TALENT.md` §2.8). At Body Tempering realm the spiritual energy goes into tempering his body; true energy comes only at Innate realm (ch.13).
 7. **Standing in Linshui:** **the first genius of the Qin family** from the altar on (the Second Elder's words; `MARTIAL_SOUL.md` §7.2): the highest soul any youth in Linshui shows in the open, two ranks above Changkong, and the only youth at Body Tempering level one on day 0. The city's talk: "the first genius of Linshui is still a Qin, only a different one". Courted the same day by the elders (the Second Elder's visit and three pills), by the Great Elder's line (Qin Lu's bow and ten pills, sent back) and by the family head (summons for the next morning).
 
 ## The Talent
@@ -43,7 +43,7 @@
 
 19. **Things:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not used); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe (OC_HISTORY §6).
 20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). Unknown to him: his father's jar of twelve pills (S-08).
-21. **Pills:** none yet (unawakened youths get none, C026).
+21. **Pills:** three Body Tempering Pills from the Second Elder (Ch01 U5); Qin Lu's ten go back. Each one he takes gives him its whole force, all of it fused (USER, O032). His monthly share is for the family meeting to settle, above Changkong's ten to twenty (C076; `MARTIAL_SOUL.md` §7.2).
 22. **Debts:** bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). A promise: Elder Ying's, about the draw cut (PB-12).
 
 ## Mind and people
