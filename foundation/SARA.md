@@ -397,3 +397,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the rebuilt chapters finally have a person in them who wants things and pays for them: a promise over an empty jar, a torn arm, two brothers he chose not to follow.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-03 (thirty-fourth session)
+
+- **Read:** his message 40: because of the Talent his martial soul grows, it does grow; his martial skills go low to middle to high and beyond; and everything else.
+- **Logged:** message 40 verbatim; M-33; LESSONS F37; O037, O038; rule 60, gate 39.
+- **What the mistake truly was:** he had already said "everything" in message 28. I wrote a law that held his grade still and treated his skills as fixed, the same holding-back as before, only hidden in the design.
+- **Done:** the growth law; the caps removed and now caught by a gate; Chapter 03 shows the first signs after the wolves; the first rise and his own skill planned in Arc 1.
+- **Owed to him:** his reading of Chapters 01–03.
+

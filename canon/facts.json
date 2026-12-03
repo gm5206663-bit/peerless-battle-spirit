@@ -941,7 +941,7 @@
   },
   {
    "id": "O032",
-   "claim": "Full absorption and full fusion: every pill Qin Yan takes gives him its whole force, and all the spiritual energy his martial soul draws goes into him; none is lost, and all of it fuses into the part being tempered (the canon's fusion, ch.6). Causes: his martial soul is himself (O008), physique and bone root, comprehension, and the Adaptation Talent. Never more than a pill holds; pills never raise his martial soul's grade (foundation/ADAPTATION_TALENT.md §2.8).",
+   "claim": "Full absorption and full fusion: every pill Qin Yan takes gives him its whole force, and all the spiritual energy his martial soul draws goes into him; none is lost, and all of it fuses into the part being tempered (the canon's fusion, ch.6). Causes: his martial soul is himself (O008), physique and bone root, comprehension, and the Adaptation Talent. Never more than a pill holds; pills never feed his martial soul the way the God of War Soul devours them; his martial soul grows by the Talent instead (O037; foundation/ADAPTATION_TALENT.md §2.4, §2.8).",
    "class": "A",
    "witness": "W-08",
    "grade": "provisional",
@@ -1383,6 +1383,28 @@
    "status": "authored",
    "authority": "USER",
    "ruling": "USER-CONFIRMED 2026-12-03 message 36: \"Like it's make like nothing yan having 7th grade martial soul, there is no naturally, there is no butterfly effects\""
+  },
+  {
+   "id": "O037",
+   "claim": "Qin Yan's martial soul grows, its grade included, because of the Adaptation Talent: the soul is himself (O008) and the Talent adapts it to him, so when what he has become outgrows its rank (a wall of the body tempered, a fight at the edge of death, all the energy fused) its grade rises one rank. Signs before a rise: brighter lights, a clearer figure, a faster draw. At the rise: one more yellow light when it comes out, the figure taller and heavier (C079); past Yellow tenth rank cyan, past Mystic gold (C080). Always by a cause on the page; no ceiling. First rise (Yellow eighth rank) planned in Arc 1 (foundation/ADAPTATION_TALENT.md §2.4).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "verified",
+   "owner": "foundation/ADAPTATION_TALENT.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 40: \"because of adaption telent Yan martial soul can grow it's do grow\"; continues message 28 (\"his everything ... and others All things\"). WORKING within it: the cause chain, the signs, the Arc 1 timing."
+  },
+  {
+   "id": "O038",
+   "claim": "Qin Yan's martial skills grow in grade in his hands, and so does everything else of his (gifts, body, the Scarlet Flame Saber). He climbs a skill's mastery the canon's way (entry to subtle mastery, ch.158); at its peak the Talent adapts it to his body, soul and gifts, it becomes his own, with the power of the next grade: low-grade to middle-grade to high-grade to ultimate, and the grades above as the canon shows them. The pavilion grades it (C029, C031); canon precedent: Qin Nan's own middle-grade skill at sixteen (C007).",
+   "class": "A",
+   "witness": "W-08",
+   "grade": "verified",
+   "owner": "foundation/ADAPTATION_TALENT.md",
+   "status": "authored",
+   "authority": "USER",
+   "ruling": "USER-CONFIRMED 2026-12-03 message 40: \"he also can his techniques low to mid to high to more like And others All things\". WORKING within it: growth at the peak, the pavilion's grading, Wood-Cleaving Saber with the draw cut first."
   },
   {
    "id": "C094",

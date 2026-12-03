@@ -635,3 +635,18 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Rule 59 (message 39):** Qin Yan is the protagonist and drives every chapter: on the page he wants something, someone acts against him, he makes a choice that changes what happens, and his body does it; his panels carry at least 60% of the words; a Qin Nan panel is short (at most 900 words); the rest of canon reaches the page through Qin Yan or as news. Gate 38.
 
 **Done:** STORY_LAWS L1, L2, L4 rewritten and L10 added; gate 28 restated; WRITING §6.2, STORY §1, ARC_01 and HANDOFF §3 aligned; `presence_audit.py` SHARE and DRIVE built; Chapters 02 and 03 rebuilt (Ch02 67%, Ch03 62%; D16–D21); Chapter 01 checked (85%), one Qin Nan panel trimmed under 900 words, drive line added. M-31, M-32, F36.
+
+
+## 2026-12-03 — message 40 (verbatim)
+
+> One thing i already said because of adaption telent Yan martial soul can grow it's do grow and he also can his techniques low to mid to high to more like And others All things
+
+**Sara's reading (M-33):** he had said it: message 28, "because of adaption telent effect so his everything (natural telents, and others All things accordingly to this world have)". I applied that to his body, pills and energy, but wrote caps on the rest: "a grade change … never in Arc 1, and never from the Talent alone", "Cannot … raise the soul's grade", "a grade change only by a cause like Gong Yang's", and skills fixed at the grade they were learned at. Eight such lines across six design files. No gate looked for them; the old ceiling check read only one column of one table.
+
+**O037 (USER):** his martial soul grows, its grade included: when what he has become outgrows its rank, the Talent remakes the soul to fit him and it rises one rank. Signs first (brighter lights, a clearer figure, a faster draw); at the rise one more yellow light and a taller figure (canon: the God of War Soul grew from thirty feet to eighty, C079); cyan past Yellow tenth rank, gold past Mystic (C080).
+**O038 (USER):** his martial skills rise in grade in his hands: at a skill's peak the Talent adapts it to him and it becomes his own, one grade higher (low-grade → middle-grade → high-grade → ultimate, and on); the pavilion grades it (C029, C031; canon: Qin Nan's own middle-grade skill at sixteen, C007). Everything else of his grows the same way.
+
+**Rule 60 (message 40):** nothing of his is capped; every growth has its cause on the page. Gate 39 (`technique_ledger.py` GROWTH).
+
+**Done:** `ADAPTATION_TALENT.md` §2.4 rewritten as the growth law; MARTIAL_SOUL R1, R3, §5 and the mastery stages; QIN_YAN_COMPLETE_DESIGN, OC, OC_FOUNDATIONS, OC_STATUS_PANEL, TECHNIQUES (Wood-Cleaving Saber at perfection, growth paths), LESSONS L12 note, facts O032 amended; ARC_01 plans the first rise (Yellow eighth rank, Chapters 04–05) and his own middle-grade saber skill (PB-12). Chapter 03, the wolves scene: three short paragraphs show it begin, never named: Wood-Cleaving Saber runs on into his draw cut; his martial soul comes out brighter and draws faster since the wolf.
+

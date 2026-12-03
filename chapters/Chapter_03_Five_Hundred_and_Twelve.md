@@ -248,6 +248,12 @@ He sat down where he was. His breath came in rags. Holding the soul for one swee
 
 He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed, the way his grandfather had taught him on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast.
 
+On the third day he could not lift the left arm, so he practised with the right. Wood-Cleaving Saber came out of his hand heavier than it ever had. On the tenth cut it did not stop where the manual ended. The downward cut ran on, his wrist turned over, and the saber came back up from a reversed grip along the rising line of his draw cut, the cut he had worked at for eight years and never landed.
+
+He stood still with the saber in his hand. Then he did it again, and again, until the light went.
+
+That night he released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them. Spiritual energy came to him faster than it had the night before. It had been that way since the wolf.
+
 ## The Brothers
 
 On the fourth day, with three pelts rolled on his back, Qin Yan came down a stream bed toward the second ridge and heard voices ahead.

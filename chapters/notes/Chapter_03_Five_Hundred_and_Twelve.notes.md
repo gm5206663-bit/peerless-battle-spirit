@@ -59,6 +59,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Yellow fifth rank" · novel ch.1 Changkong's Yellow fifth rank martial soul (C005)
 - "Yellow first rank" · novel ch.8 a waste with a Yellow first rank martial soul
 - "seven yellow lights" · novel ch.8 seven yellow lights blazed out behind him; V-018 (Qin Yan's seven yellow lights)
+- "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them." · V-018 (Qin Yan's seven yellow lights and figure); the brightening is the sign before a grade rise, USER message 40, O037 (`foundation/ADAPTATION_TALENT.md` §2.4); canon frame: a soul that rises grows when it comes out (C079)
 - "Seven yellow lights blazed out" · novel ch.8 seven yellow lights blazed out behind him
 - "Four yellow lights" · novel ch.8 four yellow lights rose behind Qin Yu
 - "red carpet worked with gold dragon roundels" · manhua ch7 p1–38; V-022
@@ -158,4 +159,6 @@ SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W
 - U11 Qin Yan — home | AU: D19, D21 / PB-15
 ### Discoveries
 - S-08 the pill jar: Qin Yan learns of it from his father and spends it (KNOWN by Qin Yan and Qin Shou; Lin Su KNOWN PARTLY; the Great Elder's line does not know)
+- O037 the first signs of growth in his martial soul (day 8–9: brighter lights, a clearer figure, a faster draw): KNOWN PARTLY by Qin Yan (he sees it, does not know why); nobody else
+- O038 Wood-Cleaving Saber at perfection, running on into the draw cut (day 9, alone): KNOWN by Qin Yan only
 SPECTATOR TEST: PASS

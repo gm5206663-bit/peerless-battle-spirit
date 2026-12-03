@@ -11,6 +11,11 @@ Ledger: foundation/TECHNIQUES.md, '## Ledger':
   SKILLS  every config skill has a ledger row (a named skill on the page is accounted for)
   CEILING no row's Growth path writes a ceiling for the OC ('cannot exceed', 'maximum is')
           unless labelled USER (E6: no ceiling he has not locked)
+  GROWTH  no file that designs the OC writes a cap on his growth ('never in Arc 1',
+          'cannot raise the soul's grade', 'a grade change only by…', 'does not grow
+          without…'): his martial soul, its grade, his skills' grades and everything else of
+          his grow by the Talent (rule 60, M-33; his messages 28 and 40, O037, O038).
+          Config `growth_caps` {files, patterns}; a line marked USER-LOCKED is exempt
 
 Usage: python3 tools/technique_ledger.py [--quiet]
 """
@@ -23,6 +28,40 @@ import _common as C  # noqa: E402
 
 MASTERY = ("not learned", "not yet entered", "entry", "small success", "great success", "perfection", "subtle mastery", "n/a")  # the canon's mastery stages in English (ch.158; rules 54, 55)
 GRADE_RX = re.compile(r"no canon grade stated|AU-defined:\s*O\d{3}|\b(Heaven|Earth|Mystic|Yellow)[- ](grade|rank|tier)|\b(Heaven|Earth|Mystic|Yellow) (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth) rank|\b(low|lower|middle|mid|upper|high|peak)[- ]grade\b", re.I)
+
+
+GROWTH_FILES = ("foundation/ADAPTATION_TALENT.md", "foundation/MARTIAL_SOUL.md", "foundation/OC.md",
+                "foundation/QIN_YAN_COMPLETE_DESIGN.md", "foundation/TECHNIQUES.md",
+                "foundation/NATURAL_TALENTS.md", "foundation/OC_STATUS_PANEL.md",
+                "foundation/OC_FOUNDATIONS.md", "foundation/OC_PANEL.md", "foundation/ADVANTAGE_LEDGER.md")
+GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
+               r"(cannot|never|not|does not) raises? (the|his|its) (martial )?soul'?s? grade",
+               r"never raises his martial soul", r"\braise the soul's grade",
+               r"grade change only", r"change of grade only", r"only by a cause (like|on the scale)",
+               r"never from the Talent alone", r"does not grow without",
+               r"(martial )?skills? (never|cannot) (rises?|changes?) (in )?grade")
+
+
+def growth(rep):
+    cfg = C.config().get("growth_caps", {})
+    files = cfg.get("files", GROWTH_FILES)
+    pats = [re.compile(p, re.I) for p in cfg.get("patterns", GROWTH_CAPS)]
+    n = 0
+    for rel in files:
+        path = C.ROOT / rel
+        if not path.exists():
+            continue
+        for ln, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if "USER-LOCKED" in line:
+                continue
+            for rx in pats:
+                m = rx.search(line)
+                if m:
+                    rep.bad(f"GROWTH {rel}:{ln} writes a growth cap on the OC ('{m.group(0)}'); his martial soul, its grade, his skills and everything of his grow by the Talent (rule 60, M-33, O037, O038)")
+                    n += 1
+                    break
+    if not n:
+        rep.ok("GROWTH no cap on the OC's growth in his design files")
 
 
 def ledger():
@@ -55,6 +94,7 @@ def run():
         if re.search(r"cannot exceed|maximum is|can never surpass|hard cap", r[8], re.I) and "USER" not in r[3]:
             rep.bad(f"{r[0]}: growth path writes a ceiling no USER ruling locked (E6)")
         rep.ok(f"{r[0]}")
+    growth(rep)
     for s in C.config().get("skills", []):
         if s["name"].lower() not in names:
             rep.bad(f"SKILLS config skill '{s['name']}' has no ledger row")

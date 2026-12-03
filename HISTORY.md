@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-03 — Everything of Qin Yan's grows: his martial soul's grade and his martial skills (Sara; message 40, M-33)
+
+**Why:** his words: "One thing i already said because of adaption telent Yan martial soul can grow it's do grow and he also can his techniques low to mid to high to more like And others All things".
+**Done:** the growth law (`ADAPTATION_TALENT.md` §2.4): O037, his martial soul rises rank by rank as he outgrows it, with signs before and one more yellow light at each rise; O038, his martial skills rise a grade at their peak (low-grade → middle-grade → high-grade → ultimate and on), and everything else of his grows too. Eight cap lines removed from six design files. Chapter 03's wolves scene shows it begin (Wood-Cleaving Saber at perfection running into the draw cut; the soul brighter, the draw faster). ARC_01: the first rise (Yellow eighth rank) in Chapters 04–05; his own middle-grade saber skill (PB-12). Rule 60, gate 39 (GROWTH); selftest 110 mutations. M-33, F37.
+
 ## 2026-12-03 — Qin Yan made the protagonist again; Chapters 02 and 03 rebuilt (Sara; message 39, M-31)
 
 **Why:** his words: "Serious problem, Yan literally feel like complete side character"; asked, he would not choose: "It's should be natural … you should understand yourself … Frist go underground properly everything sara".

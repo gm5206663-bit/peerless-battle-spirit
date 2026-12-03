@@ -35,8 +35,8 @@ Full design: `MARTIAL_SOUL.md`. In short:
 - **Form (USER).** His own shape in martial form, holding Scarlet Flame Saber, which is part of the soul.
 - **Grade (USER).** Yellow seventh rank, no fixed element; the martial soul and he answer each other (owner and soul in accord, O013).
 - **What it can do at entry.** The moment it woke it drew energy and took him to Body Tempering level one on the altar (O028). It can be called out behind him, which costs him strength and will. It draws spiritual energy at a Yellow seventh rank's speed, as every martial soul draws by its grade (C003, C078). Because it is himself (O013), it does a little more than its rank suggests when he is whole and of one mind.
-- **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no fixed element; the flame belongs to the Scarlet Flame Saber, and burns because of his fire affinity (`MARTIAL_SOUL.md` §3, `NATURAL_TALENTS.md` §3a). It does not grow without real causes.
-- **Future.** Bring the saber into his own hand, then strike as one with the martial soul (owner and soul as one, C079) (`MARTIAL_SOUL.md` §5). A change of grade only by a cause on the scale canon shows (Gong Yang's inheritance, C080), never in Arc 1, or his ruling.
+- **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no fixed element; the flame belongs to the Scarlet Flame Saber, and burns because of his fire affinity (`MARTIAL_SOUL.md` §3, `NATURAL_TALENTS.md` §3a). It grows, its grade included, whenever he outgrows it, always by a cause on the page (O037).
+- **Future.** Bring the saber into his own hand, then strike as one with the martial soul (owner and soul as one, C079) (`MARTIAL_SOUL.md` §5). Its grade rises rank by rank as he outgrows it, by the Talent (USER, message 40, O037; `ADAPTATION_TALENT.md` §2.4): the first rise, Yellow eighth rank, in Arc 1.
 
 ## 4. Body and energy
 
@@ -55,7 +55,9 @@ Full design: `MARTIAL_SOUL.md`. In short:
 
 **Can.** Makes real training stick, makes real wounds close cleanly, and makes meeting the same thing again (pain, one opponent's style, a martial soul's pressure) teach him something. At the awakening it changed with him, and his martial soul drew spiritual energy at once (O028, `ADAPTATION_TALENT.md` §2.7).
 
-**Cannot.** Grant a realm, create qi before awakening, raise the soul's grade, read minds, or know the God of War Soul. Nothing it does is free: food, rest and time pay for it. Nobody, him included, knows it exists.
+**Grows.** Everything of his: his martial soul's grade, his martial skills' grades (low-grade to middle-grade to high-grade and beyond), his gifts, his body (USER, message 40, O037, O038).
+
+**Cannot.** Grant a realm without its cultivation, create qi before awakening, read minds, or know the God of War Soul. Nothing it does is free: food, rest and time pay for it. Nobody, him included, knows it exists.
 
 **Who has noticed anything.** Lin Su, as a herbalist's daughter, has noticed that he heals fast. She credits her teas (§16 DF-13).
 

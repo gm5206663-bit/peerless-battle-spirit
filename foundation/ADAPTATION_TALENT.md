@@ -70,12 +70,32 @@ On the Canglan Continent, a person becomes a cultivator by awakening a martial s
 
 **The light is honest.** The elders count what is there: seven yellow lights, Yellow seventh rank. The Talent's sixteen years show in the boy who sits on the altar, not in an extra light. The difference between the world's reading and Qin Yan opens **on the altar itself, after the count**: his martial soul draws spiritual energy at once and he breaks through to Body Tempering level one before he comes down (O028, §2.7). It widens afterward: in the training yard, in the first fight, in how a pill sits in him.
 
-### 2.4 The grade law
+### 2.4 The growth law (USER, message 40; O037, O038)
 
-The common belief in the novel is that a martial soul's grade is fixed at birth and can never change (ch.161, C078; the manhua says the same, C041). The text shows two exceptions, each from a great cause: the God of War Soul, which feeds on chaos energy from pills (C079), and Gong Yang's ordinary martial soul, which rose Yellow tenth rank → Mystic tenth rank → Earth first rank through an inheritance at the Nine-Storey Underworld Tower (C080). So:
-- Qin Yan's martial soul grows by **doing more than its rank suggests**: stronger, steadier, more exact. That is real and it stays.
-- **A grade change** needs a cause as great as Gong Yang's inheritance, earned on the page, never in Arc 1, and never from the Talent alone. Or his word.
-- No ceiling is written either way.
+> **The author, 2026-12-03 (message 40):** "because of adaption telent Yan martial soul can grow it's do grow and he also can his techniques low to mid to high to more like And others All things"
+
+**Nothing of his stays where it starts.** The Talent depends on its holder and adapts everything he has to what he lives (message 28, O028). So everything of his grows: his martial soul and its grade, his martial skills and their grades, his natural gifts, his body, the Scarlet Flame Saber. Each growth has its cause on the page, is paid for (§5.4), and stays.
+
+**His martial soul (O037).** The world believes a martial soul's grade is fixed at birth (ch.161, C078; manhua C041). The canon shows grades rising only by great causes: the God of War Soul, which devours pills (C079), and Gong Yang's inheritance (C080). Those are other roads. Qin Yan's has its own: his martial soul is himself (O008; `MARTIAL_SOUL.md` R1), and the Talent adapts it to him.
+- **Why it rises.** When what he has become outgrows its rank (a wall of the body tempered, a fight at the edge of death survived, all the spiritual energy fused), the Talent remakes the soul to fit him and its grade rises one rank.
+- **Before a rise.** When it comes out, its yellow lights burn brighter and the figure inside them stands clearer. It draws spiritual energy faster than its rank did before.
+- **The rise.** The next time it comes out, one more yellow light rises with it, and the figure is taller and heavier, as the God of War Soul grew from thirty feet to eighty when its grade rose (C079). Past Yellow tenth rank the light turns cyan, Mystic grade; past Mystic tenth rank, gold, Earth grade (C080). Each rank draws faster (C078).
+- **Never free, never capped.** No rise without its cause on the page; no ceiling written.
+
+**His martial skills (O038).** In his hands a martial skill grows with him.
+- He climbs its mastery the canon's way, step by step: entry, small success, great success, perfection, subtle mastery (ch.158; §5.3).
+- At its peak the Talent adapts the skill to his body, his martial soul and his gifts. It stops being the manual's skill and becomes his own, with the power of the next grade: **low-grade → middle-grade → high-grade → ultimate**, and the grades above as the canon shows them when read.
+- The world measures it the canon's way: the pavilion grades it (C029, C031), and a youth's own martial skill is public news in Linshui (LESSONS L9). Canon precedent: Qin Nan made his own middle-grade martial skill at sixteen (C007).
+
+**Everything else.** His natural gifts (comprehension already rose at the awakening; the flame of his fire affinity; physique; bone root), the Scarlet Flame Saber (into his hand, its flame), his footing against a pressure met again (§5.2): all grow the same way, by cause, on the page, and stay.
+
+**What the world sees.** In Linshui nobody has seen an ordinary soul rise; the only cases people know are legends. Each rise is an earthquake with its butterflies (LESSONS L7; `MARTIAL_SOUL.md` §5.10). People guess a treasure, a secret master, an inheritance. Nobody guesses the Talent (O005).
+
+**Arc 1 (WORKING, planned from his line; `foundation/ARC_01.md`).**
+- Seeds after the wolves (Ch03, days 8–9): the lights brighter, the draw faster; Wood-Cleaving Saber at perfection, running on into his draw cut.
+- The first rise, Yellow eighth rank, in the span of Chapters 04–05, when the next wall of his body and a fight at the edge come together; the family sees eight yellow lights when it comes out.
+- Wood-Cleaving Saber and the draw cut become his own middle-grade saber martial skill when it lands in a real fight; Elder Ying's promise and the pavilion's grading fall due (PB-12).
+- Prairie Fire Saber climbs its mastery; at its peak, later, it rises to high-grade in his hands.
 
 ### 2.5 How the Talent grows with his realm (WORKING; what it can reach, never a schedule)
 
@@ -170,7 +190,7 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 | **The Adaptation Talent** (O001, O028) | adapts his body to each pill and to the spiritual energy perfectly, so the whole of it is taken and fused |
 
 **On the page (shown, never named).**
-- He refines a Body Tempering Pill faster than others and **nothing of it is left**; the pill's force goes **into his body and his cultivation**, not into his martial soul. His martial soul's grade does **not** rise from pills: that is the God of War Soul's road (C025, O006), never his.
+- He refines a Body Tempering Pill faster than others and **nothing of it is left**; the pill's force goes **into his body and his cultivation**, not into his martial soul. Pills do not feed his martial soul the way the God of War Soul devours them (C025, O006); his martial soul grows by the Talent, as he grows (§2.4, O037).
 - When he breaks through, his breath **steadies at once**, as if he had held that level for a long time. People who can feel a cultivator's breath (an elder, Tie San) notice it.
 - At any level he is **stronger than others at the same level**, and the gap shows in a fight.
 - The canon's signs stay the same (white mist, rushing like water, crackling like frying beans, ch.3); only what they leave behind is more.
@@ -178,7 +198,7 @@ No row is a promise or a limit. He has locked no ceiling (OPEN-05).
 **What it never does (the laws in §2.2 and §2.6 stand).**
 - It never gives more than a pill holds, and never makes a pill or spiritual energy unneeded.
 - It never skips a level. Each level still needs its spiritual energy, its pills and its time; later levels still need more (ch.6). What changes is that nothing he takes is wasted and every level is complete.
-- It never raises his martial soul's grade.
+- It never feeds his martial soul by devouring pills; the soul grows with him instead (§2.4, O037).
 - It has a cost: after a large intake he is very hungry, aches all over and sleeps hard (§2.7.5).
 
 ## 3. Before the awakening: sixteen years (WORKING)
@@ -207,7 +227,7 @@ For a pressure, a martial skill or a martial soul he meets more than once (for e
 This is how it usually goes, not a count that must be met. Watching and practice count too; he does not need to be hurt.
 
 ### 5.3 Learning martial skill
-Fast, yes. At a glance, no. He moves through the canon's own mastery: entry, small success, great success, perfection, subtle mastery (ch.158), each step on the page with its practice. Recorded in `TECHNIQUES.md`.
+Fast, yes. At a glance, no. He moves through the canon's own mastery: entry, small success, great success, perfection, subtle mastery (ch.158), each step on the page with its practice. At a skill's peak it becomes his own and rises a grade (§2.4, O038). Recorded in `TECHNIQUES.md`.
 
 ### 5.4 Every gain is paid for
 In food, sleep, pills, spiritual energy, time, practice and rest. A big gain needs a big cause. "Always working" means holding and settling what he has as much as growing.
@@ -255,10 +275,10 @@ The humiliation of his father, his pride and his anger all shape what he becomes
 
 ## 8. How it grows from here (laws, never plot)
 
-- **Now (Body Tempering level four):** level five on the pills he can get, the family meeting's share first (A5; `MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029).
+- **Now (Body Tempering level four):** level five on the pills he can get, the family meeting's share first (A5; `MARTIAL_SOUL.md` §5.5); the Scarlet Flame Saber into his own hand (`MARTIAL_SOUL.md` §5); a floor-two martial skill (C029); Wood-Cleaving Saber past perfection into his own skill; the first rise of his martial soul (§2.4).
 - **What makes him grow:** cultivation, pills, fighting stronger people, teachers, the Xuanling Sect (C012), meeting pressure again, hardship.
-- **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); a grade rise needs a great cause (§2.4); a sixteen-year-old branch-line disciple's purse.
-- **Further on:** his own martial skill (canon: Qin Nan made his own middle-grade martial skill at sixteen, C007); saber intent (canon: ch.158, 173); a grade change only by a cause like Gong Yang's.
+- **What holds him back:** a Yellow seventh rank draws spiritual energy slower than any Yellow tenth rank (C078) and has worse odds at Martial Sovereign realm (C079); each grade rise needs its cause on the page (§2.4); a sixteen-year-old branch-line disciple's purse.
+- **Further on:** his martial soul rising rank by rank as he outgrows it (§2.4, O037); his martial skills rising grade by grade at their peak, his own middle-grade saber martial skill first (O038; canon: Qin Nan made his own at sixteen, C007); saber intent (canon: ch.158, 173).
 - **Never:** learning a martial skill at a glance; the God of War Soul; free pills; a hidden ancient martial soul of his own (that is Qin Nan's story); a voice inside him. His martial soul is himself (O008), and there is nothing behind it.
 - **Gains stay.** Every settled gain shows in later fights and costs. Nothing resets after a fight.
 
