@@ -529,5 +529,46 @@
    "reason": "modern idiom: not in the canon's voice"
   }
  ],
- "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time."
+ "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time.",
+ "house_words": [
+  {
+   "pattern": "\\bOrders? (I|II|III|IV|V|VI|VII|VIII|IX|X)\\b|\\bAdaptive Orders?\\b|\\bOrders II–X\\b",
+   "reason": "house Order ladder: the Talent has no stages with names in this world"
+  },
+  {
+   "pattern": "\\bmortal tier\\b|\\bsupernatural\\b|\\bcosmic tier\\b|\\bholder tier\\b|\\bLevel Framework\\b",
+   "reason": "house tier ladder: use the canon realms (淬体境, 先天境 …)"
+  },
+  {
+   "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[–-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
+   "reason": "house measuring words: say what changed, in plain words"
+  },
+  {
+   "pattern": "火灵亲和|根骨|刀感|战斗本能|\\bfire affinity\\b|\\bbone root\\b|\\bsaber sense\\b|\\bcombat instinct\\b|\\bfire[- ]natured energy\\b|\\bfire energy\\b|人魂相融|火候|所及",
+   "reason": "withdrawn non-canon gift or invented term (M-22): the gifts are 体魄, 刀法天赋, 悟性"
+  }
+ ],
+ "canon_terms_files": [
+  "foundation/ADAPTATION_TALENT.md",
+  "foundation/NATURAL_TALENTS.md",
+  "foundation/OC_STATUS_PANEL.md",
+  "foundation/OC_PANEL.md",
+  "foundation/OC_FOUNDATIONS.md",
+  "foundation/ADAPTATION_TALENT_LOG.md",
+  "foundation/MARTIAL_SOUL.md",
+  "foundation/OC.md",
+  "foundation/QIN_YAN_COMPLETE_DESIGN.md",
+  "foundation/TECHNIQUES.md",
+  "foundation/ADVANTAGE_LEDGER.md",
+  "foundation/OC_SUGGESTIONS.md",
+  "foundation/OC_HISTORY.md",
+  "foundation/KNOWLEDGE.md",
+  "foundation/PREWRITE_BOARD.md",
+  "foundation/CAST.md",
+  "canon/POWER_MODEL.md",
+  "canon/CHARACTER_STATS.md",
+  "STATUS.md",
+  "OPEN.md"
+ ],
+ "canon_terms_note": "Rule 54 (message 29): the OC design files use only the canon's words and plain English. House framework words (Orders, tiers, states, substrate, Maturity) and the withdrawn gifts never return."
 }

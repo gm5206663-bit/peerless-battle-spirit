@@ -21,7 +21,7 @@ import pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import _common as C  # noqa: E402
 
-MASTERY = {"unlearned", "glimpsed", "entry", "minor", "major", "complete", "perfected", "beyond", "n/a"}
+MASTERY = {"未学", "未入门", "入门", "小成", "大成", "圆满", "入微", "n/a"}  # the canon's own mastery words (ch.158; rule 54)
 GRADE_RX = re.compile(r"no canon grade stated|AU-defined:\s*O\d{3}|[天地玄黄]级|\b(Heaven|Earth|Mystic|Yellow)[- ](grade|rank|tier)|\b(low|lower|middle|mid|upper|high|peak)[- ]grade\b|[上中下]品", re.I)
 
 

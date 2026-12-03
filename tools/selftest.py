@@ -120,7 +120,7 @@ FILES = {
     "foundation/ADAPTATION_LOG.md": "# A\n\n**Owns: test ledger.**\n\n## Ledger\n\n| ID | Type | Status | Thread | Opened | Cause | Ruling | Last paid |\n|---|---|---|---|---|---|---|---|\n| D01 | bend | ACTIVE | the bout time | Ch01 | Mo Han's request | OPEN-01 | Ch01 |\n",
     "foundation/WORLD_STATE.md": "# W\n\n**Owns: test world.**\n\n## World registry\n\n| ID | Entity | Kind | Probes | Goal | Implied move |\n|---|---|---|---|---|---|\n| E01 | the elders | near | elder | order | rule on the bout |\n",
     "foundation/KNOWLEDGE.md": "# K\n\n**Owns: test secrets.**\n\n## Ledger\n\n| ID | Secret | Label | Knows | Suspects | Does not know | Probes | Discovery path |\n|---|---|---|---|---|---|---|---|\n| S-01 | the frost seal | WORKING | Mo Han | — | Elder Wu | frost seal | a slip in a fight |\n",
-    "foundation/TECHNIQUES.md": "# T\n\n**Owns: test techniques.**\n\n## Ledger\n\n| Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |\n|---|---|---|---|---|---|---|---|---|---|\n| Frost Palm | palm skill | family art | WORKING | AU-defined: O001 | entry | a ring of frost | cold hands | deeper frost | O001 |\n",
+    "foundation/TECHNIQUES.md": "# T\n\n**Owns: test techniques.**\n\n## Ledger\n\n| Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |\n|---|---|---|---|---|---|---|---|---|---|\n| Frost Palm | palm skill | family art | WORKING | AU-defined: O001 | 入门 | a ring of frost | cold hands | deeper frost | O001 |\n",
     "canon/SCENE_COVERAGE_001.md": "# SC\n\n**Owns: test coverage.**\n\n## Source inventory\n\n| Beat | Type | Source | Status | Notes |\n|---|---|---|---|---|\n| the bout | retained | ep 1 | read | C001 |\n\n## Adaptation inventory\n\n| Medium | Source | Status | Used for |\n|---|---|---|---|\n| donghua | ep 1 | viewed | staging |\n| novel | ch.1 | read | events |\n",
     "canon/facts.json": json.dumps({"witnesses": [{"id": "W-01", "class": "P", "source": "t"}], "facts": [
         {"id": "C001", "claim": "The clan holds bouts at the courtyard.", "class": "P", "witness": "W-01", "grade": "verified", "owner": "CANON.md", "status": "canon"},
@@ -146,6 +146,8 @@ CONFIG = {
     "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
     "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
     "modern_words": [{"pattern": r"\b(minutes?|okay|half a beat)\b", "reason": "modern word (rule 53)"}],
+    "house_words": [{"pattern": r"\bOrders? (I|II|III)\b|\bsupernatural\b|\bfire affinity\b", "reason": "house word (rule 54)"}],
+    "canon_terms_files": ["foundation/OC.md"],
     "thresholds": {"world": {"near": 6}},
     "visual_subjects": [{"name": "the frozen post", "probes": ["frozen post"], "refs": ["V-001"]}],
 }
@@ -255,6 +257,7 @@ MUTATIONS = [
     ("retained beat never claimed", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| the bout | retained | ep 1 | read | C001 |", "| the bout | retained | ep 1 | read | O001 |"), "ONPAGE", True),
     ("untitled scene", "pov_check", sub(CH, "## On the Roof", "---"), "TITLE", True),
     ("focal break without title", "pov_check", sub(CH, "## On the Roof", "* * *"), "TITLE", True),
+    ("house word in a design file", "lint_prose", sub("foundation/OC.md", "**Owns:", "Order II entered. **Owns:"), "HOUSE", True),
     ("modern word", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Two minutes later he nodded."), "MODERN", True),
     ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),
     ("figurative density", "lint_prose", sub(CH, "Night came down", "He moved like a cat, like a ghost, like a shadow, like a wolf, as if the roof were water, as though the tiles were ice, like a reed, like a hawk. Night came down"), "FIGURATIVE", True),
@@ -276,6 +279,7 @@ MUTATIONS = [
     ("WORKING row unstaged", "label_gate", sub(CH, "STAGING: O001 (WORKING)", "STAGING: none"), "STAGING", True),
     ("bad label", "label_gate", sub("foundation/TECHNIQUES.md", "| WORKING |", "| MAYBE |"), "TABLES", True),
     ("secret leaks", "knowledge_check", sub(CH, "Make him cut first.\"", "Make him cut first.\"" + LEAK), "LEAK", True),
+    ("house mastery word", "technique_ledger", sub("foundation/TECHNIQUES.md", "| 入门 | a ring", "| minor | a ring"), "mastery", True),
     ("invented grade", "technique_ledger", sub("foundation/TECHNIQUES.md", "AU-defined: O001", "S-rank"), "grade", True),
     ("skill without row", "technique_ledger", sub("foundation/TECHNIQUES.md", "| Frost Palm |", "| Ice Palm |"), "SKILLS", True),
     ("unlocked ceiling", "technique_ledger", sub("foundation/TECHNIQUES.md", "deeper frost", "cannot exceed the fifth layer"), "ceiling", True),

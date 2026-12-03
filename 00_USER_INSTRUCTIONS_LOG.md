@@ -426,3 +426,32 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Rule 53 (USER):** no modern style. Chapters use the canon's words, units (时辰, a cup of tea, 丈, 里) and voice; no clock minutes, modern units, slang or modern idiom, in narration or dialogue. Design files speak canon words first (`ADAPTATION_TALENT.md` §0a); house words from his system are kept only as a mapping and never reach a chapter. `lint_prose.py` MODERN with `config.modern_words` (`RULES.md` gate 32).
 
 **Done:** the design (§2.7, §0a) and its ripple through 17 files; Chapter 01 U3 shows the breakthrough on the altar with the canon's own signs (ch.3: white mist, rushing like water, crackling like frying beans), U5 shows its cost and the visitors, U6 Qin Lu's offer reckons it; three modern phrases cut ("half a beat", "Are you crazy?", "deal with you"); 5,486 words.
+
+## 2026-12-03 — message 29 (verbatim)
+
+"Still too many mistakes
+
+Fire affinity: fire energy comes to him most easily.
+
+What the hell even this discription, pure nonsense, this in many places you need correct Sara
+
+Second adaption telent tier mortel, super natural? what the hell going on
+
+I clearly said you to don't use morden thing's here,use canon accordingly
+
+Note everything,do everything i said to this point from start to yet that you note"
+
+
+**Sara's reading:** three corrections and one order (USER).
+1. "Fire affinity: fire energy comes to him most easily" is nonsense. There is no "fire energy" in this world: 灵气 has no kinds, and only 武魂 and 武技 carry a nature (火属性的武技, ch.194). His 武魂 has no fixed element (his own words, message 5). Three of my four gifts were also words the novel never uses as gifts (根骨 as a gift, 刀感, 火灵亲和, 战斗本能). The same kind of wrong description was in many files: "runs hot in winter", "brazier-light in his eyes", "small burns sting him less", "came as warmth". All of it is withdrawn.
+2. "tier mortal, supernatural": the house ladders (Orders I–X, tiers, Maturity, 0–10 states, "substrate", "scope") were in the Talent's design and the panel. My message 28 answer kept them "as a mapping" (§0a). That was still wrong. They are gone completely.
+3. "use canon accordingly": every design file now speaks the canon's words (天赋, 悟性, 体魄, 灵气, 淬体境, 先天境, 武技, 入门 · 小成 · 大成 · 圆满 · 入微) and plain English.
+4. "Note everything, do everything i said … from start": every instruction from message 1 to 29 is re-checked; what is still owed is listed below and in `foundation/SARA.md`.
+
+**O029 (WORKING, delegated message 6; redesigned message 29):** his natural gifts are 体魄, 刀法天赋 (the novel's 武技天赋, saber only, far below Qin Nan's 天生武痴) and 悟性 (good; raised one step at the awakening, as Qin Nan's was in ch.9). O012 is withdrawn. `foundation/NATURAL_TALENTS.md`.
+
+**Rule 54 (USER):** canon only, in every design file as well as chapters. No house framework words (Orders, tiers, mortal/supernatural, Maturity, 0–10 states, substrate, scope), not even as a mapping. No invented gift words, no energy elements, no description the canon does not support. Mastery uses the canon's own words (入门, 小成, 大成, 圆满, 入微, ch.158). This replaces the "house words kept as a mapping" clause of rule 53. `lint_prose.py` HOUSE (`config.house_words` over `config.canon_terms_files`), `technique_ledger.py` (canon mastery words), `RULES.md` gate 33.
+
+**Done:** `ADAPTATION_TALENT.md` and `NATURAL_TALENTS.md` rewritten whole in canon words; `OC_STATUS_PANEL.md` and `ADAPTATION_TALENT_LOG.md` rewritten; `MARTIAL_SOUL.md` (flame belongs to the saber; R1, R2, R4; §6), `TECHNIQUES.md` (canon mastery words; the Talent, True Self and 绯焰刀 rows), `OC.md`, `OC_SUGGESTIONS.md`, `OC_FOUNDATIONS.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `ADVANTAGE_LEDGER.md`, `OC_HISTORY.md`, `OC_PANEL.md`, `PREWRITE_BOARD.md`, `FOUNDATION.md`, `OPEN.md`, `canon/POWER_MODEL.md`, `canon/facts.json` (O029; O012 withdrawn; O004, O006, O013 reworded). Chapter 01: the "I'm warm" banter cut.
+
+**Re-check of messages 1–29 (still owed after this message):** his reading of Chapter 01 (only he can accept it); P-003 (a donghua episode-1 frame; not reachable so far); P-008 (the rest of the Drive read list); C087 (novel ch.3 breakthrough facts) and C rows for the altar contest scenes; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC refresh; the older Drive copies not yet refreshed.

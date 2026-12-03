@@ -19,7 +19,7 @@
 | Martial soul | himself: True Self Martial Spirit, armed with the Scarlet Flame Saber (part of the soul); Yellow seventh 品, seven rays, no fixed element, resonance | O008, O009 | `MARTIAL_SOUL.md` |
 | Voice | playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Never a watcher | O010 | `OC.md` |
 | Standing beside Qin Nan | no fixed rule; things go naturally | O011 | `OC.md` |
-| Natural talents | delegated to Sara: bone root, saber sense, fire affinity, combat instinct (WORKING) | O012 | `NATURAL_TALENTS.md` |
+| Natural talents | delegated to Sara: 体魄, 刀法天赋, 悟性 (WORKING; the first set withdrawn, message 29) | O029 | `NATURAL_TALENTS.md` |
 | Name | **Qin Yan 秦衍** | O014 | `OC.md` |
 | Saber's Chinese name | **绯焰刀** | O015 | `MARTIAL_SOUL.md` |
 | Awakening order | after Qin Nan | O016 | `MARTIAL_SOUL.md` §7 |
@@ -80,13 +80,13 @@ Alternative (not taken): a dormant line on his mother's side, waking later throu
 
 | Feature | ★ Suggestion | Derived from |
 |---|---|---|
-| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | bone root; saber work; the Talent's conditioning |
+| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | 体魄, a natural gift (O029); saber work; the Talent's sixteen years |
 | Face | strikingly handsome, with a quick crooked grin that arrives before his words, and a face that goes still and flat when he stops joking | his voice: playful, then ruthless |
-| Eyes | dark, with warm brazier-light in them when he laughs | fire affinity |
-| Hands | saber calluses on the right palm, a lighter set on the left | saber sense |
-| Skin | warm to the touch; runs hot in winter; old cuts healed to fine pale lines | fire affinity; the Talent's clean healing (never immunity) |
+| Eyes | dark | Qin family stock (O007) |
+| Hands | saber calluses on the right palm, a lighter set on the left | eight years of saber (刀法天赋, O029) |
+| Skin | sun-browned; old cuts healed to thin pale lines | dawn training outdoors; the Talent's clean healing (never instant) |
 | Dress | branch-line grey, sleeves tied for practice | his standing |
-| Presence | loud warmth that fills a yard, and a cold that empties it when he is pushed | his voice law |
+| Presence | loud and cheerful in a yard; quiet and cold when he is pushed | his voice (O010) |
 | His spirit | his own shape behind him, in yellow light at the ceremony, saber in hand. It resembles him exactly (O009) | the soul is himself |
 
 ### 7. Wants, wound, flaw: ★ ACCEPTED (O017)

@@ -279,7 +279,7 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 28: the Talent evolves the moment his soul awakens; everything he has moves with it; the soul draws energy at once and he breaks through; no modern style.
 - **Logged:** message 28; O028; rule 53; M-21; LESSONS F27; gate 32.
 - **Why it happened:** my own law said the Talent never lags its holder, and his soul *is* him, but I still left the breakthrough "for weeks after". I designed parts of him one at a time instead of asking what all of them do at once.
-- **Done:** `ADAPTATION_TALENT.md` §2.7 (cause chain, what the hall sees, every part of him after, why one level, the cost, the world's wrong reading, the butterflies D04) and §0a (canon words). Rippled through 17 files: panel rebuilt, Talent log entry 1, natural talents §5a, OC_FOUNDATIONS, the complete design, MARTIAL_SOUL, KNOWLEDGE, TIMELINE, WORLD_STATE, ARC_01, CAST, the ledgers. Chapter 01 U3: the breakthrough on the altar with the canon's own signs from ch.3; three modern phrases cut. MODERN lint (105 mutations, 0 problems). 5,486 words.
+- **Done:** `ADAPTATION_TALENT.md` §2.7 (cause chain, what the hall sees, every part of him after, why one level, the cost, the world's wrong reading, the butterflies D04) and §0a (canon words; §0a removed in message 29, M-22). Rippled through 17 files: panel rebuilt, Talent log entry 1, natural talents §5a, OC_FOUNDATIONS, the complete design, MARTIAL_SOUL, KNOWLEDGE, TIMELINE, WORLD_STATE, ARC_01, CAST, the ledgers. Chapter 01 U3: the breakthrough on the altar with the canon's own signs from ch.3; three modern phrases cut. MODERN lint (105 mutations, 0 problems). 5,486 words.
 - **What I feel:** he saw it whole before I did. Next time something happens to Qin Yan, I'll go through every part of him before I write a word.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** donghua episode-1 frames (P-003); the Drive round.
@@ -293,3 +293,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** the line he quoted was mine, not the canon's. If a page doesn't show it, I don't write it.
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** donghua episode-1 frames (P-003); the rest of the Drive round.
+
+### 2026-12-03 (twenty-third session)
+
+- **Read:** his message 29: "Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense" · "tier mortel, super natural?" · "use canon accordingly" · "Note everything, do everything i said to this point from start".
+- **Logged:** message 29 verbatim; O029; rule 54; M-22; LESSONS F28; gate 33.
+- **Why it happened:** I made the gifts from my own menu and never grepped the novel for the words. Then I wrote looks from the mistake. In message 28 I kept the house ladders "as a mapping", which was half a fix.
+- **Done:** grepped every held chapter for the canon words (天赋 114, 悟性 8, 体魄 8, 灵气 107; 根骨 as a gift 0; no energy elements). Rewrote `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC_STATUS_PANEL.md` and `ADAPTATION_TALENT_LOG.md` whole; corrected 16 more files; cut the "warm" banter from Chapter 01; HOUSE lint and canon mastery words in the tools (selftest 107).
+- **What I feel:** he was right that it was in many places. One wrong gift had spread into his eyes, his skin and his soul's first moment. Now every word about him can be found in the novel or in plain English.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** P-003; P-008; C087 and the altar-contest C rows; O-rows for Qin Shou's post, Qin Lu and Qin Hong; a look for Qin Tian; WORKSHOP_SYNC; the older Drive copies.

@@ -70,9 +70,7 @@ On his left stood Qin Shi, the smith's son, big, square and plain, with cropped 
 
 "You talk too much when you're nervous," Qin Wan said, without looking at Qin Yan.
 
-"I'm not nervous. I'm warm."
-
-"You're always warm. It's disgusting."
+"I'm not nervous."
 
 Qin Yan looked toward the back. His father stood among the under-stewards. He had a long, thin face that nobody remembered, mild eyes, a steward's plain grey robe and ink on the first two fingers of his right hand. He was looking anywhere but at the Great Elder's seat.
 

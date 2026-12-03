@@ -1,41 +1,39 @@
-# ADAPTATION_TALENT_LOG — the Talent's milestone ledger
+# ADAPTATION_TALENT_LOG — every real change the Talent makes in Qin Yan
 
-**Owns: one dated entry per meaningful milestone of the OC's Adaptation Talent, in the house eight-part form (Master Foundation §70), plus the running Status Deltas that ordinary chapters append (§69.3). Divergences of the plot live in `ADAPTATION_LOG.md`; this file is only about the OC's growth.**
+**Owns: one dated entry for each real change in Qin Yan that the Talent is part of, plus a short note for each ordinary chapter. Plot divergences live in `ADAPTATION_LOG.md`; this file is only about him. Written in the canon's words (rule 54).**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 ## How an entry is written
 
-Each entry has a cause window, a log date and a checkpoint, then eight parts:
+Each entry gives when it happened, the date it was logged and the chapter, then eight parts:
 
-1. **Cause:** what really happened: the exposure, pressure, training, injury or event.
-2. **Starting foundation:** what existed before, as of the last checkpoint.
-3. **Immediate response:** what the Talent did first, described as function, never as a voice or a plan.
-4. **Whole-existence effect:** body, mind, emotion, soul, senses, skills and bonds, each with a state (0–10) and a scope.
-5. **Resource cost:** energy, pills, hunger, sleep, time. Costs are never waived.
-6. **Current state:** at the nine-way separation (`OC_FOUNDATIONS.md`).
-7. **Continuity comparison:** what changed, and what did not.
-8. **Later proof:** the on-page feat that will confirm it. If none can be named, the entry is ahead of the story; revise it.
-
-Every claim carries a state (Master §22.1) and a scope. A state of 5 means "stable", not "done everywhere".
+1. **Cause:** what really happened on the page.
+2. **Before:** what he had before it.
+3. **What happened in him:** described as what his body, 武魂 or 灵气 did, never as a voice or a plan.
+4. **What changed:** 体魄, realm, 武魂, 灵气, gifts, 武技, wounds, mind, people. Each says exactly what it covers (a beast 武魂's roar, not every roar).
+5. **Cost:** 灵气, pills, hunger, sleep, time. Never waived.
+6. **Now:** `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`.
+7. **What changed and what did not.**
+8. **Proof on the page:** the scene that shows it. If none can be named, the entry is ahead of the story; revise it.
 
 ## Entries
 
-### Entry 1 · The awakening evolution · cause window: day 0, the altar · logged 2026-12-03 · checkpoint: Chapter 01 (draft), U3
+### Entry 1 · The awakening · day 0, the altar · logged 2026-12-03 · Chapter 01 (draft), scene 3
 
 His words (message 28): "the moment he Awaken his martial soul, adaption telent also you know evolve … the moment martial soul awaken it start to absorb heaven and earth energy and he breakthrough". Law: `ADAPTATION_TALENT.md` §2.7 (O028, USER).
 
-1. **Cause:** his martial soul awakens on the black altar: seven yellow lights, a figure with his own face holding the Scarlet Flame Saber (O009).
-2. **Starting foundation:** the first stage 根基, before any realm; skin and flesh refined for sixteen years to the edge of a body without energy; four natural talents (O012); no realm.
-3. **Immediate response:** the soul, being himself, is taken in at once. It draws heaven-and-earth energy from all sides before he begins to cultivate: white mist around him, a rushing like water inside him.
-4. **Whole-existence effect:** body: 淬体一重, skin and flesh tempered (火候 已成, 所及: the first 重 only). Channels: carry 灵气 (渐生). Soul: one with him (渐生, 所及: his own soul). Natural talents: adapted to this world (渐生; `NATURAL_TALENTS.md` §5a). Mind and heart: unchanged.
-5. **Resource cost:** the energy drawn on the altar; four bowls of rice and still hungry; aches all over; sweat-soaked robe; a hard night's sleep.
-6. **Current state:** `OC_FOUNDATIONS.md` §1 (checkpoint end of Chapter 01); `OC_STATUS_PANEL.md` (rebuilt).
-7. **Continuity comparison:** realm none → 淬体一重; 根基 → 人魂相融 (house Order I → II). Unchanged: grade Yellow seventh 品; no voice, nothing he can see; sinew and bone untempered.
-8. **Later proof:** Chapter 01 shows the breakthrough and its cost. Next proof owed: floor two of the pavilion opens to him (C029, C048); 二重 comes only through cultivation and pills.
+1. **Cause:** his 武魂 awakens on the black altar: seven yellow lights, a figure with his own face holding the 绯焰刀 (O009).
+2. **Before:** no realm; a strong body (体魄) made as sound as a body without 灵气 can be; 刀法天赋; 悟性, good (O029). Until then the Talent could work only on his body and mind.
+3. **What happened in him:** the Talent changed with the awakening and took the 武魂 in at once, because it is himself. Before he began to cultivate, the 武魂 drew 灵气 from all sides: a thin white mist around him, a rushing like water inside him.
+4. **What changed:** realm: **淬体一重**, 皮肉 tempered (筋骨, 内脏, 血液 not yet). 武魂: one with him from the first moment. 灵气: drawn at a Yellow seventh's speed, more of it staying in him. 悟性: one step higher. 刀法天赋: carried into the 绯焰刀. Pressure: the white tiger's 压迫感 met once (that pressure only). Mind and heart: unchanged.
+5. **Cost:** four bowls of rice and still hungry; aching all over; a sweat-soaked robe; a hard night's sleep.
+6. **Now:** `OC_FOUNDATIONS.md` §1; `OC_STATUS_PANEL.md` (rebuilt message 29).
+7. **Changed:** realm none → 淬体一重; 悟性 good → one step higher. **Not changed:** grade Yellow seventh 品; no voice, nothing he can see; 筋骨 untempered.
+8. **Proof on the page:** Chapter 01 shows the breakthrough on the altar and its cost. Next: floor two of the pavilion opens to him (C029, C048); 淬体二重 comes only through cultivation and pills.
 
-## Status Deltas (ordinary chapters)
+## Chapter notes
 
-| Chapter | Delta (state + scope) | Cause on the page | Cost |
+| Chapter | What changed | Cause on the page | Cost |
 |---|---|---|---|
-| Ch01 | Order II entered (state 4); 淬体一重 (state 5, first 重 only); first exposure to a beast soul's roar and pressure registered (state 1, that signature only) | the awakening on the altar; Changkong's tiger | four bowls of rice, aches, sleep |
+| Ch01 | 淬体一重 on the altar; 悟性 one step higher; the white tiger's pressure met once (that pressure only) | the awakening; Changkong's tiger | four bowls of rice, aches, sleep |

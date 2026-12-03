@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-03 — Canon words only; the gifts redesigned (Sara; message 29, O029, M-22, rule 54)
+
+**Why:** his words: "Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense" · "tier mortel, super natural? what the hell going on" · "use canon accordingly" · "Note everything, do everything i said to this point from start".
+
+**Done:**
+- `foundation/ADAPTATION_TALENT.md` and `foundation/NATURAL_TALENTS.md` rewritten whole in canon words; no Orders, tiers or states; §0a removed. Gifts 体魄, 刀法天赋, 悟性 (O029); O012 withdrawn.
+- Rewritten: `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`. Corrected: `MARTIAL_SOUL.md`, `TECHNIQUES.md`, `OC.md`, `OC_SUGGESTIONS.md`, `OC_FOUNDATIONS.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `ADVANTAGE_LEDGER.md`, `OC_HISTORY.md`, `OC_PANEL.md`, `PREWRITE_BOARD.md`, `FOUNDATION.md`, `OPEN.md`, `RULES.md`, `canon/POWER_MODEL.md`, `canon/facts.json`.
+- Chapter 01: the "I'm warm" banter cut.
+- Tools: `lint_prose.py` HOUSE (`config.house_words`, `config.canon_terms_files`); `technique_ledger.py` canon mastery words; selftest 107. Gate 33; M-22; LESSONS F28; floors 194/22/23.
+
+---
+
 ## 2026-12-03 — The awakening evolution; no modern style (Sara; message 28, O028, M-21, rule 53)
 
 **Why:** his words: "the moment he Awaken his martial soul, adaption telent also you know evolve … the moment martial soul awaken it start to absorb heaven and earth energy and he breakthrough" · "don't use morden style or anything, use canon style".

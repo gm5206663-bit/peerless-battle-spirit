@@ -25,13 +25,13 @@
 | Martial soul | **True Self Martial Spirit**: himself in martial form, human-shaped, armed with **the Scarlet Flame Saber 绯焰刀**, which is part of the soul (`MARTIAL_SOUL.md`) | USER | O008, O009, O015 |
 | Soul grade | Yellow seventh 品; seven yellow rays | USER | O009 |
 | Element | none fixed; the saber carries the scarlet flame | USER + WORKING | O009, O013 |
-| Natural talents | bone root · saber sense · fire affinity · combat instinct | WORKING (delegated) | O012 |
+| Natural talents | 体魄 · 刀法天赋 · 悟性 (only gifts the novel names; 悟性 raised one step at the awakening) | WORKING (delegated) | O029, O028 |
 | Entry | native, no foreknowledge. The ceremony morning; he awakens **after Qin Nan** | USER + WORKING | O016, OPEN-04 |
 | Power law | house law: no ceiling, nothing absolute, both ways | WORKING (delegated) | OPEN-05 |
 | Standing beside Qin Nan | no fixed rule: "things go naturally" | USER | O011 |
 | Pairing | none in Arc 1; grows from the page | USER (★) | O017 |
 | Sixteen years | born in the Shou branch yard, a few months after Qin Nan; the Tally with Qin Nan (0–37); the Ledger Winter; the red lightning seen from afar; a demon wolf at fifteen. Full life in `OC_HISTORY.md` (card green) | WORKING | O019–O023 |
-| Skills at entry | no realm; Wood-Cleaving Saber and Drifting Step (low-grade, major); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
+| Skills at entry | no realm until the altar, then 淬体一重 (O028); Wood-Cleaving Saber and Drifting Step (low-grade, 大成); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
 | Reputation at entry | loud branch brawler who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; nobody expected more than Yellow second or third | WORKING | O026 |
 
 ## Appearance (★ accepted, O017; each feature derived from a cause, E11)
@@ -40,14 +40,14 @@ Complete design, including his look in PBS's own visual style: `QIN_YAN_COMPLETE
 
 | Feature | Value | Derived from |
 |---|---|---|
-| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | bone root; saber work; the Talent's conditioning |
+| Build | tall for sixteen, broad-shouldered, dense; weight forward, ready | 体魄, a natural gift (O029); saber work; the Talent's sixteen years |
 | Face | strikingly handsome: his mother's strong cheekbones and straight brows, sun-browned, a small bump on the nose from a wooden saber at nine; a quick crooked grin that arrives before his words; when he stops joking, the face goes still and flat. **Full design and what it makes people do: `QIN_YAN_COMPLETE_DESIGN.md` §14.1 (DF-20)** | Lin Su's face (CAST §9.2); his voice: playful, then ruthless |
-| Eyes | dark, with warm brazier-light in them when he laughs | fire affinity |
+| Eyes | dark | Qin family stock (O007) |
 | Hair | black, tied back high and roughly with a plain cloth tie, strands escaping | a branch-line boy who trains more than he grooms; the young master wears a crown piece (V-006), he does not |
-| Hands | saber calluses on the right palm, a lighter set on the left | saber sense |
-| Skin | warm to the touch; runs hot in winter; old cuts healed to fine pale lines | fire affinity; the Talent's clean healing (never immunity) |
+| Hands | saber calluses on the right palm, a lighter set on the left | eight years of saber (刀法天赋, O029) |
+| Skin | sun-browned; old cuts healed to thin pale lines | dawn training outdoors; the Talent's clean healing (never instant) |
 | Dress | plain cloth robe with a crossed collar, sleeves tied back for practice; no crown piece, no silver. **Colour WORKING: disciple blue washed to grey-blue, brown leather belt, no gold**, anchored on the manhua youths (V-013) until a donghua frame of branch dress is seen (`canon/VISUAL_STYLE.md` §5.1) | his standing |
-| Presence | a loud warmth that fills a yard, and a cold that empties it when he is pushed | voice law |
+| Presence | loud and cheerful in a yard; quiet and cold when he is pushed | his voice (O010) |
 | His spirit | his own shape, larger than him, behind him in seven separate yellow lights, saber in hand (PBS draws souls huge, V-004) | O009 |
 
 ## Wants, wound, flaw (★ accepted, O017)

@@ -1,49 +1,65 @@
-# OC_STATUS_PANEL — the full definitive status panel (house §69, 34 rows)
+# OC_STATUS_PANEL — Qin Yan's whole state, at each checkpoint
 
-**Owns: the OC's complete 34-row status panel at each major checkpoint (house Master Foundation §69). It is fully rebuilt at a major breakthrough, a major correction or the author's request. Ordinary chapters append a Status Delta to `ADAPTATION_TALENT_LOG.md` instead. The one-screen view for writing is `OC_PANEL.md`.**
+**Owns: everything Qin Yan is and has at one checkpoint, in one place, in the canon's words. Rebuilt fully at a breakthrough, a correction or the author's request; ordinary chapters add a short change note to `ADAPTATION_TALENT_LOG.md` instead. The one-screen view for writing is `OC_PANEL.md`.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
-**Panel date:** 2026-12-03 (rebuilt, message 28: a major breakthrough) · **Checkpoint:** end of Chapter 01 (draft), day 0, late night. The panel before the ceremony is kept in the git history · Every claim carries its label. OPEN means waiting on his ruling; suggestions are in `OC_SUGGESTIONS.md`.
+**Date:** 2026-12-03 (rebuilt message 29, in canon words only; rule 54) · **Checkpoint:** end of Chapter 01 (draft), day 0, late night. Earlier panels are in the git history. Every line carries its label.
 
-1. **Identity and current universe:** Qin Yan 秦衍 (USER, O014); male (USER, O001); a Qin family branch line of Linshui City (USER, O007); Peerless Battle Spirit, Canglan Continent (C002).
-2. **Exact story checkpoint:** end of Chapter 01, day 0, late night, walking home from Qin Nan's dark gate after leaving the tea jar (D03). He awakened after Qin Nan (USER, O016).
-3. **Age and developmental stage:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Late adolescence: still growing.
-4. **Species / realm / local rank:** human; **淬体一重**, broken through on the altar the moment his soul awoke (USER, O028). Soul: the True Self Martial Spirit, Yellow seventh 品, seven rays (USER, O009). Locally: the highest grade of the day and the only youth at 一重 on day 0.
-5. **Adaptive Order:** **Order II, Integrated**, entered on the altar: the Talent evolved with the awakening (USER, O028; `ADAPTATION_TALENT.md` §2.7).
-6. **Maturity:** Developing, at the start of the supernatural tier (WORKING).
-7. **Capacity · breadth · precision · integration · recursion · authority · current output:** a mortal youth's scope at its refined edge. Recursion and authority none yet. Output: a strong, sound sixteen-year-old (WORKING; specifics wait for the natural-talent ruling).
-8. **Immediate condition:** healthy; very hungry after four bowls of rice; aching all over; tired (the breakthrough's cost, §2.7.5).
-9. **Resources, reserves, debts, injuries:** no pills (unawakened youths get none, C026); a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING); the household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). Unknown to him: his father's jar of twelve pills (S-08). Debts: bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). Injuries: none open; the demon-wolf bite on the left forearm healed in nine days at fifteen (S-05), fine pale lines remain (WORKING, OC_HISTORY §5–§6).
-10. **Current adaptive priorities:** consolidating Order II; 淬体二重 (sinew and bone) through cultivation and pills; the saber toward his hand (WORKING). These are non-conscious.
-11. **Natural body foundation:** sound and quick-healing; bone root (WORKING, O012); build tall, broad and dense (USER ★, O017; `OC.md`).
-12. **Mind, memory, emotion, personality:** playful, bold, ruthless when angered and pushed, adaptive, extremely loyal (USER, O010). Never a watcher.
-13. **Soul, will, identity, continuity:** one continuous self; no possession, no second personality, no foreknowledge (house rule).
-14. **Bloodlines and genetics:** Qin family stock (O007). No special bloodline (USER ★, O017).
-15. **Independent power sources:** the True Self Martial Spirit from the ceremony on, with the Scarlet Flame Saber as part of it (USER, O008).
-16. **Energy systems and reserves:** spiritual energy through the soul from the altar on, at a Yellow seventh's draw; purer refinement and less loss (§2.7.3); 淬体一重's store.
-17. **Transformations and modes:** none.
-18. **Equipment, artifacts, bonds, contracts:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not for use); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe. No artefact, no contract. Bonds: Elder Ying's promise about the draw cut (PB-12) (WORKING, OC_HISTORY §6).
-19. **Genuine primary abilities (each with its source):** the Adaptation Talent (innate, O001); the True Self Martial Spirit (awakening, O008, O009).
-20. **Techniques under each ability:** inner force from 淬体一重 (day 0). Skills: Wood-Cleaving Saber 断木刀法 and Drifting Step 游身步, both first-floor low-grade at major mastery; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed); herb lore. Floor two of the pavilion is open to him from day 1 (C029, C048) (O024, TECHNIQUES).
-21. **Combined-output states:** none.
-22. **Consolidated adaptations (state + scope):** health and recovery, state 5 (stable), ordinary injuries only; motor learning, state 5, physical skills only (WORKING; specifics follow the natural-talent ruling).
-23. **Developing adaptations:** body–soul–energy integration (Order II), state 4 (developing), scope: his own soul and energy; natural talents in their world-adapted forms (`NATURAL_TALENTS.md` §5a), state 4.
-24. **Resistance and immunity scope:** first exposure to a beast soul's roar and pressure (Changkong's tiger, day 0): registered (state 1), scope: that signature only. No immunity.
-25. **Healing and regeneration:** faster and cleaner than peers; scars fade to fine lines; no regrowth of lost structures.
-26. **Senses, range, detection:** a keen youth's, with combat instinct's body-first reactions (WORKING, O012).
-27. **Skills, education, combat mastery:** 淬体一重 (O028). Wood-Cleaving Saber and Drifting Step, both low-grade first-floor skills at major mastery; a half-made draw cut of his own; herb lore; reads ledgers; knows Linshui by foot (O024, `OC_HISTORY.md` §4).
-28. **Relationships and social position:** a Qin branch-line youth (O007), the outer-accounts steward's son (O021), with sixteen years of shared past with everyone in `RELATIONSHIPS.md`, the Tally with Qin Nan at 0–37 (O022), and a reputation by group (`OC_HISTORY.md` §9); a seventh 品 from the ceremony on, which changes his standing (`MARTIAL_SOUL.md` §7); standing beside Qin Nan has no fixed rule (O011).
-29. **Institutional and enemy knowledge:** nobody knows of the Talent (O005). The Great Elder's line has the Shou house on file since the Ledger Winter (O021). Secrets S-03 to S-07 (`KNOWLEDGE.md`).
-30. **Known weaknesses and unresolved threats:** sixteen, at 淬体一重 with no pills yet and a third-short household stipend; a seventh 品 who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04). The Great Elder's line already marks his father, and Qin Xiao owes him a nose. Every first contact is honestly dangerous.
-31. **Recent growth and its causes:** day 0: the awakening, the Talent's evolution and 淬体一重 on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it, sixteen years of ordinary life refined (WORKING): eight years of dawn stances, the post, the near slopes, a demon wolf at fifteen, and bout 37 (`OC_HISTORY.md` §2).
-32. **Capability labels:**
-    - Confirmed: the Talent's existence (USER).
-    - Conditional: the spirit's techniques beyond manifestation (saber drawn to hand, and later stages).
-    - Developing: Order II integration; the world-adapted natural talents.
-    - Theoretical: Orders II–X.
-    - Unavailable: the God of War Soul, any system.
-    - Dormant: none.
-    - Suppressed: none.
-33. **Comparison with the last verified checkpoint:** the pre-ceremony panel: realm none → 淬体一重; Order I → II; energy none → a Yellow seventh's draw; soul pressure unexposed → registered once.
-34. **Non-negotiable continuity locks:** the seven locks of `ADAPTATION_TALENT.md` §12.
+## Who and where
+
+1. **Who:** Qin Yan 秦衍 (USER, O014); male (USER, O001); the Qin family branch line of Linshui City (USER, O007); Canglan Continent, Luohe Kingdom (C002).
+2. **When:** end of Chapter 01, day 0, late night, walking home from Qin Nan's dark gate after leaving the tea jar (D03). He awakened after Qin Nan (USER, O016).
+3. **Age:** Qin Nan's age (USER, O002): sixteen at the ceremony (INFERENCE, O003). Still growing.
+
+## Cultivation
+
+4. **Realm:** **淬体一重**, reached on the altar the moment his 武魂 woke (USER, O028). 皮肉 tempered; 筋骨, 内脏 and 血液 not yet (C033).
+5. **武魂:** 真我武魂, a figure with his own face holding the 绯焰刀; Yellow seventh 品, seven yellow lights (USER, O008, O009). One with him from the first moment (O028).
+6. **灵气:** drawn through his 武魂 at a Yellow seventh's speed (C078). More of it stays in his body than in other people's (the Talent; `ADAPTATION_TALENT.md` §2.7.3). At 淬体境 the 灵气 goes into tempering his body; 真气 comes only at 先天境 (ch.13).
+7. **Standing in Linshui:** the highest grade of the day, and the only youth at 淬体一重 on day 0.
+
+## The Talent
+
+8. **What it works on now:** his body, his mind, and since the altar his 武魂, the 灵气 it draws, each 重 of 淬体, pills and 武技 (USER, O028; `ADAPTATION_TALENT.md` §2.5). It has no voice and he cannot see it.
+9. **What it leans toward now (unknown to him):** 淬体二重 (筋骨) through cultivation and 淬体丹; the 绯焰刀 toward his own hand (WORKING).
+
+## Body
+
+10. **体魄:** tall for sixteen, broad and heavy for his size (USER ★, O017; `OC.md`); a natural gift (WORKING, O029); 淬体一重 since the altar.
+11. **Now:** healthy; very hungry after four bowls of rice; aching all over; tired (the breakthrough's cost, `ADAPTATION_TALENT.md` §2.7.5).
+12. **Wounds:** none open. The demon-wolf bite on the left forearm healed in nine days at fifteen (S-05); thin pale lines remain (OC_HISTORY §5–§6).
+13. **Healing:** faster and cleaner than other people's; old cuts close to thin pale lines; nothing lost grows back.
+14. **Bloodline:** Qin family stock (O007); nothing special (USER ★, O017).
+
+## Gifts, 武技 and what he knows
+
+15. **Natural gifts (WORKING, O029):** 体魄; 刀法天赋 (a gift for saber 武技); 悟性, good and raised one step at the awakening (`NATURAL_TALENTS.md` §5a).
+16. **武技:** Wood-Cleaving Saber 断木刀法 and Drifting Step 游身步, both low-grade first-floor 武技, both at 大成; a half-made, unnamed reverse-grip draw cut (seen eight times, never landed). From day 1, floor two of the pavilion is open to him (C029, C048) (O024, `TECHNIQUES.md`).
+17. **Other learning:** herb knowledge from his mother and grandfather; reads ledgers; knows Linshui on foot (`OC_HISTORY.md` §4).
+18. **Pressure he has stood under:** the white tiger's 压迫感, day 0, the first time. Next time he bears it a little better, that pressure only (`ADAPTATION_TALENT.md` §5.2). Never immune.
+
+## Things, money, debts
+
+19. **Things:** Old Notch, a plain iron stall saber (DF-15); the wooden saber his father carved (not used); the scrap book of charcoal diagrams with the Tally on its last page; his mother's medicine pouch; two washed-blue practice robes and one recut good robe (OC_HISTORY §6).
+20. **Money:** a small purse of herb-run silver (no coin word in novel ch.1–60, C075; "silver" WORKING). The household lives on his father's 8 silver a month since the Ledger Winter, his mother's salves and his grandfather's shop (LINSHUI §1.6, DF-19). Unknown to him: his father's jar of twelve pills (S-08).
+21. **Pills:** none yet (unawakened youths get none, C026).
+22. **Debts:** bout 38 owed to the Tally; a broken nose owed by Qin Xiao (PB-05). A promise: Elder Ying's, about the draw cut (PB-12).
+
+## Mind and people
+
+23. **Character:** playful, bold, ruthless when angered and pushed, adaptive, extremely loyal (USER, O010). Never a watcher.
+24. **Self:** one self; no possession, no second person in him, no knowledge of the novel.
+25. **People:** the outer-accounts steward's son (O021); sixteen years of shared past with everyone in `RELATIONSHIPS.md`; the Tally with Qin Nan at 0–37 (O022); reputation by group (`OC_HISTORY.md` §9), now also "the boy who broke through on the altar" (D04); standing beside Qin Nan follows causes, no fixed rule (O011).
+26. **Who knows what:** nobody knows of the Talent (O005). The whole hall saw the altar breakthrough; nobody knows why (S-02). The Great Elder's line has had the Shou house in its eye since the Ledger Winter (O021). Secrets S-03 to S-07 (`KNOWLEDGE.md`).
+
+## Dangers and growth
+
+27. **Weak points and threats:** sixteen, at 淬体一重, with no pills and a household paid a third short; a Yellow seventh who broke through on the altar is now worth buying and worth fearing to the Great Elder's line (D02, D04); Qin Xiao owes him a nose. The first meeting with anything is fully dangerous.
+28. **What changed today, and why:** the awakening, the Talent's change and 淬体一重 on the altar (USER, O028; `ADAPTATION_TALENT_LOG.md` entry 1). Before it: sixteen years of dawn stances, the training post, the near slopes, a demon wolf at fifteen and bout 37 (`OC_HISTORY.md` §2).
+29. **What is his, what is not yet:**
+    - His: the Talent (USER); 真我武魂 and the 绯焰刀 in its hand; 淬体一重.
+    - Not yet: the 绯焰刀 in his own hand; 人魂合一 (owner and 武魂 striking as one, C079); 刀意; a floor-two 武技.
+    - Never: the God of War Soul; a voice or screen inside him.
+30. **Against the last panel (before the ceremony):** realm none → 淬体一重; 武魂 none → 真我武魂, Yellow seventh 品; 灵气 none → drawn at a Yellow seventh's speed; 悟性 good → one step higher; pressure never met → met once.
+31. **Locks:** the eight locks of `ADAPTATION_TALENT.md` §12.

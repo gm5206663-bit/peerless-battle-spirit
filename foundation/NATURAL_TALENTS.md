@@ -1,103 +1,95 @@
-# NATURAL_TALENTS — the OC's innate gifts, separate from the Talent
+# NATURAL_TALENTS — Qin Yan's natural gifts (天赋), separate from the Talent
 
-**Owns: the OC's natural talents (天赋): what a natural talent is in PBS, how it differs from the Adaptation Talent and from the martial soul, the full menu, Sara's suggested set and reasons, and how each one shows on the page. He delegated the design to Sara (message 6, OPEN-14). The chosen set is WORKING (O012): his to override.**
+**Owns: Qin Yan's natural gifts: what a natural gift is in the world of 绝世战魂, the gifts canon itself names, the three he has and why, what each one was before his awakening and what it became after, and how each shows on the page. He delegated the design (message 6, OPEN-14). The set is WORKING (O029, replacing O012): his to override.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 > **The author, 2026-12-03 (message 5):** "… and also natural telents file and others many"
 >
 > **The author, 2026-12-03 (message 6):** "Well you degine this after checking, understanding and others All things properly"
+>
+> **The author, 2026-12-03 (message 28):** "so his everything (natural telents, and others All things accordingly to this world have)"
+>
+> **The author, 2026-12-03 (message 29):** "Fire affinity: fire energy comes to him most easily. What the hell even this discription, pure nonsense, this in many places you need correct Sara" · "use canon accordingly"
 
-## 1. What a natural talent is here, and what it is not
+**What was wrong before, and why it is gone (M-22).** The first set was 根骨, 刀感, 火灵亲和 and 战斗本能. None of these is a gift the novel names (根骨 appears once in all the chapters read, and only as "every bone" (每根骨头, ch.237); 刀感 and 火灵亲和 never). "Fire energy" does not exist in this world: 灵气 has no kinds in the text, and only 武技 and 武魂 carry a fire nature (火属性的武技, ch.194). It also contradicted his own ruling that the 武魂 has no fixed element (O009). It produced nonsense on the page ("the brazier leans toward him", "runs hot in winter"). All of it is removed. The new set uses only gifts the novel itself names.
 
-The house law names "natural talents" as one of the foundations the Adaptation Talent works *through*: "Its result depends completely on the user's existing foundation: body structure, species/race, bloodline … **natural talents**, intelligence, personality …" (Level Framework §1). So, three separate things:
+## 1. What a natural gift is in this world
 
-| | What it is | Where it comes from | Example |
+The novel's word is **天赋**. Linshui judged Qin Nan by his 天赋 before his 武魂 woke: letters at six, a tiger at eleven, ten 武技 at thirteen, his own middle-grade 武技 at sixteen (C007, C011). Then the 武魂 came up Yellow first 品 and the city turned on him (C009). **天赋 and the 武魂's grade are different things, and the world mixes them up.** The novel also says plainly that a gift matters less than the grade: "天生武痴这种体质，没有武魂等级重要" (ch.46).
+
+| | What it is | Where it comes from |
+|---|---|---|
+| **天赋** (natural gift) | something he was born good at: his body, a kind of 武技, how fast he understands | birth |
+| **The Adaptation Talent** | what makes everything he has, his gifts included, count for more (`ADAPTATION_TALENT.md`) | before birth (O001) |
+| **武魂** | what woke at the ceremony, graded 天地玄黄 × 品 | the awakening (C002, C003) |
+
+**Rule.** A gift is never the Talent under another name. What the Talent does to a gift is written as the Talent's; the gift is written as the gift's.
+
+## 2. The gifts the novel names
+
+Only these. Nothing is added from other novels or other worlds.
+
+| Gift | The novel's words | Who has it in canon | What it does in canon |
 |---|---|---|---|
-| **Natural talent** (天赋) | an inborn gift of body, mind or spirit, the raw *shape* of the person | birth, heredity, chance | sharp eyes, a fighter's instinct, a scholar's memory |
-| **Adaptation Talent** | the principle that refines and evolves everything he has, natural talents included | innate from conception (O001) | turns sharp eyes into reading a tiger soul's rhythm by the second bout |
-| **Martial soul** (武魂) | the soul awakened at the ceremony, graded 天地玄黄 × 品 | the awakening (C002, C003) | a weapon or beast soul |
+| **天生武痴** (born martial fanatic) | "天生下来，对武技痴迷，拥有着极为强大的武技天赋" (ch.46) | **Qin Nan** (宫杨 sees it, ch.46) | every 武技 comes to him; in ch.172–173 he enters "武痴状态", mind and heart as one |
+| **武技天赋** (a gift for 武技) | ch.46 | Qin Nan, at its strongest | how fast and how deep a person learns 武技 |
+| **悟性** (understanding) | ch.9, ch.161 | Qin Nan wonders why his 悟性 rose after the God of War Soul woke (ch.9) | how fast a person grasps what a 武技 is really doing |
+| **体魄** (the body) | ch.6: "一个人的体魄，应该是皮肉、筋骨、内脏、血液" | everyone has one; 淬体境 tempers it | how much the body can take and give |
+| **资质** (aptitude) | ch.12, ch.165 (the 资质石, aptitude stone, at the sect) | tested at the Xuanling Sect | how far a person can go; tied to the 武魂's grade in ch.12 ("以黄级五品的资质") |
 
-PBS itself speaks this language. Linshui judged Qin Nan by his 天赋 *before* his soul awoke: letters at six, a tiger at eleven, ten martial skills at thirteen, his own middle-grade technique at sixteen, and a 武王's verdict (C007, C011). Then the soul came up Yellow first 品 and the city turned on him (C009). **Natural talent and soul grade are different measures, and the world confuses them.** That confusion is useful to the OC's story too.
+**天生武痴 is Qin Nan's.** Qin Yan never has it. It is the root of Qin Nan's canon strength, and taking it would make Qin Yan a copy of him.
 
-**Rule.** A natural talent is never the Adaptation Talent under another name. On every row, the Talent's work on a natural gift is recorded as the Talent's (`OC_FOUNDATIONS.md`), and the gift itself as the gift's.
+## 3. Qin Yan's three gifts (WORKING, O029)
 
-## 2. The menu (every option a PBS youth could plausibly be born with)
+**What I checked first:** his rulings (male; the Talent; the Qin branch line; 真我武魂 armed with the 绯焰刀, Yellow seventh 品, no fixed element; O001, O007–O009); his voice (O010); his sixteen years (`OC_HISTORY.md`); the gifts the novel names (§2).
 
-| # | Natural talent | Chinese | What it gives at sixteen | What the Talent can make of it | Risk to the story |
-|---|---|---|---|---|---|
-| 1 | Bone root | 根骨 | a frame built for martial training: dense bones, long tendons, a body that takes load | the best substrate for 淬体 and every body art | low; it is the classic foundation |
-| 2 | Martial comprehension | 悟性 | grasps the *principle* of a martial skill quickly | faster mastery steps; personal variants (Order III) sooner | medium, if it drifts toward "learns by glancing" (forbidden: `ADAPTATION_TALENT.md` §5.3) |
-| 3 | Spiritual perception | 灵觉 | feels qi, intent and danger at the edge of the senses | reading soul pressure; the three-exposure counterfield works faster | low; it also gives him a reason to notice things others miss |
-| 4 | Combat instinct | 战斗本能 | his body moves right before he thinks | survival in first contact; emergency compensation | low |
-| 5 | Will / heart-nature | 心性 | steady, hard to shake, recovers from humiliation | resists soul pressure and fear; clean breakthroughs | low |
-| 6 | Elemental affinity | 属性亲和 (fire, water, wind, thunder, earth…) | spiritual energy of one nature comes to him easily | purer intake of that element | medium: ties to the soul choice; must match it |
-| 7 | Weapon sense | 兵器天赋 (spear, sword, fist, bow…) | a born feel for one weapon | weapon bond and personal techniques | low. **Chosen as saber sense**: his soul carries a saber (O008). It sits beside Qin Nan's blade by his choice; the two are kept distinct (`MARTIAL_SOUL.md` §3.1) |
-| 8 | Scholar's memory | 过目之能 (not a perfect memory; a quick and durable one) | reads and keeps texts, maps, manuals | faster study of manuals and formations | medium; Qin Nan already owns "letters at six" (C007) |
-| 9 | Alchemy sense | 丹道天赋 | smells and tastes medicinal properties | pill refinement *in* him is better; pill craft if he learns it | medium: a big road in PBS. Canon (C083): alchemists are ranked 星, 月, 日, ten 品 each; only a few dozen in three thousand reach 月级一品; the rank is worn as gold stripes on a white robe; the craft rises slowly. No alchemist works in Linshui (ch.1–60): in Arc 1 the gift shows only as Lin Bai's and Lin Su's herb sense, and a road for later |
-| 10 | Formation sense | 阵法天赋 | sees patterns in arrays and terrain | battlefield and formation craft | medium. Canon (C084): arrays seal rooms so a soul and cultivation cannot be sensed, and a teleport array strains five elders together; the text names no formation master in what is held. In Arc 1 the gift shows as reading terrain and a fight's shape, nothing more |
-| 11 | Beast affinity | 御兽天赋 | animals and beasts read him as calm | taming and riding | low; niche |
-| 12 | Presence / charisma | 人望 | people follow him | leadership; sect politics | low; but never a ruler-in-waiting by default (house never-list) |
+**The rule I used:** each gift is a canon word, each is below Qin Nan's, and each shows in a way the page can see. He has no fourth gift. His fighting experience comes from thirty-seven bouts and a demon wolf: it is lived (`OC_HISTORY.md`), not born.
 
-## 3. The chosen set (WORKING, O012): designed after checking
-
-**What I checked first:**
-- his rulings: male; the Talent; a Qin branch line; a self-form spirit armed with a Scarlet Flame Saber, Yellow seventh 品, no fixed element, resonance (O001, O007–O009);
-- his voice: playful, bold, ruthless when pushed, adaptive, extremely loyal (O010);
-- the house law that the Talent "reveals, refines, and develops what already exists" (Level Framework §2);
-- PBS's own language of 天赋 (C007, C011).
-
-**The design rule I used:** the soul is *himself* (O008), so every natural gift of his body also lives in the spirit by resonance (`MARTIAL_SOUL.md` §4). The cleanest system is **one gift for each part of the spirit**. No gift doubles another, and none does the Talent's job.
-
-| # | Gift | Feeds | Why this, and not something else |
+| # | Gift | How strong | Why this one |
 |---|---|---|---|
-| 1 | **Bone root 根骨**, strong, not legendary | the body, his and the spirit's: density, endurance, how hard it is to break | the substrate the Talent has refined for sixteen years; a self-form spirit is only as solid as the self it mirrors |
-| 2 | **Saber sense 刀感** | the Scarlet Flame Saber: edge, weight, line | the saber is part of his soul (O008); a born feel for it makes the soul and the hand agree from the first day |
-| 3 | **Fire affinity 火灵亲和** | the saber's scarlet flame, and the first nature the open-element spirit carries | it reconciles "Scarlet Flame" with "no fixed element": fire is the saber's nature and his easiest energy, not a lock on the whole spirit |
-| 4 | **Combat instinct 战斗本能** | the spirit's movement: it fights the way he does | playful and bold needs a body that moves before fear does. "Ruthless when pushed" needs instinct that knows where to cut once he stops joking |
+| 1 | **体魄** (a strong body) | strong for a sixteen-year-old; not a wonder | his 武魂 is himself (O008), so it is as solid as the body it comes from; 淬体境 is all about the 体魄 |
+| 2 | **刀法天赋** (a gift for saber 武技: the novel's 武技天赋, for the saber only) | good with the saber; ordinary with everything else. Far below Qin Nan's 天生武痴, which covers every 武技 | the 绯焰刀 is part of his 武魂 (O008); he has carried a saber since he was ten |
+| 3 | **悟性** (understanding) | good, not extraordinary; below Qin Nan's | he learns by doing, not by reading; it is the gift the novel says a 武魂 can raise (ch.9) |
 
-**What I left out, and why:**
-- **Spiritual perception 灵觉:** it was built for the rejected watcher voice. He said "not even once", so it goes.
-- **Heart-nature 心性:** his loyalty and his temper are *character* (O010), not an inborn gift. Writing them as a talent would turn his choices into a stat.
-- **Comprehension 悟性 as a headline gift:** together with the Talent it slides toward one-glance mastery (`ADAPTATION_TALENT.md` §5.3).
-- **Scholar's memory:** Qin Nan's lane (C007).
+## 4. Before the awakening (the sixteen years)
 
-Each stays available on his word.
+| Gift | What it was | Where it shows in his history |
+|---|---|---|
+| 体魄 | tall for sixteen, broad, heavy for his size (`OC.md`); he could train longer than the boys around him; he lost thirty-seven bouts to Qin Nan and stood up after every one | `OC_HISTORY.md` §2 (the Tally); the wolf bite at fifteen |
+| 刀法天赋 | at ten he moved through the saber diagrams on the pavilion's first floor instead of reading them, and Elder Ying caught him at it; Wood-Cleaving Saber to 大成 by sixteen | `OC_HISTORY.md` §2, age 10 and 12; `TECHNIQUES.md` |
+| 悟性 | he understood a 武技 once he had done it a few times, not from the manual; a poor scholar of the classics, a quick one at sums | `OC_HISTORY.md` §2, age 6 and 10 |
 
-## 4. How each gift shows on the page (never named in narration)
+## 5. How the Talent and the 武魂 meet the gifts
 
-| Gift | On the page |
-|---|---|
-| Bone root | the training post splinters before he does; the family physician's surprised grunt; at the ceremony his spirit's shoulders look heavier than a boy's |
-| Saber sense | he picks up a practice saber and stops fidgeting; the spirit's first stance is already balanced |
-| Fire affinity | the brazier leans toward him; in winter his breath steams less than other boys'; the saber's flame burns steady, not wild |
-| Combat instinct | he is moving before the other boy's shoulder finishes turning, laughing about it, until someone touches his own people, and then he stops laughing |
+- The Talent makes each gift count for more. It never gives him a new one.
+- His 武魂 is himself (O008), so each gift lives in it too (`MARTIAL_SOUL.md` R1–R2).
+- Each gift has its own row in `OC_FOUNDATIONS.md`.
 
-## 5. Interaction with the Talent and the soul
+## 5a. At the awakening: what each gift became (USER, O028)
 
-- The Talent **refines** each gift; it never replaces one or adds one from nothing.
-- By resonance, a gift refined in him is a gift refined in the spirit (`MARTIAL_SOUL.md` R1–R3).
-- Fire affinity is the spirit's first nature, not its only one (R4). A second nature needs a real cause.
-- Every gift is recorded on its own row in `OC_FOUNDATIONS.md`.
-
-## 5a. After the awakening: each gift in this world (USER, O028)
-
-His words (message 28): the Talent evolves at the awakening, "so his everything (natural telents, and others All things accordingly to this world have)". From the altar on, each gift works through spiritual energy and the soul, not only through flesh (`ADAPTATION_TALENT.md` §2.7.3):
+His words (message 28): the Talent changes at the awakening, "so his everything (natural telents, and others All things accordingly to this world have)". Each gift changed with it, in this world's terms (`ADAPTATION_TALENT.md` §2.7):
 
 | Gift | Before | From the awakening on | On the page |
 |---|---|---|---|
-| Bone root 根骨 | a dense frame | takes energy without strain; the substrate of every 淬体 step | the crackling of the breakthrough on the altar; later steps go clean |
-| Saber sense 刀感 | feel for an iron saber | reaches the Scarlet Flame Saber in the spirit's hand | the spirit's first stance is balanced |
-| Fire affinity 火灵亲和 | runs warm | fire-natured energy comes to him most easily | the saber's flame burns steady, not wild |
-| Combat instinct 战斗本能 | moves before he thinks | also answers another cultivator's momentum and soul pressure | he shifts his feet before an elder's pressure lands, and does not know why |
+| 体魄 | a strong body with no 灵气 in it | the 灵气 tempered his 皮肉 at once: **淬体一重 on the altar**. Each later 重 still needs 灵气, pills and time | the white mist and the crackling on the altar (Ch01) |
+| 刀法天赋 | eight years with an iron saber | the saber forms his hands know, the 绯焰刀 in his 武魂's hand knows too (`MARTIAL_SOUL.md` R2) | his 武魂 stands holding the saber the way he holds his own |
+| 悟性 | good | **one step higher.** The Talent raised it with the awakening, as the God of War Soul raised Qin Nan's (ch.9). Still below Qin Nan's | a floor-two 武技 reaches 入门 sooner than Elder Ying expects |
 
-Still separate from the Talent: the Talent refines each gift; it never adds one (§5).
+## 6. What was left out, and why
 
-## 6. Record
+- **天生武痴:** Qin Nan's (§2).
+- **Any fire gift:** the flame belongs to the 绯焰刀, which is part of his 武魂 (O008, `MARTIAL_SOUL.md` §3). The 武魂 has no fixed element (O009). 灵气 has no kinds in this world.
+- **A sense for 灵气 or danger:** built for the watcher voice he rejected ("not even once", message 6).
+- **A gift for alchemy:** the novel has alchemists (C083) and none in Linshui (ch.1–60). His herb knowledge comes from his mother and grandfather (`OC_HISTORY.md` §4); it is learned, not a gift.
+
+Any of these stays available on his word.
+
+## 7. Record
 
 | Gift | Label | Row |
 |---|---|---|
-| Bone root 根骨 | WORKING (delegated) | O012 |
-| Saber sense 刀感 | WORKING (delegated) | O012 |
-| Fire affinity 火灵亲和 | WORKING (delegated) | O012 |
-| Combat instinct 战斗本能 | WORKING (delegated) | O012 |
+| 体魄 | WORKING (delegated) | O029 |
+| 刀法天赋 | WORKING (delegated) | O029 |
+| 悟性 | WORKING (delegated); raised at the awakening (USER, O028) | O029, O028 |
+| (removed) 根骨, 刀感, 火灵亲和, 战斗本能 | withdrawn, message 29 (M-22) | O012 (withdrawn) |

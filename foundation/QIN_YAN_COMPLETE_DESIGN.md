@@ -27,16 +27,16 @@ He gave Sara a standing delegation (message 7) and two corrections: Yan "is not 
 
 ## 2. Foundation: the body he brings to the altar
 
-Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts (`OC_HISTORY.md` §3–§5). Tall and broad for sixteen, dense rather than bulky. He was never seriously ill and heals cleanly and fast (the Talent's results, never named in narration). He runs hot in winter (fire affinity, NT-3). **He is not Qin Nan.** Qin Nan killed a tiger barehanded at eleven (C007); Qin Yan tried at eleven and was carried home by Tie San.
+Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts (`OC_HISTORY.md` §3–§5). Tall and broad for sixteen, dense rather than bulky. He was never seriously ill and heals cleanly and fast (the Talent's results, never named in narration). His natural gifts are 体魄, 刀法天赋 and 悟性 (`NATURAL_TALENTS.md`, O029). **He is not Qin Nan.** Qin Nan killed a tiger barehanded at eleven (C007); Qin Yan tried at eleven and was carried home by Tie San.
 
 ## 3. The martial soul: form, ability, future
 
 Full design: `MARTIAL_SOUL.md`. In short:
 - **Form (USER).** His own shape in martial form, holding 绯焰刀, which is part of the soul.
-- **Grade (USER).** 黄七, no fixed element; resonance between spirit and owner.
-- **What it can do at entry.** The moment it woke it drew energy and took him to 淬体一重 on the altar (O028). It can be manifested behind him, which costs energy and will. It raises his cultivation speed by grade, as every soul does (C003). Through resonance (O013), it fights a little above its grade when he is whole and of one mind.
-- **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no element of its own beyond the fire his body brings, and it does not grow without real causes.
-- **Future.** Bring the saber into his own hand, then strike in step with the spirit, then carry fire beyond the saber (`MARTIAL_SOUL.md` §5). A change of grade only by a cause on the scale canon shows (宫杨's inheritance, C080), never in Arc 1, or his ruling.
+- **Grade (USER).** 黄七, no fixed element; the 武魂 and he answer each other (人魂相应, O013).
+- **What it can do at entry.** The moment it woke it drew energy and took him to 淬体一重 on the altar (O028). It can be called out behind him, which costs him strength and will. It draws 灵气 at a Yellow seventh's speed, as every 武魂 draws by its grade (C003, C078). Because it is himself (O013), it does a little more than its 品 suggests when he is whole and of one mind.
+- **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no fixed element; the flame belongs to the 绯焰刀 (`MARTIAL_SOUL.md` §3). It does not grow without real causes.
+- **Future.** Bring the saber into his own hand, then strike as one with the 武魂 (人魂合一, C079) (`MARTIAL_SOUL.md` §5). A change of grade only by a cause on the scale canon shows (宫杨's inheritance, C080), never in Arc 1, or his ruling.
 
 ## 4. Body and energy
 
@@ -45,18 +45,17 @@ Full design: `MARTIAL_SOUL.md`. In short:
 | Energy | none before the ceremony; **淬体一重 from the altar** (O028) | skin and flesh tempered; sinew and bone not yet (C033) |
 | Stamina | can run the near slopes and back between dawn and noon; fights long | tires like a strong boy, not a cultivator |
 | Strength | breaks guards with a heavy wooden saber; cut through a demon wolf's skull with an iron one (and notched the blade doing it) | no feat beyond a trained unawakened youth |
-| Heat | runs warm; small burns sting him less than other people (fire affinity, NT-3) | not immune to fire; the coal at three scarred him |
 
 ## 5. The Adaptation Talent: how it works here
 
 `ADAPTATION_TALENT.md` §2 and §5 are the law. Before page one, **results only**:
 - clean, quick healing (a bite that should take a month closed in nine days);
-- quick learning by doing (major mastery of two low-grade skills in a few years);
+- quick learning by doing (two low-grade 武技 to 大成 in a few years);
 - a body that takes the shape his training asks for.
 
-**Can.** Makes real training stick, makes real wounds close cleanly, and makes repeated exposure (heat, cold, pain, one opponent's style) yield understanding.
+**Can.** Makes real training stick, makes real wounds close cleanly, and makes meeting the same thing again (pain, one opponent's style, a 武魂's pressure) teach him something. At the awakening it changed with him, and his 武魂 drew 灵气 at once (O028, `ADAPTATION_TALENT.md` §2.7).
 
-**Cannot.** Grant a realm, create qi before awakening, raise the soul's grade, read minds, or know the God of War Soul. It does nothing without paying in substrate, rest and time, and nobody (him included) knows it exists.
+**Cannot.** Grant a realm, create qi before awakening, raise the soul's grade, read minds, or know the God of War Soul. Nothing it does is free: food, rest and time pay for it. Nobody, him included, knows it exists.
 
 **Who has noticed anything.** Lin Su, as a herbalist's daughter, has noticed that he heals fast. She credits her teas (§16 DF-13).
 
@@ -66,7 +65,7 @@ Full design: `MARTIAL_SOUL.md`. In short:
 |---|---|---|---|---|---|
 | **Old Notch** | bought at fifteen from a south-market stall with herb money | plain iron, single-edged; blade about two and a half chi; heavy for its length, with a cord-wrapped grip. **A notch near the tip** from the demon wolf's skull | no grade (a common blade, not a martial weapon) | not carried at the altar (`OC_HISTORY.md` §12); his father asked about the notch, and he said "a rock" | WORKING |
 | The wooden saber | carved by Qin Shou when he was ten | hardwood, slightly too short now | — | hangs on the second hook; not for use | WORKING |
-| **绯焰刀 Scarlet Flame Saber** | part of the True Self Martial Spirit | slimmer than Qin Nan's 赤焰刀, single-edged, scarlet with orange at the edge (VISUAL_STYLE §4.3: silhouette carries the difference, not colour alone) | 黄七 as part of the soul | appears in the spirit's hand; drawing it into his own hand is still to be earned | USER (O008, O015) + WORKING |
+| **绯焰刀 Scarlet Flame Saber** | part of the True Self Martial Spirit | single-edged, scarlet, wrapped in flame (`MARTIAL_SOUL.md` §3.2, V-018); length, guard and hilt not designed | 黄七 as part of the soul | appears in the spirit's hand; drawing it into his own hand is still to be earned | USER (O008, O015) + WORKING |
 
 ## 7. Techniques: what each does, its limit, who has seen it, and what it has done to him
 
@@ -137,12 +136,12 @@ Every technique here **has already left marks in other people's minds**. The mar
 - the streets of Linshui: who pays late, which shops are Fang-owned;
 - haggling.
 
-**Developing:**
+**Still learning:**
 - wound salve and fever tea;
 - tracking on the near slopes;
 - carrying a fight's plan in his head across eight years of one opponent.
 
-**Foundational:**
+**Weak at:**
 - reading the classics (a poor scholar);
 - writing (he can, but his hand is ugly);
 - alchemy (none: he knows what pills smell like, not how to make them).
@@ -166,8 +165,8 @@ The full shared pasts are in `RELATIONSHIPS.md`. **No pairing in Arc 1** (USER �
 Pattern from the Hmm project's XUAN_YUAN design: this section is **not current state**. Nothing in it is true in the book until a chapter makes it true, and every line can be overturned by a better cause on the page or by his word. It exists so that today's designs point somewhere.
 
 - **The draw cut becomes a skill.** It must change before it can land on anyone who has seen it. It lands first in a real fight, for a cause on the page. Then he writes it so another boy could learn it (§7.1), takes it to Elder Ying, and the pavilion grades it, with a grade earned on the page (likely low at first). Its name is his to give in the moment, never in advance.
-- **Second floor at 淬体一重 (C029).** He chooses a skill that is **not** 惊雷刀法: that is Qin Nan's pick (C032). Copying it would prove the main line's joke right. The novel names only 惊雷刀法 on the second floor (ch.5: Qin Nan leafs through "a dozen-odd" unnamed middle-grade books first) and Qin Xiao's middle-grade 秋水剑法 (ch.8). **Designed (WORKING): 燎原刀法, Prairie Fire Saber**, a middle-grade art of wide, chained sweeping cuts that fits fire affinity and pairs with his downward Wood-Cleaving cuts. Qin Nan took the single fast thunderclap; Qin Yan takes the cut that spreads.
-- **绯焰刀 to hand**, then striking in step, then fire beyond the saber (`MARTIAL_SOUL.md` §5).
+- **Second floor at 淬体一重 (C029).** He chooses a skill that is **not** 惊雷刀法: that is Qin Nan's pick (C032). Copying it would prove the main line's joke right. The novel names only 惊雷刀法 on the second floor (ch.5: Qin Nan leafs through "a dozen-odd" unnamed middle-grade books first) and Qin Xiao's middle-grade 秋水剑法 (ch.8). **Designed (WORKING): 燎原刀法, Prairie Fire Saber**, a middle-grade 武技 of wide, chained sweeping cuts that pairs with his downward Wood-Cleaving cuts; once the 绯焰刀 is in his hand its flame rides the edge (canon has fire-natured 武技, 火属性的武技, ch.194). Qin Nan took the single fast thunderclap; Qin Yan takes the cut that spreads.
+- **绯焰刀 to hand**, then striking as one with the 武魂 (人魂合一, C079) (`MARTIAL_SOUL.md` §5).
 - **The Xuanling selection (C012, C036).** A place is his outer want. Whether he gets one is a page question.
 - **The first night after seven rays: the jar (S-08).** His father gives him twelve pills saved one a month. The gift is love and a liability: Qin Lu can call it hoarding of house pills. How the son answers decides whether the Great Elder's offer is ever heard.
 - **淬体四重 in a house that fears it (D8).** His grandfather died at organ tempering. When Qin Yan reaches the third level, his father's fear becomes the scene, not the risk alone. The Talent makes the crossing survivable, and nobody, him included, knows why.
@@ -214,7 +213,7 @@ Read `canon/VISUAL_STYLE.md` first. Facts from `OC.md` §Appearance; style from 
 **On screen (VISUAL_STYLE §4).** In the donghua's 3D world he is drawn handsome in the house way, but not prettier than the canon leads: the donghua already draws Qin Nan handsome (V-006), so the difference is in **grooming and status**, not in a sharper face: no crown, cloth tie, browned skin, a grin, a darn.
 
 - **Marks.** A fine pale line on the left palm heel. Fine pale lines on the left forearm. Saber calluses.
-- **The spirit.** His own shape, **larger than him, behind him** (PBS draws souls huge, V-004), rising in **seven separate yellow lights**. 绯焰刀 is in its hand: slim and single-edged, scarlet with orange at the edge. The silhouette distinguishes it from 赤焰刀.
+- **The spirit.** His own shape, **larger than him, behind him** (PBS draws souls huge, V-004), rising in **seven separate yellow lights**. 绯焰刀 is in its right hand: single-edged, scarlet, wrapped in flame (`MARTIAL_SOUL.md` §3.2, V-018). Its length, guard and hilt are not designed. It is never drawn like the Red Flame Blade (dark red, curved, gold ring pommel).
 - **Never.** Old Notch drawn at the altar. A fan of light. The same pose as Qin Nan.
 
 **The deleted picture (2026-12-03) failed on:** style (not checked against either medium), status cues (unverified), soul scale, ray shape, and a saber at the altar. If he ever wants a picture, it is made after the episodes are watched, and it goes to Drive.

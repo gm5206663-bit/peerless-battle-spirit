@@ -18,6 +18,10 @@ FAIL
               a chapter opens the way the canon opens (world, place, time, the canon
               event), and the OC enters inside it (rule 49, M-16)
   POETIC      config "poetic_fingerprints": literary figures the canon never uses (rule 47, F21)
+  HOUSE       config "house_words" in config "canon_terms_files": the OC design files speak only the
+              canon's words; no Orders, tiers, 0-10 states, "substrate", "Maturity", and no withdrawn
+              non-canon gift (rule 54, message 29: "use canon accordingly"). Blockquotes (his words)
+              and lines that record a withdrawal are skipped.
   MODERN      config "modern_words": modern words, units, clock time and idioms the canon world
               does not have, in narration and dialogue alike (rule 53, message 28: "don't use
               morden style or anything, use canon style")
@@ -140,6 +144,19 @@ def run():
             if n > style.get("attribution_repeat_warn", 8):
                 rep.warn(f"ATTRIB {ch.name}: '{who} {verb}' ×{n} (F10)")
         rep.ok(f"{ch.name} linted")
+    house = [(re.compile(l["pattern"], re.I), l["reason"]) for l in cfg.get("house_words", [])]
+    for f in cfg.get("canon_terms_files", []):
+        try:
+            text = C.read(f)
+        except Exception:
+            continue
+        for n, line in enumerate(text.split("\n"), 1):
+            if line.lstrip().startswith(">") or re.search(r"withdrawn|M-22|removed", line, re.I):
+                continue
+            for rx, why in house:
+                m = rx.search(line)
+                if m:
+                    rep.bad(f"HOUSE {f}:{n}: '{m.group(0)}' — {why} (rule 54)")
     return rep
 
 

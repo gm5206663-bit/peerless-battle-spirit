@@ -40,7 +40,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 - family, bloodline, appearance, wants and pairing as ★ (O017).
 
 **Designed by Sara under delegation (WORKING):**
-- natural talents (O012);
+- natural talents (O029);
 - the resonance law (O013);
 - the family's given names, father Qin Shou 秦守 and mother Lin Su 林素 (O018).
 
@@ -81,7 +81,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 - The house law holds: no ceiling, nothing absolute, both ways.
 - The ceremony light is honest.
 - Soul-grade change only by a canon-valid route (P-007).
-- The God of War Soul is never copied; suppression is real; resistance builds by scope (O006).
+- The God of War Soul is never copied; suppression is real; he bears it a little better each time, that pressure only (O006).
 
 He can lock any destination he sees.
 
@@ -94,7 +94,7 @@ He can lock any destination he sees.
 - The house law holds: no ceiling, nothing absolute, both ways.
 - The ceremony light is honest.
 - Soul-grade change only by a valid PBS route (P-007).
-- The God of War Soul is never copied; suppression is real; resistance builds by scope.
+- The God of War Soul is never copied; suppression is real; he bears it a little better each time, that pressure only.
 
 He can lock any destination he already sees.
 
@@ -146,15 +146,10 @@ He can lock any destination he already sees.
 
 ### OPEN-11 — Which Talent doctrine governs when the house texts disagree [RESOLVED 2026-12-03]
 
-**Resolved by Sara under his delegation (message 7), WORKING, his to override:** his word first; Master v2.0 for mechanics, Orders, limits and portrayal; the Level Framework's two-axis rule for reach; no 0–10 level assigned to Qin Yan (`foundation/ADAPTATION_TALENT.md` §2.5).
+**Resolved by Sara under his delegation (message 7), WORKING, his to override:** his word first; the house texts give only principles (it refines what exists, never stops, always costs, has no voice). **Revised message 29:** none of their ladders, Orders, tiers or 0–10 states is used for Qin Yan. The Talent grows with his realm, in the canon's words only (`foundation/ADAPTATION_TALENT.md` §2.5; rule 54).
 
 **Earlier record:**
-**Why it matters:** two house texts each call themselves primary. *Master Foundation v2.0* (76 sections, "universal, authoritative, locked") and the *Level Framework* ("the primary reference for levels and growth"). The DBZ module already flagged the conflict and left it explicit.
-**★ Sara suggests (WORKING):**
-- His word first.
-- Master v2.0 for mechanics, Orders, limits and portrayal.
-- The Level Framework's two-axis rule (the Talent's scope mirrors the holder's tier and never lags) for describing reach.
-- No 0–10 "Adaptation Level" is assigned to the OC.
+**Earlier suggestion, withdrawn message 29:** it took the ladders and Orders from two of his general Talent texts. None of them is used now; only their principles are kept (§2.6 nevers).
 
 `foundation/ADAPTATION_TALENT.md` §2.5 is written this way.
 
@@ -186,14 +181,11 @@ He can lock any destination he already sees.
 
 ### OPEN-14 — The OC's natural talents [RESOLVED 2026-12-03]
 
-**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: bone root, saber sense, fire affinity, combat instinct, one for each part of the self-form spirit (O012, WORKING; `foundation/NATURAL_TALENTS.md` §3). He can override any gift.
+**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: 体魄, 刀法天赋, 悟性, only gifts the novel names (O029, WORKING; `foundation/NATURAL_TALENTS.md` §3). The first set (bone root, saber sense, fire affinity, combat instinct; O012) was withdrawn in message 29 as not canon (M-22). He can override any gift.
 
 **Earlier record:**
 **He asked for the file (message 5):** `foundation/NATURAL_TALENTS.md` holds the menu of twelve.
-**★ Sara suggests (WORKING):**
-- bone root (根骨): the substrate;
-- spiritual perception (灵觉): the ceremony hook;
-- heart-nature (心性): the theme.
+**★ Sara's first suggestion** (bone root, spiritual perception, heart-nature) was withdrawn in message 29: none is a gift the novel names (M-22).
 
 Not suggested: blade sense (crowds Qin Nan), scholar's memory (Qin Nan's), and comprehension as the headline gift (slides toward one-glance mastery). Each is still available.
 

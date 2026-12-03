@@ -46,8 +46,8 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 ## 3. The Scarlet Flame Saber (part of the soul, O008)
 
 - **USER:** the spirit is armed with the Scarlet Flame Saber, and the saber is *part of the martial soul*, not a separate weapon or treasure.
-- **WORKING, to keep "no fixed element" and "Scarlet Flame" both true:** the scarlet flame belongs to the **saber**. The spirit as a whole has no fixed element. Fire is the saber's nature, and the first nature the spirit learns to carry. Others can follow through resonance and real cultivation (§4, R4). That way the two USER lines never contradict each other.
-- **WORKING, on how it is drawn:** at awakening the saber appears in the spirit's hand. Bringing it into his own physical hand, as a blade of soul-flame, is an early technique to earn, not a gift on day one (`TECHNIQUES.md`, mastery "glimpsed").
+- **WORKING, to keep "no fixed element" and "Scarlet Flame" both true:** the flame belongs to the **saber**. The 武魂 as a whole has no fixed element (O009). In this world 灵气 has no kinds; only 武魂 and 武技 carry a nature (a fire-natured 武技, 火属性的武技, ch.194). So the 绯焰刀's flame suits a fire-natured 武技 when he has one, and nothing else about him is fire.
+- **WORKING, on how it is drawn:** at awakening the saber appears in the spirit's hand. Bringing it into his own hand is an early step to earn, not a gift on day one (`TECHNIQUES.md`, mastery 未入门).
 - **Why it is earned for him when Qin Nan's was not:** Qin Nan takes 赤焰刀 into his hand on its first night (ch.2, C086), because that soul *is* the blade. Qin Yan's soul is the man; the saber is in the man's hand (§2). Moving it from the spirit's hand to his own is a step the self-form adds, so it is earned.
 - **Canon precedent (C078):** 黄阙 takes his 残剑 weapon soul into his hand and fights with it at 人器合一 圆满 ("剑在我手，人剑合一", ch.158). Qin Nan's 赤焰刀 floats behind him and is drawn back into his body at will (ch.1). So a soul weapon in the hand is canon; what it costs Qin Yan to earn it is ours.
 
@@ -61,18 +61,18 @@ Qin Nan's soul 赤焰刀 (C009) is often rendered in English as Red Flame Blade,
 - in English: **the Scarlet Flame Saber** (Qin Yan) vs **the Red Flame Blade** (Qin Nan, always this form in our prose);
 - in Chinese: 绯焰刀 vs 赤焰刀.
 
-## 4. The resonance law (O013, WORKING): how the spirit and he are one system
+## 4. 人魂相应 (O013, WORKING): how the 武魂 and he answer each other
 
 | Law | What it means | On the page |
 |---|---|---|
-| **R1 · Mirror** | the spirit reflects his real state: body, skill, will. Its face is his face, and it grows as he grows | when he is tired, its outline thins; after a breakthrough, its features sharpen |
-| **R2 · Two-way** | what he trains in the flesh, the spirit expresses; what the spirit grasps in cultivation, his body learns | a saber form drilled at dawn shows in the spirit by night, and the reverse |
+| **R1 · Mirror** | the 武魂 is him: its face is his face, and it grows as he grows | canon: when the God of War Soul's grade rose, it grew from three 丈 to eight (C079). What he becomes, it becomes |
+| **R2 · Two-way** | what he knows in his hands, the 武魂 knows; what the 武魂 learns in cultivation, his body learns | the saber forms he has practised for eight years are the forms the 绯焰刀 moves in |
 | **R3 · The Talent reaches it through him** | the Talent refines *him*; by resonance, the refinement reaches the spirit. The Talent never becomes the spirit, and the spirit never becomes the Talent | "performance above grade" (`ADAPTATION_TALENT.md` §2.4) is natural for a soul that mirrors a refined owner |
-| **R4 · Open element (adaptive)** | no fixed element (USER). It can carry natures he genuinely cultivates: fire first, through the saber. Each new nature passes the causal sufficiency test (`ADAPTATION_TALENT.md` §5.7) | a new nature appears only after a real cause: a method, an exposure, a resource |
+| **R4 · No fixed element** | no fixed element (USER, O009). The flame is the 绯焰刀's (§3) | nothing new is added without a real cause on the page (`ADAPTATION_TALENT.md` §5.7) |
 | **R5 · One will** | it never acts against him or apart from him; it moves on his intent | it never "decides" or "warns" him |
 | **R6 · Shared cost** | strain on the manifested spirit costs his energy and will. Severe damage to it wounds him (WORKING). **Canon (C081, C082):** a soul can be struck directly (妙妙公主's 虚无烽火幡 attacks 萧鸿's chessboard soul, ch.429), and spending a soul as an altar costs its owner essence blood (ch.581). **And the backlash itself is canon (C086):** when Qin Nan shatters his 赤焰刀, he feels his soul pulled out and nearly suffocates, because "a soul shattering is like one's own body shattering" (ch.2). So R6 stands on the text: a badly damaged 真我武魂 wounds Qin Yan in body and spirit. How much, per blow, is ours to stage, never lighter than ch.2 | real fatigue after long manifestation; backlash when it is broken |
 
-**Not 武魂共振.** The novel's 武魂共振 is a summoning art: a soul made into an altar, paid for in essence blood, to call a stronger being of its kind (C082). The resonance law above is a different thing: owner and soul as one system. In Chinese the workshop calls it **人魂相应** (owner and soul answering each other), never 武魂共振. **Canon support for it (C081):** 冷傲天 spent a year "communing with his soul, feeling out its mysteries" before it showed its real power (ch.313). Learning one's soul by living with it is canon; R1–R6 are how this soul does it.
+**Not 武魂共振.** The novel's 武魂共振 is a summoning art: a soul made into an altar, paid for in essence blood, to call a stronger being of its kind (C082). 人魂相应 is a different thing: owner and 武魂 answering each other because the 武魂 is the owner. In Chinese the workshop calls it **人魂相应** (owner and soul answering each other), never 武魂共振. **Canon support for it (C081):** 冷傲天 spent a year "communing with his soul, feeling out its mysteries" before it showed its real power (ch.313). Learning one's soul by living with it is canon; R1–R6 are how this soul does it.
 
 ## 5. Grade and growth
 
@@ -85,26 +85,20 @@ Qin Nan's soul 赤焰刀 (C009) is often rendered in English as Red Flame Blade,
   1. Awakening: the figure and the saber stand behind him, and the soul draws energy at once: 淬体一重 on the altar (O028).
   2. The saber drawn into his hand (canon precedent: 黄阙's 人剑合一 with his own soul weapon, C078).
   3. The spirit striking in step with him: the novel's **人魂合一**, owner and soul fused for one blow (阴杀公子, ch.66; Changkong's 白虎扑食 syncs man and tiger, ch.15; C079).
-  4. Fire carried beyond the saber.
-  5. Later, a second nature, or two bodies with one will, each only through real causes.
+  4. Anything further only through real causes on the page, as canon shows them.
 
-## 6. Synergy map: one system, every part feeding another
+## 6. How the parts of him fit together
 
-```
-Adaptation Talent (refines him: O001, O004)
-        │  R3 resonance
-        ▼
-     HE ◄──────── R1/R2 mirror, two-way ────────► TRUE SELF MARTIAL SPIRIT (Yellow 7th 品)
-     │                                              │
-     ├─ bone root 根骨 ────────────────► the spirit's body: density, endurance
-     ├─ saber sense 刀感 ──────────────► the Scarlet Flame Saber: edge, form
-     ├─ fire affinity 火灵亲和 ─────────► the saber's flame, and the first nature (R4)
-     └─ combat instinct 战斗本能 ───────► the spirit's movement: it fights like he does
-                                                    │
-voice (playful · bold · ruthless when pushed · adaptive · loyal) ─► how both fight
-```
+| Part | What it does for the rest |
+|---|---|
+| The Adaptation Talent (O001) | makes everything below count for more; reaches the 武魂 through him (R3) |
+| 体魄 (natural gift) | the body the 武魂 is shaped from; tempered by 淬体境 |
+| 刀法天赋 (natural gift) | the saber forms his hands know, which the 绯焰刀 moves in (R2) |
+| 悟性 (natural gift) | how fast he grasps a 武技; raised one step at the awakening |
+| 真我武魂 with the 绯焰刀 | draws the 灵气 at a Yellow seventh's speed; fights as he fights |
+| His voice (O010) | how all of it fights: a grin and a risk at first; cold and without waste once he is truly pushed |
 
-The natural talents (O012, WORKING) are in `NATURAL_TALENTS.md`. His voice shows in the spirit's fighting: a grin and a risk at first; cold and without waste once he is truly pushed.
+The natural gifts are in `NATURAL_TALENTS.md` (O029). Nothing doubles, nothing merges, and every part has one home file.
 
 ## 7. The ceremony: what seven rays do (butterflies; WORKING analysis, nothing staged yet)
 

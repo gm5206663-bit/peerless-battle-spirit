@@ -13,11 +13,11 @@ Checkpoint: **design state, the morning after the ceremony** (Chapter 01 opens t
 | # | Advantage | How far above a normal Qin sixteen-year-old | Cause | Label |
 |---|---|---|---|---|
 | A1 | **Adaptation Talent, sixteen years in** | Not a power. It shows as results: heals in a third of the time (the wolf bite healed in 9 days, OC_HISTORY §5); learns by doing; a body shaped exactly by its training; never seriously ill | O001, O005; ADAPTATION_TALENT §2 | USER (Talent) / WORKING (results) |
-| A2 | **Body before any realm** | Hard-trained, dense, tall. Strength and stamina at the top of the unawakened youths. It is not a 淬体 body: he has 淬体零重, and an awakened 淬体一重 youth is still stronger in raw force | bone root (NT-1) plus years of saber work; C033 (realms begin after awakening) | WORKING |
-| A3 | **Two low-grade skills at major mastery** | Most youths his age hold one first-floor skill at entry or minor. Two at major is rare, though not unheard of | O024; the Talent's learning by doing; 37 bouts with Qin Nan | WORKING |
+| A2 | **The body he took to the altar** | Hard-trained, dense, tall. Before the ceremony: strength and stamina at the top of the unawakened youths, with no realm. On the altar it took the 灵气 at once: 淬体一重 on day 0 (O028) | 体魄 (O029) plus years of saber work; C033 (realms begin after awakening) | WORKING |
+| A3 | **Two low-grade 武技 at 大成** | Most youths his age hold one first-floor 武技 at 入门 or 小成. Two at 大成 is rare, though not unheard of | O024; the Talent's learning by doing; 37 bouts with Qin Nan | WORKING |
 | A4 | **Combat experience against the best** | Thirty-seven bouts against Qin Nan between ages 8 and 16. Nobody else his age has studied Qin Nan's saber from that close | O022, the Tally | WORKING |
 | A5 | **Martial soul 黄七, self-form, resonance** | Above Qin Xiao's 黄三 and Qin Yu's 黄四 (C030), Qin Hai's 黄四 (C036) and Changkong's 黄五 (C005); far above Qin Nan's visible 黄一 (C009). A spirit that *is* him and grows with him (R1–R6) | O009, O013 | USER |
-| A6 | **The four natural gifts** | Bone root, saber sense, fire affinity, combat instinct: each strong, none legendary | O012, NATURAL_TALENTS §3 | WORKING |
+| A6 | **Three natural gifts** | 体魄, 刀法天赋 (saber 武技 only), 悟性 (raised one step at the awakening): each good, none a wonder; all below Qin Nan's 天生武痴 | O029, NATURAL_TALENTS §3 | WORKING |
 | A7 | **Knowledge most fighters lack** | Herb lore (Lin Bai, Lin Su), ledgers (Qin Shou), the city's back lanes and prices | O024, O025 | WORKING |
 | A8 | **The people around him** | A father among the under-stewards, at the hall's door but not in it, a mother with a healer's hands, friends who stay. **Weighed honestly (sweep 2026-12-03):** the father is only 淬体三重 and the mother a Yellow first 品 at 淬体一重, so none of them can protect him by strength (CAST §9). The one material gift is the father's jar of twelve pills (S-08), worth about one month of what Qin Nan gets, and it carries a risk: Qin Lu can call it hoarding | O021, O025, CAST | WORKING |
 
@@ -62,8 +62,8 @@ House lesson (SL3 `LIN_HAO_PANELS` §2): cultivation speed is a progression line
 
 | Measure | Value | Source |
 |---|---|---|
-| Realm at awakening | 淬体零重 (cultivation begins after the soul) | C033, O024 |
-| What sets his speed | soul grade (a higher grade means faster cultivation, C003); 黄七 resonance; the Talent's efficiency (results only); pills and pools available to a branch youth (D2); time and danger | C003, O009, O001 |
+| Realm at awakening | none before the ceremony (C033); **淬体一重 on the altar**, the moment his 武魂 woke (USER, O028) | C033, O024, O028 |
+| What sets his speed | soul grade (a higher grade means faster cultivation, C003); a 黄七's draw (C078); more of the drawn 灵气 staying in him (the Talent; `ADAPTATION_TALENT.md` §2.7); pills and pools available to a branch youth (D2); time and danger | C003, O009, O001 |
 | Canon comparison | Qin Nan: 淬体一重 in three hours the morning after the sacrifice; 黄七 doubles his speed; 淬体五重 by the selection (C025, C036). The God of War Soul devours resources (C010), which is a mechanism Qin Yan does not have | C010, C025, C036 |
 | Qin Yan's rate | **unwritten. Each 重 enters from a chapter footer with its cause.** Never typed ahead of the page; never set from Qin Nan's rate | footers → OC_PANEL |
 | Rule | a fast step needs a named cause (a pool, a fight, a breakthrough insight, pills); a slow stretch is allowed and is not a failure | L5, L7 |

@@ -26,7 +26,7 @@ Learned from the Soul Land manifest: a chapter goes wrong when its writer starts
 
 **Qin Yan 秦衍** (`foundation/OC.md`): sixteen, Qin branch line, male.
 - **Voice:** playful · bold · ruthless when angered and pushed · adaptive · extremely loyal. Never a watcher.
-- **Kit:** the True Self Martial Spirit (Yellow seventh 品, seven rays), the Scarlet Flame Saber 绯焰刀 as part of it, and the Talent, unnamed. Gifts: bone root, saber sense, fire affinity, combat instinct.
+- **Kit:** the True Self Martial Spirit (Yellow seventh 品, seven rays), the Scarlet Flame Saber 绯焰刀 as part of it, and the Talent, unnamed. Gifts: 体魄, 刀法天赋, 悟性 (O029).
 - **Pushes:** anyone who bends his father or touches his people.
 - **Want:** Xuanling, then up. **Wound:** his father's bow. **Flaw:** doesn't stop at enough.
 

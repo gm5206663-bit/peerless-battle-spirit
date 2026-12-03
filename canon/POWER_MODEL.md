@@ -51,7 +51,7 @@ What is held: it is from the remote past, it can devour pills and resources to g
 | Realm at entry | none (awakening day); the canon ladder 淬体 onward applies | C002 |
 | Growth | performance above grade by resonance and the Talent; a grade change only by a cause on the scale canon shows (宫杨, C080) | O013 |
 | Ceiling | none written, either way (house E6) | — |
-| God of War Soul | never copied; suppression is real; resistance builds by scope, never immunity | O006 |
+| God of War Soul | never copied; suppression is real; he bears it a little better each time, never immune | O006 |
 
 Full law in `foundation/MARTIAL_SOUL.md` §4–§5 and `foundation/ADAPTATION_TALENT.md`.
 

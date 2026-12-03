@@ -40,7 +40,8 @@ A chapter is never "done" because a tool printed green. Green is a claim about t
 | 28 | **The whole canon span on the page (M-17):** every `retained` canon beat in the chapter's coverage file is lived in the chapter (one of its C### rows is CLAIMed; never "off the page"). The canon protagonist's own beats are staged in borrowed canon panels when Qin Yan is not there (WRITING §6.3). The chapter's designed life (history, family, the Tally) is used, not left in the files | `coverage_check.py` (ONPAGE) |
 | 29 | **The chapter file is the reader's text only (rule 50, M-18):** title and titled scenes. No `<!-- -->` comment, card, footer, row ID or SPECTATOR line. The card, the claims (each anchored to its exact words in its scene) and the footer live in `chapters/notes/<stem>.notes.md` | `claim_gate.py` (CLEAN, NOTES, ANCHOR) |
 | 30 | **Everything shown is described from its source look (rule 51, M-19):** each place, person, soul and object in `config.visual_subjects` that a chapter shows has a `met` review tying its description to a V-row (donghua first, manhua where the donghua is unseen; an original design for authored things) | `visual_desk.py` (SEEN) |
-| 32 | **No modern style (rule 53, M-21):** no modern units, clock time, slang or idiom (`config.modern_words`) in narration or dialogue; design files speak canon words first (`foundation/ADAPTATION_TALENT.md` §0a) | `lint_prose.py` (MODERN) |
+| 32 | **No modern style (rule 53, M-21):** no modern units, clock time, slang or idiom (`config.modern_words`) in narration or dialogue; design files: see gate 33 | `lint_prose.py` (MODERN) |
+| 33 | **Canon words only in design (rule 54, M-22):** no house framework words (Orders, tiers, mortal/supernatural, Maturity, 0–10 states, substrate), not even as a mapping; no invented gift words or energy elements; mastery in the canon's words (入门 · 小成 · 大成 · 圆满 · 入微) | `lint_prose.py` (HOUSE), `technique_ledger.py` |
 | 31 | **Describe what is (rule 52, M-20):** every sentence with a colour, size, texture or age word (`style.look_words`) is covered by a `## Looks` line in the chapter notes naming a real source: `novel ch.N` with its words, a recorded `manhua chN pM`, an existing `V-###`, an existing `foundation/<FILE>.md`, or `reaction` (a face, eyes or ears changing colour with feeling). A look with no source is invention | `visual_desk.py` (TRACE) |
 
 ## 2 · The pass (one chapter)
@@ -110,7 +111,7 @@ STATUS: skeleton | draft | unaccepted | accepted
 CANON BASE: donghua ep 1–3; novel ch.1–4
 EVIDENCE: I | II | III
 WITNESS: W-01, W-04
-STAGING: none | O012 (WORKING), V-004
+STAGING: none | O029 (WORKING), V-004
 OC PRESENT: yes | no — <cause>
 ```
 
