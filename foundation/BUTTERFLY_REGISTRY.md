@@ -29,6 +29,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 |---|---|---|---|---|---|
 | the Tally in the open court | Ch01 / D01 | current | open | Ch01 | bout thirty-eight is owed; the hall now knows the branch boy speaks for the account, and Changkong knows his voice |
 | the second sensation of the day | Ch01 / D02 | bend | open | Ch01 | both lines court him; the pill pool must pay a Yellow seventh; the gossip's two faces (PB-14) must reach Qin Nan's ears unkindly |
+| the breakthrough on the altar | Ch01 / D04 | bend | open | Ch01 | floor two of the pavilion opens to him on day 1 (C029, C048) and Elder Ying must see it; Changkong (黄五, no breakthrough) must answer it; the pill pool must reckon a seventh at 一重; the reason the hall gives is wrong, and the true cause stays unnamed (S-02, O028) |
 | the jar on the step | Ch01 / D03 | object | open | Ch01 | someone finds it in the morning; what it means to Qin Nan is never narrated from Qin Yan's side (KNOWLEDGE) |
 
 ## §C · Absorbed

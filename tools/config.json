@@ -510,5 +510,24 @@
    ]
   }
  ],
- "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one."
+ "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",
+ "modern_words": [
+  {
+   "pattern": "\\b(minutes?|hours?|o'clock|seconds later|a few seconds|for a second|in a second|weeks? ago)\\b",
+   "reason": "clock time: the canon counts in 时辰, 一盏茶, 一炷香, breaths and days"
+  },
+  {
+   "pattern": "\\b(miles?|inch(es)?|kilometres?|metres?|meters?|centimetres?|pounds?|kilos?|percent)\\b",
+   "reason": "modern unit: the canon uses 丈, 尺, 里 or plain comparisons"
+  },
+  {
+   "pattern": "\\b(okay|ok|guys|cool|kids?|teenagers?|weekend|bye|hello|wow|yeah|nope|hey|boss|crazy|stressed?|mood|focus(ed)?)\\b",
+   "reason": "modern word: not in the canon's voice"
+  },
+  {
+   "pattern": "\\b(half a beat|on the same page|no big deal|deal with (you|him|them|it)|for real|freak(ed)? out|make sense)\\b",
+   "reason": "modern idiom: not in the canon's voice"
+  }
+ ],
+ "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time."
 }

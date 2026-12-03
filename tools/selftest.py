@@ -145,6 +145,7 @@ CONFIG = {
     "confession_patterns": ["nobody noticed (him|her)"],
     "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
     "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
+    "modern_words": [{"pattern": r"\b(minutes?|okay|half a beat)\b", "reason": "modern word (rule 53)"}],
     "thresholds": {"world": {"near": 6}},
     "visual_subjects": [{"name": "the frozen post", "probes": ["frozen post"], "refs": ["V-001"]}],
 }
@@ -254,6 +255,7 @@ MUTATIONS = [
     ("retained beat never claimed", "coverage_check", sub("canon/SCENE_COVERAGE_001.md", "| the bout | retained | ep 1 | read | C001 |", "| the bout | retained | ep 1 | read | O001 |"), "ONPAGE", True),
     ("untitled scene", "pov_check", sub(CH, "## On the Roof", "---"), "TITLE", True),
     ("focal break without title", "pov_check", sub(CH, "## On the Roof", "* * *"), "TITLE", True),
+    ("modern word", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Two minutes later he nodded."), "MODERN", True),
     ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),
     ("figurative density", "lint_prose", sub(CH, "Night came down", "He moved like a cat, like a ghost, like a shadow, like a wolf, as if the roof were water, as though the tiles were ice, like a reed, like a hawk. Night came down"), "FIGURATIVE", True),
     ("withdrawn claim in prose", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The clan once banished every sword student from the city forever."), "WITHDRAWN", True),

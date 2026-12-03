@@ -7,7 +7,7 @@ STATUS: draft
 CANON BASE: novel ch.1–2 (read in full); manhua ch.1 staging (C053); donghua ep.1 recaps only (W-09)
 EVIDENCE: I
 WITNESS: W-01, W-10
-STAGING: O009, O010, O016, O018, O019, O020, O021, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md); U4 a borrowed canon panel, Qin Nan's courtyard (novel ch.2, WRITING §6.3)
+STAGING: O009, O010, O028, O016, O018, O019, O020, O021, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md); U4 a borrowed canon panel, Qin Nan's courtyard (novel ch.2, WRITING §6.3)
 OC PRESENT: yes (Qin Yan)
 ```
 
@@ -23,6 +23,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U2 · fact=C011 · "called the first genius of Linshui City before he had even awakened."
 - U2 · fact=C009 · "This was the Red Flame Blade."
 - U2 · fact=C040 · "Most people got a Yellow second or higher."
+- U3 · fact=C033 · "He has broken through to 淬体一重. On the altar!"
 - U3 · fact=C027 · "He looked at Qin Yan for a long time without any expression."
 - U4 · fact=C033 · "flesh first, then sinew and bone, then the organs, then the blood."
 - U4 · fact=C024 · "Even his father did not know it."
@@ -50,6 +51,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "felt a huge pressure" · novel ch.1 感受到了一股巨大的压迫感
 - "Five yellow lights!" · novel ch.1 五道黄光
 - "white tiger over his head" · manhua ch1 p8
+- "gathered around his body as a thin white mist" · novel ch.3 天地灵气，滚滚而来…凝聚出了淡淡白雾 (the canon's picture of a soul drawing energy); foundation/ADAPTATION_TALENT.md §2.7
 - "a tall boy watched the tiger" · foundation/OC.md Appearance (tall for sixteen)
 - "taller than the boys around him and broad in the shoulder" · foundation/OC.md Appearance
 - "sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose" · foundation/QIN_YAN_COMPLETE_DESIGN.md §14.1
@@ -128,19 +130,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
 - Time: day 0, the awakening ceremony, morning to late night
 - Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the 献魂术, woke the God of War Soul and lies unconscious in his courtyard)
-- Qin Yan realm: 0 (awakened, no 重 yet)
+- Qin Yan realm: 1 (淬体一重, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
 - Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 ### Butterflies shown
 - B1 Qin Yan calls the Tally aloud as Qin Nan walks out alone -> the court hears one voice that is neither sycophant nor scorner; Qin Nan's step hitches; Changkong marks him by name [D01]
 - B2 seven yellow lights from a branch boy after Qin Nan's one -> the court's verdict flips; Changkong is no longer the day's peak; Qin Lu bows to Qin Shou [D02]
+- B4 the soul draws heaven-and-earth energy the moment it wakes, and Qin Yan breaks through to 淬体一重 on the altar -> a Yellow fifth who has not broken through stands below a branch boy in grade and realm; the elders' runners come to the Shou yard; the hall has a thing it has never seen [D04]
 - B3 Lin Su's tea for "the boy who got my grade" -> a jar on Qin Nan's step on the night of his sacrifice [D03]
 ### Wires
 SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK, W-SABER-HAND
 ### Panels
 - U1 Qin Yan — home | canon: novel ch.1 / C003, C004, C005, C053
 - U2 Qin Yan — home | canon: novel ch.1–2 / C007, C009, C011, C040
-- U3 Qin Yan — home | AU: O009, O016 / D02
+- U3 Qin Yan — home | AU: O009, O016, O028 / D02, D04
 - U4 Qin Nan — canon: novel ch.2 / C023, C024, C033, C086
 - U5 Qin Yan — home | AU: O021 / D02
 - U6 Qin Yan — home | AU: O025 / D03

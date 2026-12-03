@@ -11,8 +11,9 @@ Types: break · bend · current · storm · object · held. Status: ACTIVE · HE
 | D01 | current | ACTIVE | the Tally called aloud in the altar court as Qin Nan walks out alone; Changkong marks Qin Yan by name | Ch01 | Qin Yan will not stay silent while the hall turns (voice law O010; the Tally PB-01, O022) | OPEN-01 (delegation; O018) | Ch01 |
 | D02 | bend | ACTIVE | seven yellow lights after Qin Nan's one: Changkong is not the day's peak; the Great Elder's line turns to the Shou house (Qin Lu bows to Qin Shou) | Ch01 | his soul, Yellow seventh 品 (O009), staged after Qin Nan (O016) | OPEN-04 (resolved: after Qin Nan) | Ch01 |
 | D03 | object | ACTIVE | a jar of Lin Su's tea on Qin Nan's step on the night of his sacrifice (canon's night is untouched: the gate stays shut, C023) | Ch01 | Lin Su, a Yellow first herself, sends it "for the boy who got my grade" (O025; CAST §9.2) | OPEN-01 (delegation; O018) | Ch01 |
+| D04 | bend | ACTIVE | Qin Yan breaks through to 淬体一重 on the altar the moment his soul awakens: Changkong (黄五, no breakthrough) is below him in grade and realm; the elders' runners come to the Shou yard; floor two of the pavilion opens to him (C029, C048) | Ch01 | the Talent evolves at the awakening and the soul draws energy at once (O028, `ADAPTATION_TALENT.md` §2.7) | USER-CONFIRMED (O028, message 28) | Ch01 |
 
-Chapter 01 (draft) opened the first three divergences. No canon cause of Qin Nan's road is removed: he still reads Yellow first, still walks out alone, and the sacrifice stays private (C009, C023).
+Chapter 01 (draft) opened the first four divergences. No canon cause of Qin Nan's road is removed: he still reads Yellow first, still walks out alone, and the sacrifice stays private (C009, C023).
 
 ## Holds
 

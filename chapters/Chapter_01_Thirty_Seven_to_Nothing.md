@@ -206,7 +206,7 @@ His shout rang across the square. Heads turned.
 
 "Thirty-seven to nothing, young master!" Qin Yan shouted at the black robe. "That's the count, and I'm not letting a rock settle my account!"
 
-At the gate, Qin Nan's step stopped for half a beat. He did not turn around. Then he was gone.
+At the gate, Qin Nan's step stopped for a moment. He did not turn around. Then he was gone.
 
 "That counts as a step," Qin Yan said to the empty gate. "I'm writing it down."
 
@@ -218,11 +218,11 @@ The main-line youths laughed. They called Qin Yan that because of a draw cut he 
 
 "Somebody has to," Qin Yan said. "You're busy counting to five."
 
-"Silence!" the Second Elder shouted, his white beard shaking. "One more word from the branch rows and house law will deal with you!"
+"Silence!" the Second Elder shouted, his white beard shaking. "One more word from the branch rows and house law will punish you!"
 
 Qin Yan looked for his father at the back. Qin Shou had closed his eyes.
 
-"Are you crazy?" Qin Wan hissed. "You couldn't say it afterwards?"
+"Have you gone mad?" Qin Wan hissed. "You couldn't say it afterwards?"
 
 "Afterwards," Qin Yan said, "he'd be gone."
 
@@ -272,11 +272,25 @@ He lifted his right hand. The figure behind him lifted its right hand. He grinne
 
 "It has his face!" someone shouted. "It has his face!"
 
+Then something happened that nobody there had ever seen at an awakening.
+
+Qin Yan had not begun to cultivate. He was only sitting there. But the moment the figure stood up behind him, the spiritual energy of heaven and earth began to roll in toward him from all sides, and gathered around his body as a thin white mist.
+
+The energy went into him. Inside his body there was a rushing sound, like flowing water. His skin grew hot, and sweat broke out on his forehead.
+
+In the time it takes to drink a cup of tea, the rushing stopped. Then a string of crackling sounds came from inside his body, like beans frying in a pan.
+
+The Second Elder's mouth fell open. He could feel the boy's breath change.
+
+"淬体一重…" he said. "He has broken through to 淬体一重. On the altar!"
+
 The square exploded again, louder than for the tiger.
 
 "Seven? A branch boy got seven?"
 
 "Heavens, that's higher than Changkong!"
+
+"He broke through on the altar?"
 
 "What kind of soul is that? A beast? A tool? It's a person holding a saber!"
 
@@ -286,7 +300,7 @@ The square exploded again, louder than for the tiger.
 
 Qin Yan thought of the empty gate and did not laugh.
 
-Changkong's face had gone white. For years he had used Qin Yan as a measuring stick for Qin Nan. Now the measuring stick stood higher than him.
+Changkong's face had gone white. He had a Yellow fifth, and he had not broken through. For years he had used Qin Yan as a measuring stick for Qin Nan. Now the measuring stick stood higher than him in grade and in realm.
 
 "Seven," Changkong said through his teeth. "For a steward's brat."
 
@@ -398,7 +412,9 @@ On the street, a banner with the character 茶 hung outside a teahouse under a s
 
 The Shou yard was a narrow three-room courtyard on the east wall, by the outer storehouses. It shared a well with two other branch households. Herb racks lined the edge of the roof, and in one corner stood a wooden post scarred by eight years of saber cuts. Until that day, nobody important had ever come through its gate.
 
-Now it was full of visitors until after dark. Runners came from the elders with polite questions. The branch households came to see Qin Yan. Qin Shou answered every one of them with the same careful politeness.
+Now it was full of visitors until after dark. Runners came from the elders with polite questions. The branch households came to see the boy who had broken through on the altar. Qin Shou answered every one of them with the same careful politeness.
+
+Between visitors, Qin Yan ate four bowls of rice and was still hungry. His whole body ached, and his robe was still damp with the morning's sweat.
 
 When the last visitor had gone, Qin Shou shut the gate and sat down at the table in the ledger room. For a long time he only looked at his ink-stained hands.
 
@@ -410,7 +426,7 @@ When the last visitor had gone, Qin Shou shut the gate and sat down at the table
 
 "That they want something."
 
-"They want you." His father looked up. "A Yellow seventh in a branch house is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up."
+"They want you." His father looked up. "A Yellow seventh in a branch house, at 淬体一重 before he has even come down from the altar, is a good saber lying in the street. Whoever picks it up first owns it. Qin Lu bowed in front of the whole family to tell everyone he means to pick it up."
 
 Qin Yan sat down across from him.
 

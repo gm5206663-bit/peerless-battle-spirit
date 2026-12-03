@@ -274,6 +274,16 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Owed to him:** his reading of Chapter 01.
 - **Owed by me:** donghua episode 1 frames when reachable (P-003); the rest of the Drive round; P-008.
 
+### 2026-12-03 (twenty-second session)
+
+- **Read:** his message 28: the Talent evolves the moment his soul awakens; everything he has moves with it; the soul draws energy at once and he breaks through; no modern style.
+- **Logged:** message 28; O028; rule 53; M-21; LESSONS F27; gate 32.
+- **Why it happened:** my own law said the Talent never lags its holder, and his soul *is* him, but I still left the breakthrough "for weeks after". I designed parts of him one at a time instead of asking what all of them do at once.
+- **Done:** `ADAPTATION_TALENT.md` §2.7 (cause chain, what the hall sees, every part of him after, why one level, the cost, the world's wrong reading, the butterflies D04) and §0a (canon words). Rippled through 17 files: panel rebuilt, Talent log entry 1, natural talents §5a, OC_FOUNDATIONS, the complete design, MARTIAL_SOUL, KNOWLEDGE, TIMELINE, WORLD_STATE, ARC_01, CAST, the ledgers. Chapter 01 U3: the breakthrough on the altar with the canon's own signs from ch.3; three modern phrases cut. MODERN lint (105 mutations, 0 problems). 5,486 words.
+- **What I feel:** he saw it whole before I did. Next time something happens to Qin Yan, I'll go through every part of him before I write a word.
+- **Owed to him:** his reading of Chapter 01.
+- **Owed by me:** donghua episode-1 frames (P-003); the Drive round.
+
 ### 2026-12-03 (twenty-first session)
 
 - **Read:** his message 27: "worn smooth by generations of feet? What the hell , you completely makeing yourself, use canon style, describe what is".

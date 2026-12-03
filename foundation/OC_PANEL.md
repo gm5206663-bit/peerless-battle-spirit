@@ -14,7 +14,7 @@ The design state below comes from `foundation/OC.md`. Live fields fill from the 
 | Station (where, when) | the Qin compound, Linshui City; day 0, the ceremony night (Ch01) | last footer State |
 | Martial soul (public reading) | read in the altar court (Ch01): a figure with his own face, Yellow seventh 品, seven yellow lights, a scarlet saber in its hand | `canon/REALM_READINGS.md` |
 | Martial soul (truth) | the True Self Martial Spirit, himself in martial form, with the Scarlet Flame Saber 绯焰刀; above-grade performance comes from resonance and the Talent (S-02) | `foundation/MARTIAL_SOUL.md`, `foundation/KNOWLEDGE.md` |
-| Realm | 0: awakened, no 重 yet | last footer State |
+| Realm | 1: 淬体一重, broken through on the altar the moment his soul awoke (O028) | last footer State |
 | Body / wounds | sound; none. Palms ached with the altar's warmth, gone by night | last footer State |
 | Techniques | the True Self Martial Spirit (entry); the Scarlet Flame Saber (glimpsed) | `foundation/TECHNIQUES.md` |
 | Resources held | Old Notch (iron saber, notched); the wooden saber; Lin Su's pouch; no pills yet (resource day is day 1, C026) | `foundation/WORLD_STATE.md` |

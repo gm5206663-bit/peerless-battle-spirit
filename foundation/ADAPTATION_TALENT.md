@@ -31,6 +31,22 @@ On the Canglan Continent, a person becomes a warrior by awakening a martial soul
 
 ---
 
+## 0a. Canon names (rule 53, message 28: "use canon style and others All things")
+
+The design speaks the canon's words. The left column is what this file and the chapters say. The right column is the house word from his existing system (Master Foundation), kept only so the two systems can be matched. **No house word ever appears in a chapter.**
+
+| Canon word (used here and in chapters) | Meaning | House word (mapping only) |
+|---|---|---|
+| 适应天赋 the Adaptation Talent | his innate gift; never named in-world (S-02) | Adaptation Talent |
+| 武魂 martial soul · 品 grade · 黄光 yellow light | as canon (C002, C005) | — |
+| 天地灵气 heaven-and-earth spiritual energy | what a soul draws (C002) | energy system |
+| 淬体一重 … 十重 | the realm (C033) | tier |
+| 根骨 bone root · 悟性 understanding | canon's words for a body's and a mind's gift | natural talent |
+| 蜕变 a change of the Talent's stage: the first, 根基 (body and habit); the second, 人魂相融 (body, soul and energy as one), entered at the awakening (§2.7) | Order I · Order II |
+| 火候 how far an adaptation has gone: 初触 first touch · 渐生 growing · 已成 settled · 圆满 complete | adaptation state 0–10 |
+| 所及 what an adaptation covers (one beast's roar, not all roars) | scope |
+| 代价 the bill: hunger, aches, sleep, time | cost |
+
 ## 1. Identity (house template §71.1)
 
 | Line | Record | Label | Row |
@@ -39,7 +55,7 @@ On the Canglan Continent, a person becomes a warrior by awakening a martial soul
 | Sex | male | USER | O001 |
 | Age | same as Qin Nan: sixteen at the Qin family awakening ceremony | USER + INFERENCE | O002, O003 |
 | World and branch | Canglan Continent, Luohe Kingdom; branch point: the Linshui ceremony, after Qin Nan's reading | CANON + USER | C002, C004, O016 |
-| Checkpoint | design state before Chapter 01; no prose exists | WORKING | — |
+| Checkpoint | end of Chapter 01 (draft): awakened, Yellow seventh 品, 淬体一重 on the altar (O028) | WORKING | O028 |
 | Starting conditions | the Talent; Qin branch line; self-form spirit, Yellow seventh 品; voice; name; family; no special bloodline (USER) | USER | O007–O010, O014, O017 |
 
 ## 2. Local reality: the PBS translation law (O004, WORKING)
@@ -60,7 +76,7 @@ On the Canglan Continent, a person becomes a warrior by awakening a martial soul
 |---|---|---|---|
 | **Body before awakening** (the mortal substrate) | refine bone, muscle, tendon, organs and nerves since conception; clean growth, fast healing, an efficient metabolism, quick motor learning; push him toward the edge of what a sixteen-year-old body can be | make him supernatural before a supernatural pathway exists (Master §7.1) | food, sleep, training load, time |
 | **Channels and meridians** | keep them clean, open and efficient; reduce waste and blockage; widen what training widens | open a route the body has no basis for | training and, after awakening, energy flow |
-| **The awakening ceremony** | have shaped the whole being that awakens, so the soul that rises is the soul of a refined existence | **change the light.** The grade the elders count is honest: what the soul is that day | — |
+| **The awakening ceremony** | have shaped the whole being that awakens, so the soul that rises is the soul of a refined existence; **take the soul in at once, evolve with it, and let it draw energy while he is still on the altar (O028, §2.7)** | **change the light.** The grade the elders count is honest: what the soul is that day | — |
 | **The martial soul, after awakening** | integrate it with body and will; raise efficiency, precision, control, stability and how well it carries energy; make it perform above what its 品 predicts in the world's eyes | rewrite its grade on the spot. Any grade change (Order IV, martial-soul evolution) needs a valid PBS route (P-007) or his ruling | cultivation, resources, use, time |
 | **Spiritual energy (灵气) intake** | raise absorption efficiency, purity of refinement and circulation; lower loss | create energy; skip the soul as the gate | a place with energy, time, a method |
 | **Realm breakthroughs** | prepare the foundation so a breakthrough is clean and stable, and release accumulated growth when the real condition is met | skip a realm or fake one; a strong strike never proves a higher realm (Hmm 38 §3) | the realm's real requirement |
@@ -77,7 +93,58 @@ On the Canglan Continent, a person becomes a warrior by awakening a martial soul
 
 ### 2.3 The ceremony law
 
-**The light is honest.** The elders count what is there. The Talent's sixteen years show in the boy who sits down on the altar, not in an extra yellow light. Whatever grade he rules for the OC's soul, the gap between the world's reading and the OC's results opens *afterward*: in the training yard, in the first contest, in how a pill sits in him. That gap is the story's engine, and it is honest on both sides.
+**The light is honest.** The elders count what is there. The Talent's sixteen years show in the boy who sits down on the altar, not in an extra yellow light. The gap between the world's reading and the OC's results opens **on the altar itself**, after the count: his soul draws energy at once and he breaks through to 淬体一重 before he comes down (O028, §2.7). It widens afterward: in the training yard, in the first contest, in how a pill sits in him. That gap is the story's engine, and it is honest on both sides.
+
+### 2.7 The awakening evolution (USER, message 28; O028)
+
+> **The author, 2026-12-03 (message 28):** "the moment he Awaken his martial soul, adaption telent also you know evolve because it's depends on user because of adaption telent effect so his everything (natural telents, and others All things accordingly to this world have),so it was not like others, the moment martial soul awaken it start to absorb heaven and earth energy and he breakthrough"
+
+**USER (O028):** the Talent depends on its holder, so the moment his martial soul awakens, the Talent evolves with him. Everything he has (natural talents and the rest) adapts to this world. Unlike everyone else, his soul begins to draw heaven-and-earth energy the moment it wakes, and he breaks through. **WORKING** (designed under delegation, O018): the cause chain, the size of the breakthrough, the costs and the consequences below. His to override.
+
+**1. Why it happens to him and to no one else (the cause chain).**
+
+| Step | What happens | Its cause |
+|---|---|---|
+| a | The Talent works through his whole existence and keeps pace with its holder's realm and never lags behind it (house Level Framework §5) | O001; §2.5 |
+| b | His soul is himself: the martial form of his own existence (O008, O009). When it wakes, it is not a guest the body must get used to. The Talent takes it in at once, as part of him | `MARTIAL_SOUL.md` §2, R3 |
+| c | So the Talent evolves on the altar: **its first 蜕变: from 根基 to 人魂相融** (house: Order I → II). Body, soul and 天地灵气 work as one from the first breath, not after weeks of practice | §2.5 |
+| d | A canon soul draws energy as soon as it is out: the Red Flame Blade "一悬浮而出，便散发出来了一股玄妙的吸力" (ch.2); the God of War Soul pulls energy from all sides until white mist gathers (ch.3). Other youths must still sit down and cultivate after the ceremony. His soul, already one with him, starts drawing at once, while he is still on the altar | novel ch.2, ch.3 |
+| e | 淬体一重 tempers skin and flesh with energy (C033). Sixteen years of the Talent have already refined his skin and flesh as far as a body can go without energy (§3). The energy pours into a body that is ready for it | C033; §3 |
+| f | In the time it takes to drink a cup of tea, he breaks through to **淬体一重** on the altar | — |
+
+**2. What the hall sees (the canon's own signs of a breakthrough, ch.3).** Energy rolls in from all sides and gathers around him as a thin white mist. A rushing sound inside his body, like flowing water. His skin grows hot and he sweats. Then crackling sounds from inside his body, like beans frying. The presiding elder feels his breath change. The light stays honest: seven yellow lights, Yellow seventh 品, nothing more (§2.3).
+
+**3. Everything he has, adapted to this world (the whole-existence effect).**
+
+| Part of him | Before the awakening | From the awakening on |
+|---|---|---|
+| Body | refined to the edge of a mortal body | tempered by energy from the first hour; 淬体一重; tempering stays clean (no stalls from a badly prepared body) |
+| Channels | clean and open | carry energy from the first breath, with little loss |
+| Martial soul | — | one with him at once (resonance from day one, not learned); draws energy as soon as it is out |
+| Energy intake | none | the draw rate is the soul's grade, a Yellow seventh's (C078); the Talent makes more of what is drawn reach his body and stay there: purer refinement, less loss (§2.2) |
+| Bone root 根骨 | dense frame | takes energy without strain; the substrate of every 淬体 step |
+| Saber sense 刀感 | feel for an iron saber | reaches the Scarlet Flame Saber in the spirit's hand; the spirit's first stance is balanced |
+| Fire affinity 火灵亲和 | runs warm; small burns sting less | fire-natured energy comes to him most easily; the saber's flame burns steady |
+| Combat instinct 战斗本能 | body moves before he thinks | also answers another cultivator's momentum and soul pressure, as it answered a turning shoulder |
+| Healing | fast and clean | uses energy now: still never instant, never regrowth (§6) |
+| Pills | none | ready to refine pills fully from the first one (§2.2); he still needs every pill |
+| Soul pressure | no exposure | registered from the first exposure (§5.2); never immunity |
+| Mind and heart | his own | unchanged: no voice, nothing he can see, no knowledge he has not learned (§2.6) |
+
+**4. Why only one level.** 淬体一重 finishes what sixteen years already did to his skin and flesh. 二重 tempers sinew and bone with energy itself (C033). That needs energy built up over days and pills, the same as anyone. So he leaves the altar at 淬体一重 and climbs from there at a Yellow seventh's draw, made to go further by the Talent. The pace after Chapter 01 comes only from chapter footers.
+
+**5. The cost (§5.4).** The energy is real and the change is real, so the bill is real: that day he is hungrier than he has ever been, his whole body aches, and he sleeps hard. Nothing is waived.
+
+**6. How the world reads it (§11; S-02).** Nobody in Linshui has seen a youth break through on the altar. The elders see the effect, never the cause. The hall explains it wrongly: "a soul in his own shape takes to his body at once"; "eight years of saber tempered him already"; "heaven favours him". The Talent stays unnamed.
+
+**7. What it changes (butterflies; D04).**
+- **The hall:** Changkong has a Yellow fifth and has not broken through; the branch boy stands above him in grade and in realm.
+- **The Great Elder's line:** a seventh 品 at 淬体一重 on day 0 is worth more and is more dangerous; Qin Lu's bow is made in front of the whole family for that reason.
+- **Qin Tian:** learns the same day his son falls that a branch boy broke through on the altar.
+- **Elder Ying:** floor two of the pavilion is open to Qin Yan from the next day (C029, C048), years after the "first-floor ghost" began (PB-07).
+- **Qin Xiao:** a Yellow third who takes a pill and has no breakthrough for days (C030); the gap to the boy who broke his nose is now open.
+- **Qin Nan:** keeps every canon cause. He is unconscious that night, reaches 淬体一重 the next morning (C025) and outgrows Qin Yan fast through the God of War Soul. Qin Yan is a night ahead, no more.
+- **Reputation:** "the boy who broke through on the altar".
 
 ### 2.4 The soul-grade law (P-007)
 
@@ -113,7 +180,7 @@ No row is a promise or a wall. The house standing order is no ceiling, and he ha
 
 - **Prenatal (Master §32):** clean development within ordinary means. Lin Su's pregnancy was easy, and the family called it luck. No supernatural architecture is built before birth, because no PBS pathway for one has been ruled.
 - **Childhood (to sixteen):** extraordinary only where the foundation supports it. Sound health, rare illness, fast and clean healing, keen senses, quick practical learning, a steady temper. The *shape* of his gift comes from his natural talents (`NATURAL_TALENTS.md`; OPEN-14).
-- **Initial Order and maturity:** **Order I, Foundational; Developing maturity** before the awakening (mortal tier). From the ceremony on, **Order II, Integrated** becomes the first frontier: making body, soul and spiritual energy one working system.
+- **Initial Order and maturity:** **Order I, Foundational; Developing maturity** before the awakening (mortal tier). **At the ceremony the Talent evolves: Order II, Integrated, is entered on the altar** (O028, §2.7). Body, soul and spiritual energy work as one system from the first breath.
 - **Extraordinary at the opening:** results only. A boy who learns stances fast, rarely stays hurt, and is hard to shake. Not a prodigy in the public's eyes until the ceremony's seven rays make him one (O009).
 - **Age-limited:** strength, reach, judgement, standing, money, realm and knowledge. He is sixteen, and sixteen is sixteen (Master §37.3). Benchmarks are measured against Linshui's sixteen-year-olds and Qin Nan's canon record (C007, C011), not against legends.
 
@@ -186,7 +253,7 @@ Emotions are real inputs. The humiliation of his father, pride and fury all shap
 
 ## 8. How it grows: the progression path (§71.6; laws only, never plot)
 
-- **Current priorities (sixteen, pre-awakening):** a clean awakening and early integration with his self-form spirit (O008); a body ready for 淬体; martial-skill foundations.
+- **Current priorities (from Chapter 01, 淬体一重):** consolidating Order II; 淬体二重 (sinew and bone) through cultivation and pills; the saber drawn into his hand (`MARTIAL_SOUL.md` §5); the second-floor skill (C029).
 - **Valid routes:** cultivation, pills, sparring against stronger opponents (difficulty speeds adaptation: Level Framework §6), teachers, the Xuanling Sect's resources (C012), exposure to soul pressure, real hardship.
 - **Bottlenecks:** a 黄七 draws spirit qi slower than any 黄十 (C078) and has worse odds at 武皇 (C079); a grade rise needs a great cause (§2.4, C080); what he lacks in resources as a sixteen-year-old in Linshui.
 - **Higher possibilities:** Order III personal techniques; Order IV soul or bloodline evolution where PBS shows a route; Order V routes past the mortal ceiling at the immortal stages; law comprehension later.
@@ -223,7 +290,7 @@ Emotions are real inputs. The humiliation of his father, pride and fury all shap
 
 ## 11. Detection and secrecy (O005; Master §66)
 
-- The **ceremony reading** shows the soul and its grade, never the Talent.
+- The **ceremony reading** shows the soul and its grade, never the Talent. **The altar breakthrough is seen by the whole hall (O028); its cause is not** (§2.7.6).
 - **Elders and sect appraisers** may notice unusual healing, tolerance or learning speed. They see effects, never the cause (§66.2). Each observation is recorded in `KNOWLEDGE.md` S-02.
 - **The OC himself** knows only what he has lived: that he heals fast and learns by doing. Whether he ever names it privately is OPEN-13.
 

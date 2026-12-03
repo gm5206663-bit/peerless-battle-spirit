@@ -28,4 +28,4 @@ Learned from The Twin's scouter file: when a measuring device reads someone, the
 | 01 | same | same | Qin Nan | the Red Flame Blade, one yellow light, Yellow first 品 | canon (honest and incomplete, C010) | C009 | the court turns; Changkong laughs; Qin Yan calls the Tally (D01) |
 | 01 | same | same | Qin Shi | Iron Hammer, three yellow lights, Yellow third 品 | AU | O019 | Qin Gang weeps at the back |
 | 01 | same | same | Qin Wan | Ink Brush, two yellow lights, Yellow second 品 | AU | O019 | she closes the Tally book; the clerk's soul she feared |
-| 01 | same | same | Qin Yan | a figure with his own face, a scarlet-to-orange saber in its hand, seven yellow lights, Yellow seventh 品 | AU | O009, O016 | the court flips; Changkong goes white; Qin Lu bows to Qin Shou (D02) |
+| 01 | same | same | Qin Yan | a figure with his own face, a scarlet saber wrapped in flame in its hand, seven yellow lights, Yellow seventh 品; then the soul draws energy at once and he breaks through to 淬体一重 on the altar | AU | O009, O016, O028 | the court flips; Changkong goes white; Qin Lu bows to Qin Shou (D02); "broke through on the altar" (D04) |

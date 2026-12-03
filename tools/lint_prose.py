@@ -18,6 +18,9 @@ FAIL
               a chapter opens the way the canon opens (world, place, time, the canon
               event), and the OC enters inside it (rule 49, M-16)
   POETIC      config "poetic_fingerprints": literary figures the canon never uses (rule 47, F21)
+  MODERN      config "modern_words": modern words, units, clock time and idioms the canon world
+              does not have, in narration and dialogue alike (rule 53, message 28: "don't use
+              morden style or anything, use canon style")
   FIGURATIVE  similes and impressions (style.figurative_markers) in narration above
               style.figurative_per_1000_fail: the canon's plain rate (rule 47, M-15)
 WARN
@@ -109,6 +112,9 @@ def run():
             m = rx.search(prose)
             if m:
                 rep.bad(f"POETIC {ch.name}: '{m.group(0)}' — {why}")
+        for l in cfg.get("modern_words", []):
+            for m in re.finditer(l["pattern"], prose, re.I):
+                rep.bad(f"MODERN {ch.name}: '{m.group(0)}' — {l['reason']} (rule 53)")
         nwn = max(1, len(C.words(narr)))
         figs = fig_rx.findall(narr) if fig_rx else []
         rate = len(figs) * 1000 / nwn

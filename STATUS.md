@@ -10,14 +10,14 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
-- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rebuilt in full (message 24): six titled scenes, the whole of novel ch.1–2 on the page, Qin Nan's night as a borrowed canon panel; canon style, canon opening; 5,278 words; every look traced to the novel, a manhua page, a donghua row or a design file (messages 26–27) (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
+- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rebuilt in full (message 24): six titled scenes, the whole of novel ch.1–2 on the page, Qin Nan's night as a borrowed canon panel; canon style, canon opening; 5,486 words; every look traced to the novel, a manhua page, a donghua row or a design file (messages 26–27) (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 
 - Location: the Qin compound, Linshui City (the altar court; Qin Nan's courtyard; the Shou yard; Qin Nan's gate)
 - Time: day 0, the awakening ceremony, morning to late night
 - Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first; that night he sacrificed it with the 献魂术, woke the God of War Soul and lies unconscious in his courtyard)
-- Qin Yan realm: 0 (awakened, no 重 yet)
+- Qin Yan realm: 1 (淬体一重, broken through on the altar the moment his soul awoke; O028, ADAPTATION_TALENT §2.7)
 - Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
 - Wounds: none
 - message 20 answered: Chapter 01 drafted (D01–D03 opened; wires W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW planted)

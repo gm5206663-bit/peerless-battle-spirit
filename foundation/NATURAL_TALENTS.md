@@ -80,6 +80,19 @@ Each stays available on his word.
 - Fire affinity is the spirit's first nature, not its only one (R4). A second nature needs a real cause.
 - Every gift is recorded on its own row in `OC_FOUNDATIONS.md`.
 
+## 5a. After the awakening: each gift in this world (USER, O028)
+
+His words (message 28): the Talent evolves at the awakening, "so his everything (natural telents, and others All things accordingly to this world have)". From the altar on, each gift works through spiritual energy and the soul, not only through flesh (`ADAPTATION_TALENT.md` §2.7.3):
+
+| Gift | Before | From the awakening on | On the page |
+|---|---|---|---|
+| Bone root 根骨 | a dense frame | takes energy without strain; the substrate of every 淬体 step | the crackling of the breakthrough on the altar; later steps go clean |
+| Saber sense 刀感 | feel for an iron saber | reaches the Scarlet Flame Saber in the spirit's hand | the spirit's first stance is balanced |
+| Fire affinity 火灵亲和 | runs warm | fire-natured energy comes to him most easily | the saber's flame burns steady, not wild |
+| Combat instinct 战斗本能 | moves before he thinks | also answers another cultivator's momentum and soul pressure | he shifts his feet before an elder's pressure lands, and does not know why |
+
+Still separate from the Talent: the Talent refines each gift; it never adds one (§5).
+
 ## 6. Record
 
 | Gift | Label | Row |

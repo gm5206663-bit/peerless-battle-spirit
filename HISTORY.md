@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-03 — The awakening evolution; no modern style (Sara; message 28, O028, M-21, rule 53)
+
+**Why:** his words: "the moment he Awaken his martial soul, adaption telent also you know evolve … the moment martial soul awaken it start to absorb heaven and earth energy and he breakthrough" · "don't use morden style or anything, use canon style".
+
+**Done:**
+- `foundation/ADAPTATION_TALENT.md` §2.7 the awakening evolution (O028 USER; cause chain and limits WORKING) and §0a canon words; §2.2, §2.3, §3, §8, §11, §13 aligned.
+- `canon/facts.json` O028; `foundation/ADAPTATION_LOG.md` D04; `BUTTERFLY_REGISTRY.md` §B line.
+- Rippled: `OC_STATUS_PANEL.md` (rebuilt to end of Ch01), `OC_PANEL.md`, `ADAPTATION_TALENT_LOG.md` entry 1, `NATURAL_TALENTS.md` §5a, `OC_FOUNDATIONS.md`, `QIN_YAN_COMPLETE_DESIGN.md` §1/§4/§8, `MARTIAL_SOUL.md` §4/§7/§7.1, `KNOWLEDGE.md` S-02, `TIMELINE.md`, `WORLD_STATE.md`, `ARC_01.md`, `CAST.md`, `canon/CHARACTER_STATS.md`, `canon/REALM_READINGS.md`, `STATUS.md`.
+- Chapter 01 U3/U5/U6: the breakthrough on the altar (ch.3 signs), its cost, Qin Lu's offer; three modern phrases cut; 5,486 words. Notes: claim, look, butterfly B4, state line.
+- `tools/lint_prose.py` MODERN, `config.modern_words`; selftest 105. `RULES.md` gate 32; `WRITING.md` §1. M-21; LESSONS F27; floors 193/21/22.
+
+---
+
 ## 2026-12-03 — Describe what is: every look traced to a source (Sara; message 27, M-20, rule 52)
 
 **Why:** his words: "worn smooth by generations of feet? What the hell , you completely makeing yourself, use canon style, describe what is".

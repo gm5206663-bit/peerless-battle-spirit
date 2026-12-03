@@ -6,11 +6,11 @@
 
 House law, carried from ATG's Jiang Yuan: *the foundations are separate, influence one another, and are never merged.* Every ability on the page names its actual source (Master §69.1, the evidence rule).
 
-## 1. The nine-way separation (checkpoint: design state before Chapter 01)
+## 1. The nine-way separation (checkpoint: end of Chapter 01, 淬体一重)
 
 | Layer | State | Label | Row |
 |---|---|---|---|
-| Adaptation Talent | present from conception; non-sentient; always operating; never named in-world | USER + WORKING (PBS law) | O001, O004, O005 |
+| Adaptation Talent | present from conception; non-sentient; always operating; never named in-world. **Evolved at the awakening: Order II, everything he has adapted to this world; the soul drew energy at once and he broke through to 淬体一重 on the altar (`ADAPTATION_TALENT.md` §2.7)** | USER + WORKING (PBS law) | O001, O004, O005, O028 |
 | Natural body | sixteen; male; Qin branch-line stock; sound and quick-healing (the Talent's sixteen years); tall, broad, dense (`OC.md`) | USER | O001, O003, O007, O017 |
 | Natural talents | bone root 根骨 · saber sense 刀感 · fire affinity 火灵亲和 · combat instinct 战斗本能: one for each part of the spirit (`NATURAL_TALENTS.md` §3) | WORKING | O012 |
 | Bloodline / constitution | none special (★ accepted) | USER | O017 |

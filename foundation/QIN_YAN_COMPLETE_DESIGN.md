@@ -22,7 +22,8 @@ He gave Sara a standing delegation (message 7) and two corrections: Yan "is not 
 |---|---|---|---|
 | Age 0–16 | **no cultivation realm** | In canon, cultivation starts at the awakened soul (C002). A trained body is not 淬体一重 (C033) | CANON rule + WORKING |
 | Ceremony | True Self Martial Spirit, **黄级七品**, seven rays; 绯焰刀 in the spirit's hand | after Qin Nan (O020) | USER |
-| First weeks after | 淬体一重 when the page earns it: his own breathing, the family's ration of pills, time | The pace enters only from chapter footers. Qin Nan's soul reads 黄七 after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
+| Ceremony, on the altar | **淬体一重**: the Talent evolves with the awakening and the soul draws energy at once (USER, O028; `ADAPTATION_TALENT.md` §2.7) | USER |
+| First weeks after | 淬体二重 and on when the page earns it: a Yellow seventh's draw, made to go further by the Talent, the family's ration of pills, time | The pace enters only from chapter footers. Qin Nan's soul reads 黄七 after his first night (C025), so the two boys share a soul grade for a while. **What separates them is resources**: 500 pills against a branch ration (C026, C028) | CANON comparison + WORKING |
 
 ## 2. Foundation: the body he brings to the altar
 
@@ -33,7 +34,7 @@ Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts
 Full design: `MARTIAL_SOUL.md`. In short:
 - **Form (USER).** His own shape in martial form, holding 绯焰刀, which is part of the soul.
 - **Grade (USER).** 黄七, no fixed element; resonance between spirit and owner.
-- **What it can do at entry.** It can be manifested behind him, which costs energy and will. It raises his cultivation speed by grade, as every soul does (C003). Through resonance (O013), it fights a little above its grade when he is whole and of one mind.
+- **What it can do at entry.** The moment it woke it drew energy and took him to 淬体一重 on the altar (O028). It can be manifested behind him, which costs energy and will. It raises his cultivation speed by grade, as every soul does (C003). Through resonance (O013), it fights a little above its grade when he is whole and of one mind.
 - **What it cannot do.** It cannot devour pills (that is the God of War Soul, C010). It cannot suppress other souls. It has no element of its own beyond the fire his body brings, and it does not grow without real causes.
 - **Future.** Bring the saber into his own hand, then strike in step with the spirit, then carry fire beyond the saber (`MARTIAL_SOUL.md` §5). A change of grade only by a cause on the scale canon shows (宫杨's inheritance, C080), never in Arc 1, or his ruling.
 
@@ -41,7 +42,7 @@ Full design: `MARTIAL_SOUL.md`. In short:
 
 | Line | State | Boundary |
 |---|---|---|
-| Energy | none cultivated before the ceremony | no qi, no 重, no aura |
+| Energy | none before the ceremony; **淬体一重 from the altar** (O028) | skin and flesh tempered; sinew and bone not yet (C033) |
 | Stamina | can run the near slopes and back between dawn and noon; fights long | tires like a strong boy, not a cultivator |
 | Strength | breaks guards with a heavy wooden saber; cut through a demon wolf's skull with an iron one (and notched the blade doing it) | no feat beyond a trained unawakened youth |
 | Heat | runs warm; small burns sting him less than other people (fire affinity, NT-3) | not immune to fire; the coal at three scarred him |
@@ -106,8 +107,7 @@ Every technique here **has already left marks in other people's minds**. The mar
 
 | His mode, first weeks after awakening (projection, used only after the page earns it) | Benchmark |
 |---|---|
-| Awakened, no 重 yet | about the same as before in a fight: a soul alone gives no inner force until the first breakthrough (C033, INFERENCE from Qin Xiao's state in ch.3) |
-| 淬体一重 | stands with Qin Yu (黄四, 淬体一重, ch.4) on force and beats him on skill unless Qin Yu has the better weapon or a trick |
+| 淬体一重 (from the altar, O028) | stands with Qin Yu (黄四, 淬体一重, ch.4) on force and beats him on skill unless Qin Yu has the better weapon or a trick |
 | 淬体二–三重 | measured against canon only where the text gives a realm for the opponent |
 
 ## 9. Against the named cast
@@ -117,7 +117,7 @@ Every technique here **has already left marks in other people's minds**. The mar
 | **Qin Nan** (pre-sacrifice, canon prodigy) | **0–37.** He lost every bout. In bout 37 he made Qin Nan step back once | Qin Nan's soul reads 黄七 after his first night (C025) and devours pills. Qin Yan has the same grade and a branch ration. **The gap widens fast, and that is correct.** No law of this story makes them equal (O011) |
 | **Qin Changkong** (黄五, white tiger) | They have never fought. Changkong would not fight a branch boy | Changkong has the main line's pills (ten a month, C026). Qin Yan has two grades more and eight years of saber against the best |
 | **Qin Xiao** (黄三) | beats him: the nose at fourteen | Qin Xiao takes one pill and has no breakthrough for days (C030). Qin Yan beats him unless the page changes that |
-| **Qin Yu** (黄四, 淬体一重 at ch.4) | loses: inner force against a trained body | about even once Qin Yan reaches 一重 |
+| **Qin Yu** (黄四, 淬体一重 at ch.4) | loses: inner force against a trained body | about even on force from day 0 (both 一重); Qin Yan ahead on skill |
 | **Qin Hai** (黄四; 淬体二重 at the selection, C061) | — | a two-level gap at the selection unless Qin Yan climbs faster than a branch ration allows; with seven rays and eight years of saber, Qin Yan beats him if he reaches 二重 (WORKING). In canon Qin Hai forfeits to Qin Nan (ch.22) |
 | **Fang Xue's three guards** | — | a joint formation of three (C035): a branch boy at 一重 loses alone |
 | **Tie San, the Elders, Qin Tian (先天)** | no contest | no contest |

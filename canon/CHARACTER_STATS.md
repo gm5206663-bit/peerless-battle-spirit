@@ -21,7 +21,7 @@ Chapter 01 is drafted. These are the numbers true at its last page. They move on
 | Qin Xiao | unawakened at this ceremony (INFERENCE) → 青炎剑 黄三 | none | none yet | C030, C046 |
 | Qin Yu | 寒冰弓 黄四 (already awakened) | 淬体一重 by ch.4 | 1 (ordinary) | C030, C049 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | 先天, the only one; 先天五重 by ch.189 | 15 | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit 真我武魂 黄七, read in the altar court | none: awakened, no 重 yet | none yet | O009, O024, D02 |
+| Qin Yan (AU) | True Self Martial Spirit 真我武魂 黄七, read in the altar court | **淬体一重**, broken through on the altar the moment the soul awoke (O028) | none yet | O009, O024, O028, D02, D04 |
 | Qin Shi (AU) | Iron Hammer 铁锤 黄三 | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush 墨笔 黄二 | none | none yet | O019 |
 
@@ -74,7 +74,7 @@ Each is a reading debt (P-002, P-003), not a blank to fill from memory.
 | Who | Number | Source | Label |
 |---|---|---|---|
 | Qin Yan | soul Yellow seventh 品, seven rays | O009 | USER |
-| Qin Yan | realm at entry: none (淬体零重) | O024, C029 | CANON rule + WORKING |
+| Qin Yan | realm at entry: none (淬体零重); **淬体一重 on the altar at the awakening** | O024, C029, O028 | CANON rule + USER (O028) |
 | Qin Yan | the Tally 0–37 | O022 | WORKING |
 | Qin Yan | age 16, a few months younger than Qin Nan | O002 | USER + WORKING |
 | Qin Shou | 40; Iron Abacus 黄二; 淬体三重; under-steward (管事), not a council 执事; 12 → 8 silver a month | CAST §9.1 | WORKING |
