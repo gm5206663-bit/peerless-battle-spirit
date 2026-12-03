@@ -2,7 +2,7 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
 
@@ -31,6 +31,7 @@ Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with 
 |---|---|---|
 | Day 0, the hall | Changkong: five rays, white tiger. Qin Nan: one ray, Red Flame Blade; the hall turns; he walks out alone | C005, C009, C023 |
 | Day 0, that night | Qin Nan, alone in his courtyard, sacrifices the Red Flame Blade and wakes the God of War Soul; faints | C023 |
+| Day 0 in our story (Ch01, draft) | the same hall, plus: Qin Yan calls the Tally aloud (D01); Qin Shi 黄三, Qin Wan 黄二; seven yellow lights for Qin Yan (D02); Qin Lu bows to Qin Shou; that night Lin Su's tea jar is left on Qin Nan's step (D03) | D01–D03, O009, O016 |
 | Day 1 | the soul reads Yellow sixth; 淬体一重; resource day: ten pills, Yellow seventh; Qin Xiao smashes the gate | C025, C026, C030 |
 | Day 1–2 | the pavilion; Qin Yu; the Thunder Saber manual; Qin Tian at the repaired gate; the 500-pill ask | C029, C030 |
 | Days 2–8 | 淬体二重, 三重; the meeting: 1000 asked, 500 settled, the head's allotment given up | C028, C033 |

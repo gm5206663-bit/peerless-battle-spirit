@@ -2,7 +2,7 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -18,15 +18,18 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 
 | ID | Owed | Born (chapter / D-row) | By when | Status |
 |---|---|---|---|---|
-
-None yet. The branch point is chosen (O016) and the expected first-order effects of seven rays are analysed in `foundation/MARTIAL_SOUL.md` §7; debts are logged once Chapter 01 shows them.
+| A1 | the Great Elder's line makes its offer to the Shou house (Qin Lu's bow was the first payment; PB-11, PB-14's match as a sweetener, refused) | Ch01 / D02 | Ch03 | OWED |
+| A2 | the jar on Qin Nan's step is found, and the morning answers it (Qin Nan's door; the God of War Soul stays off the page) | Ch01 / D03 | Ch02 | OWED |
+| A3 | Changkong answers a branch boy who outranks him and mocked his five in public | Ch01 / D01 D02 | Ch04 | OWED |
+| A4 | the Shou house's pill share: a Yellow seventh queues on resource day against a fixed pool (C026); the jar under the floor (S-08) | Ch01 / D02 | Ch02 | OWED |
 
 ## §B · Lines
 
 | Line | Born | Magnitude | State | Last echo | OPEN OBLIGATION |
 |---|---|---|---|---|---|
-
-None yet.
+| the Tally in the open court | Ch01 / D01 | current | open | Ch01 | bout thirty-eight is owed; the hall now knows the branch boy speaks for the account, and Changkong knows his voice |
+| the second sensation of the day | Ch01 / D02 | bend | open | Ch01 | both lines court him; the pill pool must pay a Yellow seventh; the gossip's two faces (PB-14) must reach Qin Nan's ears unkindly |
+| the jar on the step | Ch01 / D03 | object | open | Ch01 | someone finds it in the morning; what it means to Qin Nan is never narrated from Qin Yan's side (KNOWLEDGE) |
 
 ## §C · Absorbed
 
@@ -41,7 +44,7 @@ Qin Yan has lived sixteen years in the Qin compound (O019). Some of his life has
 
 | ID | Butterfly | Cause (age) | Canon it touches | Magnitude | Forward pressure | Label | Rows |
 |---|---|---|---|---|---|---|---|
-| PB-01 | **The Tally**: Qin Nan has had one persistent challenger his own age for eight years (0–37) | the first bout (8) | ch.1–12 give Qin Nan no named sparring partner; his legend (C007) is untouched; his new technique's first live use was on Qin Yan (C031) | current | in the hall, one voice that is neither sycophant nor scorner when Qin Nan falls; bout 38 is owed | WORKING | O022 |
+| PB-01 | **The Tally** (echoed Ch01: called aloud in the court, D01): Qin Nan has had one persistent challenger his own age for eight years (0–37) | the first bout (8) | ch.1–12 give Qin Nan no named sparring partner; his legend (C007) is untouched; his new technique's first live use was on Qin Yan (C031) | current | in the hall, one voice that is neither sycophant nor scorner when Qin Nan falls; bout 38 is owed | WORKING | O022 |
 | PB-02 | **The servants' quarter is on the Shou side**: Lin Su treats servants for free; Xiaoqin's mother was cured | the lung fever (12) | Xiaoqin carries the pills to Qin Nan (ch.3) and the map from the Fourth Elder (donghua ep.3) | current | news from Qin Nan's courtyard reaches Qin Yan by the kitchen route; nothing is learned that no servant could see | WORKING | O025, C038 |
 | PB-03 | **The Ledger Winter**: the Great Elder's line failed to turn the outer accounts against the head; Qin Shou paid for it | the bow (13) | the 500-pill meeting and the impeachment motion (C028, ch.12): the Great Elder's line goes in with no steward's doctored ledger. The canon motion still happens | bend (held) | at the meeting Qin Shou sits at the back, a steward the Great Elder's line knows it cannot buy, with a seventh-品 son. S-04 can surface there | WORKING | O021, S-04 |
 | PB-04 | **A far witness to the red lightning** | the storm (14) | C024: the town knows the strike, not the soul | current (seed) | S-03 is one stray piece. It never becomes a discovery without a cause on the page | WORKING | O023, S-03 |

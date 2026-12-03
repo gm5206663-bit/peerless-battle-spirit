@@ -2,7 +2,7 @@
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 >
@@ -87,7 +87,7 @@ Checked in every pass (gate 12).
 
 ## Checkpoint state
 
-None in prose yet. The design state is in `OC_STATUS_PANEL.md` (34 rows). The first drafted chapter's footer starts the live state (G1).
+Live from Chapter 01 (draft): realm 0, awakened, no 重; True Self Martial Spirit 黄七 read in public; no wounds. The design state stays in `OC_STATUS_PANEL.md` (34 rows); the live view is `OC_PANEL.md` (G1).
 
 ## Placed OCs
 

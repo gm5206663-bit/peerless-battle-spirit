@@ -2,19 +2,25 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 ## Position
 
-Foundation built on 2026-12-03. No chapter drafted. The OC is **Qin Yan 秦衍**. His brief is settled (messages 5–7), and since message 8 he has sixteen years of life before page one (`foundation/OC_HISTORY.md`, completeness card green, guarded by OCCARD). Every design OPEN is resolved except OPEN-06.
+Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unaccepted until his word. The OC is **Qin Yan 秦衍**. His brief is settled (messages 5–7), and since message 8 he has sixteen years of life before page one (`foundation/OC_HISTORY.md`, completeness card green, guarded by OCCARD). Every design OPEN is resolved except OPEN-06.
 
 ## Chapter ledger
 
-- Chapter_01.md — skeleton (brief and history settled; ceremony restaged to novel ch.2 in `foundation/MARTIAL_SOUL.md` §7.1; waits on his word, B4; P-003 still owed)
+- Chapter_01_Thirty_Seven_to_Nothing.md — draft, 2,493 words (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 
-- no drafted chapter yet; state lines start from the first footer
+- Location: the Qin compound, Linshui City (the Shou yard; the altar court; Qin Nan's gate)
+- Time: day 0, the awakening ceremony, dawn to late night
+- Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first)
+- Qin Yan realm: 0 (awakened, no 重 yet)
+- Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
+- Wounds: none
+- message 20 answered: Chapter 01 drafted (D01–D03 opened; wires W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW planted)
 - the foundation is built and runs green (twenty-three layers; numbers in the Sara ledger, printed by the tools); archives live on Drive only (his rule, 2026-12-03)
 - the reading is logged in `Sara/READING_NOTES.md` (eleven passes; the eleventh is message 14's soul chapters) and, for the book itself, chapter by chapter in `Sara/READING_CANON.md`
 - Qin Yan's life before page one is built: birth, household, the Tally with Qin Nan (0–37), the Ledger Winter, skills with no realm, reputation, secrets S-03 to S-07, butterflies PB-01 to PB-09 (O019–O026)
@@ -29,7 +35,7 @@ Foundation built on 2026-12-03. No chapter drafted. The OC is **Qin Yan 秦衍**
 
 ## Next step
 
-1. He reads Qin Yan's history (`foundation/OC_HISTORY.md`) and overrides anything he wants. Then he says the word to draft Chapter 01 (B4). The ceremony chapter is read (C023); the episode itself is still owed (P-003, recaps held).
+1. He reads Chapter 01 and accepts it or gives corrections (accepted only on his word, `tools/accept.py`). Chapter 02 (resource day, the jar found, Qin Lu's offer, Qin Xiao at the gate) is drafted on his word.
 2. OPEN-06 resolved: GitHub public (rule 45), Drive private unless he says "Drive public". Sara holds his key in a private vault outside the project and pushes herself (rule 46).
 3. The soul's Chinese name is ruled 真我武魂 (O027, WORKING); one word from him overrides it.
 4. Sara continues the full read of his Drive (P-008) and a donghua episode frame (P-003). None of these leaves a character field open: every field is filled or written "not stated in ch.X–Y".

@@ -8,8 +8,11 @@ Types: break · bend · current · storm · object · held. Status: ACTIVE · HE
 
 | ID | Type | Status | Thread | Opened | Cause | Ruling | Last paid |
 |---|---|---|---|---|---|---|---|
+| D01 | current | ACTIVE | the Tally called aloud in the altar court as Qin Nan walks out alone; Changkong marks Qin Yan by name | Ch01 | Qin Yan will not stay silent while the hall turns (voice law O010; the Tally PB-01, O022) | OPEN-01 (delegation; O018) | Ch01 |
+| D02 | bend | ACTIVE | seven yellow lights after Qin Nan's one: Changkong is not the day's peak; the Great Elder's line turns to the Shou house (Qin Lu bows to Qin Shou) | Ch01 | his soul, Yellow seventh 品 (O009), staged after Qin Nan (O016) | OPEN-04 (resolved: after Qin Nan) | Ch01 |
+| D03 | object | ACTIVE | a jar of Lin Su's tea on Qin Nan's step on the night of his sacrifice (canon's night is untouched: the gate stays shut, C023) | Ch01 | Lin Su, a Yellow first herself, sends it "for the boy who got my grade" (O025; CAST §9.2) | OPEN-01 (delegation; O018) | Ch01 |
 
-No divergence on the page yet. Qin Yan exists (O014) and the branch point is set: the Qin awakening ceremony, after Qin Nan's reading (O016). The first divergence is logged when Chapter 01 is drafted.
+Chapter 01 (draft) opened the first three divergences. No canon cause of Qin Nan's road is removed: he still reads Yellow first, still walks out alone, and the sacrifice stays private (C009, C023).
 
 ## Holds
 

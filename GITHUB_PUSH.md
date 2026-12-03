@@ -19,20 +19,16 @@ Everything in the tree **except** what `.gitignore` keeps out:
 
 `tools/publish_check.py` (layer 16) scans the public files on every run.
 
-## Steps (about two minutes)
+## Steps (superseded)
 
-1. On github.com, create a new repository named **`peerless-battle-spirit`**. Choose **Public** (message 16, rule 45). Do not add a README.
-2. Download `pbs-fanfic_github-ready.zip` from Drive and unzip it. It already holds a git repository with one commit.
-3. In the unzipped `pbs-fanfic` folder:
+The manual zip steps of message 15 are retired: the repository exists and Sara pushes it herself (rule 46). The zip `pbs-fanfic_github-ready.zip` was trashed from Drive in message 18. If he ever wants to push by hand:
 
 ```
-git remote add origin https://github.com/gm5206663-bit/peerless-battle-spirit.git
-git branch -M main
-git push -u origin main
+git clone https://github.com/gm5206663-bit/peerless-battle-spirit.git
 ```
 
-**No computer?** On the new empty repository page, choose "uploading an existing file" and drag in every file and folder from the unzipped folder (all but the hidden `.git`).
+then commit and push from his own machine with his own login. `Sara/` stays out (`.gitignore`).
 
 ## Afterwards
 
-Sara mirrors Drive at the end of each session. A fresh zip is made whenever GitHub needs to catch up. If Arena gains a GitHub connector, Sara pushes directly.
+Sara mirrors Drive at the end of each session and pushes GitHub through the vault script (`publish_check` first, `Sara/` dropped; rule 46). No zip is made any more.

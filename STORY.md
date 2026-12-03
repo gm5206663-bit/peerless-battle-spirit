@@ -47,9 +47,9 @@ Relative time (OPEN-03, resolved under delegation). Canon anchors: Qin Nan's lig
 
 ## 5 · Position
 
-No chapter is drafted. `chapters/Chapter_01.md` is a skeleton. The brief and branch point are settled; it waits on the author's word to draft (B4) and on the owed reading (P-002, P-003).
+Chapter 01 is drafted (`chapters/Chapter_01_Thirty_Seven_to_Nothing.md`), unaccepted: day 0, the ceremony. Qin Nan reads Yellow first and walks out alone; Qin Yan calls the Tally aloud and reads seven yellow lights. Next: day 1 (Chapter 02).
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 ## 6 · Numbers that must not drift
 

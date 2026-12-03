@@ -2,7 +2,7 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 
@@ -10,18 +10,20 @@ Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank fo
 
 ---
 
-## 0 · Current stations (end of fic chapter 00: the ceremony morning, before any reading)
+## 0 · Current stations (end of fic chapter 01: the ceremony night, day 0)
 
-No chapter is drafted. These are the numbers true at the first page of canon (C004). They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
+Chapter 01 is drafted. These are the numbers true at its last page. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
 
 | Who | Soul | Realm | Pills a month | Row |
 |---|---|---|---|---|
-| Qin Nan | unawakened (by noon: 赤焰刀 黄一; secretly the God of War Soul) | none: cultivation begins after awakening | none yet | C009, C029, C033 |
-| Qin Changkong | unawakened (by noon: white tiger 黄五) | none | none yet | C005 |
+| Qin Nan | 赤焰刀 黄一 by the hall's reading (sacrificed that night off the page; the God of War Soul not on the page) | none: cultivation begins after awakening | none yet (resource day is day 1) | C009, C023, C029, C033 |
+| Qin Changkong | white tiger 黄五 | none | none yet | C005 |
 | Qin Xiao | unawakened at this ceremony (INFERENCE) → 青炎剑 黄三 | none | none yet | C030, C046 |
 | Qin Yu | 寒冰弓 黄四 (already awakened) | 淬体一重 by ch.4 | 1 (ordinary) | C030, C049 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | 先天, the only one; 先天五重 by ch.189 | 15 | C027, C028, C070 |
-| Qin Yan (AU) | unawakened (by noon: True Self Martial Spirit 黄七) | none | none | O009, O024 |
+| Qin Yan (AU) | True Self Martial Spirit 真我武魂 黄七, read in the altar court | none: awakened, no 重 yet | none yet | O009, O024, D02 |
+| Qin Shi (AU) | Iron Hammer 铁锤 黄三 | none | none yet | O019 |
+| Qin Wan (AU) | Ink Brush 墨笔 黄二 | none | none yet | O019 |
 
 ## 1 · The ledger
 

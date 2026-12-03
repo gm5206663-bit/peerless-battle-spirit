@@ -2,7 +2,7 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 Learned from the Soul Land manifest: a chapter goes wrong when its writer starts from the last chapter instead of from the whole board. The board is short on purpose; everything on it points to the file that owns it.
 
@@ -36,13 +36,16 @@ A wire is a planted thread the story owes a payoff: a hidden joy, a grudge, a pr
 
 | Wire | Status | Planted | Last used | Note |
 |---|---|---|---|---|
-| W-QN-JOY · Qin Nan's hidden joy at a "trash" soul | ALIVE | canon Ch.1 (C009) | — | who could notice it: `foundation/KNOWLEDGE.md` S-01 |
-| W-FORECAST · the 武王 forecast against the reading | ALIVE | canon (C011) | — | the height of his fall |
-| W-SECT-CLOCK · the Xuanling selection | ALIVE | canon (C012) | — | Arc 1's outside deadline |
-| W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | — | — |
-| W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | design (O017) | — | Qin Yan's wound; the push |
-| W-SEVEN-RAYS · what a branch-line seventh 品 does to the family | ALIVE | design (O009, `MARTIAL_SOUL.md` §7) | — | both lines court him |
-| W-SABER-HAND · drawing the Scarlet Flame Saber into his own hand | ALIVE | design (O008, `TECHNIQUES.md`) | — | an early technique to earn |
+| W-QN-JOY · Qin Nan's hidden joy at a "trash" soul | ALIVE | canon Ch.1 (C009) | Ch01 | who could notice it: `foundation/KNOWLEDGE.md` S-01 |
+| W-FORECAST · the 武王 forecast against the reading | ALIVE | canon (C011) | Ch01 | the height of his fall |
+| W-SECT-CLOCK · the Xuanling selection | RESTED | canon (C012) | — | Arc 1's outside deadline |
+| W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | Ch01 | — |
+| W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | design (O017) | Ch01 | Qin Yan's wound; the push |
+| W-SEVEN-RAYS · what a branch-line seventh 品 does to the family | ALIVE | design (O009, `MARTIAL_SOUL.md` §7) | Ch01 | both lines court him |
+| W-SABER-HAND · drawing the Scarlet Flame Saber into his own hand | RESTED | design (O008, `TECHNIQUES.md`) | — | an early technique to earn |
+| W-TALLY-38 · bout thirty-eight, owed since the ceremony ("Thirty-eight's still owed") | ALIVE | Ch01 (D01) | Ch01 | Qin Nan now fights with a changed soul; Qin Yan's body notices before his mind (PB-10) |
+| W-TEA-JAR · Lin Su's jar on Qin Nan's step | ALIVE | Ch01 (D03) | Ch01 | found in the morning (registry A2) |
+| W-QIN-LU-BOW · Qin Lu's bow to Qin Shou across the court | ALIVE | Ch01 (D02) | Ch01 | the offer follows (registry A1); Qin Yan knows what a bow costs |
 
 Statuses: ALIVE (owed), SPENT (paid off, closed), RESTED (owed, deliberately held), DROPPED (closed by ruling; cite it).
 

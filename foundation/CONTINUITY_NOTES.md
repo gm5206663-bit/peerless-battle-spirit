@@ -17,16 +17,17 @@ ACTIVE CHARACTER STATE (entering):
 CARRIED FROM LAST FOOTER: wires alive …, debts owed …
 ```
 
-## Chapter 01 (skeleton)
+## Chapter 01 (draft, `Chapter_01_Thirty_Seven_to_Nothing.md`)
 
 ```
-CANON ANCHOR: novel Ch.1 (W-01), the awakening ceremony; C004, C005, C007–C011
+CANON ANCHOR: novel ch.1–2 (W-01), the awakening ceremony and Qin Nan's walk out; manhua ch.1 staging (W-10, C053); C004, C005, C007–C011, C023
 TIMELINE: day 0 (the ceremony)
 LOCATION: the Qin family's black altar, Linshui City, Luohe Kingdom (C004)
 ACTIVE CHARACTER STATE (entering):
 - Qin Nan: no soul yet; years of training (C007); struck by lightning at fourteen (C008); forecast Yellow fifth or higher (C011)
 - Qin Changkong: about to awaken (C005)
 - Qin Tian: family head (C019)
-- OC: Qin Yan 秦衍 (O014); state from the first footer
+- OC: Qin Yan 秦衍 (O014); unawakened; 0–37 on the Tally
 CARRIED FROM LAST FOOTER: none (first chapter)
+LEAVING (for Chapter 02): day 0 late night. Qin Nan 黄一 by the hall, the sacrifice off the page behind a shut gate; the jar on his step (D03). Qin Yan 黄七, realm 0, unhurt; Changkong marked him (D01); Qin Lu bowed to Qin Shou (D02). Qin Shi 黄三, Qin Wan 黄二. Wires alive: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW. Debts owed: registry A1–A4. Day 1 is resource day (C026) and Qin Xiao's gate (C030).
 ```

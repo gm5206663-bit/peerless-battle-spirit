@@ -2,7 +2,7 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 00 -->
+<!-- SYNC: Chapter 01 -->
 
 The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
 
@@ -34,4 +34,4 @@ Factions named in the novel include the Qin and Jiang families, the Xuanling Sec
 
 ## Current positions
 
-No chapter drafted. Canon opening position: the Qin family gathered at the black altar in Linshui City (C004).
+End of Chapter 01 (draft), day 0, late night. Qin Nan behind his shut gate, the sacrifice off the page (C023); a jar of Lin Su's tea on his step (D03). Changkong the morning's peak and the afternoon's second; the Great Elder's line has bowed once to the Shou house (D02). The city carries two pieces of news: the first genius is trash, and a branch boy read seven. Resource day is tomorrow (C026).

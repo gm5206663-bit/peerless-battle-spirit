@@ -24,5 +24,8 @@ Learned from The Twin's scouter file: when a measuring device reads someone, the
 
 | Chapter | Scene | Instrument | Subject | Value | Canon or AU | Row | Who reacts, and how |
 |---|---|---|---|---|---|---|---|
-
-None yet: no chapter is drafted.
+| 01 | the altar court, day 0 | the black altar's light | Qin Changkong | white tiger, five yellow lights, Yellow fifth 品 | canon | C005 | the court roars; he looks for Qin Nan's face |
+| 01 | same | same | Qin Nan | the Red Flame Blade, one yellow light, Yellow first 品 | canon (honest and incomplete, C010) | C009 | the court turns; Changkong laughs; Qin Yan calls the Tally (D01) |
+| 01 | same | same | Qin Shi | Iron Hammer, three yellow lights, Yellow third 品 | AU | O019 | Qin Gang weeps at the back |
+| 01 | same | same | Qin Wan | Ink Brush, two yellow lights, Yellow second 品 | AU | O019 | she closes the Tally book; the clerk's soul she feared |
+| 01 | same | same | Qin Yan | a figure with his own face, a scarlet-to-orange saber in its hand, seven yellow lights, Yellow seventh 品 | AU | O009, O016 | the court flips; Changkong goes white; Qin Lu bows to Qin Shou (D02) |

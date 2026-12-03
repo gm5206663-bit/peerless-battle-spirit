@@ -303,3 +303,15 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 
 **Rule 46 (USER):** Sara keeps his GitHub key in the private vault and manages pushes of `peerless-battle-spirit` herself (vault script runs `publish_check` first; `Sara/` never pushed). The key's value is never written anywhere else. If he gives a new key, the vault copy is replaced; if the key stops working, Sara tells him and asks for a new one.
 
+
+---
+
+## 2026-12-03 — message 20
+
+> "Go"
+
+**Sara's reading:** the word for Chapter 01 (B4). Draft it through the full pipeline (HANDOFF §3): card, prose, footer, every gate, the sync, seal, push and Drive mirror. It stays a draft until he accepts it in his own words (`tools/accept.py`); Sara never accepts for him.
+
+**Done:** `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` (renamed from the skeleton `Chapter_01.md`; titled names are supported by the tools, as in the selftest's `Chapter_01_Test.md`). 2,493 words. Divergences D01–D03 opened.
+
+**Rules drawn (USER):** none new.

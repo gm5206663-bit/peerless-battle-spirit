@@ -2,27 +2,33 @@
 
 **Owns: the beat-by-beat inventory of the canon behind Chapter 01, with the type and reading status of each beat and the adaptation sources used. Novel ch.1–2 read in full (hetushu, message 12); the manhua's staging read page by page (C053); the donghua held as recaps (C054).**
 
-Chapter 01 is a skeleton, so `tools/coverage_check.py` doesn't enforce this file yet. It goes live when the card leaves `skeleton`.
+Chapter 01 is drafted (2026-12-03, message 20); `tools/coverage_check.py` enforces this file.
 
 ## Source inventory
 
 | Beat | Type | Source | Status | Notes |
 |---|---|---|---|---|
-| The Qin family gathers at the black altar | retained | novel Ch.1 | read | C004 |
+| The Qin family gathers at the black altar | retained | novel Ch.1 | read | C004; the head is not placed in the court (ch.1 names only elders and disciples) |
 | Qin Changkong awakens a Yellow fifth-品 white tiger | retained | novel Ch.1 | read | C005 |
 | The crowd recalls Qin Nan's record and the 武王's prophecy | retained | novel Ch.1 | read | C007, C011 |
 | Qin Nan awakens one yellow light: the Red Flame Blade | retained | novel Ch.1 | read | C009 |
-| Qin Nan hides a flicker of joy | retained | novel Ch.1 | read | C009; S-01 |
+| Qin Nan hides a flicker of joy | altered | novel Ch.1 | read | C009; S-01. Shown only as what Qin Yan can see from the back rows: shoulders that do not drop, read by him as a hidden hurt (D01, PB-10) |
 | How the ceremony runs: the reading elder calls each youth, the platform, the pillar of light, the lights counted aloud | retained | manhua ch.1 (novel ch.1: an unnamed 主持长老) | read | C053 |
 | The hall falls silent; Changkong laughs first; the disciples and elders turn from respect to scorn ("秦家的第一废物") | retained | novel Ch.2 | read | C009, C040 |
-| Qin Nan leaves the hall alone; three hours of fruitless cultivation; the sacrifice that night | retained | novel Ch.2 | read | C023, C042, C043 |
-| Qin Yan's seven rays after Qin Nan's one; the hall's second sensation | AU | `foundation/MARTIAL_SOUL.md` §7.1 | designed | O009, O016, DF-20 |
+| Qin Nan leaves the hall alone | altered | novel Ch.2 | read | C023; still alone, with one voice behind him and a half-step at the gate (D01) |
+| Three hours of fruitless cultivation; the sacrifice that night | retained | novel Ch.2 | read | C023, C042, C043; off the page behind a shut gate, untouched (D03 sits on the step outside) |
+| The sycophants crowd Changkong; the news spreads through the house and the city | retained | novel Ch.2 | read | C009; the city's second piece of news is seven lights (D02) |
+| Qin Yan's seven rays after Qin Nan's one; the hall's second sensation | altered | `foundation/MARTIAL_SOUL.md` §7.1 | read | O009, O016, DF-20, D02 |
+| Qin Yan calls the Tally aloud as Qin Nan walks out | altered | Chapter 01 U2 (design) | read | D01; O010, O022; inserted between C009 and C023, removes nothing |
+| Qin Shi (Iron Hammer 黄三) and Qin Wan (Ink Brush 黄二) awaken | altered | `foundation/CAST.md` §9.4 | read | O019; branch calling order O020 |
+| Qin Lu bows to Qin Shou across the court | altered | Chapter 01 U3 (design) | read | D02; O017, O021 (S-04) |
+| Lin Su's tea jar on Qin Nan's step | altered | Chapter 01 U4 (design) | read | D03; O025; CAST §9.2; outside the shut gate, C023 untouched |
 | The same span on screen | deferred | donghua ep.1 | recaps only; video not viewed | C054, P-003 |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| donghua | iQIYI ep.1–4 | recaps and key art | beat order (C054); video not viewed (P-003) |
-| novel | hetushu ch.1–2 (order-decoded); earlier Qidian ch.1 | read in full | events, order, wording |
-| manhua | kanman ch.1–5 (baozicdn copy) | read page by page | ceremony staging, dress, faces (C053, V-002 to V-015) |
+| donghua | iQIYI ep.1–4 | not available | beat order from recaps and key art (C054); video not viewed (P-003, open) |
+| novel | hetushu ch.1–2 (order-decoded); earlier Qidian ch.1 | read | events, order, wording (in full) |
+| manhua | kanman ch.1–5 (baozicdn copy) | read | ceremony staging, dress, faces, page by page (C053, V-002 to V-015) |

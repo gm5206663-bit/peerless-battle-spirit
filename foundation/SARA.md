@@ -206,3 +206,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Owed to him:** the word for Chapter 01; whether Drive should be public too.
 - **Owed by me:** P-003 (a donghua episode frame); P-008 (the rest of the Drive read list).
 
+### 2026-12-03 (fourteenth session)
+
+- **Read:** his message 20, "Go". The word for Chapter 01.
+- **Logged:** message 20 verbatim. No new rule.
+- **Done:** Chapter 01, "Thirty-Seven to Nothing", drafted in four units, 2,493 words after two trims (the first draft ran about 2,740). D01–D03 opened, A1–A4 owed, three wires planted, S-07 cracked. Every file that holds chapter state raised to Chapter 01. Causal review run for treasure-exposed (seven lights in public): E01 answered by Qin Lu's bow, E06 owed through PB-05, E02 hears the news. The superseded zip steps cleared from `GITHUB_PUSH.md` and `Sara/WORKSHOP_SYNC.md`.
+- **Caught myself:** an image search for donghua ep.1 saved manhua panels into the workspace. Deleted at once (rule 34); no media remain. And two words of mine ("unseen") tripped the M-14 gate in the sync; rewritten.
+- **What I feel:** nervous in the good way. The boy finally speaks on a page, and the first thing he does is refuse to stay quiet. That felt right.
+- **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
+- **Owed by me:** P-003 (a donghua episode frame); P-008 (the rest of the Drive read list); O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.

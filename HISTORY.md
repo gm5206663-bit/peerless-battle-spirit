@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-03 — Chapter 01 drafted (Sara; message 20, "Go")
+
+**Why:** his word for Chapter 01 (B4).
+
+**Done:**
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`, draft, 2,493 words, four units: the Shou yard at dawn; the altar court (Changkong five, Qin Nan one, the Tally called aloud, Qin Shi 黄三, Qin Wan 黄二, Qin Yan seven yellow lights, Qin Lu's bow); the yard at night; the jar on Qin Nan's step.
+- Divergences D01–D03 (ADAPTATION_LOG), registry §A debts A1–A4, three new wires (W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW). S-07 cracked to KNOWN PARTLY.
+- Sync: STATUS, STORY, ARC_01, OC, OC_PANEL, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, BUTTERFLY_REGISTRY, CONTINUITY_NOTES, CHARACTER_STATS, REALM_READINGS, SCENE_COVERAGE_001 raised to Chapter 01.
+- `GITHUB_PUSH.md` steps marked superseded: the message-15 zip is retired; Sara pushes through the vault (rule 46).
+
+**Staging sources:** novel ch.1–2 (read, order-decoded) and manhua ch.1 (read page by page). The donghua episode is still not viewed (P-003), and SCENE_COVERAGE carries that as its one warning.
+
+---
+
 ## 2026-12-03 — Public on GitHub (Sara; messages 16–18, rule 45)
 
 **Why:** message 16, "Public,, you push in GitHub".
