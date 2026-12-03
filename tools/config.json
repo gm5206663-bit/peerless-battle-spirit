@@ -18,7 +18,12 @@
   "voice_min_turns": 4,
   "presence_min_markers": 5,
   "scene_presence_floor_pct": 0,
-  "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan 秦衍 (O014); saber 绯焰刀 (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson."
+  "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan 秦衍 (O014); saber 绯焰刀 (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
+  "opening_probes": [
+   "Qin Yan",
+   "秦衍",
+   "Yan"
+  ]
  },
  "state_lines": [
   {
@@ -245,7 +250,8 @@
   ],
   "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
   "figurative_per_1000_fail": 3.0,
-  "canon_style_note": "Rule 47 (message 21): canon style of 绝世战魂, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (如同/仿佛/犹如/好像/宛如/似乎/一般/像是) per 1000 Chinese characters, an over-count, since 一般 is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0."
+  "canon_style_note": "Rule 47 (message 21): canon style of 绝世战魂, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (如同/仿佛/犹如/好像/宛如/似乎/一般/像是) per 1000 Chinese characters, an over-count, since 一般 is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0.",
+  "opening_oc_free_words": 60
  },
  "thresholds": {
   "world": {

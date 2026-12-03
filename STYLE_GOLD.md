@@ -28,6 +28,14 @@ His words: "you should write in canon style (style) simple, clean and clear and 
 6. **Thoughts in plain words:** 秦南心中暗道 ("Qin Nan thought to himself"), then the thought.
 7. **Stock comparisons only, and rarely:** 就好像是一枚惊雷一般 ("like a thunderclap").
 
+**How the canon opens a chapter (rule 49, message 23):**
+- ch.1: a world rule (在苍岚大陆，若想要成为武者…), then the place and the event (此时，洛河王国，临水城，秦家，正在举行着武魂觉醒仪式), then the people on the altar.
+- ch.2: straight on from the event (全场沉默了数个呼吸时间).
+- ch.3 and ch.6: a time marker (翌日，清晨…; 接下来的几天…).
+- ch.4, ch.5 and ch.7: the protagonist's situation, carried on from the last chapter.
+
+For us: the world, the place, the time or the canon event comes first. Qin Yan enters inside it, never in the first line (`lint_prose.py` OPENING).
+
 **Never (POETIC locks):** personified scenery ("the morning seemed to go into it"), literary figures ("more scar than wood", "a world away"), vague inner images ("something went cold and flat"), meaning left for the reader to dig out.
 
 **Our one difference, kept on purpose:** canon moves between heads; our chapters stay close on Qin Yan (`WRITING.md` §6, `pov_check.py`). The narration is still the canon's: plain, explaining, naming feelings.
@@ -64,4 +72,5 @@ Rule: no two consecutive chapters end on the same type.
 
 | Pattern | Why | His words |
 |---|---|---|
+| A chapter that opens on Qin Yan's own morning instead of the canon's world, place or event. Chapter 01, 2026-12-03 | the canon never opens like that; the OC must enter naturally (M-16, rule 49) | "chapter should never start with yan it should like canon starting naturally" |
 | Poetic narration (images, metaphors, personified scenery, implied meaning). First draft of Chapter 01, 2026-12-03 | not the canon's style; hard to read and understand (M-15, rule 47) | "you put poetic style you should write in canon style (style) simple, clean and clear and readable and understandable" |

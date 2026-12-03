@@ -9,65 +9,15 @@ STAGING: O009, O010, O016, O018, O019, O020, O022, O025, DF-20 (WORKING; ceremon
 OC PRESENT: yes (Qin Yan)
 ```
 
-## Before the Ceremony
+## The Awakening Ceremony
 
-Before the roosters crowed, Qin Yan was already in the corner of the Shou family yard, cutting at a wooden post. He had cut at this post for eight years, and one side of it was covered in deep saber marks.
+On the Canglan continent, a person who wanted to become a martial artist had to awaken a martial soul first. Only with a martial soul could a person draw in the spiritual energy of heaven and earth and cultivate. <!-- CLAIM: fact=C003 -->
 
-A hundred cuts, as every morning. Then he hung his iron saber, Old Notch, next to the wooden saber his father had carved for him when he was ten.
+Martial souls were graded Heaven, Earth, Mystic and Yellow, and each grade had ten 品. The higher the grade, the faster a person cultivated, and the greater his future.
 
-Today was the Qin family's awakening ceremony.
+On this day, in Linshui City of the Luohe Kingdom, the Qin family was holding its martial soul awakening ceremony. <!-- CLAIM: fact=C004 -->
 
-"You'll sweat through that robe before anyone sees it," his father said from the door of the ledger room.
-
-Qin Shou was the under-steward of the family's outer accounts, a thin man of about forty with ink on his fingers. He was already dressed in his grey steward's robe.
-
-Qin Yan's robe had once been his father's best. His mother had resewn it for him, because Qin Yan was now half a head taller than his father: broad in the shoulder, brown from the sun, with a crooked grin and a small bump on his nose.
-
-"It fits," Qin Yan said, turning around. "Look at the shoulders. Mother is a genius."
-
-"A second grade is fine," Qin Shou said, without listening. "A third is good. Don't hope for too much."
-
-"You said that last night."
-
-"I'm saying it again in daylight. Daylight counts double." The corner of his father's mouth moved a little. "There is no shame in a second grade."
-
-"There's no shame in a first, either," said Qin Yan's mother, coming out of her herb room with a bowl in her hands.
-
-Lin Su was a herbalist's daughter. Her fingers were stained green from herbs, and she wore a plain wooden pin in her hair. She pushed the bowl into his hands. "Drink."
-
-The medicine was so bitter that his eyes watered. Qin Yan drank all of it anyway. While his head was tilted back, she slipped a pouch of wound salve and fever tea into his sleeve.
-
-"I'm only going to sit on a stone," Qin Yan said. "Not wrestle a bear."
-
-"You're going to sit on a stone in front of the whole family," Lin Su said, "and then walk home on your own feet. Keep it."
-
-## One Yellow Light
-
-The Qin family's black altar stood in the great courtyard in front of the ancestral hall, a round platform of black stone with steps on four sides. <!-- CLAIM: fact=C004 -->
-
-On the Canglan continent, a martial artist had to awaken a martial soul first. Souls were graded Heaven, Earth, Mystic and Yellow, ten 品 each. The higher the grade, the faster a person cultivated. <!-- CLAIM: fact=C003 -->
-
-The whole family had come. Elders sat under the eaves, the main line stood at the front in silk, the branch families behind them, and the clerks along the back wall. Qin Yan saw his father stand among the clerks, carefully placed so that the Great Elder was never right in front of him.
-
-Three years ago, the Great Elder's people had pressed his father to falsify the accounts. His father refused, took the blame for a "shortfall", lost a third of his pay, and bowed to them in the yard. Qin Yan had watched it all.
-
-Qin Yan stood in the back rows between Qin Shi, the smith's big, quiet son, and Qin Wan, a thin girl with a writing brush pinned in her hair. Qin Wan had kept the record of the Tally, his fights with Qin Nan, since the ninth bout.
-
-"If I get a hammer," Qin Shi said, "my father will cry."
-
-"Happy crying or sad crying?"
-
-"With my father it's the same face."
-
-"Then I'll say it first. Qin Shi gets a hammer!" Qin Yan announced, loud enough that two main-line youths in the row ahead turned around. He grinned at them. They turned back.
-
-"You talk too much when you're nervous," Qin Wan said, without looking at him.
-
-"I'm not nervous. I'm warm."
-
-"You're always warm. It's disgusting."
-
-The Second Elder stood up, white-bearded, in a white robe trimmed with gold. He was presiding today. The courtyard went quiet at once. Anyone who disturbed an awakening would be punished by house law. <!-- CLAIM: fact=C053 -->
+A round black altar stood in the great courtyard in front of the ancestral hall. The elders sat in carved chairs under the eaves. The main line stood at the front in silk, the branch families behind them, and the clerks along the back wall. The Second Elder, white-bearded, in a white robe trimmed with gold, was presiding. Anyone who disturbed an awakening would be punished by house law. <!-- CLAIM: fact=C053 -->
 
 "Qin Changkong!"
 
@@ -91,7 +41,33 @@ A Yellow fifth martial soul appeared in Linshui City only once in three years. A
 
 Changkong's face was full of wild joy. His eyes swept the front rows and stopped on one person, full of challenge.
 
-"Five," Qin Yan said quietly. "He'll want that carved over his door."
+In the back rows, among the branch-family youths, a tall boy watched and grinned.
+
+"Five," he said quietly. "He'll want that carved over his door."
+
+This was Qin Yan, the son of Qin Shou, under-steward of the family's outer accounts. He was half a head taller than his father, broad in the shoulder and brown from the sun, with a crooked grin and a small bump on his nose. He wore his father's old best robe, which his mother had resewn to fit him.
+
+Beside him, Qin Shi, the smith's big, quiet son, coughed to hide a laugh. On his other side stood Qin Wan, a thin girl with a writing brush pinned in her hair. She had kept the record of the Tally, his fights with Qin Nan, since the ninth bout.
+
+"If I get a hammer," Qin Shi whispered, "my father will cry."
+
+"Happy crying or sad crying?"
+
+"With my father it's the same face."
+
+"You talk too much when you're nervous," Qin Wan said, without looking at Qin Yan.
+
+"I'm not nervous. I'm warm."
+
+"You're always warm. It's disgusting."
+
+Qin Yan looked toward the back wall. His father stood among the clerks, a thin man with ink on his fingers, carefully placed so that the Great Elder was never right in front of him.
+
+Three years ago, the Great Elder's people had pressed his father to falsify the accounts. His father refused, took the blame for a "shortfall", lost a third of his pay, and bowed to them in the yard. Qin Yan had watched it all.
+
+That morning his father had told him twice: "A second grade is fine. A third is good. Don't hope for too much."
+
+## One Yellow Light
 
 "Next," the Second Elder called, his eyes full of hope. "Qin Nan!"
 
@@ -251,7 +227,7 @@ He did not know which he was himself. He kept grinning and called the figure bac
 
 The Shou yard was full of visitors until after dark: runners from two elders, neighbours, and Qin Gang, who cried on Qin Yan's shoulder without saying why. Qin Shou answered all of them with the same careful politeness.
 
-It was late when Lin Su found Qin Yan by the well. She put a lidded jar of tea into his hands.
+It was late when his mother, Lin Su, found him by the well. She was a herbalist's daughter, with green-stained fingers and a plain wooden pin in her hair. She put a lidded jar of tea into his hands.
 
 "For the boy who got my grade," she said.
 
@@ -271,8 +247,8 @@ Then he walked home and did not look back.
 
 ## Footer
 ### State
-- Location: the Qin compound, Linshui City (the Shou yard; the altar court; Qin Nan's gate)
-- Time: day 0, the awakening ceremony, dawn to late night
+- Location: the Qin compound, Linshui City (the altar court; the Shou yard; Qin Nan's gate)
+- Time: day 0, the awakening ceremony, morning to late night
 - Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first)
 - Qin Yan realm: 0 (awakened, no 重 yet)
 - Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand
@@ -284,8 +260,8 @@ Then he walked home and did not look back.
 ### Wires
 SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK, W-SABER-HAND
 ### Panels
-- U1 Qin Yan — home
-- U2 Qin Yan — home | canon: novel ch.1–2 / C005, C009, C053
+- U1 Qin Yan — home | canon: novel ch.1 / C003, C004, C005, C053
+- U2 Qin Yan — home | canon: novel ch.1–2 / C009, C011
 - U3 Qin Yan — home | AU: O009, O016 / D02
 - U4 Qin Yan — home | AU: O025 / D03
 ### Discoveries

@@ -10,12 +10,12 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
-- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rewritten in the canon style (rule 47), every scene titled (rule 48), 2,497 words (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
+- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rewritten in the canon style (rule 47), every scene titled (rule 48), opens like the canon (rule 49), 2,254 words (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 
-- Location: the Qin compound, Linshui City (the Shou yard; the altar court; Qin Nan's gate)
-- Time: day 0, the awakening ceremony, dawn to late night
+- Location: the Qin compound, Linshui City (the altar court; the Shou yard; Qin Nan's gate)
+- Time: day 0, the awakening ceremony, morning to late night
 - Qin Nan realm: 0 (awakened, no 重 yet; the hall saw the Red Flame Blade, Yellow first)
 - Qin Yan realm: 0 (awakened, no 重 yet)
 - Qin Yan soul: True Self Martial Spirit 真我武魂, Yellow seventh 品, seven yellow lights read aloud in the altar court; the Scarlet Flame Saber in the figure's hand

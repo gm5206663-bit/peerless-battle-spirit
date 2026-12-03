@@ -14,6 +14,9 @@ FAIL
   WITHDRAWN   the claim text of a withdrawn/rejected row appearing in prose (G7)
   DUPLICATE   the same long sentence twice in one chapter (the seam of a two-pass build, F1)
   CANON COPY  12 consecutive words shared with canon text in canon/excerpts/ (C14)
+  OPENING     the OC is named in the chapter's first style.opening_oc_free_words words:
+              a chapter opens the way the canon opens (world, place, time, the canon
+              event), and the OC enters inside it (rule 49, M-16)
   POETIC      config "poetic_fingerprints": literary figures the canon never uses (rule 47, F21)
   FIGURATIVE  similes and impressions (style.figurative_markers) in narration above
               style.figurative_per_1000_fail: the canon's plain rate (rule 47, M-15)
@@ -96,6 +99,12 @@ def run():
             hit = ngrams(prose) & cg
             if hit:
                 rep.bad(f"CANON COPY {ch.name}: {len(hit)} 12-word run(s) shared with canon text, e.g. '{sorted(hit)[0]}' (C14)")
+        head_words = C.words(re.sub(r"(?m)^## [^\n]*$", "", ch.prose))[:style.get("opening_oc_free_words", 60)]
+        opening = " ".join(head_words)
+        for nm in cfg.get("oc", {}).get("opening_probes", cfg.get("oc", {}).get("names", [])):
+            if re.search(r"\b" + re.escape(nm) + r"\b", opening):
+                rep.bad(f"OPENING {ch.name}: the OC '{nm}' appears in the first {len(head_words)} words; open the way the canon opens and let him enter inside the scene (rule 49)")
+                break
         for rx, why in poetic:
             m = rx.search(prose)
             if m:

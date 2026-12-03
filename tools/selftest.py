@@ -30,7 +30,7 @@ DATE = "2026-01-01"
 PROSE = """
 ## The Frozen Post
 
-Mo Han crossed the courtyard before the bell and set his palm on the frozen post. Frost Palm answered; a ring of white spread under his heel. <!-- CLAIM: fact=C001 technique=Frost_Palm row=O001 -->
+Frost lay white on the clan courtyard before the bell, and the old post by the gate was frozen hard. Mo Han crossed the courtyard and set his palm on the frozen post. Frost Palm answered; a ring of white spread under his heel. <!-- CLAIM: fact=C001 technique=Frost_Palm row=O001 -->
 
 "You came early," Elder Wu said from the gate.
 
@@ -128,7 +128,7 @@ CONFIG = {
     "sentient_subjects_forbidden": ["God of War Soul"],
     "locks": [{"pattern": "everything was about to change", "reason": "banned cliff"}],
     "confession_patterns": ["nobody noticed (him|her)"],
-    "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0},
+    "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15},
     "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
     "thresholds": {"world": {"near": 6}},
 }
@@ -227,6 +227,7 @@ MUTATIONS = [
     ("sentient soul", "lint_prose", sub(CH, "Night came down", "The God of War Soul whispered that night came down"), "SENTIENT", True),
     ("duplicate sentence", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Mo Han ran the sequence nine times on the roof tiles until the cold settled into his ankles."), "DUPLICATE", True),
     ("confession", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Nobody noticed him."), "CONFESSION", True),
+    ("chapter opens on the OC", "lint_prose", sub(CH, "Frost lay white on the clan courtyard", "Mo Han saw frost lie white on the clan courtyard"), "OPENING", True),
     ("untitled scene", "pov_check", sub(CH, "## On the Roof", "---"), "TITLE", True),
     ("focal break without title", "pov_check", sub(CH, "## On the Roof", "* * *"), "TITLE", True),
     ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),

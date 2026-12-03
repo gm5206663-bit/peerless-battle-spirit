@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-03 — Chapter 01 opens like the canon (Sara; message 23, M-16, rule 49)
+
+**Why:** his words: "chapter should never start with yan it should like canon starting naturally".
+
+**Done:**
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md`: the dawn scene "Before the Ceremony" removed. New first scene "The Awakening Ceremony" opens on the world rule, Linshui and the Qin ceremony, and Changkong's five lights, as novel ch.1 does; Qin Yan enters in the back rows. Footer panels U1/U2 re-sourced; State time "morning to late night". 2,254 words.
+- `tools/lint_prose.py` OPENING (config `style.opening_oc_free_words` 60, `oc.opening_probes`); `selftest.py` fixture opens on the courtyard, plus one mutation (88 mutations, 0 problems).
+- `WRITING.md` §6.7, `STYLE_GOLD.md` §0 and §5, `RULES.md` gate 27, LESSONS F22, M-16.
+- Floors: lesson_rows 188, mistake_rows 16, sara_ledger_entries 17.
+
+---
+
 ## 2026-12-03 — Every scene titled (Sara; message 22, rule 48)
 
 **Why:** his words: "Give every scene title".

@@ -140,6 +140,7 @@ The law of this file: **nothing is dropped.** A lesson that is reversed is struc
 | F19 | An absence is a scene with a cause | ATG | `presence_audit.py` ABSENCE |
 | F20 | Legend builds in outside voices; the OC's own narration doesn't admire itself | SARA self-file | cold read |
 | F21 | Write in the canon's own style, measured from the canon, not in a literary one. For 绝世战魂 that means plain, clear, explaining, feelings named. Read the source for its style, not only its facts | PBS M-15 (message 21: "you put poetic style") | `lint_prose.py` POETIC, FIGURATIVE; `STYLE_GOLD.md` §0 |
+| F22 | Open each chapter the way the canon opens its chapters (world, place, time, the canon event); the OC enters inside the scene, never in the first line. When studying a source's style, study its openings too | PBS M-16 (message 23: "chapter should never start with yan") | `lint_prose.py` OPENING; `WRITING.md` §6.7 |
 
 ## G · State, sync and records
 

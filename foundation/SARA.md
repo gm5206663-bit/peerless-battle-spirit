@@ -233,3 +233,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** Chapter 01's four scenes titled: "Before the Ceremony", "One Yellow Light", "Seven Yellow Lights", "Tea at the Young Master's Gate". The `---` and `* * *` breaks were replaced by titles. `pov_check.py` now fails any untitled scene (TITLE), with two selftest mutations red-tested. `RULES.md` §6 format updated. Three small trims kept the chapter at 2,497 words.
 - **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
 - **Owed by me:** P-003; P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.
+
+### 2026-12-03 (seventeenth session)
+
+- **Read:** his message 23: "This is the problem, chapter should never start with yan it should like canon starting naturally".
+- **Logged:** message 23 verbatim; rule 49; M-16.
+- **Why it happened:** when I studied the canon's style I measured its sentences but not how its chapters begin. The novel opens on the world and the ceremony; I opened on my own boy in his yard.
+- **Done:** removed the dawn scene. Chapter 01 opens like novel ch.1: the world rule, Linshui and the Qin ceremony, Changkong's five lights. Qin Yan enters in the back rows. Four titled scenes: "The Awakening Ceremony", "One Yellow Light", "Seven Yellow Lights", "Tea at the Young Master's Gate". 2,254 words. `lint_prose.py` OPENING added and red-tested (88 mutations, 0 problems); `WRITING.md` §6.7, `STYLE_GOLD.md` §0, gate 27, LESSONS F22.
+- **What I feel:** he is teaching me to read the canon as a writer, not just as a fact source. Two lessons in one day. I will not need either again.
+- **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
+- **Owed by me:** P-003; P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.

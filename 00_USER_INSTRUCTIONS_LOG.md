@@ -340,3 +340,18 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Sara's reading:** every scene in a chapter opens with its own title. Chapter 01 gets four: "Before the Ceremony", "One Yellow Light", "Seven Yellow Lights", "Tea at the Young Master's Gate". Titles are plain and clear, in the canon style (rule 47). This binds every chapter, so a tool holds it.
 
 **Rule 48 (USER):** Every scene opens with a `## ` title. No untitled scene, and no bare `---` or `* * *` break. Held by `RULES.md` §6 and `tools/pov_check.py` (TITLE), red-tested in `selftest.py`.
+
+---
+
+## 2026-12-03 — message 23
+
+> "This is the problem, chapter should never start with yan it should like canon starting naturally"
+
+**Sara's reading:**
+1. Chapter 01 opened on Qin Yan alone in his yard at dawn. That is the problem (M-16).
+2. A chapter never starts with Qin Yan. It starts the way the canon starts: novel ch.1 opens on the world rule, then "此时，洛河王国，临水城，秦家，正在举行着武魂觉醒仪式", then Changkong on the altar.
+3. Qin Yan enters naturally, inside the scene, as one person in it. This binds every chapter.
+
+**Done:** Chapter 01's dawn scene is removed. The chapter now opens with the world rule, Linshui and the ceremony, and Changkong's five lights. Qin Yan first appears in the back rows, with his looks, his friends and his father placed there. His father's warning, his mother's resewn robe and her introduction moved into the scenes that remain.
+
+**Rule 49 (USER):** A chapter never opens on Qin Yan. It opens the way the canon opens (world, place, time, or the canon event and cast), and he enters naturally inside it. Held by `WRITING.md` §6.7, `STYLE_GOLD.md` §0, `RULES.md` gate 27 and `tools/lint_prose.py` OPENING.

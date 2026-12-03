@@ -54,6 +54,8 @@ Feelings are written straight onto the page, with their cause and the room's rea
 5. **No quotas.** Other minds are used where the story needs them and nowhere else.
 6. **No leaks.** A focal character never narrates another's secret (`foundation/KNOWLEDGE.md`).
 
+7. **How a chapter opens (rule 49, M-16; his words: "chapter should never start with yan it should like canon starting naturally").** A chapter never opens on Qin Yan. It opens the way 极品妖孽 opens his chapters: with the world rule, the place, the time, or the canon event and the canon cast ("在苍岚大陆…", "此时，洛河王国，临水城，秦家…", "翌日，清晨…", "接下来的几天…", "全场沉默了数个呼吸时间"). Qin Yan enters naturally inside that scene, as one person in it. Opening narration is the canon's narrator's, plain and outside any one head, until he enters. `tools/lint_prose.py` OPENING fails a chapter that names him in its first 60 words.
+
 `tools/pov_check.py` holds the mechanical half. The cold read holds the rest.
 
 ## 7 · Scene craft
