@@ -27,7 +27,7 @@ He gave Sara a standing delegation (message 7) and two corrections: Yan "is not 
 
 ## 2. Foundation: the body he brings to the altar
 
-Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts (`OC_HISTORY.md` §3–§5). Tall and broad for sixteen, dense rather than bulky. He was never seriously ill and heals cleanly and fast (the Talent's results, never named in narration). His natural gifts are physique, talent for the saber, comprehension (`NATURAL_TALENTS.md`, O029) and fire affinity (USER, O030). **He is not Qin Nan.** Qin Nan killed a tiger barehanded at eleven (C007); Qin Yan tried at eleven and was carried home by Tie San.
+Eight years of dawn stances, rent rounds on foot and a yard post scarred by cuts (`OC_HISTORY.md` §3–§5). Tall and broad for sixteen, dense rather than bulky. He was never seriously ill and heals cleanly and fast (the Talent's results, never named in narration). His natural gifts are physique, talent for the saber, comprehension (`NATURAL_TALENTS.md`, O029), fire affinity (USER, O030), and bone root, saber sense and combat instinct (USER, O031). **He is not Qin Nan.** Qin Nan killed a tiger barehanded at eleven (C007); Qin Yan tried at eleven and was carried home by Tie San.
 
 ## 3. The martial soul: form, ability, future
 

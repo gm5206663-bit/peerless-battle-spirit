@@ -98,7 +98,7 @@ Qin Nan's soul, the Red Flame Blade (C009), is sometimes also rendered in Englis
 | True Self Martial Spirit with the Scarlet Flame Saber | draws the spiritual energy at a Yellow seventh's speed; fights as he fights |
 | His voice (O010) | how all of it fights: a grin and a risk at first; cold and without waste once he is truly pushed |
 
-The natural gifts are in `NATURAL_TALENTS.md` (O029; fire affinity O030). Nothing doubles, nothing merges, and every part has one home file.
+The natural gifts are in `NATURAL_TALENTS.md` (O029; fire affinity O030; bone root, saber sense, combat instinct O031). Nothing doubles, nothing merges, and every part has one home file.
 
 ## 7. The ceremony: what seven rays do (butterflies; WORKING analysis, nothing staged yet)
 

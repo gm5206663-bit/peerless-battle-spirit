@@ -181,7 +181,7 @@ He can lock any destination he already sees.
 
 ### OPEN-14 — The OC's natural talents [RESOLVED 2026-12-03]
 
-**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: physique, talent for the saber, comprehension (O029, WORKING), and fire affinity, which he confirmed in message 31 (O030, USER; `foundation/NATURAL_TALENTS.md` §3, §3a). The first set (bone root, saber sense, fire affinity, combat instinct; O012) was withdrawn in message 29 as not canon (M-22). He can override any gift.
+**He said (message 6):** "Well you degine this after checking, understanding and others All things properly." Delegated to Sara. Designed: physique, talent for the saber, comprehension (O029, WORKING), fire affinity, which he confirmed in message 31 (O030, USER), and bone root, saber sense and combat instinct, which he brought back in his answer the same message (O031, USER; `foundation/NATURAL_TALENTS.md` §3, §3a, §3b). The first set (bone root, saber sense, fire affinity, combat instinct; O012) was withdrawn in message 29 as not canon (M-22). He can override any gift.
 
 **Earlier record:**
 **He asked for the file (message 5):** `foundation/NATURAL_TALENTS.md` holds the menu of twelve.

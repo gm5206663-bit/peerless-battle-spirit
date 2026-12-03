@@ -481,3 +481,15 @@ I want you to translate them all into English"
 **Correction to my message-29 reading, point 1:** "fire affinity" should not have been listed among the words removed. Only its description was wrong. Bone root, saber sense and combat instinct stay withdrawn until he says otherwise.
 
 **Done:** `foundation/NATURAL_TALENTS.md` (four gifts; new §3a on fire affinity: what it is, what it does on the page, what it is not, how it is written; before and at the awakening rows); `MARTIAL_SOUL.md` §3; `QIN_YAN_COMPLETE_DESIGN.md`; `OC_FOUNDATIONS.md`; `OC_STATUS_PANEL.md`; `TECHNIQUES.md` (Prairie Fire Saber); `OPEN.md`; `RULES.md` gate 33; `WRITING.md`; `canon/facts.json` (O030; notes on O029 and O012); the HOUSE check no longer bans "fire affinity" and still bans "fire energy".
+
+## 2026-12-03 — message 31, his answer to my question (verbatim)
+
+My question: in message 29 I removed three other gifts along with fire affinity (bone root, saber sense, combat instinct). Was the objection only to how they were described? Which should come back, written in plain canon style?
+
+His answer: "Bring all three back" (bone root, saber sense and combat instinct return, each described plainly).
+
+**Sara's reading:** a ruling (USER). All three gifts return. The fault in message 29 was the descriptions, not the gifts (M-24 covers all four).
+
+**O031 (USER):** bone root (the frame he was born with; tempering settles firmly in him), saber sense (a feel for where a saber's edge is and where it lands; saber only; never a danger warning), combat instinct (in a fight his body answers before his thinking; a feint fools it; it is not experience). Each kept apart from physique, talent for the saber and comprehension (`NATURAL_TALENTS.md` §3b, §3c).
+
+**Done:** `NATURAL_TALENTS.md` now has seven gifts, with §3b (what each is, on the page, what it never does), §3c (how the seven stay apart), and before and at-the-awakening rows; `MARTIAL_SOUL.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `OPEN.md`, `RULES.md`, `WRITING.md`, `canon/facts.json` (O031); the HOUSE check no longer bans the three words.

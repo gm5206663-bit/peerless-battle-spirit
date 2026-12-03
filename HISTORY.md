@@ -8,7 +8,7 @@
 
 **Why:** his words: "About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that".
 
-**Done:** fire affinity is Qin Yan's fourth natural gift (O030, USER). `NATURAL_TALENTS.md` §3a describes it in the novel's own way of writing fire; `MARTIAL_SOUL.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `TECHNIQUES.md`, `OPEN.md`, `RULES.md`, `WRITING.md` and `canon/facts.json` follow. The HOUSE check bans "fire energy", no longer "fire affinity". M-24; LESSONS F30; floors 196/24/25.
+**Done:** fire affinity is Qin Yan's fourth natural gift (O030, USER). `NATURAL_TALENTS.md` §3a describes it in the novel's own way of writing fire; `MARTIAL_SOUL.md`, `QIN_YAN_COMPLETE_DESIGN.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `TECHNIQUES.md`, `OPEN.md`, `RULES.md`, `WRITING.md` and `canon/facts.json` follow. His answer to my question, "Bring all three back", restored bone root, saber sense and combat instinct too (O031, USER; §3b, §3c: seven gifts, none doing another's job). The HOUSE check bans "fire energy", no longer the four gift words. M-24; LESSONS F30; floors 196/24/25.
 
 ---
 

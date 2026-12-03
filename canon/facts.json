@@ -556,7 +556,7 @@
       "status": "authored",
       "authority": "WORKING",
       "ruling": "OPEN-14 (delegated 2026-12-03 message 6: \"you degine this after checking, understanding and others All things properly\")",
-      "note": "Withdrawn 2026-12-03 message 29 (M-22): none of the four is a gift the novel names; 'fire energy' does not exist in this world and contradicted O009. Replaced by O029. Corrected message 31: fire affinity itself was not rejected, only its description; it returns as O030 (USER)."
+      "note": "Withdrawn 2026-12-03 message 29 (M-22): none of the four is a gift the novel names; 'fire energy' does not exist in this world and contradicted O009. Replaced by O029. Corrected message 31: fire affinity itself was not rejected, only its description; it returns as O030 (USER). All three others returned the same message by his answer (O031). O012 stays withdrawn as a row; O030 and O031 carry the gifts with new descriptions."
     },
     {
       "id": "O013",
@@ -927,6 +927,17 @@
       "status": "authored",
       "authority": "USER",
       "ruling": "USER-CONFIRMED 2026-12-03 message 31: \"About fire affinity having as telent, it's good and right,i don't say it wrong,i say wrong to description of it and style of that\""
+    },
+    {
+      "id": "O031",
+      "claim": "Bone root, saber sense and combat instinct are natural gifts of Qin Yan's again. Bone root: the frame he was born with; each tempering settles firmly; never makes him unhurt or raises a level by itself. Saber sense: a feel for where a saber's edge is and where it will land, his own and others'; for the saber only; never a warning of danger. Combat instinct: in a fight his body answers before his thinking; a feint fools it; it is not experience. Each is kept apart from physique, talent for the saber and comprehension (foundation/NATURAL_TALENTS.md §3b, §3c).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/NATURAL_TALENTS.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-03 message 31, his answer to Sara's question: \"Bring all three back\""
     },
     {
       "id": "C055",
