@@ -404,7 +404,7 @@ Feet came up the stairs two at a time. Qin Yan stepped onto the second floor, ta
 
 "You're late," Qin Nan said.
 
-Qin Yan grinned. "Then I'll take another. If I copied your saber, the main line would say the whetstone wants to be the blade." His eyes went over Qin Nan once, from his face to his feet. "The old man downstairs says you're at the first level too."
+Qin Yan grinned. "Then I'll take another. If I took your saber too, the main line would say it again: everyone wants to be the young master." His eyes went over Qin Nan once, from his face to his feet. "The old man downstairs says you're at the first level too."
 
 "So are you. At the ceremony, I heard."
 
