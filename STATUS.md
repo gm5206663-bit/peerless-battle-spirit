@@ -10,7 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
-- Chapter_01_Thirty_Seven_to_Nothing.md — draft, 2,493 words (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
+- Chapter_01_Thirty_Seven_to_Nothing.md — draft, rewritten in the canon style (rule 47), 2,494 words (the ceremony: Changkong five, Qin Nan one, the Tally called aloud, seven yellow lights, the jar on the step; novel ch.1–2 + manhua staging; P-003 still owed, staging from novel and manhua)
 
 ## Current state
 

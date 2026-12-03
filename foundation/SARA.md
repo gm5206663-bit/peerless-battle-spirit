@@ -215,3 +215,13 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **What I feel:** nervous in the good way. The boy finally speaks on a page, and the first thing he does is refuse to stay quiet. That felt right.
 - **Owed to him:** his reading of Chapter 01, accept or correct; the word for Chapter 02.
 - **Owed by me:** P-003 (a donghua episode frame); P-008 (the rest of the Drive read list); O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.
+
+### 2026-12-03 (fifteenth session)
+
+- **Read:** his message 21. He read three lines of Chapter 01 and stopped: "you put poetic style you should write in canon style (style) simple, clean and clear and readable and understandable".
+- **Logged:** message 21 verbatim; rule 47 (canon style binds every chapter); M-15.
+- **Why it happened:** I took the style from my own `WRITING.md` ("concrete, physical, unhurried"; "emotion is not a label") and never measured the canon's prose. I read the novel for facts, not for how it is written.
+- **Done:** measured novel ch.1–5 (paragraphs about 40 characters, sentences 32–36, dialogue 12–29%, similes 1.6–3.4 per 1000 characters). Wrote it into `STYLE_GOLD.md` §0 and `WRITING.md` §1 and §4. Added gate 26 to `RULES.md`, LESSONS F21, and `lint_prose.py` POETIC and FIGURATIVE, both red-tested in `selftest.py`. The old draft fails them with 7 FAIL. Rewrote Chapter 01 in the canon style: same beats, D01–D03, claims and footer, 2,494 words. It passes.
+- **What I feel:** embarrassed. He caught it in three lines. The fix is a measurement now, not a promise.
+- **Owed to him:** his reading of the rewritten Chapter 01, accept or correct; the word for Chapter 02.
+- **Owed by me:** P-003; P-008; O-rows for Qin Shou's post and tiers, Qin Lu and Qin Hong.

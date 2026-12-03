@@ -126,7 +126,8 @@ CONFIG = {
     "sentient_subjects_forbidden": ["God of War Soul"],
     "locks": [{"pattern": "everything was about to change", "reason": "banned cliff"}],
     "confession_patterns": ["nobody noticed (him|her)"],
-    "style": {"words_band": [10, 5000]},
+    "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0},
+    "poetic_fingerprints": [{"pattern": r"\bseemed to\b", "reason": "impression instead of statement (rule 47)"}],
     "thresholds": {"world": {"near": 6}},
 }
 
@@ -224,6 +225,8 @@ MUTATIONS = [
     ("sentient soul", "lint_prose", sub(CH, "Night came down", "The God of War Soul whispered that night came down"), "SENTIENT", True),
     ("duplicate sentence", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Mo Han ran the sequence nine times on the roof tiles until the cold settled into his ankles."), "DUPLICATE", True),
     ("confession", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. Nobody noticed him."), "CONFESSION", True),
+    ("poetic fingerprint", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The morning seemed to go into the stone."), "POETIC", True),
+    ("figurative density", "lint_prose", sub(CH, "Night came down", "He moved like a cat, like a ghost, like a shadow, like a wolf, as if the roof were water, as though the tiles were ice, like a reed, like a hawk. Night came down"), "FIGURATIVE", True),
     ("withdrawn claim in prose", "lint_prose", sub(CH, "Make him cut first.", "Make him cut first. The clan once banished every sword student from the city forever."), "WITHDRAWN", True),
     ("OC markers gone", "presence_audit", lambda d: (d / CH).write_text((d / CH).read_text().replace("Mo Han", "the boy")), "MARKERS", True),
     ("spectator claim missing", "presence_audit", sub(CH, "SPECTATOR TEST: PASS", ""), "SPECTATOR", True),

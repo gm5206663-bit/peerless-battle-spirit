@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-03 — Chapter 01 rewritten in the canon style (Sara; message 21, M-15)
+
+**Why:** his words: "you put poetic style you should write in canon style (style) simple, clean and clear and readable and understandable". Rule 47.
+
+**Done:**
+- Measured novel ch.1–5 and wrote the canon style into `STYLE_GOLD.md` §0. Rewrote `WRITING.md` §1 (register) and §4 (feelings may be named plainly). Withdrew "emotion is not a label". Retired poetic narration in STYLE_GOLD §5.
+- `RULES.md` gate 26; LESSONS F21; `tools/lint_prose.py` POETIC and FIGURATIVE (cap 3 similes per 1000 narration words), with `poetic_fingerprints` and `style.figurative_*` in `tools/config.json`. Two new mutations in `selftest.py`, red-tested (85 mutations, 0 problems). The old draft fails with 7 FAIL.
+- `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` rewritten: same four units, beats, D01–D03, claims, card and footer. 2,494 words, still a draft.
+- Floors: lesson_rows 187, mistake_rows 15, sara_ledger_entries 15.
+
+---
+
 ## 2026-12-03 — Chapter 01 drafted (Sara; message 20, "Go")
 
 **Why:** his word for Chapter 01 (B4).

@@ -10,7 +10,14 @@ The rules here are craft, not quotas. A tool can count words; only a reading can
 
 - **Language:** English narration. Native names and terms are kept: Qin Nan, 武魂 martial soul, 品, Body Tempering 淬体境. Chinese is given at first use, then the English form. This is the house practice (STORY §7).
 - **Length:** natural, inside 1,800–2,500 words a chapter. A chapter ends where its turn lands, not at a count (F3).
-- **Register:** a xianxia register: concrete, physical, unhurried in setup, sharp in conflict. No modern, technical, game or corporate words (K10). No screen words: no camera, no cut, no episode (F8, gate 17).
+- **Register: the canon style (rule 47, his words: "simple, clean and clear and readable and understandable"; M-15).** Write the way 极品妖孽 writes 绝世战魂, in plain English:
+  - Say what happens, in order, in plain words. Short paragraphs of one to three sentences.
+  - Say what people feel and why, straight out: "Changkong's face was full of wild joy." "Qin Yan's heart went cold." The canon names feelings and shows them on faces.
+  - The narrator explains stakes and world rules plainly when they matter ("A Yellow fifth appeared in Linshui only once in three years").
+  - Crowds speak in a stack of short quoted lines, often ending with "…".
+  - Thoughts are written plainly, as a thought in quotes or a plain sentence.
+  - No poetic narration: no images for their own sake, no metaphors, no personified scenery, no meaning hidden between the lines. At most a rare plain simile (`lint_prose.py` POETIC, FIGURATIVE: cap 3 per 1000 narration words).
+  - No modern, technical, game or corporate words (K10). No screen words: no camera, no cut, no episode (F8, gate 17).
 - **Tense and person:** past tense, close third person.
 
 ## 2 · The voice of the world
@@ -21,12 +28,12 @@ Canglan is a world where a person's worth is announced in front of a crowd. Yell
 
 - Each person speaks as only they could (C20). Qin Changkong's lines carry the envy of the second-best (C005). An elder's carry rank.
 - The dialogue dial: talk carries conflict, information and character all at once. A line that only delivers information is cut or given a motive.
-- No lectures: nobody recites the rules of the world for the reader (B9).
+- No lectures: no character recites the rules of the world for the reader (B9). The narrator may explain a rule or a stake in one or two plain sentences when it matters, as the canon does (顾名思义, 要知道…; rule 47).
 - Attribution: "said" is invisible, but not ten times in a row (F10). Action beats do the rest.
 
 ## 4 · Emotion
 
-Feelings are written straight onto the page, with their cause and the room's reaction (standing order 2026-11-12; A4). Emotion is not a label ("he felt angry"). It is what the body does, what the person chooses, and what it costs (F7). Fear can stand beside courage (F14). Desire is written as desire.
+Feelings are written straight onto the page, with their cause and the room's reaction (standing order 2026-11-12; A4). **In the canon style a feeling may be named plainly** ("he was furious", "his face went white", "his heart went cold"), and then shown in what the person does and what it costs (F7, rule 47). The earlier line here, "emotion is not a label", pushed Chapter 01 toward literary showing and is withdrawn (M-15). Fear can stand beside courage (F14). Desire is written as desire.
 
 ## 5 · Fights
 

@@ -8,210 +8,263 @@ WITNESS: W-01, W-10
 STAGING: O009, O010, O016, O018, O019, O020, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md)
 OC PRESENT: yes (Qin Yan)
 ```
+Before the roosters crowed, Qin Yan was already in the corner of the Shou family yard, cutting at a wooden post. He had cut at this post for eight years, and one side of it was covered in deep saber marks.
 
-The post in the corner of the Shou yard had taken eight years of cuts, and its east face was more scar than wood. Qin Yan gave it a hundred more in the grey before the roosters, as he did every morning. Then he wiped Old Notch down and hung it on its hook beside the wooden saber his father had carved for him at ten.
+A hundred cuts, as every morning. Then he hung his iron saber, Old Notch, next to the wooden saber his father had carved for him when he was ten.
 
-Nobody carried iron to the altar.
+Today was the Qin family's awakening ceremony.
 
-"You'll sweat through that robe before anyone sees it," his father said from the ledger-room door.
+"You'll sweat through that robe before anyone sees it," his father said from the door of the ledger room.
 
-Qin Shou was dressed already, in his steward's grey brushed twice over, and he was being polite to the morning the careful way he was polite to men from the main line. The robe on Qin Yan's back had been his father's good one until his mother rebuilt it for a son half a head taller than the man it was cut for.
+Qin Shou was the under-steward of the family's outer accounts, a thin man of about forty with ink on his fingers. He was already dressed in his grey steward's robe.
 
-"It fits," Qin Yan said, and turned so his father could see. "Shoulders and everything. She's a genius."
+Qin Yan's robe had once been his father's best. His mother had resewn it for him, because Qin Yan was now half a head taller than his father: broad in the shoulder, brown from the sun, with a crooked grin and a small bump on his nose.
 
-"Second is fine," his father said, as if he had not spoken. "Third is good. Don't expect."
+"It fits," Qin Yan said, turning around. "Look at the shoulders. Mother is a genius."
+
+"A second grade is fine," Qin Shou said, without listening. "A third is good. Don't hope for too much."
 
 "You said that last night."
 
-"I'm saying it again in daylight. Daylight counts double." The dry crease Qin Yan had inherited came and went at the corner of his father's mouth. "There's no shame in second."
+"I'm saying it again in daylight. Daylight counts double." The corner of his father's mouth moved a little. "There is no shame in a second grade."
 
-"There's no shame in first, either," said his mother, coming out of her herb room with a bowl in both hands.
+"There's no shame in a first, either," said Qin Yan's mother, coming out of her herb room with a bowl in her hands.
 
-Lin Su had green stains on her fingers, a wooden pin through her hair, and the look of a woman who had won every argument in this yard by never having it. She put the bowl into his hands. "Drink."
+Lin Su was a herbalist's daughter. Her fingers were stained green from herbs, and she wore a plain wooden pin in her hair. She pushed the bowl into his hands. "Drink."
 
-It was bitter enough to water his eyes. He drank it all, because she was watching, and while his head was tipped back she tucked her cloth pouch of wound salve and fever tea into his sleeve.
+The medicine was so bitter that his eyes watered. Qin Yan drank all of it anyway. While his head was tilted back, she slipped a pouch of wound salve and fever tea into his sleeve.
 
-"I'm going to sit on a stone," he said. "Not wrestle a bear."
+"I'm only going to sit on a stone," Qin Yan said. "Not wrestle a bear."
 
-"You're going to sit on a stone in front of the whole house," she said, "and come home on your own feet. Keep it."
+"You're going to sit on a stone in front of the whole family," Lin Su said, "and then walk home on your own feet. Keep it."
 
 ---
 
-The altar stood in the great court before the ancestral hall: a round platform of black stone, stepped on four sides, so dark that the morning seemed to go into it and not come out. <!-- CLAIM: fact=C004 --> The whole house had come: elders in carved chairs under the eaves, the main line in silk at the front, the branch families behind, and along the back wall the under-stewards and clerks who had no place anywhere else. Qin Yan watched his father choose a spot among them, and choose it with care, so that the Great Elder's gold robe always stayed somewhere off to his left and never in front of his eyes.
+The Qin family's black altar stood in the great courtyard in front of the ancestral hall, a round platform of black stone with steps on four sides. <!-- CLAIM: fact=C004 -->
 
-Qin Yan stood in the back rows of the youths, Qin Shi on one side, broad and silent as a doorway, and Qin Wan on the other with a writing brush pinned through her hair.
+On the Canglan continent, a martial artist had to awaken a martial soul first. Souls were graded Heaven, Earth, Mystic and Yellow, ten 品 each. The higher the grade, the faster a person cultivated. <!-- CLAIM: fact=C003 -->
 
-"If I get a hammer," Qin Shi said, "Father will weep."
+The whole family had come. Elders sat under the eaves, the main line stood at the front in silk, the branch families behind them, and the clerks along the back wall. Qin Yan saw his father stand among the clerks, carefully placed so that the Great Elder was never right in front of him.
 
-"From joy or grief?"
+Three years ago, the Great Elder's people had pressed his father to falsify the accounts. His father refused, took the blame for a "shortfall", lost a third of his pay, and bowed to them in the yard. Qin Yan had watched it all.
 
-"With Father it's the same face."
+Qin Yan stood in the back rows between Qin Shi, the smith's big, quiet son, and Qin Wan, a thin girl with a writing brush pinned in her hair. Qin Wan had kept the record of the Tally, his fights with Qin Nan, since the ninth bout.
 
-"I want it known I said hammer first," Qin Yan announced, loud enough that two main-line boys in the row ahead turned round. He grinned at them. They turned back.
+"If I get a hammer," Qin Shi said, "my father will cry."
 
-"You talk too much when you're frightened," Qin Wan said, without looking at him.
+"Happy crying or sad crying?"
 
-"I'm not frightened. I'm warm."
+"With my father it's the same face."
+
+"Then I'll say it first. Qin Shi gets a hammer!" Qin Yan announced, loud enough that two main-line youths in the row ahead turned around. He grinned at them. They turned back.
+
+"You talk too much when you're nervous," Qin Wan said, without looking at him.
+
+"I'm not nervous. I'm warm."
 
 "You're always warm. It's disgusting."
 
-The Second Elder rose from under the eaves, white beard on a white robe trimmed with gold, and the court went quiet. Disturbing an awakening was a matter for house law. <!-- CLAIM: fact=C053 --> He called a name, and Qin Changkong went up the steps.
+The Second Elder stood up, white-bearded, in a white robe trimmed with gold. He was presiding today. The courtyard went quiet at once. Anyone who disturbed an awakening would be punished by house law. <!-- CLAIM: fact=C053 -->
 
-The Great Elder's son was handsome and knew it. He sat cross-legged on the stone as if it had been built for him, and threads of pale light rose out of the black altar, thin as mist, sliding into his body like snakes into water. A tiger's roar came out of him. Behind his back a yellow light rose, then another, a third, a fourth, a fifth, and out of them heaved a white tiger whose shadow lay across the front rows. The pressure came through the court like the gust before a storm. Qin Yan felt it in his teeth.
+"Qin Changkong!"
 
-"Five yellow lights!" The Second Elder's voice cracked with joy. "Five! Yellow fifth grade, 黄级五品, a beast soul of the Yellow fifth!" <!-- CLAIM: fact=C005 -->
+Qin Changkong, the Great Elder's son, was handsome and proud. In the Qin family his talent was second only to the young master, Qin Nan. He sat cross-legged on the altar, and threads of white light rose from the stone into his body.
 
-The court went up like a roof catching fire. A Yellow fifth came once in three years in all of Linshui. Changkong's eyes went along the front rows, looking for one face, and found it.
+Suddenly a tiger's roar came out of him.
 
-"That's five," Qin Yan said. "He'll want it carved over his door."
+Behind him, yellow lights appeared one after another. One, two, three, four, five. A huge white tiger rose out of them, and a heavy pressure swept across the courtyard.
 
-Qin Shi made a noise into his fist.
+"Five yellow lights!" the Second Elder shouted, his face full of excitement. "Five! This is a Yellow fifth 品 martial soul! A Yellow fifth beast soul!" <!-- CLAIM: fact=C005 -->
 
-"Next," the Second Elder called, and his voice had hunger in it. "Qin Nan!"
+The courtyard exploded.
 
-Every head turned, harder than they had for Changkong. The young master came up through the ranks in a black robe, pale as a man not long out of a sickbed, his face so plain that people had stopped looking at it years ago and looked at his legend instead. A tiger with his bare hands at eleven. Struck by heaven's lightning at fourteen and walked away. A saber technique of his own this year, and a 武王 passing through Linshui had said such a boy would awaken a Yellow fifth at the very least. <!-- CLAIM: fact=C011 -->
+"What? A Yellow fifth?"
 
-Qin Yan knew that walk. He had watched it come at him across the practice ground thirty-seven times. A head's son, a forecast, pills whenever he wanted, a father who never bowed to anybody. Whatever the stone gave him, he would still have all that.
+"Heavens, our Qin family has a top genius!"
 
-"The soul is fate," Qin Changkong said, to nobody and everybody. "Nothing else counts. Don't be surprised if our young master comes in at a Yellow second."
+"…"
 
-The men around him looked at him the way you look at a dog that has barked in a temple.
+A Yellow fifth martial soul appeared in Linshui City only once in three years. Anyone who had one had a great future ahead of him.
 
-Qin Nan sat. The pale threads went into him. For a long moment nothing happened, and then a sound came out of his thin body, high and sharp, like a blade leaving its sheath, and the whole court stopped breathing.
+Changkong's face was full of wild joy. His eyes swept the front rows and stopped on one person, full of challenge.
 
-One yellow light went up with a boom.
+"Five," Qin Yan said quietly. "He'll want that carved over his door."
 
-It stopped.
+"Next," the Second Elder called, his eyes full of hope. "Qin Nan!"
 
-Inside it a great saber took shape, wrapped from hilt to tip in flame. The Red Flame Blade. <!-- CLAIM: fact=C009 -->
+Every head turned, with even more hope than for Changkong.
 
-Nobody moved. Qin Nan opened his eyes and looked at the court, face after face, as if counting them. Then he drew the blade back into himself, and his shoulders did not drop.
+Qin Nan, the family head's son, was plain-faced, thin and a little pale, in a black robe. But in Linshui City he was a legend. At eleven he killed a tiger with his bare hands. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own. A powerful 武王 had once said that this boy would awaken a Yellow fifth at the very least. <!-- CLAIM: fact=C011 -->
 
-Qin Yan had studied those shoulders for eight years. He knew what they did when Qin Nan lost, which was nearly never, and he knew what they did when Qin Nan was hiding a feint. They were doing the second thing.
+Qin Yan knew Qin Nan's walk very well. He had fought him thirty-seven times on the practice ground and lost all thirty-seven. The whole compound called Qin Yan "the young master's whetstone".
 
-*He's hiding it,* Qin Yan thought. *Whatever this costs him, he won't let them have it.*
+Qin Nan had pills whenever he wanted, a 武王's forecast, and a father who never had to bow to anyone. Qin Yan had always believed that Qin Nan had everything.
 
-Qin Changkong laughed first. It burst out of him, wild and delighted. "Ha! Qin Nan! A Yellow first! So much for the genius. You're trash now, nothing but trash, and I am the first genius of the Qin family, the first of all Linshui!"
+"A martial soul is decided by heaven," Changkong said coldly. "Nothing else counts. Don't be surprised if our young master only gets a Yellow second."
 
-The laugh set the court off. Respect turned uglier in the space of a breath. "Yellow first. What garbage." "First trash of the Qin, more like." Youths who had queued at Qin Nan's gate for a nod were already easing across the court towards Changkong.
+People looked at him with a little contempt, but said nothing. He was a Yellow fifth now.
 
-The verdict came down on the young master's back, and Qin Yan felt it land on his own. It was the bow in the yard all over again, the Great Elder's men standing over his father while he bent. Only this time there was no ledger. Only a crowd and a stone.
+Qin Nan sat down, and the white light went into his body. After a while a sharp ringing came out of him, the sound of a drawn blade. The whole courtyard held its breath.
 
-"I always said it," Changkong called. "Every soul is fated. Make up your own saber skill, so what? You're still trash."
+Boom! One yellow light rose.
 
-Qin Nan glanced at him once, said nothing, and walked out. On any other day a dozen youths would have trailed him. Today the space behind him stayed empty to the gate.
+Then it stopped.
 
-*He has everything,* Qin Yan had believed for eight years. Everything, it turned out, had been a crowd, and a crowd could go in a breath.
+A great saber wrapped in flame appeared inside the light. The Red Flame Blade. <!-- CLAIM: fact=C009 -->
 
-He heard his own voice before he had decided anything.
+The whole courtyard froze.
+
+One yellow light? A Yellow first? The lowest martial soul there was? How was that possible?
+
+Qin Nan opened his eyes, looked at the stunned faces, and took the blade back into his body. His face was calm, and his shoulders did not drop.
+
+Qin Yan frowned. He had studied those shoulders for eight years. They looked exactly like that when Qin Nan hid a feint.
+
+"He's hiding something," Qin Yan thought. "Whatever this costs him, he won't let them see it."
+
+Changkong was the first to react. He burst out laughing. "Ha ha ha! Qin Nan, a Yellow first! What genius? You're trash now, complete trash, and I am the first genius of the Qin family, the first genius of Linshui City!"
+
+A Yellow first was the lowest grade of all. Most people got a Yellow second or higher.
+
+Changkong's laugh woke everyone up. Their respect for Qin Nan turned into disappointment and contempt at once.
+
+"A Yellow first. What garbage."
+
+"What a waste of my feelings!"
+
+"Changkong is the real genius. Qin Nan is the first trash of the Qin family!"
+
+"…"
+
+Youths who used to wait at Qin Nan's gate for a nod were already walking over to stand around Changkong.
+
+Qin Yan's chest went tight. It was the same as the day his father bowed: one man alone, and everyone else watching.
+
+"I always said it," Changkong called out. "Every martial soul is decided by heaven. So what if you made your own saber skill? You're still trash!"
+
+Qin Nan glanced at him once, said nothing, and walked away. On any other day a crowd would have followed him. Today he walked to the gate alone.
+
+Qin Yan stared at his back. Now he saw that Qin Nan's "everything" had been a crowd, and a crowd could leave in one breath.
+
+Before he had decided anything, he heard his own voice.
 
 "Thirty-seven!"
 
-It cracked across the court. Heads turned.
+His shout rang across the courtyard. Heads turned.
 
-"Thirty-seven to nothing, young master," Qin Yan called after the black robe. "That's the count, and I'm not letting a rock settle my account!"
+"Thirty-seven to nothing, young master!" Qin Yan shouted at the black robe. "That's the count, and I'm not letting a rock settle my account!"
 
-At the gate, Qin Nan's step hitched. Half a step. He did not turn, and then he was gone.
+At the gate, Qin Nan's step stopped for half a beat. He did not turn around. Then he was gone.
 
-"That's a step," Qin Yan said, to the empty gateway. "I'm writing it down."
+"That counts as a step," Qin Yan said to the empty gate. "I'm writing it down."
 
-Changkong's head came round, and his eyes found Qin Yan with no trouble at all.
+Changkong turned his head and found Qin Yan at once.
 
-"Half-Cut Yan," he said. "The young master's whetstone, mourning his stone."
+"Half-Cut Yan," he sneered. "The young master's whetstone, crying over his stone."
 
 "Somebody has to," Qin Yan said. "You're busy counting to five."
 
-"Silence!" The Second Elder's beard shook. "One more word from the branch rows and it is house law!"
+"Silence!" the Second Elder shouted, his beard shaking with anger. "One more word from the branch rows and house law will deal with you!"
 
 Qin Yan looked for his father along the back wall. Qin Shou had closed his eyes.
 
-"Thirty-seven," Qin Wan hissed. "You couldn't have said it afterwards?"
+"Are you crazy?" Qin Wan hissed. "You couldn't say it afterwards?"
 
 "Afterwards," Qin Yan said, "he'd be gone."
 
 * * *
 
-The main line finished in fourths and thirds that nobody cheered. Then the branches. Qin Shi went up, and the stone gave him an iron hammer in three yellow lights. He came down grinning with his whole face, and somewhere at the back a smith was weeping. Qin Yan whooped, and the Second Elder glared him quiet.
+The rest of the main line awakened fourths and thirds. Then came the branch families.
 
-Qin Wan went up. Two lights, and a writing brush of ink-black light, a clerk's soul, the very one she had feared. She came down with her face perfectly still and stood beside him without a word.
+Qin Shi got three yellow lights and an iron hammer, a Yellow third. He came down grinning, and at the back his father, the smith Qin Gang, was crying. Qin Yan whooped, and the Second Elder glared him quiet.
 
-"Brush beats hammer," Qin Yan murmured. "You can write things down about him."
+Qin Wan got two yellow lights and a writing brush of black light, a Yellow second. A clerk's soul, exactly what she had feared. She came back with a stiff face and said nothing.
+
+"A brush is better than a hammer," Qin Yan whispered. "You can write things about him."
 
 "Shut up, Yan," she said, but the corner of her mouth moved.
 
-"Qin Yan."
+"Qin Yan!"
 
-The Second Elder said it the way a man reads the last line of a long bill. Qin Yan went up the steps. The black stone was colder than it looked. He sat cross-legged as every youth did, set his hands on his knees and shut his eyes.
+The Second Elder called his name without interest. Qin Yan walked up, sat cross-legged on the cold black stone, and closed his eyes.
 
-The light came into him, and it was not cold. It came the way a brazier's warmth comes into your hands on a winter night, and gathered in his palms until they ached. Then something stood up inside him. It was no stranger. It was his own shoulders squaring before a cut, his own grip closing, only larger, rising behind him the way his breath rose in his chest.
+The white light came into his body. It was not cold. It was warm, the warmth of a brazier on a winter night. It gathered in his palms until they ached. Then he felt a figure rise behind him. It did not feel strange. It felt like himself, his own shoulders squaring before a cut, only bigger.
 
-"One," said the Second Elder, flatly.
+"One," the Second Elder counted flatly.
 
 "Two. Three."
 
-A murmur.
+People began to murmur.
 
-"Four." It sounded like a question now. "Five."
+"Four." The elder's voice was uncertain now. "Five."
 
-The court went utterly still. Five was where Changkong had stopped.
+The whole courtyard went silent. Five was where Changkong had stopped.
 
 "Six."
 
 Someone gasped.
 
-"…Seven."
+"… Seven!"
 
-Qin Yan opened his eyes. The whole court was looking at him with one face, the face it had turned on Qin Nan, turned the other way round.
+Qin Yan opened his eyes. Everyone was staring at him, with the same shock they had shown for Qin Nan, only the other way around.
 
-He looked up.
+Behind him stood a figure of yellow light, taller than the eaves of the hall. It was broad in the shoulder, with roughly tied hair and the sleeves of a cut-down robe. It had his face. In its right hand it held a slim single-edged saber. The blade was scarlet at the back and orange at the edge, and flame ran along it. Seven yellow lights stood behind the figure.
 
-Above and behind him, taller than the hall's eaves, stood a figure of yellow light: broad in the shoulder, hair tied up rough with a cloth tie, the sleeves of a good robe his mother had cut down for him. It had his face. In its right hand was a saber, slim and single-edged, its blade scarlet and running to orange at the edge, with flame along its spine. Seven yellow lights stood behind it like the rungs of a ladder.
+He lifted his right hand. The figure behind him lifted its right hand. He grinned, and the figure grinned the same crooked grin.
 
-He lifted his right hand, and the figure lifted its own. He grinned, and up in the light, a mouth went crooked.
+"Seven yellow lights," the Second Elder said, stunned. "A Yellow seventh 品… A martial soul in the shape of a man…"
 
-"Seven yellow lights," the Second Elder said. His voice had nowhere to go. "Yellow seventh grade. A soul in the shape of… of a man…"
+"It has his face!" someone shouted. "It has his face!"
 
-"It's his face," someone whispered. "It's got his face."
+The courtyard exploded again, louder than for the tiger.
 
-Then the court went up again, louder than for the tiger. Men who had called Qin Nan trash a minute ago were counting the lights again on their fingers. Behind him a woman's voice said, half laughing, "The plain one falls and the pretty one rises, the same morning. Heaven has a sense of humour."
+"Seven? A branch boy got seven?"
 
-Qin Yan thought of the empty gateway and did not laugh.
+"Heavens, that's higher than Changkong!"
 
-Changkong had gone white, looking at Qin Yan like a man who had leaned on a stick for years and found it grown into a tree.
+"The plain one falls and the good-looking one rises, on the same morning," a woman behind him said, half laughing. "Heaven has a sense of humour."
 
-"Seven," he said. "For a steward's brat."
+"…"
 
-"Seven," Qin Yan agreed cheerfully. "Count slower next time, young master. Five will feel like more."
+Qin Yan thought of the empty gate and did not laugh.
 
-At the front the Great Elder had turned in his chair. At his shoulder Qin Lu, in plum silk, the steward who had stood over Qin Shou's bow three winters ago, looked down the court, found Qin Shou against the back wall, and inclined his head.
+Changkong's face had gone white. For years he had used Qin Yan as a measuring stick for Qin Nan. Now the measuring stick stood higher than him.
 
-A bow. To his father.
+"Seven," Changkong said through his teeth. "For a steward's brat."
 
-Qin Yan kept the grin on his face. Under it, something went cold and flat. He knew exactly what a bow cost in this house. He had watched his father pay for one.
+"Seven," Qin Yan agreed cheerfully. "Count slower next time, young master. Then five will feel like more."
 
-His father stood against the wall with one hand flat on the stone, wearing his storeroom face, the one for when the numbers came out wrong and he did not yet know whose fault it was. Proud or afraid, Qin Yan could not tell.
+At the front, the Great Elder had turned in his chair. Beside him stood his steward Qin Lu, in plum silk. Three years ago, Qin Lu had stood over Qin Shou while he bowed. Now Qin Lu found Qin Shou at the back wall and bowed his head to him.
 
-He did not know which he was himself. He grinned harder and thought of the figure coming home, and it folded back into him like a breath.
+Qin Lu had bowed to his father.
+
+Qin Yan kept smiling, but his heart went cold. He knew what a bow cost in this family. The Great Elder's line would want something back for this one.
+
+His father stood against the wall with one hand flat on the stone. Qin Yan knew that face. It was the face his father wore in the storeroom when the numbers came out wrong. He could not tell if his father was proud or afraid.
+
+He did not know which he was himself. He kept grinning and called the figure back. It returned into his body as easily as a breath.
 
 ---
 
-The yard was full until long after dark: runners from two elders' courts with polite questions, neighbours with their stipend slips, as if seven lights had made him better at sums, and Qin Gang, who wept on him without saying why. His father answered everyone with the same careful courtesy.
+The Shou yard was full of visitors until long after dark: runners from two elders' courtyards, neighbours, and Qin Gang, who cried on Qin Yan's shoulder without saying why. Qin Shou answered all of them with the same careful politeness.
 
-It was late when his mother found him at the well and put a lidded jar of tea into his hands.
+It was late when Lin Su found Qin Yan by the well. She put a lidded jar of tea into his hands.
 
-"For the boy who got my grade," Lin Su said.
+"For the boy who got my grade," she said.
 
-She had awakened a Yellow first at sixteen, at the city office altar, for two silver her father paid. He had always known it. He had never once thought about her walk home.
+Qin Yan understood at once. When his mother was sixteen, she had awakened a Yellow first at the city office altar, for two silver coins her father paid. He had always known that. But he had never once thought about how she felt on the walk home that day.
 
-"Go on," she said. "Before it's cold."
+"Go," she said. "Before it gets cold."
 
-The main line's courtyards were a ten-minute walk and a world away. On any other night a lamp would have burned at the young master's gate, with a few youths hanging about it. Tonight the gate was shut and dark.
+The main line's courtyards were a ten-minute walk away. On any other night, youths would be waiting at the young master's lit gate, hoping he would notice them. Tonight the gate was shut and dark.
 
-Qin Yan lifted his hand to knock and stopped. A man who walked out of a court alone wanted to be alone. He knew that one from his own yard.
+Qin Yan raised his hand to knock, then stopped. A man who walked out alone wanted to be left alone. Qin Yan had learned that from his own father.
 
-He set the jar down on the step and listened. Behind the gate there was no sound at all. Whatever the young master was doing in there, he was doing it alone.
+He put the jar down on the step and listened. There was no sound behind the gate. Whatever the young master was doing in there, he was doing it alone.
 
-"Thirty-eight's still owed," he told the gate, quietly. Then he went home under the stars and did not look back.
+"Thirty-eight is still owed," he said quietly to the gate.
+
+Then he walked home and did not look back.
 
 ## Footer
 ### State

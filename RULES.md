@@ -35,6 +35,7 @@ A chapter is never "done" because a tool printed green. Green is a claim about t
 | 23 | Every live wire is accounted for in the footer (SPENT / ALIVE / RESTED) and on the prewrite board; every active divergence has a forward line in the butterfly registry; no debt is overdue | `prewrite_board.py` |
 | 24 | Every designed fact about the OC carries its consequences into reputation, relationships, knowledge and butterflies, and every skill he has is one of those facts (M-13) | `ripple_check.py` |
 | 25 | Every authored person carries a full card (soul and grade, realm, age, income, residence, routine, history, relation to Qin Yan, reputation), the household's tiers and the family lines are designed, and every person's card, canon or authored, carries **Looks** (how they look and what their looks make people do). **A character file with an open gap fails the gate**: a field a source does not give is written "not stated in ch.X–Y" with the chapters checked, never left open and never passed as a warning (rules 41–43, messages 11–12, M-14) | `completeness_check.py` |
+| 26 | **Canon style (rule 47, M-15):** the prose is written in the style of 绝世战魂, "simple, clean and clear and readable and understandable". Plain statement, feelings named with their cause, stakes explained, no poetic narration; similes at most 3 per 1000 narration words (`STYLE_GOLD.md` §0, `WRITING.md` §1) | `lint_prose.py` (POETIC, FIGURATIVE) |
 
 ## 2 · The pass (one chapter)
 

@@ -14,6 +14,9 @@ FAIL
   WITHDRAWN   the claim text of a withdrawn/rejected row appearing in prose (G7)
   DUPLICATE   the same long sentence twice in one chapter (the seam of a two-pass build, F1)
   CANON COPY  12 consecutive words shared with canon text in canon/excerpts/ (C14)
+  POETIC      config "poetic_fingerprints": literary figures the canon never uses (rule 47, F21)
+  FIGURATIVE  similes and impressions (style.figurative_markers) in narration above
+              style.figurative_per_1000_fail: the canon's plain rate (rule 47, M-15)
 WARN
   CAMERA      screen words in prose (config style.camera_words) (F8)
   NEGATION    "not / never / no" density above style.negation_per_1000_warn (F9)
@@ -61,6 +64,8 @@ def run():
     sent_rx = [re.compile(r"\b(the )?" + re.escape(s) + r"\b[^.?!\n]{0,20}\b(said|says|whispered|told|decided|chose|warned|spoke|urged|commanded|wanted)\b", re.I) for s in subs]
     withdrawn = [r.get("claim", "") for r in C.fact_rows().values() if r.get("grade") in ("withdrawn", "rejected") and len(r.get("claim", "")) > 25]
     cg = canon_grams()
+    poetic = [(re.compile(l["pattern"], re.I), l["reason"]) for l in cfg.get("poetic_fingerprints", [])]
+    fig_rx = re.compile(style["figurative_markers"], re.I) if style.get("figurative_markers") else None
     for ch in C.chapters(include_skeletons=False):
         prose = ch.prose
         narr = unquoted(prose)
@@ -91,6 +96,15 @@ def run():
             hit = ngrams(prose) & cg
             if hit:
                 rep.bad(f"CANON COPY {ch.name}: {len(hit)} 12-word run(s) shared with canon text, e.g. '{sorted(hit)[0]}' (C14)")
+        for rx, why in poetic:
+            m = rx.search(prose)
+            if m:
+                rep.bad(f"POETIC {ch.name}: '{m.group(0)}' — {why}")
+        nwn = max(1, len(C.words(narr)))
+        figs = fig_rx.findall(narr) if fig_rx else []
+        rate = len(figs) * 1000 / nwn
+        if fig_rx and rate > style.get("figurative_per_1000_fail", 3.0):
+            rep.bad(f"FIGURATIVE {ch.name}: {len(figs)} similes/impressions, {rate:.1f} per 1000 narration words (cap {style.get('figurative_per_1000_fail', 3.0)}; canon style, rule 47)")
         low = narr.lower()
         for w in style.get("camera_words", []):
             if w.lower() in low:

@@ -315,3 +315,18 @@ Message 17 was a GitHub token with no scopes; message 18 a second token. **Neith
 **Done:** `chapters/Chapter_01_Thirty_Seven_to_Nothing.md` (renamed from the skeleton `Chapter_01.md`; titled names are supported by the tools, as in the selftest's `Chapter_01_Test.md`). 2,493 words. Divergences D01–D03 opened.
 
 **Rules drawn (USER):** none new.
+
+---
+
+## 2026-12-03 — message 21
+
+> "You know i just read three lines of chapter and found mistake"
+>
+> "Sara you put poetic style you should write in canon style (style) simple, clean and clear and readable and understandable"
+
+**Sara's reading:**
+1. Chapter 01 failed in its first three lines: the narration was literary (images, metaphors, meaning left between the lines: "more scar than wood", "the morning seemed to go into it and not come out").
+2. The prose must follow **the canon's own style**: the way 极品妖孽 writes 绝世战魂. Simple, clean, clear, readable, understandable. Say what happens, what people feel and why, in plain words.
+3. This binds every chapter, not only Chapter 01. Chapter 01 is rewritten in that style.
+
+**Rule 47 (USER):** Prose is written in the canon style of 绝世战魂: simple, clean, clear, readable and understandable. No poetic or literary style. Measured from the novel and held in `WRITING.md` §1, `STYLE_GOLD.md` §0 and `tools/lint_prose.py` (POETIC, FIGURATIVE).

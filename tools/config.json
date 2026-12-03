@@ -242,7 +242,10 @@
    "months passed",
    "time flew",
    "before long"
-  ]
+  ],
+  "figurative_markers": "\\b(like a|like an|like the|as if|as though|seemed to|seeming to|the way (?:a|an|you|his|her)|in the way)\\b",
+  "figurative_per_1000_fail": 3.0,
+  "canon_style_note": "Rule 47 (message 21): canon style of 绝世战魂, simple, clean, clear, readable. Canon rate measured from novel ch.1-5: about 2.5 figurative markers (如同/仿佛/犹如/好像/宛如/似乎/一般/像是) per 1000 Chinese characters, an over-count, since 一般 is often literal. Our English cap: 3 per 1000 narration words. STYLE_GOLD.md section 0."
  },
  "thresholds": {
   "world": {
@@ -304,5 +307,31 @@
    ]
   }
  },
- "thresholds_note_wires": "wire_rest_limit: an ALIVE or RESTED wire on foundation/PREWRITE_BOARD.md unused for more chapters than this warns (layer 21). WORKING value; the author may change it."
+ "thresholds_note_wires": "wire_rest_limit: an ALIVE or RESTED wire on foundation/PREWRITE_BOARD.md unused for more chapters than this warns (layer 21). WORKING value; the author may change it.",
+ "poetic_fingerprints": [
+  {
+   "pattern": "\\bseemed to\\b",
+   "reason": "impression instead of statement; canon says what happens (rule 47, LESSONS F21)"
+  },
+  {
+   "pattern": "\\ba world away\\b",
+   "reason": "literary figure (rule 47, F21)"
+  },
+  {
+   "pattern": "\\bmore \\w+ than (wood|stone|iron|flesh)\\b",
+   "reason": "literary figure (rule 47, F21)"
+  },
+  {
+   "pattern": "\\bsomething (went|stood|turned|moved|rose|broke|shifted) (up|cold|flat|inside|in him)\\b",
+   "reason": "vague inner image; name the feeling plainly as canon does (rule 47, F21)"
+  },
+  {
+   "pattern": "\\b(the )?(morning|night|darkness|silence|dawn) (seemed|swallowed|held its|breathed|went into)\\b",
+   "reason": "personified scenery (rule 47, F21)"
+  },
+  {
+   "pattern": "\\bthe way (a|an) (man|woman|boy|girl|dog|bird) \\w+s\\b",
+   "reason": "literary comparison (rule 47, F21)"
+  }
+ ]
 }
