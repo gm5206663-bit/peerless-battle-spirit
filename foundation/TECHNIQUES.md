@@ -11,6 +11,20 @@
 
 No ability is just a name (K7). Grades come from canon or are marked `AU-defined: O###` (K9). Mastery uses the canon's own words (ch.158; rule 54): not learned · not yet entered (not yet in) · entry · small success · great success · perfection · subtle mastery · n/a. OC rows arrive with the brief (OPEN-01). The Adaptation Talent row is his (message 5, O001).
 
+## E · Engine card: Qin Yan's techniques
+
+> Rebuilt message 68 on `CANON_ENGINE.md` §4: what it is · its rules · its numbers · what it costs · what triggers it · how it grows, and at what rate · how it joins his other gifts · how the world reads it. **This card is the one authoritative summary; one place for each fact.** The sections below it are the sources and the history behind each line, kept for reference. State: after Chapter 09 (day 20).
+
+| Technique | What it is | Rules | Numbers (grade · mastery) | Cost | Trigger | Growth and rate | Synergy | How the world reads it |
+|---|---|---|---|---|---|---|---|---|
+| Wood-Cleaving Saber | first-floor saber skill, learned at twelve: heavy downward cuts that break a guard | his habit is to chain two cuts | low grade (O024) · perfection | body strength | any close fight | at its peak; it lives on as the first stroke of his own skill | the downward half of his own skill | a branch disciple's skill done to perfection |
+| Drifting Step | first-floor footwork, learned at fourteen | keeps the saber arm free | low grade (O024) · great success | breath | being pressed | step by step to perfection | carries him round a stronger man's weapon (Ch09, the hammer) | ordinary footwork, unusually clean |
+| Prairie Fire Saber | second-floor saber skill, chosen day 1 | each cut rolls into the next, and the force climbs with every chained cut | middle grade (O024) · small success since Ch03 | breath and true strength per chain | a chain of cuts | one stage at a time, by fights (Ch03 the wolf) | the scarlet flame climbs with the chain (A2) | a middle-grade skill learned far faster than his age |
+| His own saber skill (unnamed; to be named when it lands on a man who has watched it start) | made by his own hand at sixteen: the saber comes over the right shoulder, down as Wood-Cleaving comes down, and at the bottom the grip turns and the same edge rises along the same line. Two strokes, one line | it hides its end in its beginning: a man who has watched his old hip draw meets the downward cut and is caught by the rising one | middle grade, written in the pavilion book on day 17 (O048) · new | both hands; with the left numbed it shook and held | a guard set against the downward cut | born of a wound (the strap took his left hand off the scabbard, Ch06); landed on Fang Dahai (Ch07) and Fang Rulong (Ch09) | with the Scarlet Flame Saber in the figure's hands the flame runs a hair behind the steel; with the saber in his own hand the empty-handed figure moves with every part of it (Ch08) | Elder Ying: "Yours reaches." Only Qin Nan made a saber of his own at the same age |
+| True Self Martial Spirit and the Scarlet Flame Saber | see the Engine card in `MARTIAL_SOUL.md` | | Yellow eighth rank | | | | | |
+| Adaptation Talent | see the Engine card in `ADAPTATION_TALENT.md` | | no canon grade | | | | | |
+
+
 ## Ledger
 
 | Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |

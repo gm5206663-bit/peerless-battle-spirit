@@ -15,6 +15,22 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 
 ---
 
+## E · Engine card: the True Self Martial Spirit
+
+> Rebuilt message 68 on `CANON_ENGINE.md` §4: what it is · its rules · its numbers · what it costs · what triggers it · how it grows, and at what rate · how it joins his other gifts · how the world reads it. **This card is the one authoritative summary; one place for each fact.** The sections below it are the sources and the history behind each line, kept for reference. State: after Chapter 09 (day 20).
+
+| | |
+|---|---|
+| **What it is** | Qin Yan's martial soul: a human-shaped soul in his own likeness, with his face, holding the Scarlet Flame Saber, a straight blade with scarlet fire from the dark iron guard to the point. It is himself in martial form (O008, O009). It has no voice and no will, and it is never a second person. Kind: human soul, for slaughter (Xiao Qingxue's reading, Ch08). |
+| **Its rules** | 1. One soul, his only one (C082). 2. It moves with him in step with no martial skill (A1 Union); in canon this takes the hardest high-grade skill (ch.15). 3. The saber can go into his hand from day one, like every weapon soul (A5; ch.2, 8); the figure then moves with empty hands. 4. It comes out by itself at the edge of death and shields him (A4; Ch07). 5. A blow to it is a blow to him (ch.2). 6. Under pressure it does not blur at its edges (Ch08); this is the canon proof against a demon art. 7. Pills go into his body, never into its grade (O032); it is not the God of War Soul and never feeds like it (C025). |
+| **Its numbers** | Yellow seventh rank at the awakening, seven lights (day 0). **Yellow eighth rank since day 13, eight lights** (Ch04, O043). The figure is about twice his height and more. Canon measures: a Yellow fifth rank appears once in three years in Linshui (ch.1), a Yellow seventh rank once in fifty years (ch.8), and a Yellow tenth rank draws about three times as fast as a Yellow ninth rank (ch.161). Realm it has carried him to: Body Tempering 6 by day 19 (Ch07). |
+| **What it costs** | Moving with it out spends breath fast. After many pills come deep hunger, aching bones and heavy sleep (§5.8). Each release in front of others shows his grade, and since day 19 the whole of Linshui knows it. The seven-or-eight question (Ch08) stays a danger for life (S-09). |
+| **What triggers it** | He releases it at will. It comes out by itself at the edge of death (Ch04 the spear, Ch07 the poison at his heart). A grade rise needs both at once: a wall of his body and the edge of death, with everything drawn fully fused (§5, ADAPTATION_TALENT §2.4 point 5). |
+| **How it grows, and at what rate** | One rank at a time, only when what he has become outgrows its rank, and only through a cause on the page (O037). Before a rise its lights burn brighter. At the rise one more light comes up and the figure is taller and heavier (C079). What each rank gives is in `QIN_YAN_MASTER_DESIGN.md` 3.4: at the eighth, his saber sense reaches other men's blades (Ch05); at the ninth, the Guard at will; at the tenth, pressure on one man and clear eyes; at Mystic grade, the Second Self. No schedule; no ceiling. |
+| **How it joins his other gifts** | The Adaptation Talent keeps and raises it and reaches it through him. His physique is the body it is shaped from. His saber talent gives the forms it moves in. His fire affinity is the flame on the blade. His saber sense is the bridge: what he feels in the Scarlet Flame Saber he begins to feel in other blades. His own two-stroke saber skill (O048) is the cut it makes with him, and in the figure's hands it carries the scarlet flame a hair behind the steel (Ch07). |
+| **How the world reads it** | The ceremony crowd saw seven lights and called it once in fifty years. The Fang heard gossip and planned his death (Ch06). The arena saw eight lights and his own face (Ch07). Bai Heng called it a demon art; Xiao Qingxue pressed it with her eyes, judged it, and let him into the Xuanling Sect: "Martial Master is certain. Martial Sovereign is not out of his reach" (Ch08). Nobody knows the Talent behind the rise (O005). |
+
+
 ## 1. Identity
 
 | Attribute | Record | Label | Row |

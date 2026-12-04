@@ -542,6 +542,6 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-04 (Chapters 04–08)
 
 - **Read:** his message 68, "Continue".
-- **Done:** Chapters 04–08 rebuilt on the canon engine, in order; every chapter from 01 to 09 now stands on it.
-- **Owed to him:** the design files on CANON_ENGINE §4; his reading.
+- **Done:** Chapters 04–08 rebuilt on the canon engine, in order; every chapter from 01 to 09 now stands on it. The soul, Talent, techniques and relationships files open with Engine cards.
+- **Owed to him:** the in-body rewrite of those files under the cards; his reading.
 

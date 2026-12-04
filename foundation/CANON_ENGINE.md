@@ -98,7 +98,7 @@ His words stand (message 6): **playful, bold, ruthless when angered and pushed, 
 
 ## 4 · Designs in the engine
 
-Every design this project makes — the soul, the Talent, a technique, a relationship, an event — is written the way the canon writes the God of War Soul: **what it is; its rules; its numbers; what it costs; what triggers it; how it grows (and at what rate); how it combines with his other gifts (synergy); how the world reads it.** Clean headings, one place for each fact, no scattered guards. The rebuild of the existing design files on this pattern is owed after Chapter 09 (message 66 plan).
+Every design this project makes — the soul, the Talent, a technique, a relationship, an event — is written the way the canon writes the God of War Soul: **what it is; its rules; its numbers; what it costs; what triggers it; how it grows (and at what rate); how it combines with his other gifts (synergy); how the world reads it.** Clean headings, one place for each fact, no scattered guards. **Done message 68:** each design file (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `TECHNIQUES.md`, `RELATIONSHIPS.md`) opens with a `## E · Engine card` in exactly this order, as the one authoritative summary; the older sections below are its sources.
 
 ---
 
