@@ -4,7 +4,7 @@
 
 ```card
 STATUS: draft
-CANON BASE: novel ch.17–20 (read in full, QQ abook text saved in message 37, read message 45); manhua and donghua for this span not viewed (P-003)
+CANON BASE: novel ch.17–20 (read in full, QQ abook text saved in message 37, read message 45); manhua ch.25–32 and donghua 50:15–67:15 viewed in message 46 (C110, C111; D33; `canon/SCENE_COVERAGE_006.md`)
 EVIDENCE: I
 WITNESS: W-01
 STAGING: O043, O048, O049, O050, O051, D29, D30, D31, D32 (WORKING; BUTTERFLY_REGISTRY PB-12, PB-10, PB-11; TECHNIQUES Qin Yan's draw cut; MARTIAL_SOUL §5.5); U1, U3, U4, U7 short borrowed canon panels (novel ch.17–20, WRITING §6.3, STORY_LAWS L1)

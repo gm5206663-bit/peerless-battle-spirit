@@ -463,6 +463,28 @@
    "not_established": "Tie San's armour; the glowing pool in the arena's heart; the manhua's Fang wall and stand (V-039) stay",
    "identity_corroborated": true,
    "era_corroborated": true
+  },
+  {
+   "id": "V-045",
+   "subject": "The first test at the Fang arena, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/33.html",
+   "locator": "manhua ch33 p2–25; ch34 p16–28; ch35 p2–29; ch36 p2–29; ch37 p2–17",
+   "observed": "A wooden box marked 'lot' and folded paper slips with the formal numeral; Fang Li in a white fur mantle at the box; Qin Hai in a blue cloud-scroll robe; Qin Li with dark spiky hair, a white sleeveless robe with a dark green collar, dark wrappings on both forearms; Fang Rulong's red aura and red eyes; Fang Yu with brown hair tied up, a maroon vest over white; Fang Huo dark-haired in a maroon robe over white; Bai Heng with round spectacles in a white coat over green; a great purple hand of force over the arena; Xiao Qingxue's wave of blue water-light; her white outer robe over lilac.",
+   "not_established": "the fire fist Fang Rulong throws at the end of ch37 and the official who stops it (ch38 p2–3); the manhua's five names stand only where Qin Yan's place does not change them (D34)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-046",
+   "subject": "The first test, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 67:15–83:15 (episodes 9–11)",
+   "observed": "A gold gong hung from a red post, struck to open the bouts; the paved arena with banners and pink blossom trees; a red-roofed viewing pavilion; the stout referee in red over green with a black cap.",
+   "not_established": "the melee, the order of fights, the hooded elders turning in the first test, the woman in white and the man in blue as the elders",
+   "identity_corroborated": true,
+   "era_corroborated": true
   }
  ],
  "reviews": [
@@ -806,6 +828,24 @@
    "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
    "quote": "the plain cloth tie in his black hair",
    "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "The plain cloth tie in his black hair",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "Changkong's long purple hair hung loose down his back",
+   "ref": "V-008",
    "verdict": "met"
   }
  ]

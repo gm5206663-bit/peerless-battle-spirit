@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 06 -->
+<!-- SYNC: Chapter 07 -->
 
 ## Position
 
@@ -10,6 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_07_The_Top_Shelf.md — draft (message 48, "Okay next chapter"): eight titled scenes, Qin Yan home in five; novel ch.21–26 whole with the manhua ch.33–38 and donghua 67:00–83:15 looks: the lots, Qin Hai crushed, Qin Li crippled and carried off by Qin Yan and his father (D35), Qin Nan's bow and kills, Bai Heng's palm and Xiao Qingxue, the thunder cut; bout seventeen: cold-bone root on a false concession, the sixth level at the edge of death, his own cut lands, Fang Dahai spared and the bag shown (D34); Qin Yan in the five (D36). Unaccepted until his word.
 - Chapter_06_A_Cut_Without_a_Name.md — draft (message 45, "Next chapter"): eight titled scenes, Qin Yan home in four (62% of the words); novel ch.17–20 whole: Qin Hai and the runner, the Fang secret room, Qin Nan's eighth rank, fifth level and saber intent in two short panels; Qin Yan forbids the bow, the strap changes his draw and Elder Ying grades it middle grade with the name blank, he takes Changkong's palm on the rib to be written in as the thirtieth, stands behind the head at dawn, and is named by Fang Li at the Fang gate; no breakthrough, the drawing went to his wounds
 - Chapter_05_Wall_Grass.md — draft (message 44, "Next chapter"): seven titled scenes, Qin Yan home in four (62% of the words); novel ch.12–16 whole, Qin Nan's in three canon panels (Tie San and the five hundred, the doors, the duel and the wall-grass speech); Qin Hong tells the hall all of it; the Great Elder calls on Qin Yan to say the pills were his by right and he walks up the red carpet and refuses, facing the hall; the share set at twenty a month from next month (A5 paid); his saber sense knows Startling Thunder's line as the cut across Qin Yu's back (D26–D28; O046–O047)
 - Chapter_04_The_Drained_Pool.md — draft (message 43, "Next chapter"): eight titled scenes, Qin Yan home in five; novel ch.9–11 whole in three short Qin Nan panels (the spirit pool drawn dry, Fang Xue, the palm print); Qin Yan goes to Qin Hong's door, takes Changkong's answer (A3 paid), leads the steward up the stream bed, and at the drained pool reaches Body Tempering level five and a Yellow eighth rank martial soul at the edge of death; the joined cut lands; "Found by Qin Yan" in the gate book (D22–D25; O043–O045)
@@ -19,12 +20,14 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Current state
 
-- Location: the Qin compound and the Fang family, Linshui City (the Shou yard; the martial-skill pavilion; the Qin practice ground; the Fang gate and practice ground)
-- Time: dawn of day 19 (the Xuanling selection at the Fang family, before the lots)
-- Qin Nan realm: 5 (since day 18, three days and nights and five double-hours of pain; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19)
-- Qin Yan realm: 5 (full to the brim since day 18's night; no breakthrough, the drawing went to the wounds first); Prairie Fire Saber at small success; his own saber martial skill, middle grade, graded by Elder Ying on day 17 and unnamed (O048)
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
-- Wounds: Qin Yan's shoulder closed to new skin (day 17) and the rib knit, struck by Changkong on day 18 and holding, still aching; Qin Hong's right arm burned
+- Location: the Fang family, Linshui City (the Fang arena below the white jade platform)
+- Time: past noon of day 19 (the Xuanling selection at the Fang family; the first test over, the second about to begin)
+- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19); in the five
+- Qin Yan realm: 6 (since day 19, bout seventeen, at the edge of death under cold-bone root, after Bai Heng's pressure cracked the wall; settled at once); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), landed on Fang Dahai; in the five
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; not released at the selection yet; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
+- Wounds: Qin Yan's rib knit and aching, his left arm prickling where the powder lay; Qin Li crippled (the arm set and bound by Qin Yan and Qin Shou); Fang Dahai's right forearm opened; Qin Hong's right arm burned
+- message 48 answered ("Okay next chapter"): Chapter 07 "The Top Shelf" drafted from the novel, manhua and donghua together, unaccepted until his word
+- message 47 answered ("what this is useful"): the scratch folder work_tmp explained; nothing deleted
 - message 46 answered ("use everything possible manuha donghua and others All things"): donghua Season One viewed through episode 8 and manhua ch.11–32 page by page; twenty looks with sources folded into Chapters 01–06 (D33); every coverage file's donghua and manhua rows viewed; rule 63, gate 42; P-003 closed
 - message 45 answered ("Next chapter"; "check everything"): every chapter and design file checked by hand for message 38's manner and fixed where the gate cannot see; Chapter 06 "A Cut Without a Name" drafted, unaccepted until his word
 - message 44 answered ("Next chapter"): Chapter 05 "Wall-Grass" drafted, unaccepted until his word

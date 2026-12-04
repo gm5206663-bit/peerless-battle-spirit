@@ -12,7 +12,7 @@ Status: **viewed in message 46** (YouTube zbnNw5pRAn8, 0:00–10:45; `canon/DONG
 - Subtitles: — (language, official or community, cue count)
 - Recaps held: anibk.com/bk/10137 ep.1–19; Baidu Baike 63926505 (W-09), read 2026-12-03
 - Stills viewed: — (how many; how many frame-verified)
-- What was not reviewed, and why: the video, because no licensed viewing route is open in this sandbox; to be done when one is (P-003)
+- What was not reviewed, and why: at first the video, for want of a route (P-003); viewed in message 46 on the official YouTube upload (C110), P-003 closed
 
 ## Beats
 

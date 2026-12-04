@@ -1,0 +1,166 @@
+# Chapter 07 — The Top Shelf · workshop notes
+
+**Owns: the workshop record of `chapters/Chapter_07_The_Top_Shelf.md`: its card, its canon claims, its looks and its footer.** The chapter file holds the reader's text only (rule 50). The tools read both files as one chapter.
+
+```card
+STATUS: draft
+CANON BASE: novel ch.21–26 (read in full, QQ abook text saved and read in message 48); manhua ch.33–38 viewed page by page (C116); donghua zbnNw5pRAn8 67:15–83:15 viewed as frames (C117)
+EVIDENCE: I
+WITNESS: W-01
+STAGING: O052, O053, O054, D34, D35, D36, O043, O045, O048, O049, O050, O051 (WORKING; BUTTERFLY_REGISTRY §B; TECHNIQUES Qin Yan's draw cut; ADAPTATION_TALENT pressure law O042); U1, U3, U6 short borrowed canon panels (novel ch.21–25, WRITING §6.3, STORY_LAWS L1)
+OC PRESENT: yes (Qin Yan)
+QIN YAN DRIVES: want="There was only one reason to bring that jar to a contest where life and death were not counted." · against="The cold crept down from his neck into his chest." · choice="He moved the saber point." · deed="He tipped the blade."
+```
+
+## Canon span and how it was carried
+
+Novel ch.21 (Xiao Qingxue's gaze and Qin Nan bearing it; the elders gauged; Bai Heng's robe; Fang Li's introduction; Bai Heng's "your fortune"; the lots; Qin Nan's one against Qin Hai), ch.22 (saber intent crushes Qin Hai; Bai Heng on the fifth level and great success; Fang Li's Longhu luck; bout fourteen, Fang Rulong cripples Qin Li after five breaths), ch.23 (Qin Tian protests; "life and death are not counted"; the ants; Changkong begs pardon; the flattery; Xiao Qingxue's disgust and curiosity; Fang Rulong's jibe; Bai Heng's pressure), ch.24 (the bow and the apology; Changkong's courteous win; Fang Yu killed; "kill without mercy"), ch.25 (Bai Heng's palm; Xiao Qingxue's "enough"; the God of War Soul holds Qin Nan up; "finish early"), ch.26 (Fang Rulong's changed plan; Fang Huo, the fourth and fifth geniuses killed; the dare; nobody moves).
+
+**Time.** Day 19, from the lots in the morning to the five past noon. The second test (release your martial soul) opens Chapter 08.
+
+## Claims
+
+Each line: the unit (scene), the fact row, and the exact words in that scene that spend it. `claim_gate.py` ANCHOR checks the words stand in that scene.
+
+- U1 · fact=C112 · "One of them met her gaze and did not look away."
+- U1 · fact=C112 · "He wore a white robe with gold at the cuffs and three gold dragons across the chest"
+- U1 · fact=C112 · "That you could take part in this Xuanling disciple assessment is your fortune."
+- U1 · fact=C112 · "One fights sixty, and so on down. Whoever draws thirty is out at once."
+- U2 · fact=O052 · "Cold-bone root, dried and ground."
+- U2 · fact=O052 · "There was only one reason to bring that jar to a contest where life and death were not counted."
+- U2 · fact=C112 · "who had drawn last of all and was holding a slip that said One"
+- U3 · fact=C112 · "Qin Hai had a Yellow fourth rank martial soul and stood at the second level of Body Tempering."
+- U3 · fact=C112 · "Saber intent rose from him, cold, invisible"
+- U3 · fact=C113 · "So he's trash with a Yellow first rank martial soul."
+- U4 · fact=C113 · "He had a Yellow third rank martial soul and stood at the peak of the first level of Body Tempering."
+- U4 · fact=C113 · "said Fang Rulong, and struck."
+- U4 · fact=C113 · "First, life and death are not counted in this contest."
+- U4 · fact=C113 · "A little Qin family is an ant to me."
+- U4 · fact=O053 · "At the far end of the row Qin Shou did not bow. He came down the steps."
+- U4 · fact=O053 · "You were Qin when you conceded,"
+- U4 · fact=C114 · "For the trouble I've caused young master Fang Rulong, I apologise."
+- U4 · fact=O042 · "A hairline in a wall that had been whole that morning."
+- U5 · fact=O052 · "The sixth level of Body Tempering. It settled in him at once"
+- U5 · fact=O052 · "Sweat burst out of his skin on the left side, and the sweat was grey."
+- U5 · fact=O048 · "Two strokes and one line."
+- U5 · fact=O052 · "Life and death are not counted. Neither are the means."
+- U5 · fact=O052 · "He moved the saber point."
+- U6 · fact=C114 · "Changkong was courteous to him from the first move to the last"
+- U6 · fact=C114 · "Every Fang disciple I meet from now on, I kill without mercy."
+- U6 · fact=C114 · "Bai Heng. Have you had enough?"
+- U6 · fact=C114 · "Inside him the God of War Soul held him upright"
+- U7 · fact=C115 · "Qin Nan against Fang Huo."
+- U7 · fact=O054 · "Tell them there are two of us."
+- U7 · fact=C115 · "and he could not lift them half a step"
+- U8 · fact=O054 · "Qin Nan of the Qin. Fang Rulong of the Fang. Qin Changkong of the Qin. Qin Yan of the Qin. Qin Xianglin of the Qin."
+- U8 · fact=O050 · "You said you'd hit it again."
+
+## Looks
+
+Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
+
+- "Her long purple dress fitted close at the waist, and in the morning sun its cloth gave off a faint glow against her white skin." · novel ch.21 text (a purple long dress glowing in the sun, white skin)
+- "He wore a white robe with gold at the cuffs and three gold dragons across the chest" · novel ch.21 text (a white robe, gold at the cuffs, three gold dragons)
+- "his face flushed with excitement" · novel ch.21 text (Fang Li flushed, excited)
+- "a plain wooden box with the word Lot written on its side" · V-045 (manhua ch33 p2)
+- "Changkong's long purple hair hung loose down his back" · V-008
+- "broad and heavy-handed, with the settled aura of the fourth level of Body Tempering" · foundation/CAST.md (Fang Dahai, manhua ch34 p16 name; O052)
+- "the one with the red cloth tied over its mouth" · foundation/CAST.md §9.2 (Lin Su's medicine house); O052
+- "Qin Shou stood at the far end in his grey robe" · foundation/OC.md; foundation/CAST.md §9.1
+- "His black hair was tied up high with the small silver crown piece" · V-016
+- "in his blue robe patterned all over with cloud scrolls, his wavy light-brown hair stirring in the wind" · V-034 (manhua ch24 p11; ch33 p14)
+- "his face had gone the colour of old paste" · reaction
+- "Beside the arena a Fang servant struck the gold gong that hung from a red post" · V-046 (donghua zbnNw5pRAn8 67:30)
+- "He had spiky purple hair and red eyes, and wore a white robe with a red collar and a red-and-black sash." · V-035 (manhua ch25 p1; ch34 p13)
+- "square-faced and ordinary, with dark spiky hair, a white sleeveless robe with a dark green collar, and dark wrappings on both forearms" · V-045 (manhua ch34 p20); foundation/CAST.md §9.14
+- "A red aura rose round him, hot enough to stir the air." · V-045 (manhua ch34 p21)
+- "blood at his mouth" · V-045 (manhua ch34 p28)
+- "Behind his round spectacles his eyes came down to the Qin seats." · V-039 (manhua ch31 p24)
+- "Beside him his father's face went grey" · reaction
+- "The plain cloth tie in his black hair" · V-017
+- "a plain, heavy knife with a blade as long as a hand" · foundation/CAST.md (Fang Dahai); O052
+- "the sweat was grey" · foundation/ADAPTATION_TALENT.md (the pressure law, O042); O052 (the powder driven out)
+- "with brown hair tied up and a maroon vest over a white robe" · V-045 (manhua ch35 p26)
+- "purple light gathered round him" · V-045 (manhua ch36 p8)
+- "A great hand of purple force came down out of the air over the arena" · V-045 (manhua ch36 p15)
+- "a wave of blue water-light swept out across the arena" · V-045 (manhua ch36 p18–19)
+- "Bai Heng's spectacles flashed" · V-045 (manhua ch36 p14)
+- "dark-haired, in a maroon robe over white, and his face was grey with fear" · V-045 (manhua ch37 p9)
+- "a bald youth in white" · V-045 (manhua ch38 p7)
+- "She sat on the white jade platform above the Fang arena" · novel ch.21 text (she sits on the white jade high platform)
+- "Below her the two families of Linshui City were filing in" · novel ch.21 text (the Qin enter and sit facing the Fang)
+- "A young man in black among the Qin" · V-016 (Qin Nan's long black robe)
+- "The young man in black went last and slowest" · novel ch.21 text (Qin Nan unhurried at the back draws a lot)
+- "a thin, cold, bitter smell" · foundation/CAST.md §9.2 (Lin Su's house smells of medicine); O052
+- "The slips were folded small." · V-045 (manhua ch33 p5)
+- "The big Fang." · foundation/CAST.md (Fang Dahai)
+- "Qin Lu was among them, smooth and smiling." · foundation/CAST.md §9.5 (Qin Lu sleek)
+- "had opened his lot and gone pale" · novel ch.21 text (Qin Hai's face ugly to the extreme)
+- "what talent could a place as small as Linshui" · novel ch.21 text (Bai Heng's thought on little Linshui)
+- "His face went from white to grey." · reaction
+- "and most of the bouts were over in a few exchanges" · novel ch.22 text (the bouts go on)
+- "He stood up from the head of the Fang seats, a head taller" · novel ch.20 text (Fang Rulong very tall); novel ch.23 text (Fang Rulong at the head of the Fang disciples)
+- "Qin Li's face went white." · reaction
+- "Something cracked, loud enough" · V-045 (manhua ch34 p28)
+- "across the grey stone to where Qin Li lay" · V-045 (manhua ch35 p2)
+- "Qin Tian's voice cracked across the arena" · novel ch.23 text (Qin Tian stands up in anger)
+- "Changkong had stood up, white with anger" · novel ch.23 text (Changkong angry, then pale)
+- "He came across the stone in his grey robe" · foundation/CAST.md §9.1
+- "The Fang disciples were red-faced and laughing." · novel ch.24 text (the Fang flushed with delight)
+- "Fang Dahai came in fast for a big man." · foundation/CAST.md (Fang Dahai)
+- "in a pale, bitter cloud" · foundation/CAST.md (Fang Dahai); O052
+- "sitting at the kitchen table with the red-clothed jar" · foundation/CAST.md §9.2
+- "a thin whistle on the left side" · foundation/CAST.md §9.2 (Lin Su on what the root does); O052
+- "The wall to the sixth level split from top to bottom" · foundation/ADAPTATION_TALENT.md (the pressure law, O042); O052
+- "slit it open from cuff to elbow" · foundation/CAST.md (Fang Dahai); O052
+- "held it up, high, toward the white jade platform" · novel ch.20 text (the white jade platform)
+- "a thin grey dust spread" · foundation/CAST.md (Fang Dahai); O052
+- "the grey sweat drying on the left side" · foundation/ADAPTATION_TALENT.md; O052
+- "a crack of startling thunder, a cold gleam, and a spray of red" · novel ch.26 text (the thunder, a cold gleam, Fang Huo torn apart)
+- "a thin youth with a Yellow third rank martial soul" · foundation/BUTTERFLY_REGISTRY.md (Two of us, D36); O054
+- "The thin youth stayed where he was" · foundation/BUTTERFLY_REGISTRY.md (Two of us, D36); O054
+- "Fang Rulong's eyes were red." · novel ch.26 text (Fang Rulong's eyes blood-red)
+- "The grey dust had been swept off the stone" · foundation/CAST.md (Fang Dahai); O052
+
+## Design notes (why each new thing happens)
+
+- **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The span is Qin Nan's first test: the crushed Qin Hai, the bow, Fang Yu, "kill without mercy", Xiao Qingxue's stop, four Fang geniuses, the dare. Every one of those stays his, whole, in two short canon panels (U3, U6) and in Qin Yan's units where Qin Yan is sitting beside him. Qin Yan drives the rest. He wants one thing: to reach the second test, where a Yellow eighth rank martial soul will stand before the Xuanling Sect. People act on him (the Fang poison, the rigged-looking lot, Bai Heng's pressure, Bai Heng's ruling). He chooses (to keep silent at the box and keep upwind; to walk out to Qin Li; to spare Fang Dahai and show the bag; to send the thin Fang disciple home). His deeds change things: the arena has seen the Fang pill house's powder; Qin Li owes him and his father; the five has his name in it.
+- **The top shelf (D34; O052; Lin Su on the board).** O051 left the Fang meaning him not to walk out of the arena. The Fang cannot beat a fifth level with their geniuses (canon's are at the second level), so the means is the Fang pill house (D19). Qin Yan grew up in a house that smells of medicine (O017), so he smells it first. Cold-bone root is a bone-setter's numbing powder: his mother's house uses it to set bones, which is why he knows exactly what a spoonful does.
+- **The sixth level, and why here (O042; message 42).** He has been full to the brim since day 18 (O049). Bai Heng's Innate-peak pressure presses the whole arena (canon ch.23–24) and cracks the wall; the poison at the heart breaks it, at the edge of death, as level five broke under Qin Hong's spear (O045). The heat of the breakthrough drives the powder out as grey sweat: the body answers what presses it (O039, O041). It settles at once, as every level has (O034). This puts him above Qin Nan's fifth level in plain sight; Qin Nan's secret (the eighth rank) is still the larger thing.
+- **The cut lands, and keeps no name (D29; PB-12).** His own draw cut (down, then rising, O048) lands in a real fight for the second time, on a man who saw it start. The name waits for Qin Nan or Changkong (PB-12): Fang Dahai had never seen it before today, so "Half-Cut Yan" is not yet dead in the Qin family's mouth.
+- **Mercy, against the canon's rule (D34, D36).** Fang Rulong's and Qin Nan's rule is that trash has no right to concede. Qin Yan spares a man who tried to kill him, and the thin Fang disciple who concedes on the steps. It is not softness: he knows a live man with an opened arm and an empty sleeve is worse for the Fang than a body (said on the page). It also sets the two Qin side by side before Xiao Qingxue: one kills, one does not ("Tell them there are two of us").
+- **Qin Shou crosses the arena (D35; W-FATHER-BOW).** In canon every elder and steward bows to Bai Heng after Qin Li is crippled. Qin Shou stopped bowing in Ch06; here he walks out in front of all of them and kneels by Qin Li beside his son. Qin Li's canon loyalty speech (ch.29) gains a second cause; its own cause (his conscience) stands.
+- **Xiao Qingxue (U1; the E11 WARN).** She opens the chapter on the canon's first beat (her gaze), so the chapter does not open on Qin Yan (rule 49). She overhears Fang Li tell Bai Heng about a Yellow eighth rank martial soul among the Qin; Bai Heng calls it gossip. She notices Qin Yan only after bout seventeen; her canon interest in Qin Nan is unchanged.
+- **The five (D36; C108; manhua ch.38).** The novel gives five to the second test and two other Qin entrants with Yellow fourth rank martial souls (ch.30); the manhua names them Qin Xianglin and Qin Dalong. Qin Yan beats Qin Dalong in his last bout and takes that place. Chapter 08 must carry one other Qin entrant with a Yellow fourth rank martial soul, not two.
+- **What Qin Yan does not get.** No soul shown, no saber intent, no name for the cut, no word from the Xuanling elders, no knowledge of Fang Rulong's hidden sixth rank or Qin Nan's eighth. The Fang still mean him dead.
+- **Looks.** Xiao Qingxue's dress and Bai Heng's robe are the novel's (ch.21). Qin Li, Fang Yu, Fang Huo, the purple hand and the water-light are the manhua's (V-045). The gong is the donghua's (V-046). The manhua's fire fist at the dare and the donghua's melee are not followed.
+
+## Footer
+### State
+- Location: the Fang family, Linshui City (the Fang arena below the white jade platform)
+- Time: past noon of day 19 (the Xuanling selection at the Fang family; the first test over, the second about to begin)
+- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19); in the five
+- Qin Yan realm: 6 (since day 19, bout seventeen, at the edge of death under cold-bone root, after Bai Heng's pressure cracked the wall; settled at once); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), landed on Fang Dahai; in the five
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; not released at the selection yet; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
+- Wounds: Qin Yan's rib knit and aching, his left arm prickling where the powder lay; Qin Li crippled (the arm set and bound by Qin Yan and Qin Shou); Fang Dahai's right forearm opened; Qin Hong's right arm burned
+### Butterflies shown
+- B33 the Fang's intent (O051) and the Fang pill house (D19) -> cold-bone root thrown on a false concession; the sixth level at the edge of death; Fang Dahai spared, the bag shown to the platform [D34]
+- B34 Qin Shou's ended bow (W-FATHER-BOW) and Qin Li crippled -> father and son kneel on the arena and carry Qin Li to the bench while the elders flatter [D35]
+- B35 the thirtieth name (D30) and the sixth level -> Qin Yan in the five in Qin Dalong's place; the thin Fang disciple sent home; Changkong's debt moved to the second test [D36]
+### Wires
+SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: W-SABER-HAND
+### Panels
+- U1 Xiao Qingxue — canon: novel ch.21 / C112
+- U2 Qin Yan — home | AU: D34 / O052
+- U3 Qin Nan — canon: novel ch.21–22 / C112, C113
+- U4 Qin Yan — home | AU: D35 / O053, C113
+- U5 Qin Yan — home | AU: D34 / O052
+- U6 Qin Nan — canon: novel ch.24–25 / C114
+- U7 Qin Yan — home | AU: D36 / C115, O054
+- U8 Qin Yan — home | AU: D36 / O054
+### Discoveries
+- O052 the Fang poison: KNOWN by the whole arena since bout seventeen (the bag shown); the Fang pill house named in public; Bai Heng ruled the means uncounted
+- O052 Qin Yan's sixth level: KNOWN by the whole arena (Qin Nan, Xiao Qingxue and Bai Heng saw it come)
+- O051 the Fang's intent: Qin Yan knows it now from the powder; Fang Li's words to Bai Heng were overheard by Xiao Qingxue alone
+- Qin Nan's Yellow eighth rank martial soul: Qin Nan alone (canon); Qin Yan still holds the cut across Qin Yu's back to himself (S-09)
+SPECTATOR TEST: PASS

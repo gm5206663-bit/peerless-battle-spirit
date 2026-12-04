@@ -2,7 +2,7 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 06 -->
+<!-- SYNC: Chapter 07 -->
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 
@@ -10,9 +10,9 @@ Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank fo
 
 ---
 
-## 0 · Current stations (end of fic chapter 06: dawn of day 19)
+## 0 · Current stations (end of fic chapter 07: past noon of day 19)
 
-Chapters 01 to 06 are drafted. These are the numbers true at the last page of Chapter 06. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
+Chapters 01 to 07 are drafted. These are the numbers true at the last page of Chapter 07. They move only when a chapter footer moves them (`tools/state.py` reads the footers; this block must agree with it). A number that has not moved for **8 chapters** is checked against canon before the next chapter; a deliberate plateau is written in §4 so nobody "fixes" it.
 
 | Who | Soul | Realm | Pills a month | Row |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Chapters 01 to 06 are drafted. These are the numbers true at the last page of Ch
 | Qin Xiao | Green Flame Sword Yellow third rank | Body Tempering level one by the spirit pool; **dead** there, one Collapsing Fist (ch.8, C096) | 1 | C030, C046, C047, C096 |
 | Qin Yu | Frost Bow Yellow fourth rank | Body Tempering level two by the spirit pool; **dead** there (ch.8, C096) | 3 (ch.4, C076) | C030, C049, C076, C096 |
 | Qin Tian | not stated in ch.1–60, 165–200, 228–240 | Innate, the only one; Innate level five by ch.189 | 15, given up for good on day 4 for the 500 (C028, C094) | C027, C028, C070 |
-| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court; **Yellow eighth rank** since day 13 (O043) | **Body Tempering level five** on day 13 (O044), full to the brim by day 18's night, the drawing gone to his wounds first (O049); level four before dawn of day 5 (level one on the altar, O028; level two before dawn of day 1; level three by its midnight; level four on the jar's twelve); the best foundation at every level (O033) | the Second Elder's 3 (night of day 0); the head's 20 on day 1 (D05); his father's 12 saved pills on day 4's night (D13); the Great Elder's 10 a month refused (D12); his share set at the family meeting on day 14: twenty a month from next month (A5, D27, O046); the jar's two left untouched (Ch06) | O009, O024, O028, O032, O033, O034, D02, D04, D05, D08, D12, D13 |
+| Qin Yan (AU) | True Self Martial Spirit Yellow seventh rank, read in the altar court; **Yellow eighth rank** since day 13 (O043) | **Body Tempering level six** on day 19, bout seventeen, at the edge of death under cold-bone root (O052); level five on day 13 (O044), full to the brim by day 18's night, the drawing gone to his wounds first (O049); level four before dawn of day 5 (level one on the altar, O028; level two before dawn of day 1; level three by its midnight; level four on the jar's twelve); the best foundation at every level (O033) | the Second Elder's 3 (night of day 0); the head's 20 on day 1 (D05); his father's 12 saved pills on day 4's night (D13); the Great Elder's 10 a month refused (D12); his share set at the family meeting on day 14: twenty a month from next month (A5, D27, O046); the jar's two left untouched (Ch06) | O009, O024, O028, O032, O033, O034, D02, D04, D05, D08, D12, D13 |
 | Qin Shi (AU) | Iron Hammer Yellow third rank | none | none yet | O019 |
 | Qin Wan (AU) | Ink Brush ink Yellow second rank | none | none yet | O019 |
 

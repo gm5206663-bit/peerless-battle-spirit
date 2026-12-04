@@ -56,7 +56,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 **Why it matters:** he named the donghua. The novel runs about 6.43 million characters past where the donghua is (C001), and the two will differ (the town's spelling already does: C004 vs W-05).
 **Sara suggests (WORKING):** *the donghua decides what happens inside its span and how it looks. The novel fills what the donghua hasn't reached, and explains motive and mechanism where the donghua is silent. Every disagreement found is recorded and ruled, never averaged.* Reason: he asked for the donghua, and the Senior Brother project ran "donghua core" with the novel credited separately. ATG ran the reverse because he asked for the novel there.
 **Waiting on it:** `CANON.md` §3 and §5, `canon/RESEARCH.md` reading plan, every SCENE_COVERAGE file.
-**★ Sara's pick (message 5 pass):** keep the WORKING line above. For the OC this matters early: the ceremony scene is staged from the novel's Ch.1 (read), until the donghua episode is viewed (P-003). Any difference is ruled, never averaged.
+**★ Sara's pick (message 5 pass):** keep the WORKING line above. For the OC this matters early: the ceremony scene is staged from the novel's Ch.1 (read), and checked against the donghua episode once viewed (message 46, C110; P-003 closed). Any difference is ruled, never averaged.
 
 ### OPEN-03 — Calendar [RESOLVED 2026-12-03]
 

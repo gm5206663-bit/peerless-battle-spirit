@@ -2,7 +2,7 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 06 -->
+<!-- SYNC: Chapter 07 -->
 
 Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
 
@@ -43,6 +43,7 @@ Ages are the novel's (W-01). The ceremony is at sixteen (O003; the contest with 
 | ~day 15 ("half a month" after the awakening, ch.14; drafted as day 14, Ch05) | the monthly meeting: Changkong announced chosen in advance for Xuanling, the sect due in five days (C060); the impeachment motion; Qin Nan breaks the door at Body Tempering level four and breaks Changkong with one cut; Tie San's resentment, then his apology (ch.12–18). Qin Tian's tenure: five years by his word, ten-odd by the narration, never averaged (C057) | C027, C028, C034, C057, C060 |
 | ~day 15–18 (drafted as days 14–18, Ch06) | three days and nights of cultivation; the soul reads Yellow eighth rank; Body Tempering level five; Tie San's notes, saber intent (ch.19–20). Bai Heng in fact comes in three days, not five, which only the Fang know (C060) | C060 |
 | ~day 18 (drafted as day 19, Ch06 end and after) | the selection at the Fang compound, thirty a side, lots, no rule against killing (C065); Qin Hai forfeits (C061); Qin Li crippled (C066); the Fang geniuses killed; Changkong kneels (C067); every elder and steward defects (C068); eight lights; the verdict and exile (C069) | C036, C061, C065–C069 |
+| Day 19 (Ch07, draft) | the first test, morning to past noon (ch.21–26, C112–C115): the lots; Qin Hai crushed; Qin Li crippled, carried off by Qin Yan and Qin Shou (D35); Qin Nan kills Fang Yu, Bai Heng's palm, Xiao Qingxue; bout seventeen, cold-bone root, Qin Yan at level six (D34); the thunder cut; the five (D36) | C112–C115, O052–O054 |
 | ~day 19 | Qin Nan leaves for the sect with Xiao Qingxue and Bai Heng (ch.33) | C036 |
 | + three months | Qin Nan returns at Innate level six; the Qin have swallowed the Fang; Qin Cheng (C070) | C070 |
 

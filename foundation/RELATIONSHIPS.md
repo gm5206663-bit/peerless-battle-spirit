@@ -2,7 +2,7 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 06 -->
+<!-- SYNC: Chapter 07 -->
 
 ## Ledger
 
@@ -22,6 +22,9 @@
 | Qin Shou | Qin Yan | the jar (Ch03): gives the twelve saved pills on day 4's night, with his father's death at the fourth level; goes back to his own room and shuts the door. Ch06: means to bow to Qin Lu again; Qin Yan forbids it ("No more bowing"); offers the jar's two for the selection and is refused ("Ten to go"); at the gate on day 19 he nods to Qin Lu and does not bow | WORKING (D13) | the meeting; his fear of each level | D13 |
 | Elder Ying | Qin Yan | lets him onto floor two on day 1, surprised aloud at a second level the day after awakening. Ch06 (day 17): keeps his promise; tries the cut on the ironwood post and writes it in the pavilion book as a middle-grade saber martial skill of his own making, the name left blank; "Wounds teach. Most boys don't listen" | WORKING (D09) | his learning of Prairie Fire Saber | D09, D29 |
 | Fang Li, Fang Rulong | Qin Yan | Ch06: know his name from the gate gossip and their own pill house; Fang Li: "If the gossip is true, he does not walk out of the arena"; names him at the gate; Rulong's eyes rest on him longest | WORKING (D31, O051) | the selection | D31 |
+| Qin Li | Qin Yan | Ch07 (day 19): crippled by Fang Rulong; Qin Yan and his father kneel on the arena while the elders flatter Bai Heng, set the arm and carry him to the bench: "You were Qin when you conceded" (D35, O053) |
+| Fang Dahai | Qin Yan | Ch07: bout seventeen; cold-bone root thrown on a false concession; his knife taken by Qin Yan's own cut, his sleeve slit and the bag shown to the platform; spared (D34, O052) |
+| Qin Changkong | Qin Yan (Ch07) | both in the five; "In the second test": the palm owed from day 18 moved on (D36) |
 | Tie San | Qin Nan | guarded him in secret; resents him after the awakening | CANON | the boy's rise | C034 |
 | Qin Xiao, Qin Yu | Qin Nan | contempt for the fallen genius; the smashed gate, the pavilion, the spirit pool | CANON | each defeat | C030 |
 | Fourth Elder Qin Yi | Qin Nan | on the head's side; passes him the map (donghua) | CANON | the crisis | C027 |

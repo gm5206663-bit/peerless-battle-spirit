@@ -3,7 +3,7 @@
 **Owns: what the donghua actually shows, viewed frame by frame, with timestamps.** Text only (rule 36): no images live in the project. Viewed 2026-12-03/04 (message 46), from contact sheets cut at one frame every 15 seconds, deleted after viewing (rule 10). English subtitles are burned into the video; quotes below are those subtitles, cut short. No Chinese characters (rule 55).
 
 - **Source:** YouTube, iQIYI Anime Asia channel, "Peerless Battle Spirit (Super heroic Spirit)" full Season One, video id `zbnNw5pRAn8` (about 20 hours 13 minutes in all, many episodes).
-- **Viewed so far:** 0:00–50:15 (episodes 1–6 opening). The rest of the season is not yet viewed; it lies beyond the arc being written (Ch01–07 sit inside novel ch.1–21).
+- **Viewed so far:** 0:00–83:15 (episodes 1–11; 50:15–67:15 in message 46, 67:15–83:15 in message 48). Earlier note: 0:00–50:15 (episodes 1–6 opening). The rest of the season is not yet viewed; it lies beyond the arc being written (Ch01–07 sit inside novel ch.1–21).
 - **Use:** the donghua is a visual and staging source only. The novel stays the law for order, words and facts; where the donghua changes things (below), the chapters follow the novel and may borrow only looks and staging.
 
 ## Episode 1 (0:00–about 10:45)
@@ -57,6 +57,18 @@
 - 63:45–64:45 a round paved arena ringed with stone and a pale-blue glowing pool at its heart, banners on poles, pink blossom trees and misted peaks round it; Changkong (white over dark, purple-gold edging): "we're family."
 - 65:00–67:15 the Fang side: a young man in a grey fur mantle over black ("The Qin family needs only me"); a youth in an orange robe with gold light ("you still showed your abilities"); a bearded man in a great white fur mantle over a dark robe at the head of the Fang (the donghua's Fang Li by his look; the manhua agrees, V-035); the Qin party among the crowd with Xiao Qin in white.
 - Borrowed: the banners on poles and the pink blossom trees round the arena; the misted peaks; Tie San's tied grey hair with the white streak (agrees with the manhua, V-028). Not followed: Tie San's armour; the orange-robed youth's order of fights; the glowing pool in the arena.
+
+## Episodes 9–11 (67:15–83:15, viewed message 48 from a third download, cut 67:00–84:00)
+- 67:30 a gold gong hung from a red post is struck: the bouts begin. 67:45 a girl in white on stone steps under a pink blossom tree: "He's the one who brought people to the Qin family…"
+- 68:00–68:45 the fights: a gauntleted hand on a short sword ("sever your arm"); youths in green-and-black on the paved ground ("Such a sharp blade!"; "accidents are inevitable in duels"); a melee on the grey paving seen from above.
+- 69:00–69:45 a youth in white and grey; a purple-and-gold crest of light round a gold helm; a red-roofed viewing pavilion with two figures; the crowd round the arena with banners.
+- 70:00 the donghua's Qin Tian (purple robe, gold crane): "Don't act rashly out of anger anymore." 70:15 a man in blue and a woman in a pale white-and-blue dress by a red railing with gold posts: "upholds justice." 70:30–70:45 purple force; a youth flung across the stone.
+- 71:00–73:15 "Fang Rulong" called; the stout referee in red over green with a black cap; Changkong (black robe, purple scarf, white fur): "let's see how you embarrass yourself"; purple force against blue light.
+- 73:45–75:30 the donghua's Fang Li in white fur; a youth in a cream-and-orange robe in fire (the donghua's Fang Rulong by the subtitles: "is the first genius in Linshui", "Listen carefully"); Xiao Qin in lilac beside the armoured Tie San; the woman in white beside the man in blue in the red pavilion. 75:45–76:15 Changkong and the orange-robed youth fight.
+- 76:30–80:00 the orange-hooded elders turn ("are already different"; "I surrender too"; "You are afraid of death"); a Qin youth on the stone: "Fight for the Qin family!"; a bearded man: "I want to fight for the Qin family"; the Great Elder points.
+- 80:15–82:00 the woman in white in the red pavilion: "Don't bother"; a sword point on the stone; the referee by the gong: "Don't overestimate yourself."
+- 82:15 an episode title card (episode twelve). 82:30–83:15 "Everyone knows his martial spirit is a broken sword"; a figure in a ring of gold-red light (the second test begins).
+- Borrowed for Chapter 07: the gold gong on a red post struck to open the bouts. Not followed: the melee, the order of fights, Changkong against the orange-robed youth, the hooded elders turning during the first test (the novel puts the defection in ch.28, after the souls), the man in blue as the donghua's elder (the manhua's Bai Heng, V-039, stays), the woman in white (the novel's purple dress and the manhua's Xiao Qingxue stay).
 
 ## Where the donghua departs from the novel (do not follow these in prose)
 - The souls are named differently ("War God Soul", "Grade Seven"); the prose keeps the novel's God of War Soul and "a Yellow seventh rank martial soul" (rule 58).

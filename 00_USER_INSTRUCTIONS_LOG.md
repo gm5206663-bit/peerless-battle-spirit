@@ -458,7 +458,7 @@ Note everything,do everything i said to this point from start to yet that you no
 
 ## 2026-12-03 — message 30 (verbatim)
 
-"Don't use Chinese word's like this 入门/小成/大成/圆满/入微:,i don't know to read or understood 
+"Don't use Chinese word's like this rumen/xiaocheng/dacheng/yuanman/ruwei [the five Chinese terms written here in Latin letters, rule 55]:,i don't know to read or understood 
 
 I want you to translate them all into English"
 
@@ -715,3 +715,23 @@ One more thing his every level is best' foundation it could be not normal becaus
 63. **Every source, every chapter.** Each chapter's coverage carries the novel, the manhua and the donghua for its span, each viewed or read, and its looks cite them. "Not available" is never written while a route exists; a missing route is searched for before drafting (M-36, gate 42).
 
 **Re-check of messages 1–45 (owed after this message):** his reading of Chapters 01–06 (only he can accept them); P-008 (the rest of the Drive read list); manhua ch.6 pages 1–27; O-rows for Qin Shou's post, Qin Lu and Qin Hong (carried).
+
+## 2026-12-03 — message 47 (verbatim)
+
+> So continuework_tmp, what this is useful
+> What is this for
+
+**Sara's reading:** a question about the scratch folder `work_tmp`.
+
+**Done:** answered: it holds the novel text pulled for reading (ch.1–30) and other scratch, kept outside the sealed project; nothing deleted, tidying offered and left to his word.
+
+## 2026-12-03 — message 48 (verbatim)
+
+> Okay next chapter
+
+**Sara's reading:** draft Chapter 07 through the HANDOFF §3 pipeline, novel ch.21–26, using the novel, manhua and donghua together (rule 63), with Qin Yan driving (rule 59); decide the design myself (message 39).
+
+**Done:** novel ch.21–30 read; manhua ch.33–38 viewed page by page (`canon/MANHUA_COVERAGE_CH33-38.md`); donghua 67:00–83:15 viewed as frames. Chapter 07 "The Top Shelf" drafted, unaccepted until his word: Qin Yan smells cold-bone root at the lots, carries the crippled Qin Li off the arena with his father, breaks to the sixth level at the edge of death when Fang Dahai throws the powder, lands his own cut, spares him and shows the bag to the platform, and stands in the five. C112–C117, O052–O054, D34–D36, V-045, V-046. All twenty-three layers 0 FAIL.
+
+**Rules drawn:** none new (rule 64 still free).
+

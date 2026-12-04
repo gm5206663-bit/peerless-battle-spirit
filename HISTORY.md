@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-03 — Chapter 07 "The Top Shelf" drafted from every source (Sara; message 48)
+
+**Why:** his words: "Okay next chapter".
+**Sources:** novel ch.21–26 read in full (C112–C115); manhua ch.33–38 viewed page by page (C116, V-045, `canon/MANHUA_COVERAGE_CH33-38.md`); donghua 67:00–83:15 viewed as frames (C117, V-046). Events follow the novel; looks from the manhua and donghua (D33). Not followed: the manhua's fire fist, the donghua's melee and hooded elders.
+**Plan (decided, not asked; message 39):** Qin Yan drives. The Fang mean him dead (O051) and their pill house sells cold-bone root (D19), so Fang Dahai throws it on a false concession; at the edge of death, the wall cracked by Bai Heng's pressure, he breaks to the sixth level (O042, O052). His father's ended bow puts them both on the arena for Qin Li (O053). He takes Qin Dalong's place in the five (O054).
+**Done:** `chapters/Chapter_07_The_Top_Shelf.md` and its notes; `canon/SCENE_COVERAGE_007.md`; C112–C117 and O052–O054; D34–D36 in the ledger and §B; V-045, V-046; CAST rows for Qin Dalong, Qin Xianglin, Qin Tiezhu, Fang Dahai, Fang Yu, Fang Huo.
+
 ## 2026-12-03 — Every source for every chapter: the donghua and manhua viewed, Chapters 01–06 re-described (Sara; message 46, M-36)
 
 **Why:** his words: "But i said you to use everything possible manuha donghua and others All things / I said many things check them".
