@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-04 — Workshop cleaned; backups archived (Sara; message 64)
+
+**Asked:** "Clean up, delete all back up from your workshop if they are in drive and GitHub,if you are not in drive and GitHub then upload there and delete them".
+
+**Done:** 562 files of backups, scratch and downloaded study material in work_tmp packed into ten archives; none was fully on both Drive and GitHub, so all went to Drive ("Workshop backups (2026-12-04)") and to a new private GitHub repo (peerless-battle-spirit-backups), each verified by checksum; then work_tmp, caches and __pycache__ deleted. CANON.md points old `work_tmp/...` citations at the archive.
+
+**Why:** his rule (message 4) keeps archives on Drive, never in the workshop; the public repo must not carry Sara/ or the downloaded manhua and donghua, so the GitHub copy is private.
+
+---
+
 ## 2026-12-04 — "She said my name first" removed (Sara; message 63, M-44)
 
 **Asked:** "How can she even said She said my name first." Qin Nan:"

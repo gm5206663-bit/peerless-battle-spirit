@@ -911,3 +911,15 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** the exchange "She said my name first." / Qin Nan: "Heh." cannot happen: the two boys stand across the arena from each other, the line claims a first that Xiao Qingxue had just refused to give, and Qin Nan's "Heh" is a reused canon reply.
 
 **Done:** M-44; the exchange replaced: Qin Yan calls across the arena, "Don't trouble the elder. We'll settle it ourselves."; Qin Nan looks back over his shoulder.
+
+## Message 64 (2026-12-04)
+
+> Clean up, delete all back up from your workshop if they are in drive and GitHub,if you are not in drive and GitHub then upload there and delete them
+
+**Read as:** empty the workshop of every backup and scratch copy; for each, first make sure it is on Drive and on GitHub, uploading it if not, and only then delete it.
+
+**Done:**
+- Found in the workshop: five whole-project tarballs (pre_msg30, 38, 39, 40, 41), two project copies (b40, pre_ch04_sync), one-off scripts and fixes, the novel text, manhua pages and donghua frames with an 84:00 clip (562 files, 52 MB in work_tmp), plus a pip cache and __pycache__ folders.
+- Checked against GitHub history: three snapshots matched a commit exactly, four did not, and none of the Sara/ files are on GitHub (public repo). Checked Drive: none there.
+- Uploaded all of it, as ten archives and a checksum list, to Drive ("Workshop backups (2026-12-04)" in the project folder) and to a new **private** GitHub repo `peerless-battle-spirit-backups` (the public repo never carries Sara/ or downloaded manhua and donghua). Verified both: 10/10 md5 on Drive, 10/10 sha256 from a fresh GitHub clone.
+- Deleted work_tmp, the pip cache and the __pycache__ folders, and stopped a stray download left running. The workshop is now PBS_FanFic only.

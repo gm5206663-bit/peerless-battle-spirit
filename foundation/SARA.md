@@ -520,3 +520,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 63: "How can she even said She said my name first." Qin Nan:"
 - **Done:** removed the quip I wrote in the message 62 fix without reading it in its scene; Qin Yan now answers the arena's question himself, out loud, across the stone; M-44.
 - **Owed to him:** his reading and acceptance of Chapters 01–09.
+
+### 2026-12-04 (the clean-up)
+
+- **Read:** his message 64: clean the workshop of backups, making sure each is on Drive and GitHub first.
+- **Done:** five tarballs, two project copies, scratch scripts and the downloaded novel, manhua and donghua material had piled up in work_tmp against his message 4 rule. All archived to Drive and a private GitHub repo, checksums verified on both, then deleted. The workshop is the project alone.
+- **Owed to him:** his reading and acceptance of Chapters 01–09.

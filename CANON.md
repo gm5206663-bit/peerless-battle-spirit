@@ -121,3 +121,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/SOURCE_DOSSIER.md` | the per-episode source hunt and coverage matrix |
 | `canon/EP001_BEATS.md` | episode 1's beat ledger (empty shell until viewed). One per episode as each is viewed |
 | `canon/excerpts/` | short canon passages kept only for the copy check (`lint_prose.py` CANON COPY); never published prose |
+
+## Where the downloaded study material lives (message 64)
+
+The novel text once saved in `work_tmp/nov/`, the manhua pages from `work_tmp/mh/` and the donghua frames and clip from `work_tmp/dh/` are not in the workshop. Since 2026-12-04 they are in the private archive: on Drive, "Peerless Battle Spirit — Project (Current) / Workshop backups (2026-12-04)" (`scratch_scripts_and_fixes.tgz`, `research_manhua_pages.tgz`, `research_donghua_frames_and_clip.tgz`), and in the private GitHub repo `gm5206663-bit/peerless-battle-spirit-backups`. Older notes that cite `work_tmp/...` mean those archives. A later reading downloads to scratch outside the workshop, is viewed, and is deleted (rule 10).
