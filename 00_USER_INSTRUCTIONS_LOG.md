@@ -976,5 +976,5 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Read as:** go on with the message 66–67 correction: Chapters 04–08 rebuilt on the canon engine, in order, without stopping between them.
 
-**Done:** see HISTORY (message 68).
+**Done:** Chapters 04, 05, 06, 07 and 08 rebuilt on the canon engine, in order, each pushed when green; see HISTORY (message 68). The design files follow.
 

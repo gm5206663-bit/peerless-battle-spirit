@@ -539,3 +539,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** Chapters 01, 02 and 03 rebuilt on the canon engine.
 - **Owed to him:** Chapters 04–08 on the engine, in order, without stopping to ask.
 
+### 2026-12-04 (Chapters 04–08)
+
+- **Read:** his message 68, "Continue".
+- **Done:** Chapters 04–08 rebuilt on the canon engine, in order; every chapter from 01 to 09 now stands on it.
+- **Owed to him:** the design files on CANON_ENGINE §4; his reading.
+

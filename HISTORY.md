@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-04 — Chapters 04–08 rebuilt on the canon engine (Sara; message 68)
+
+- **Read:** his message 68, "Continue": go on with the correction, in order, without stopping.
+- **Done:** Chapters 04, 05, 06, 07 and 08 rebuilt on CANON_ENGINE, each pushed as it went green. In every original beat the cause is now stated, the stakes are given by rank and number, every party gives its reason, a broken expectation is explained, and Qin Yan counts his gains. Quip endings, riddles and decode-the-gesture lines were replaced: Lin Su's healing reason and Changkong's twelve days (04); the hall answer and Qin Tian's reason (05); the jar, Elder Ying's blank page, Qin Lu's weighing, the walk across the practice ground (06); why the poison is not called out before the bout, why the fight runs long, the cost of the kill, Xiao Qingxue's reading (07); the Fang question reasoned, why Fang Rulong stops, Changkong cut loose, why Qin Yan must stand (08). One invented fact was caught and corrected: "seventeen years" of saved pills. CAST says one a month, some sold in the Ledger Winter. Notes: Voice, claims and `## Engine` for every scene; `engine_done` [1–8]. run_all PASS; selftest 0 problems.
+- **Owed:** the design files (soul, Talent, techniques, relationships) on CANON_ENGINE §4; the Drive mirror of Chapters 04–08 and the notes; his reading.
+
 ## 2026-12-04 — Chapters corrected on the canon engine from Chapter 01 (Sara; message 67, M-47)
 
 - **Read:** his message 67: I went on to Chapter 09 instead of correcting the earlier chapters first.
