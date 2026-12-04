@@ -90,6 +90,12 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "cold came off it in thin threads" · novel ch.11 a five-fingered palm print, every line clear, giving off threads of cold
 - "black iron saber" · novel ch.7 a big saber forged of black iron stone
 - "face go grey" · reaction
+- "They wore purple tunics with dark sashes, and one of them was bald, with a scar over one eye" · V-030 (manhua ch14 p2)
+- "Her purple hair hung in waves, with small braids at the temples, and a thin gold circlet set with a green stone lay across her brow" · V-030 (manhua ch13 p10)
+- "Four horses stood tethered at the edge of the clearing, and hers was white" · V-030 (manhua ch13 p10)
+- "Green vines of light twined round his hands as he spoke" · V-030 (manhua ch15 p2)
+- "Its mouth opened high in a cliff of red-brown rock beside a waterfall, hung with grass and vines" · V-031 (manhua ch17 p2)
+- "The print blazed blue, and a vast palm of blue light came down out of the rock" · V-031 (manhua ch18 p2)
 
 ## Design notes (why each new thing happens)
 

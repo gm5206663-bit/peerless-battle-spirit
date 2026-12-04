@@ -60,6 +60,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The cut without a name | Ch06 / D29 | object | open | Ch06 | his own middle-grade saber martial skill is in the pavilion book with the name blank; it must land on someone who has watched his draw start (Qin Nan, Changkong) before it is named; "Half-Cut Yan" lives until then (PB-12) |
 | The thirtieth name | Ch06 / D30 | current | open | Ch06 | on the roster against the Great Elder's wish; Changkong owes "In the arena I'll hit it again"; the rib is knit but aching; the lots are drawn at the Fang |
 | The Fang's mark | Ch06 / D31 | current | open | Ch06 | Fang Li means him not to leave the arena; the Fang host the selection and Bai Heng colludes with them (C063); Qin Yan knows nothing of it; what the Fang do must have its cause on the page (the lots, the arena with no rule against killing, C065) |
+| Screen and panel looks | Ch01–06 / D33 | object | open | Ch06 | the looks of the manhua (ch.11–32) and donghua (episodes 1–8) now stand in the prose: the rune pillars, the blossom tree, the gold seal, the cloud screen, Tie San, Fang Xue and her guards, the cave, Qin Hai, Fang Li, Fang Rulong, the stone gateway, the Fang carpet, wall, stand and banners; Chapter 07 must keep them (Bai Heng, Xiao Qingxue, the jade disc, V-039) |
 | Behind the head | Ch06 / D32 | bend | open | Ch06 | every steward saw where he stood at dawn; the Great Elder's line must answer it in the selection or after; Qin Shou has stopped bowing (W-FATHER-BOW) |
 
 ## §C · Absorbed

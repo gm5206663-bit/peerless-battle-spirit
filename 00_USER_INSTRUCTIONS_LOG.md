@@ -701,3 +701,17 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Sara's reading:** before the next chapter, check every chapter, design file and the tools' own blind spots, and fix what is wrong; then draft Chapter 06 through the HANDOFF §3 pipeline with Qin Yan driving (rule 59) and every standing rule in force. A standing instruction: verify thoroughly, before and alongside each chapter.
 
 **Done:** gates and selftest rerun; a hand search of all chapters for message 38's manner where the gate cannot see (a grade standing alone for a martial soul in dialogue, a grade as a person, "most at the fifth"), fixed in Ch01, Ch02 and Ch05 (eleven lines); an invented "first day of the month" in Ch05 fixed; the same manner fixed in the design files (twenty-four places); two wire Planted values and one ledger Last paid corrected. Chapter 06 "A Cut Without a Name" (novel ch.17–20), unaccepted until his word: the strap changes Qin Yan's draw and Elder Ying grades it middle grade with the name blank; he takes Changkong's palm on the rib to be written in as the thirtieth; he stands behind the head at dawn; the Fang mark him. C106–C109, O048–O051 (WORKING), D29–D32; `canon/SCENE_COVERAGE_006.md`.
+
+## 2026-12-03 — message 46 (verbatim)
+
+> But i said you to use everything possible manuha donghua and others All things
+> I said many things check them
+
+**Sara's reading:** a correction. He had already ordered it (messages 10, 11, 26, 27: rules 37, 40, 51, 52), and Chapters 04–06 were written on the novel's looks alone, with the manhua and donghua rows marked "not available" or "not yet viewed" while routes existed. Every chapter must draw on the manhua, the donghua and every other source he has named; nothing is "not available" while a route exists; and every order he has given must be checked again, not only the newest.
+
+**Done:** the donghua's full Season One found on the official iQIYI Anime Asia YouTube channel and viewed as frames 0:00–67:15, episodes 1–8 (`canon/DONGHUA_COVERAGE_S1.md`, C110; P-003 closed); manhua ch.11–32 viewed page by page (`canon/MANHUA_COVERAGE_CH11-30.md`, C111); V-028 to V-044 in the visual registry; twenty new looks folded into Chapters 01–06 with a source for each (D33); every coverage file's donghua and manhua rows now "viewed"; `visual_desk.py` reads every manhua coverage file; a new gate refuses a chapter without a viewed donghua and manhua row (rule 63, gate 42); his house pattern for pictures followed (stills to Drive, "Episode Frames (donghua S1)"); his earlier orders re-checked (below).
+
+**Rules drawn (USER):**
+63. **Every source, every chapter.** Each chapter's coverage carries the novel, the manhua and the donghua for its span, each viewed or read, and its looks cite them. "Not available" is never written while a route exists; a missing route is searched for before drafting (M-36, gate 42).
+
+**Re-check of messages 1–45 (owed after this message):** his reading of Chapters 01–06 (only he can accept them); P-008 (the rest of the Drive read list); manhua ch.6 pages 1–27; O-rows for Qin Shou's post, Qin Lu and Qin Hong (carried).

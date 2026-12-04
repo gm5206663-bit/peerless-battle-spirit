@@ -4,7 +4,7 @@
 
 On the fourth day after the awakening ceremony, in the council hall of the Qin family, Qin Tian sat in the head's seat.
 
-It was a seat of stone at the top of the hall. A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side. Qin Tian wore his long blue over-robe with gold borders, and his long silver-white hair hung loose behind him.
+It was a seat of stone at the top of the hall. A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side. Qin Tian wore his long blue over-robe with gold borders, and his long silver-white hair hung loose behind him. On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it.
 
 Three old men sat below him. The one in front had a ruddy face, stiff red hair that stood up from his head, and a white beard. He wore a red and black robe worked with gold, and he sat with his arms crossed. From the moment he had walked into the hall, he had not once looked Qin Tian in the eye.
 

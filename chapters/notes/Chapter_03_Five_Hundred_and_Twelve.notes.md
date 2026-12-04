@@ -113,6 +113,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "the seven yellow lights went out" · V-018
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "His black hair was tied up high with the small silver crown piece" · V-016
+- "On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it" · V-042 (donghua zbnNw5pRAn8 25:45–28:30)
 
 ## Design notes (why each new thing happens)
 

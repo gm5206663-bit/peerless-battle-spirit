@@ -14,7 +14,7 @@ Qin Nan did not answer them. But he understood. His father had found the five hu
 
 When he stepped into his courtyard, a voice without any feeling in it said, "Young master. These are the five hundred Body Tempering Pills the family head got for you."
 
-A man in black stood in the middle of the yard beside rows of jade bottles. His skin was a little dark and his face was cold, and something came off him that made people want to keep their distance. Tie San, his father's bodyguard and confidant, second in strength in the whole Qin family only to the family head.
+A man in black stood in the middle of the yard beside rows of jade bottles. His skin was a little dark and his face was cold, and something came off him that made people want to keep their distance. Tie San, his father's bodyguard and confidant, second in strength in the whole Qin family only to the family head. His black hair was tied back, streaked with grey, and dark cloth was wound round both his forearms.
 
 "Thank you, Third Uncle." Qin Nan bowed. The thick spiritual energy coming from the bottles made his heart beat faster. Five hundred Body Tempering Pills. What would the God of War Soul become after five hundred?
 
@@ -40,7 +40,7 @@ In the council hall of the Qin family, the meeting had already begun.
 
 Qin Yan stood against the back wall with his left arm strapped across his chest and the plain cloth tie in his black hair pulled tight. Disciples were never let into the family meeting. He was there because Qin Hong had asked the family head for his witness at first light, and the family head had said yes.
 
-The hall was as he had heard it described. A red carpet worked with gold dragon roundels ran down the middle, and dark wooden tables topped with stone stood on either side. Qin Tian sat in the stone seat at the top. Below him sat the Great Elder, the Second Elder and the Third Elder, and below them more than thirty stewards. His father sat among the under-stewards along the wall, three places from him, and would not look at him.
+The hall was as he had heard it described. A red carpet worked with gold dragon roundels ran down the middle, and dark wooden tables topped with stone stood on either side. Qin Tian sat in the stone seat at the top. Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it. Below him sat the Great Elder, the Second Elder and the Third Elder, and below them more than thirty stewards. His father sat among the under-stewards along the wall, three places from him, and would not look at him.
 
 His shoulder had closed overnight to a raw ridge of scab. His side hurt every time he breathed in. He breathed in anyway, slowly, and kept his face still.
 
@@ -80,7 +80,7 @@ The Great Elder had not turned around at all. He had known since last night.
 
 "I have something to say."
 
-Changkong stood. He was in white, the cuffs worked with gold, his long purple hair loose down his back, and the third level of Body Tempering came off him plainly. A dozen days ago that would have turned every head in the hall. This morning it turned almost none, and Qin Yan saw that he knew it.
+Changkong stood. He was in white, the cuffs worked with gold, his long purple hair loose down his back, and the third level of Body Tempering came off him plainly. Over the white he wore a dark open over-robe with a high collar. A dozen days ago that would have turned every head in the hall. This morning it turned almost none, and Qin Yan saw that he knew it.
 
 "Family head," Changkong said coldly. "I get ten pills a month. With the family's favour, never more than twenty. Now the Qin family has a Yellow eighth rank martial soul, and he has had twenty pills from the storeroom in all, and went into the Longhu to sell wolf pelts for more." He turned his head a little, toward the back wall, and then away. "So I would like to ask: by what right did you give five hundred pills to a waste like Qin Nan? Because he is your son?"
 

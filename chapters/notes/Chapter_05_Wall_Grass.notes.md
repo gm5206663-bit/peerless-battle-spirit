@@ -77,6 +77,9 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "tore into the great white tiger" · novel ch.16 text
 - "Across the back of a white robe with gold trim" · foundation/CAST.md §9 (Qin Yu: white gold-trimmed robe, ch.4)
 - "the blood leave his father's face" · reaction
+- "His black hair was tied back, streaked with grey, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9)
+- "Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it" · V-032 (manhua ch20 p3); V-042 (donghua zbnNw5pRAn8 40:15–46:45)
+- "Over the white he wore a dark open over-robe with a high collar" · V-033 (manhua ch20 p4)
 
 ## Design notes (why each new thing happens)
 

@@ -86,6 +86,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "a high platform paved with white jade" · novel ch.20 text (a high platform paved with white jade)
 - "One young man in a white robe stood a head taller than the rest, built like his father" · novel ch.20 text (Fang Rulong in white, very tall, like Fang Li)
 - "looking up at the white jade platform" · novel ch.20 text
+- "He had wavy light-brown hair and wore a blue robe patterned all over with cloud scrolls" · V-034 (manhua ch24 p11)
+- "Under the skin he wore a black robe, and his long dark hair was swept back above a short beard" · V-035 (manhua ch25 p1; ch31 p13)
+- "He had spiky purple hair and red eyes, and wore a white robe with a red collar and a red-and-black sash" · V-035 (manhua ch25 p1; ch32 p12)
+- "It was a thread-bound book with a blue cover, worn soft and torn at the edges" · V-037 (manhua ch28 p2)
+- "At its head a flight of steps rose to a stone gateway with tiered roofs" · V-038 (manhua ch29 p14)
+- "A long red carpet set with round gold medallions ran down the steps between them" · V-039 (manhua ch31 p13)
+- "At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform" · V-039 (manhua ch31 p20)
+- "Banners hung from poles round the arena, and pink blossom trees stood among them" · V-044 (donghua zbnNw5pRAn8 63:45–64:45)
 
 ## Design notes (why each new thing happens)
 

@@ -180,7 +180,7 @@ The day after the pool, Qin Nan heard voices ahead of him and went still among t
 
 The Fang family, like the Qin, was one of the two great families of Linshui City. It had stood for a hundred years, it had experts of the Innate realm, and there was a rumour this month that the Fang had brought out a genius with a Yellow eighth rank martial soul. Their ceremony had been half a month ago and they had kept it very quiet.
 
-Three middle-aged men stood in a clearing below him, scarred and hard-faced, all at the third level of Body Tempering. Between them stood a young woman in a white fur cape and a long ice-blue skirt. Her face was pointed and fair, and full of impatience.
+Three middle-aged men stood in a clearing below him, scarred and hard-faced, all at the third level of Body Tempering. They wore purple tunics with dark sashes, and one of them was bald, with a scar over one eye. Between them stood a young woman in a white fur cape and a long ice-blue skirt. Her face was pointed and fair, and full of impatience. Her purple hair hung in waves, with small braids at the temples, and a thin gold circlet set with a green stone lay across her brow. Four horses stood tethered at the edge of the clearing, and hers was white.
 
 Qin Nan knew her. Fang Xue, the youngest daughter of the head of the Fang family.
 
@@ -192,7 +192,7 @@ Qin Nan knew her. Fang Xue, the youngest daughter of the head of the Fang family
 
 Qin Nan meant to go round them. He had gone only a little way when one of the guards turned and looked straight at the tree he stood behind.
 
-"Come out," the man said. "My martial soul is Mist Grass. Its grade isn't high, but it senses everything within thirty feet of me. Your hiding is good. You walked into my range."
+"Come out," the man said. "My martial soul is Mist Grass. Its grade isn't high, but it senses everything within thirty feet of me. Your hiding is good. You walked into my range." Green vines of light twined round his hands as he spoke.
 
 Qin Nan came out. His black hair was tied up high with the small silver crown piece, and the hem of his robe was torn from the mountains. A lesson, he thought. Never trust his cultivation so far that he stopped being careful.
 
@@ -326,7 +326,7 @@ Qin Yan bound his shoulder one-handed with the last of his sleeve. His side hurt
 
 ## The Palm Print
 
-The broken stone cave was where Fang Xue's map had said it would be.
+The broken stone cave was where Fang Xue's map had said it would be. Its mouth opened high in a cliff of red-brown rock beside a waterfall, hung with grass and vines.
 
 It was twice a man's height and some fifteen feet deep, and it was empty. Qin Nan walked to the back of it and shook his head. The map really had been a cheat.
 
@@ -334,7 +334,7 @@ He turned to go, and saw the palm print.
 
 It was sunk deep into the rock of the back wall, five fingers, every line of it clear, and cold came off it in thin threads. He felt it pull at him before he understood why. He stepped closer.
 
-The moment he looked into it, something burst out of the print and came at him: a will, vast and heavy as a mountain coming down. The God of War Soul rose from his back by itself and stood between him and it.
+The moment he looked into it, something burst out of the print and came at him: a will, vast and heavy as a mountain coming down. The God of War Soul rose from his back by itself and stood between him and it. The print blazed blue, and a vast palm of blue light came down out of the rock.
 
 The will of a Martial King. Qin Nan could think of nothing else it could be. Somebody of the Martial King realm had stood here once and struck this rock, and the strike was still in it.
 

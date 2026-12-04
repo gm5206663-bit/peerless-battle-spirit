@@ -50,7 +50,7 @@ States: `[AWAITING]` · `[PARTLY RESOLVED date]` (he ruled some of it) · `[RESO
 
 ### OPEN-02 — Which source governs: donghua or novel [RESOLVED 2026-12-03]
 
-**Resolved by Sara under his delegation (message 7), WORKING, his to override:** the donghua governs the span it covers; the novel governs the rest and every gap. The ceremony is staged from the novel's Ch.1 until the episode is viewed (P-003). A difference is ruled, never averaged.
+**Resolved by Sara under his delegation (message 7), WORKING, his to override:** the donghua governs the span it covers; the novel governs the rest and every gap. (Message 46: the episodes are now viewed through episode 8, C110; the donghua's looks are borrowed where they do not contradict the novel and manhua, and its departures are listed in `canon/DONGHUA_COVERAGE_S1.md`.) The ceremony is staged from the novel's Ch.1 until the episode is viewed (P-003). A difference is ruled, never averaged.
 
 **Earlier record:**
 **Why it matters:** he named the donghua. The novel runs about 6.43 million characters past where the donghua is (C001), and the two will differ (the town's spelling already does: C004 vs W-05).

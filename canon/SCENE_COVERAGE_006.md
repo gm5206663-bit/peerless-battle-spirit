@@ -1,6 +1,6 @@
 # SCENE COVERAGE 006 — the canon span behind Chapter 06
 
-**Owns: the beat-by-beat inventory of the canon behind Chapter 06, with the type and reading status of each beat and the adaptation sources used.** Novel ch.17–20 read in full (QQ abook text, saved in message 37 and read in message 45). The manhua and donghua pages for this span are not yet viewed.
+**Owns: the beat-by-beat inventory of the canon behind Chapter 06, with the type and reading status of each beat and the adaptation sources used.** Novel ch.17–20 read in full (QQ abook text, saved in message 37 and read in message 45). The manhua for this span (kanman ch.25–32) and the donghua (zbnNw5pRAn8 50:15–67:15) were viewed in message 46 (C110, C111).
 
 Chapter 06 is drafted (2026-12-03, message 45) with Qin Yan driving: every retained beat below reaches the page, the disciples' in Qin Hai's panel (U1), the Fang's in Fang Li's (U3), Qin Nan's in two short canon panels (U4, U7), and the dawn and the Fang gate in Qin Yan's unit (U8), where he stands; `tools/coverage_check.py` enforces this file.
 
@@ -26,12 +26,12 @@ Chapter 06 is drafted (2026-12-03, message 45) with Qin Yan driving: every retai
 | The strap changes the draw; Elder Ying grades it middle grade, the name blank | altered | Chapter 06 U5 (design) | read | D29; O048; PB-12 |
 | The roster: the thirtieth kept in hand; Changkong's palm on the rib; written in | altered | Chapter 06 U6 (design) | read | D30; O050, O049 |
 | The Fang mark Qin Yan; he crosses to stand behind the head at dawn; Fang Li names him at the gate | altered | Chapter 06 U3, U8 (design) | read | D31, D32; O051 |
-| The same span on screen | deferred | donghua ep.6–7; manhua for the span | not viewed | P-003 |
+| The same span on screen and in the manhua | altered | donghua zbnNw5pRAn8 50:15–67:15; manhua ch.25–32 | viewed | D33; C110; C111; V-034, V-035, V-037, V-038, V-039, V-044 |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
 | novel | QQ abook ch.17–20 (text saved message 37; read message 45) | read | events, order, wording (in full); Fang Li's look (ch.17, ch.20); the Fang gate and practice ground (ch.20); Fang Rulong (ch.20) |
-| manhua | kanman, the span's pages | not available | not used (owed, noted above) |
-| donghua | iQIYI ep.6–7 | not available | not used (P-003, open) |
+| manhua | kanman ch.25–32 (message 46) | viewed | Fang Li, Fang Rulong, the eighth light, Tie San's book, the gateway square, the Fang gate, arena, Bai Heng, Xiao Qingxue (C111, V-035 to V-039) |
+| donghua | YouTube zbnNw5pRAn8, 50:15–67:15 ep.7–8 | viewed | the wall grass turning, Tie San's notes, the selection arena's banners and blossom trees (C110, V-044); departures not followed |

@@ -26,7 +26,7 @@ Fetch rule: read the chapter on the page; record the chapter number **and its ti
 |---|---|---|---|
 | iQIYI official | episodes, official synopsis | not tested from here | W-04 not yet viewed |
 | streaming index pages (mirrors) | synopsis, episode dates | 2026-12-03 | worked; S / P-R class (W-05, W-06); dates provisional until checked on iQIYI |
-| official uploads elsewhere | full episodes, subtitles | not searched | owed; see `canon/SOURCE_DOSSIER.md` |
+| official uploads elsewhere | full episodes, subtitles | 2026-12-03 (message 46) | **worked**: iQIYI Anime Asia's official YouTube upload of the full Season One, `zbnNw5pRAn8` (72,805 s, subtitles burned in). Fetched with yt-dlp at 360p (format 243) as a background process; frames cut with ffmpeg from the partial file and viewed as contact sheets. Viewed 0:00–67:15 (episodes 1–8; `canon/DONGHUA_COVERAGE_S1.md`). Stills, one per 15 s, kept on Drive in "Episode Frames (donghua S1)" (the Naagin 7 house pattern), never in the workshop. Other full uploads: `inRAvjF1jAo` (ep.1–180), `8om7V9xxZwI`, `elsW3VrcyIo`, `xBOPdX7eXdo`, `6ecwS8Z31yw`, `Hitd3nfpJVo` |
 
 ## 3 · The manhua
 
@@ -35,7 +35,7 @@ Fetch rule: read the chapter on the page; record the chapter number **and its ti
 | kanman `https://www.kanman.com/107271/{n}.html` (index to ch.768) | page images | 2026-12-03 (message 34) | **worked** (W-10): fetch the page with a browser user agent, take the `hw-chapter2…jpg` image links, download them in parallel with the kanman referer; view as contact sheets; delete the images after reading (rule 10). Ch.1 came from a mirror of the same release (CDN 403 then) |
 | mkzhan | — | 2026-12-03 | an empty shell; dead end |
 
-Read: ch.1–5 page by page, 164 pages (`canon/MANHUA_COVERAGE_CH1-5.md`); ch.6 pages 28–38 (message 34: Qin Tian, C087, V-021); ch.6 pages 1–27 not viewed.
+Read: ch.1–5 page by page, 164 pages, and ch.7–10 (`canon/MANHUA_COVERAGE_CH1-5.md`); ch.6 pages 28–38 (message 34: Qin Tian, C087, V-021); ch.11–32 page by page (message 46; `canon/MANHUA_COVERAGE_CH11-30.md`, C111). The mobile page `m.kanman.com/107271/{n}.html` gives the image links; fetch with an Android Chrome user agent and the referer `https://m.kanman.com/`. Page lists often repeat the last pages of the chapter before: compare before recording. Ch.6 pages 1–27 not viewed.
 
 ## 4 · What is held
 
@@ -44,13 +44,13 @@ Read: ch.1–5 page by page, 164 pages (`canon/MANHUA_COVERAGE_CH1-5.md`); ch.6 
 | novel ch.1–60 | Arc 1 whole: the ceremony to the Xuanling selection and after | on the page, in full (hetushu; ch.3–5 again on abook) |
 | novel ch.165–200, 228–240 | the soul chapters and later family scenes | on the page, in full (hetushu) |
 | novel, elsewhere | nothing | — |
-| manhua ch.1–5; ch.6 pages 28–38 | staging and looks | page by page (kanman) |
-| donghua episodes | nothing viewed | recaps, synopses and listings only (C054; P-003) |
+| manhua ch.1–5, ch.7–32; ch.6 pages 28–38 | staging and looks, through the Fang arena (novel ch.20) | page by page (kanman) |
+| donghua Season One 0:00–67:15 (episodes 1–8) | staging and looks through the selection arena | viewed as frames (YouTube zbnNw5pRAn8; C110) |
 
 ## 5 · NEXT
 
-1. Novel ch.6–11 again on abook before Chapter 03 (the meeting and the five hundred, then the Longhu); manhua ch.6 pages 1–27 and ch.7–9 for the looks.
-2. Donghua episodes 1–3 (P-003): a frame for every look now sourced from the manhua.
+1. Before Chapter 07: novel ch.21 on (abook), manhua ch.33 on (kanman), donghua from 67:15 on (zbnNw5pRAn8): all three for every chapter (rule 63, gate 42).
+2. Manhua ch.6 pages 1–27 (a gap only; Chapter 02 is covered by ch.3–6's other pages).
 
 ## 6 · Dead ends and cautions
 

@@ -10,7 +10,7 @@ On this day, in Linshui City of the Luohe Kingdom, the Qin family was holding it
 
 The Qin family's main hall was a tall hall of several storeys, red and gold, with a dark green tiled roof. A plaque over its doors read "Qin Manor". Pagoda towers stood behind it.
 
-In front of the hall was a square paved with stone, cracked in places. In the middle of the square stood a pitch-black altar. It was round. Steps went up to it on all four sides, its top was divided into segments around the centre, and a ring of light ran around it.
+In front of the hall was a square paved with stone, cracked in places. In the middle of the square stood a pitch-black altar. It was round. Steps went up to it on all four sides, its top was divided into segments around the centre, and a ring of light ran around it. At the edge of the square stood two tall black pillars carved with runes, and on the day of the ceremony the runes glowed blue.
 
 All the disciples and elders of the Qin family stood around the altar. The youths wore pale blue robes with black sashes and tied their hair up with cloth ribbons. The girls wore pink or lilac dresses, with their hair in buns or braids.
 
@@ -346,7 +346,7 @@ But the square did not go back to what it had been. Every eye followed him to th
 
 Qin Nan went straight back to his own courtyard.
 
-It was a courtyard paved with grey brick. A red-pillared pavilion with lattice panels and a grey tiled roof stood under a green tree, with low halls behind it.
+It was a courtyard paved with grey brick. A red-pillared pavilion with lattice panels and a grey tiled roof stood under a green tree, with low halls behind it. Pink blossom hung over the back wall.
 
 His face had stayed calm the whole way, and he felt no anger. This was the way of the world. Only strength earned respect. Still, the faces of the family's disciples and elders in that square left his heart a little cold.
 
@@ -448,7 +448,7 @@ After him came stewards who had not nodded to Qin Shou in three years, and every
 
 "A small gift from the Great Elder," the servant said, "for the family's new genius."
 
-At dusk Tie San came to the gate. He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way.
+At dusk Tie San came to the gate. He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way. His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms.
 
 "The family head will see Qin Yan and his father tomorrow morning," he said. He looked at Qin Yan once, and went.
 

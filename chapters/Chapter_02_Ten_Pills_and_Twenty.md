@@ -44,7 +44,7 @@ Qin Shou came up the lane behind him with empty hands. At first light he had car
 
 ## The God of War Soul
 
-On the same morning, in his own courtyard, Qin Nan slowly woke up. His head still ached and felt swollen. He was lying face down on the grey brick beside the red-pillared pavilion, where he had fallen the night before, still in yesterday's long black robe.
+On the same morning, in his own courtyard, Qin Nan slowly woke up. His head still ached and felt swollen. He was lying face down on the grey brick beside the red-pillared pavilion, where he had fallen the night before, still in yesterday's long black robe. Pink petals from the blossom tree had blown across the bricks around him.
 
 "That ancient voice was terrifying. The first thing now is to see what this God of War Soul really is…"
 

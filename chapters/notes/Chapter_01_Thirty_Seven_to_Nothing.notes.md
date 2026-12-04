@@ -140,6 +140,9 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "An ancient, overbearing voice roared through his head like a thousand thunderclaps" · novel ch.2 an ancient, domineering voice, as though countless thunderbolts were surging past at once
 - "a wooden post scarred by eight years of saber cuts" · foundation/OC_HISTORY.md §3 (the Shou yard)
 - "Qin Nan's gatehouse had a painted beam and red pillars" · manhua ch5 p17 (Qin Nan's gatehouse)
+- "At the edge of the square stood two tall black pillars carved with runes, and on the day of the ceremony the runes glowed blue" · V-040 (donghua zbnNw5pRAn8 3:00–6:45)
+- "Pink blossom hung over the back wall" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
+- "His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9; ch27 p14)
 
 ## Footer
 ### State

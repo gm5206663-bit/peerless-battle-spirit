@@ -35,12 +35,12 @@ Chapter 02 is drafted (rebuilt with Qin Yan driving, message 39, M-31; Qin Nan's
 | One hundred, two hundred, five hundred pills; the hundred-a-month pool; the secret kept; "Good!" | retained | novel Ch.5 | read | C026, C088 |
 | Qin Lu's bottle returned; the head's audience | altered | `foundation/MARTIAL_SOUL.md` §7.1 step 8 | read | D05; O033; C034, C060, C076 |
 | Level two before dawn on the elder's three; the split post; the head's twenty; level three by midnight | altered | `foundation/MARTIAL_SOUL.md` §5.5–§5.6; `canon/CULTIVATION_PACE.md` | read | D05, D08, D10; O032–O034; C033, C089–C093 |
-| The same span on screen | deferred | donghua ep.1–3 | recaps only; video not viewed | C054, P-003 |
+| The same span on screen | altered | donghua zbnNw5pRAn8 10:45–28:15 | viewed | D33; C110; V-041 (the blossom tree) |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| donghua | iQIYI ep.1–3 | not available | beat order from recaps (C054); video not viewed (P-003, open); the Qin Xiao trio is held as a contest (C046) |
+| donghua | YouTube zbnNw5pRAn8, 10:45–28:15 ep.2–3 | viewed | Qin Nan's blossom courtyard (V-041), the Qin hall seal and candle stands (V-042); C110 |
 | novel | QQ abook ch.3–5 (message 34); hetushu ch.3–5 (message 12) | read | events, order, wording (in full) |
 | manhua | kanman ch.3–6 | read | the God of War Soul's look, Xiao Qin, Qin Xiao, the pavilion, Elder Ying, Qin Yu, Qin Tian (V-009 to V-012, V-021, C087) |

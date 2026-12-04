@@ -14,6 +14,9 @@ FAIL  a non-skeleton chapter whose coverage still has 'pending read' rows (C10)
 FAIL  an 'altered' beat whose Notes cite no O### or D## (unpaid change, D3)
 FAIL  a coverage row citing a C###/O### that does not exist
 FAIL  a missing adaptation inventory, or one without both a donghua and a novel row
+FAIL  SOURCES (rule 63, M-36): every chapter's inventory carries a donghua row AND a
+      manhua row, each 'viewed' or 'read'; 'not available' is refused while
+      canon/CANON_ACCESS.md lists a working route for that medium (message 46)
 FAIL  ONPAGE: a 'retained' canon beat that the chapter does not put on the page: none of
       its C### rows is CLAIMed in the chapter, or its Notes say 'off the page'
       (M-17: the canon's own beats are lived in the chapter, not skipped)
@@ -80,6 +83,12 @@ def run():
             for need in ("donghua", "novel"):
                 if need not in media:
                     rep.bad(f"{f} adaptation inventory has no {need} row (C18)")
+            for need in ("donghua", "manhua"):
+                mrows = [r for r in ad if need in r[0].lower()]
+                if not mrows:
+                    rep.bad(f"SOURCES {f} adaptation inventory has no {need} row (rule 63)")
+                elif not any(len(r) >= 3 and r[2] in ("viewed", "read") for r in mrows):
+                    rep.bad(f"SOURCES {f} {need} row is not viewed/read: a route exists (rule 63, M-36)")
             for r in ad:
                 if len(r) >= 3 and r[2] not in ("viewed", "read", "not available"):
                     rep.bad(f"{f} adaptation row '{r[0]}' status '{r[2]}' is not viewed/read/not available")

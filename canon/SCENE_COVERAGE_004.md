@@ -1,6 +1,6 @@
 # SCENE COVERAGE 004 — the canon span behind Chapter 04
 
-**Owns: the beat-by-beat inventory of the canon behind Chapter 04, with the type and reading status of each beat and the adaptation sources used.** Novel ch.9–11 read in full (QQ abook text, saved in messages 36–37 and read in message 43), with the opening of ch.12 for the meeting and Changkong's look. The manhua staging for this span is not yet viewed (kanman, about ch.10–13); looks come from the novel, the visual registry and the cast sheet.
+**Owns: the beat-by-beat inventory of the canon behind Chapter 04, with the type and reading status of each beat and the adaptation sources used.** Novel ch.9–11 read in full (QQ abook text, saved in messages 36–37 and read in message 43), with the opening of ch.12 for the meeting and Changkong's look. The manhua for this span (kanman ch.11–18) and the donghua (zbnNw5pRAn8 28:15–40:00) were viewed in message 46 (C110, C111); looks come from them, the novel and the visual registry.
 
 Chapter 04 is drafted (2026-12-03, message 43) with Qin Yan driving: every retained beat below reaches the page, Qin Nan's in three short canon panels (U1, U5, U7); `tools/coverage_check.py` enforces this file.
 
@@ -25,12 +25,12 @@ Chapter 04 is drafted (2026-12-03, message 43) with Qin Yan driving: every retai
 | Qin Yan leads Qin Hong and two guards of the roster up the stream bed and reads the brothers' trail; "Did you?" "No." | altered | Chapter 04 U3, U4 (design) | read | D23; PB-15; S-09 |
 | The drained pool on day 13: the bodies (one punch, one saber cut, canon ch.8); Qin Hong attacks; level five, a Yellow eighth rank martial soul, the joined cut; "Then who?" | altered | Chapter 04 U6 (design) | read | D24; O042, O043, O044, O045; C096, C097 |
 | The gate book: "Found by Qin Yan"; Qin Hong will speak in the hall | altered | Chapter 04 U8 (design) | read | D25 |
-| The same span on screen | deferred | donghua ep.4–5; manhua ch.10–13 | not viewed | P-003 |
+| The same span on screen and in the manhua | altered | donghua zbnNw5pRAn8 28:15–40:00; manhua ch.11–18 | viewed | D33; C110; C111; V-030, V-031 |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| manhua | kanman ch.9–10 (message 37) | read | the spirit pool only (V-026); the staging for ch.10–13 is not yet viewed (owed, noted above) |
+| manhua | kanman ch.11–18 (message 46) | viewed | Fang Xue and her guards, Mist Grass, the cave and palm print (C111, V-030, V-031); the spirit pool (V-026) |
 | novel | QQ abook ch.9–12 (text saved messages 36–37; read message 43) | read | events, order, wording (in full); Fang Xue's look (ch.9); Changkong's look and level (ch.12) |
-| donghua | iQIYI ep.4–5 | not available | not used (P-003, open) |
+| donghua | YouTube zbnNw5pRAn8, 28:15–40:00 ep.4–5 | viewed | the Longhu range and cave (V-043); C110; the forest trap and straight sword not followed |

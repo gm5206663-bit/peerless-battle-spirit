@@ -25,6 +25,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 - Qin Yan realm: 5 (full to the brim since day 18's night; no breakthrough, the drawing went to the wounds first); Prairie Fire Saber at small success; his own saber martial skill, middle grade, graded by Elder Ying on day 17 and unnamed (O048)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Yan's shoulder closed to new skin (day 17) and the rib knit, struck by Changkong on day 18 and holding, still aching; Qin Hong's right arm burned
+- message 46 answered ("use everything possible manuha donghua and others All things"): donghua Season One viewed through episode 8 and manhua ch.11–32 page by page; twenty looks with sources folded into Chapters 01–06 (D33); every coverage file's donghua and manhua rows viewed; rule 63, gate 42; P-003 closed
 - message 45 answered ("Next chapter"; "check everything"): every chapter and design file checked by hand for message 38's manner and fixed where the gate cannot see; Chapter 06 "A Cut Without a Name" drafted, unaccepted until his word
 - message 44 answered ("Next chapter"): Chapter 05 "Wall-Grass" drafted, unaccepted until his word
 - message 43 answered ("Next chapter"): Chapter 04 "The Drained Pool" drafted, unaccepted until his word
@@ -51,4 +52,4 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 1. He reads Chapters 01 to 06 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet.
 2. On his word "Next chapter": Chapter 07, the selection itself (novel ch.21 on): the platform, Xiao Qingxue and Bai Heng, the lots and the first round, with Qin Yan driving (the thirtieth name, Changkong's "I'll hit it again", the Fang's mark, the unnamed cut).
-3. Owed and not blocking: the donghua and manhua for each span (P-003); the Drive read (P-008).
+3. Owed and not blocking: the Drive read (P-008); manhua ch.6 pages 1–27. Chapter 07 reads novel ch.21 on, manhua ch.33 on and the donghua from 67:15 on before drafting (gate 42).

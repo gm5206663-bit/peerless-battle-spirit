@@ -2,7 +2,7 @@
 
 **Owns: what donghua episode 1 can be shown to contain, beat by beat, with the source for each beat, before any adaptation touches it.**
 
-Status: **recap-filled, not viewed.** Episode 1 itself has not been viewed (P-003; W-04). The beats below come from recap prose (W-09, evidence R) and are checked against the novel (W-01). They can guide the shape of a scene. A visual detail may not be staged from them.
+Status: **viewed in message 46** (YouTube zbnNw5pRAn8, 0:00–10:45; `canon/DONGHUA_COVERAGE_S1.md`, C110); the recap text below is kept as written. Earlier status: **recap-filled, not viewed.** Episode 1 itself has not been viewed (P-003; W-04). The beats below come from recap prose (W-09, evidence R) and are checked against the novel (W-01). They can guide the shape of a scene. A visual detail may not be staged from them.
 
 ## Header (fill when viewed)
 

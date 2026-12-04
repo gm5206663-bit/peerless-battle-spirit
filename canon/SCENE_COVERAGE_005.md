@@ -1,6 +1,6 @@
 # SCENE COVERAGE 005 — the canon span behind Chapter 05
 
-**Owns: the beat-by-beat inventory of the canon behind Chapter 05, with the type and reading status of each beat and the adaptation sources used.** Novel ch.12–16 read in full (QQ abook text, saved in messages 36–37 and read in message 44). The manhua council hall and the three elders are from kanman ch.7 (V-022, V-023); the manhua's own pages for the meeting (about ch.13–16) are not yet viewed; looks come from the novel, the visual registry and the cast sheet.
+**Owns: the beat-by-beat inventory of the canon behind Chapter 05, with the type and reading status of each beat and the adaptation sources used.** Novel ch.12–16 read in full (QQ abook text, saved in messages 36–37 and read in message 44). The manhua council hall and the three elders are from kanman ch.7 (V-022, V-023); the manhua's own pages for the meeting (kanman ch.19–24) and the donghua (zbnNw5pRAn8 40:00–50:15) were viewed in message 46 (C110, C111).
 
 Chapter 05 is drafted (2026-12-03, message 44) with Qin Yan driving: every retained beat below reaches the page, Qin Nan's in three canon panels (U1, U4, U5) and the hall's in Qin Yan's units (U2, U3), where he stands in the room; `tools/coverage_check.py` enforces this file.
 
@@ -32,12 +32,12 @@ Chapter 05 is drafted (2026-12-03, message 44) with Qin Yan driving: every retai
 | The Great Elder calls on Qin Yan to say the pills were his by right; the red carpet; the refusal facing the hall; "Loyalty… is cheap" | altered | Chapter 05 U3 (design) | read | D26; D12; W-GREAT-ELDER-NO |
 | Saber sense knows Startling Thunder's line as the cut across Qin Yu's back; the share set at twenty from next month | altered | Chapter 05 U6 (design) | read | D27, D28; O046, O047; A5 |
 | The steps: "There's a lot of Longhu"; "When your shoulder's closed"; "Who else in the Qin family cut like that?" | altered | Chapter 05 U7 (design) | read | D28; PB-10; S-09 |
-| The same span on screen | deferred | donghua ep.5–6; manhua ch.13–16 | not viewed | P-003 |
+| The same span on screen and in the manhua | altered | donghua zbnNw5pRAn8 40:00–50:15; manhua ch.19–24 | viewed | D33; C110; C111; V-028, V-032, V-033 |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| manhua | kanman ch.7 (message 37) | read | the council hall (V-022) and the three elders (V-023); the meeting's own pages (about ch.13–16) not yet viewed (owed, noted above) |
+| manhua | kanman ch.19–24 (message 46); ch.7 (message 37) | viewed | Tie San and the pill chest, the council hall, the screen, Changkong, Qin Hai (C111, V-028, V-029, V-032, V-033, V-034, V-022, V-023) |
 | novel | QQ abook ch.12–16 (text saved messages 36–37; read message 44) | read | events, order, wording (in full); Tie San's look (ch.12); Changkong's dress (ch.12); the white tiger (ch.15) |
-| donghua | iQIYI ep.5–6 | not available | not used (P-003, open) |
+| donghua | YouTube zbnNw5pRAn8, 40:00–50:15 ep.6 | viewed | the council hall seal (V-042); C110 |

@@ -4,6 +4,11 @@
 
 ---
 
+## 2026-12-03 — Every source for every chapter: the donghua and manhua viewed, Chapters 01–06 re-described (Sara; message 46, M-36)
+
+**Why:** his words: "But i said you to use everything possible manuha donghua and others All things / I said many things check them".
+**Done:** donghua Season One viewed as frames 0:00–67:15 (YouTube zbnNw5pRAn8; C110); manhua ch.11–32 page by page (C111); V-028 to V-044; twenty looks added to Chapters 01–06 with sources (D33); the six coverage files' donghua and manhua rows viewed, the screen beats paid; `visual_desk.py` reads every manhua coverage file; rule 63, gate 42; M-36; F40; P-003 closed; stills to Drive ("Episode Frames (donghua S1)").
+
 ## 2026-12-03 — Chapter 06 "A Cut Without a Name" drafted, and the check of everything before it (Sara; message 45)
 
 **Why:** his words: "Next chapter" and "Hey i advice you to check everything".

@@ -112,6 +112,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "still in yesterday's long black robe" · novel ch.1 a black long robe; V-016
 - "the tall hall of red and gold with the dark green tiled roof" · V-015 (multi-tier red-and-gold palace, dark green tiled roof, plaque Qin Manor)
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
+- "Pink petals from the blossom tree had blown across the bricks around him" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 
 ## Design notes (why each new thing happens)
 

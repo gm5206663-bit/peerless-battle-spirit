@@ -10,7 +10,7 @@ What had happened in the council hall had not reached them yet.
 
 Every eye turned to him. "Brother Qin Hai, what's happened? Tell us!"
 
-Qin Hai had awakened a Yellow fourth rank martial soul. Of all who had awakened this year, only Qin Changkong and Qin Yan stood above him, and he still heard things the other disciples did not.
+Qin Hai had awakened a Yellow fourth rank martial soul. Of all who had awakened this year, only Qin Changkong and Qin Yan stood above him, and he still heard things the other disciples did not. He had wavy light-brown hair and wore a blue robe patterned all over with cloud scrolls.
 
 He let them wait. "At this family meeting, Brother Changkong is impeaching Qin Tian."
 
@@ -104,7 +104,7 @@ He fell asleep sitting up, with the saber across his knees.
 
 At the other end of Linshui City, in a secret room deep inside the great house of the Fang family, a tall man sat at the head of the table.
 
-He wore a tiger skin over his shoulders, white from end to end, and something heavy came off him even when he was still. This was the head of the Fang family, Fang Li.
+He wore a tiger skin over his shoulders, white from end to end, and something heavy came off him even when he was still. This was the head of the Fang family, Fang Li. Under the skin he wore a black robe, and his long dark hair was swept back above a short beard.
 
 "How long until Elder Bai Heng arrives?"
 
@@ -114,7 +114,7 @@ A light flashed in Fang Li's eyes. "Good. Let's see what road the Qin family has
 
 The young man frowned. "Father, I still don't see the use of this plan. What are the Qin? Their genius Qin Changkong is trash in front of me."
 
-This young man was Fang Li's son and Fang Xue's elder brother, Fang Rulong.
+This young man was Fang Li's son and Fang Xue's elder brother, Fang Rulong. He had spiky purple hair and red eyes, and wore a white robe with a red collar and a red-and-black sash.
 
 Fang Li shook his head. "That's where you don't understand. Those Qin disciples, a Yellow fifth rank martial soul, a Yellow fourth rank martial soul, they can grow. We want the Qin family wiped out clean, with nothing left behind to trouble us later." He paused. "And now they say a disciple of theirs, a steward's son, came out of the Longhu with a Yellow eighth rank martial soul."
 
@@ -308,7 +308,7 @@ Qin Tian laughed and scolded him for hiding in his yard. "Tomorrow is the Xuanli
 
 Qin Nan said nothing, but a corner of his mouth went up.
 
-Then Tie San came, and put an old book into his hands. "My notes on Startling Thunder Saber. I've held man and saber as one for decades. One day won't make you better, but take them."
+Then Tie San came, and put an old book into his hands. "My notes on Startling Thunder Saber. I've held man and saber as one for decades. One day won't make you better, but take them." It was a thread-bound book with a blue cover, worn soft and torn at the edges.
 
 Qin Nan sank into the book. Three double-hours later the sky changed. Dark clouds piled up over the Qin compound, and rain came down in sheets.
 
@@ -320,7 +320,7 @@ He sat there for seven double-hours. When it broke, Tie San was standing in the 
 
 ## The Fang Gate
 
-At dawn on the fifth day after the meeting, the practice ground of the Qin family was full.
+At dawn on the fifth day after the meeting, the practice ground of the Qin family was full. At its head a flight of steps rose to a stone gateway with tiered roofs.
 
 On one side stood the Great Elder Qin Tiebao, and around him every elder and every steward of the council. Changkong stood at his father's shoulder. The thirty disciples stood in their rows behind.
 
@@ -356,7 +356,7 @@ At the compound gate the under-stewards had come out to watch the party go. Qin 
 
 Qin Yan saw it, and kept walking.
 
-Soon a grand gate of red wood rose ahead of them, with a gold plaque above it bearing two great characters: Fang Family. Five rows of servants in red robes stood before it.
+Soon a grand gate of red wood rose ahead of them, with a gold plaque above it bearing two great characters: Fang Family. Five rows of servants in red robes stood before it. A long red carpet set with round gold medallions ran down the steps between them.
 
 "The guests of the Qin family have arrived!" one of them shouted, a man at the third level of Body Tempering.
 
@@ -374,7 +374,7 @@ Fang Li led them in, talking only with Qin Tian. He asked after Qin Nan. Then hi
 
 Fang Li laughed, and the laugh did not reach his eyes. "Brother Qin Tian, the Qin family is lucky this year."
 
-The Fang practice ground had a high platform paved with white jade. Below it lay an arena a hundred and fifty feet across, with rows of seats all round. Qin Yan looked first at the Fang disciples. One young man in a white robe stood a head taller than the rest, built like his father, with an aura of only the third level of Body Tempering. His eyes went over the Qin party with open contempt and came to rest on Qin Yan, and stayed there a breath longer than on anyone else.
+The Fang practice ground had a high platform paved with white jade. Below it lay an arena a hundred and fifty feet across, with rows of seats all round. At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform. Banners hung from poles round the arena, and pink blossom trees stood among them. Qin Yan looked first at the Fang disciples. One young man in a white robe stood a head taller than the rest, built like his father, with an aura of only the third level of Body Tempering. His eyes went over the Qin party with open contempt and came to rest on Qin Yan, and stayed there a breath longer than on anyone else.
 
 Fang Rulong.
 

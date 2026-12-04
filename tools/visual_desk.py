@@ -20,7 +20,7 @@ Registry: canon/visual_registry.json
           (config style.look_words: colours and sizes) contains a phrase listed in the
           chapter notes' '## Looks', each listed phrase stands verbatim in the prose, and
           each names a real source: 'novel ch.N <the novel's words>', 'manhua chN pM' (a
-          page recorded in canon/MANHUA_COVERAGE_CH1-5.md), a V-### row that exists, a
+          page recorded in canon/MANHUA_COVERAGE_*.md), a V-### row that exists, a
           foundation/<FILE>.md that exists, or 'reaction' (a face, eyes or ears changing
           colour with feeling). A look nobody can source is invention, and fails.
   MEDIA   no image/video files anywhere in the project tree (references are text only;
@@ -99,11 +99,11 @@ LOOK_LINE = re.compile(r'^- "(.+?)" · (.+)$')
 
 
 def manhua_pages():
-    p = C.root() / "canon" / "MANHUA_COVERAGE_CH1-5.md"
     pages, ch = set(), None
-    if not p.exists():
-        return pages
-    for line in p.read_text(encoding="utf-8").splitlines():
+    lines = []
+    for p in sorted((C.root() / "canon").glob("MANHUA_COVERAGE_*.md")):
+        lines += p.read_text(encoding="utf-8").splitlines()
+    for line in lines:
         m = re.match(r"## Ch(\d+)", line)
         if m:
             ch = int(m.group(1))

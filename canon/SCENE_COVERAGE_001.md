@@ -25,12 +25,12 @@ Chapter 01 is drafted (2026-12-03, message 20); `tools/coverage_check.py` enforc
 | The crowd's hopes and Changkong's cold words while Qin Nan sits; his silent wish | retained | novel Ch.1 | read | C009, C053; the crowd's chorus, "All of you, shut up"; Changkong's wish shown as moving lips that Qin Yan reads (U2) |
 | Qin Shou and Qin Yan on Qin Lu's bow, that evening | altered | Chapter 01 U5 (design) | read | D02; O021; S-04 |
 | Lin Su's tea jar on Qin Nan's step | altered | Chapter 01 U4 (design) | read | D03; O025; CAST §9.2; outside the shut gate, C023 untouched |
-| The same span on screen | deferred | donghua ep.1 | recaps only; video not viewed | C054, P-003 |
+| The same span on screen | altered | donghua zbnNw5pRAn8 0:00–10:45 | viewed | D33; C110; V-040 (the pillars added at the square's edge) |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| donghua | iQIYI ep.1–4 | not available | beat order from recaps and key art (C054); video not viewed (P-003, open) |
+| donghua | YouTube zbnNw5pRAn8 (iQIYI Anime Asia, full Season One), 0:00–10:45 ep.1 | viewed | the plaza, rune pillars, Soul Pearl (C110, V-040); its departures not followed |
 | novel | hetushu ch.1–2 (order-decoded); earlier Qidian ch.1 | read | events, order, wording (in full) |
 | manhua | kanman ch.1–5 (baozicdn copy) | read | ceremony staging, dress, faces, page by page (C053, V-002 to V-015) |

@@ -22,4 +22,4 @@
 | The Beihai siege of Linshui City | unknown | no |
 | Nine-Character Mantra Tower | unknown | no |
 
-**Viewed so far:** none (P-003). `python3 tools/index_eps.py --summary` prints the live count.
+**Viewed so far:** Season One 0:00–67:15, episodes 1–8, as frames from the official YouTube upload `zbnNw5pRAn8` (message 46; `canon/DONGHUA_COVERAGE_S1.md`; C110). P-003 closed. `python3 tools/index_eps.py --summary` prints the live count.

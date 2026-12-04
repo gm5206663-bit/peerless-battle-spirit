@@ -174,6 +174,7 @@ How to read this file: the novel rules facts, the 3D donghua rules looks, the ma
 - TMDB/mayitube poster: 3D Qin Nan in dark blue-black robe with blue pattern, fringe over brow; woman in white with hair crown behind.
 - Baike stills of women: (a) high-collar white/lavender dress, hair up with ornament, forest; (b) white fur shoulder wrap, ornate head-circlet; (c) by a red-pillared veranda with red lattice rail, hair partly up with a fine chain ornament.
 - Not seen: any frame of the Qin compound square, the altar light, or branch/servant dress in the donghua. P-003 stays open for those three points.
+- **Seen (message 46, `canon/DONGHUA_COVERAGE_S1.md`):** the square is a round grey plaza with a rune ring and two black rune pillars glowing blue (3:00–6:45); the altar light rises as blue light and the soul above it (Changkong's white tiger, 4:30); the youths on the plaza wear white-and-black robes, the elder brown. P-003 closed.
 - TVDB poster: manhua art — Qin Nan (red ribbon ponytail) and a pink-haired girl.
 
 ## What this pass changed (rows written 2026-12-03)

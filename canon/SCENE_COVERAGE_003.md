@@ -35,12 +35,12 @@ Chapter 03 is drafted (2026-12-03, message 37) and rebuilt with Qin Yan driving 
 | Seven yellow lights; "once in fifty years in all Linshui City" | retained | novel Ch.8 | read | C090 |
 | Qin Yu's thought counts two sevenths in the Qin family this year; the first let him walk away the day before | altered | Chapter 03 U10 (design) | read | D15; O036 |
 | Qin Yu kneels and begs and is killed; "remember this when you are born again"; he walks away | retained | novel Ch.8 | read | C096 |
-| The same span on screen | deferred | donghua ep.3–4 | recaps only; video not viewed | C054, P-003 |
+| The same span on screen | altered | donghua zbnNw5pRAn8 21:00–40:00 | viewed | D33; C110; V-042 (the gold seal and candle stands) |
 
 ## Adaptation inventory
 
 | Medium | Source | Status | Used for |
 |---|---|---|---|
-| donghua | iQIYI ep.3–4 | not available | beat order from recaps (C054); video not viewed (P-003, open) |
+| donghua | YouTube zbnNw5pRAn8, 21:00–40:00 ep.3–5 | viewed | the Qin hall (V-042), the Longhu range, blue dome, night pool (V-043); C110 |
 | novel | QQ abook ch.6–8 (messages 36–37) | read | events, order, wording (in full) |
 | manhua | kanman ch.7–10 (message 37) | read | the council hall, the elders, the Striped Tiger, the demon ape fight, the waterfall rock, the spirit pool, the brothers (V-022 to V-027; C094–C096) |
