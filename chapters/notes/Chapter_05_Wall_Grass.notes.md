@@ -106,8 +106,8 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Today you live across from it? Your house moves fast."
-- playful · "And you kicked the doors in. I wanted to do that. You stole it."
+- playful · "A Yellow eighth rank martial soul hasn't changed where I live. It has only changed where you look."
+- playful · "Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
 - bold · "My martial soul isn't yours to call out, Great Elder," he said. "I'm not your son's tiger."
 - bold · "Great Elder, you shouted the loudest. How many of yours did you give up?"
 - bold · "Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
@@ -129,6 +129,18 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **The Tally (W-TALLY-38; PB-10).** "Thirty-eight is still owed." Qin Nan looks at the fifth level, one above his own, and puts something away: "When your shoulder's closed." Canon's next chapters give Qin Nan his eighth rank (ch.18) and his fifth level (ch.19); the bout waits for them.
 - **Looks.** The council hall and the elders are the manhua's (V-022, V-023); Changkong's dress is the novel's (ch.12), his hair the manhua's (V-008); Tie San is the novel's (ch.12). The meeting pages of the manhua are not viewed.
 - **What Qin Yan does not get.** No pills this month, no seat in the meeting, no part in the duel, no Xuanling place. Startling Thunder, man and saber as one and the wall-grass speech stay Qin Nan's.
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
+
+- Five Hundred Jade Bottles · cause: "At this meeting the Great Elder means to use it to impeach your father." · stakes: "Five months of the whole family's pills, for him." · answer: "Since the five hundred, he could not stand the sight of him." · inference: "A Yellow first rank martial soul, at the fourth level? How was that possible?" · account: "What would the God of War Soul become after five hundred?"
+- The Steward's Witness · cause: "He did not kill my sons. I was wrong." · stakes: "Disciples were never let into the family meeting." · answer: "The steward's face went red." · inference: "He had known since last night." · account: "It has only changed where you look."
+- Five Days · cause: "I won't be the reason this hall throws out its family head." · stakes: "Between them was a difference in kind." · answer: "When this meeting was done, the Shou house would learn what that cost." · inference: "A Xuanling disciple was a door to the whole kingdom." · account: "Then Qin Yan would walk through the same door, and step on his heels going in."
+- The Door · cause: "You all want to impeach my father?" · stakes: "On the last word the full momentum of the tenth level of Body Tempering burst out of him and drove at Qin Nan." · answer: "The scorn came back into their eyes." · inference: "Talent mattered, but luck mattered too." · account: "Since you've come to my door,"
+- Startling Thunder · cause: "Trash like you isn't worth my martial soul." · stakes: "A man who could do that could kill anyone at the fourth level of Body Tempering in one move" · answer: "then a mouthful of blood burst from his lips." · inference: "A middle-grade martial skill, and the first glimpse of man and saber as one, had beaten a Yellow fifth rank martial soul and a high-grade martial skill." · account: "Choose. Then don't regret it."
+- Wall-Grass · cause: "When the black iron saber began to hum, he had felt it." · stakes: "Twenty a month from the storeroom, the same as Changkong's at most" · answer: "Not one of them met his eyes." · inference: "He did not know what a saber felt like from the inside." · account: "I won't forget it."
+- The Steps · cause: "I stand with the men who pay." · stakes: "one level above his own" · answer: "For the first time in eight years he could not be certain of the bout" · inference: "If the young master had killed them, he had done it for a reason" · account: "Two pills in a jar under the floor."
 
 ## Footer
 ### State
