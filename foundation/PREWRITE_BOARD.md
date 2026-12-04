@@ -2,7 +2,7 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Learned from the Soul Land manifest: a chapter goes wrong when its writer starts from the last chapter instead of from the whole board. The board is short on purpose; everything on it points to the file that owns it.
 
@@ -38,7 +38,7 @@ A wire is a planted thread the story owes a payoff: a hidden joy, a grudge, a pr
 | Wire | Status | Planted | Last used | Note |
 |---|---|---|---|---|
 | W-QN-JOY · Qin Nan's hidden joy at a "trash" soul | ALIVE | canon Ch.1 (C009) | Ch02 | who could notice it: `foundation/KNOWLEDGE.md` S-01 |
-| W-FORECAST · the Martial King forecast against the reading | ALIVE | canon (C011) | Ch01 | the height of his fall |
+| W-FORECAST · the Martial King forecast against the reading | ALIVE | canon (C011) | Ch08 | the height of his fall |
 | W-SECT-CLOCK · the Xuanling selection | ALIVE | canon (C012) | Ch07 | the Great Elder's news in the hall (C103): Changkong chosen in advance, the selection on day 19; no Qin disciple has ever entered; Ch06: the selection on day 19 at the Fang; thirty a side, lots, five to round two (C108); Bai Heng early at the Fang (C106); Ch07: the first test fought; five stand for the second |
 | W-ELDER-LINE · the Great Elder's line pressing the head's | ALIVE | canon (C005, C019) | Ch07 | the council hall: the five hundred and the twenty for a Yellow seventh rank martial soul in one quarrel (D11); Ch06: Qin Lu keeps the thirtieth place in the Great Elder's hand (D30); every elder and steward stands with the Great Elder at dawn; Ch07: the elders flatter Bai Heng over Qin Li's body; Qin Shou kneels instead |
 | W-FATHER-BOW · Qin Shou bowing to the Great Elder's line | ALIVE | Ch01 (D02; O017) | Ch07 | Qin Yan's wound; the push; Ch06: "No more bowing"; at the gate Qin Shou nods to Qin Lu and does not bow (D32); Ch07: Qin Shou crosses the arena to Qin Li with his son |

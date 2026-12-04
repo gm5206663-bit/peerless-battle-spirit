@@ -2,7 +2,7 @@
 
 **Owns: the OC's one-screen status panel (station, soul, realm, body, techniques, wounds, resources, knowledge), refreshed every sync from the last chapter footer and `foundation/OC.md`. It never holds a fact that its home file doesn't.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Learned from the Soul Land and DBZ status panels: a writer needs one glance at the OC's present state before every scene. A panel is a **view**, not a source; when it disagrees with the footer or OC.md, the panel is wrong.
 

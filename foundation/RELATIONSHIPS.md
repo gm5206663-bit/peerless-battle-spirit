@@ -2,7 +2,7 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 ## Ledger
 
@@ -26,6 +26,11 @@
 | Fang Dahai | Qin Yan | Ch07: bout seventeen; cold-bone root thrown on a false concession; his knife taken by Qin Yan's own cut, killed by Qin Yan on the Fang's own rule ("trash has no right to concede"); the bag shown to the platform (D34, O052) |
 | Fang Rulong | Qin Yan (Ch07) | "You counted to five. I'll remember the count"; the conceding Fang disciple's broken arm sent back to him ("Tell them there are two of us"); mocked from the Qin seats with his own count (D36) |
 | Qin Changkong | Qin Yan (Ch07) | both in the five; "In the second test": the palm owed from day 18 moved on (D36) |
+| Qin Changkong | Qin Yan (Ch08) | Qin Yan stood in Fang Rulong's intent for him and held out a hand; he slapped it away and knelt to Fang Rulong (D38); now the Fang's man, his rib debt unpaid; watched the figure of yellow light admitted to the sect from his knees |
+| Fang Rulong | Qin Yan (Ch08) | asked the arena which was the lie, seven or eight (D37); stopped by Qin Yan in front of Changkong ("Count to five and see"); "When we're both in the sect, I'll kill you" — "Start counting" |
+| Bai Heng | Qin Yan (Ch08) | called his soul a demon art and barred him; pressed the Innate peak aura on him alone; stopped by Xiao Qingxue and overruled before the arena (D39) |
+| Xiao Qingxue | Qin Yan (Ch08) | stopped Bai Heng's pressure; had him move with the saber; judged him a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter; "He can enter the Xuanling Sect" (O057); still no romance (O017) |
+| Qin Tiebao, Qin Lu | Qin Yan (Ch08) | defected to the Fang with the Great Elder's line; Qin Tiebao tried to walk back after the verdict: "If you put one foot back on the Qin side today, I'll take it off at the ankle"; Qin Lu's nod to Qin Shou refused (D38) |
 | Tie San | Qin Nan | guarded him in secret; resents him after the awakening | CANON | the boy's rise | C034 |
 | Qin Xiao, Qin Yu | Qin Nan | contempt for the fallen genius; the smashed gate, the pavilion, the spirit pool | CANON | each defeat | C030 |
 | Fourth Elder Qin Yi | Qin Nan | on the head's side; passes him the map (donghua) | CANON | the crisis | C027 |

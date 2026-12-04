@@ -2,7 +2,7 @@
 
 **Owns: every secret in play, who knows it, who suspects it, who does not know, how it can be discovered, and the probes that catch a leak.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Firewall vocabulary from the house (Naagin): KNOWN · SUSPECTED · UNKNOWN · FALSE BELIEF · KNOWN PARTLY · DISBELIEF · HIDDEN. Tags go in brackets after a name. A secret moves only by a discovery on the page, recorded in the chapter footer's `### Discoveries` (K5).
 

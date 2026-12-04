@@ -485,3 +485,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** `foundation/QIN_YAN_MASTER_DESIGN.md`, one file, readable at a glance, every power tied to canon and to the cause that opens it.
 - **Owed to him:** Chapter 08 written from the master design; the Drive mirror.
 
+### 2026-12-04 (the second test session)
+
+- **Read:** his message 58: next chapter. Novel ch.27–30 in full; manhua ch.39–41 in part.
+- **Done:** Chapter 08 "True Self". The hard problem was the known eighth rank: Fang Rulong's "first genius" cannot stand beside it, so the Fang and Bai Heng attack the soul itself (grade believed fixed for life, law 18). Changkong's knee now has a slapped hand before it. Qin Yan's soul is weighed under an Innate peak and judged as canon judges souls.
+- **Owed to him:** the rest of manhua ch.39–41 and the donghua past 84:00; the Drive mirror of the notes and foundation files.

@@ -2,7 +2,7 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
 

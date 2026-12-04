@@ -2,7 +2,7 @@
 
 **Owns:** what the manhua (kanman release, W-10; same credits as `MANHUA_COVERAGE_CH11-30.md`; from ch.37 the colour credit adds a second colourist) shows for novel ch.21–27 (manhua ch.33–38), the span of Chapter 07 and the opening of Chapter 08. Viewed 2026-12-03 (message 48) from m.kanman.com, on contact sheets of whole chapters at 30% width; every page read; images held only in /tmp and deleted after reading (rule 10). Quoted lines are given in English (rule 55). Page numbers are the kanman page numbers.
 
-Chapter titles (kanman): 33 First Fight with Qin Hai · 34 Fang Rulong · 35 Arrogant and Domineering · 36 Open Favour · 37 Kill Without Mercy · 38 The Soul Assessment · 39 The Qin Family Routed · 40 Wait (39–40 listed, not yet read; they belong to Chapter 08).
+Chapter titles (kanman): 33 First Fight with Qin Hai · 34 Fang Rulong · 35 Arrogant and Domineering · 36 Open Favour · 37 Kill Without Mercy · 38 The Soul Assessment · 39 The Qin Family Routed · 40 Wait (39–41 in `MANHUA_COVERAGE_CH39-41.md`; they belong to Chapter 08).
 
 ## Ch33 (28 pp) "First Fight with Qin Hai" — novel ch.21
 - p2: Fang Li (dark hair swept back, short beard, a black robe under a great white fur mantle) beside a wooden box with the word "lot" on it: "The first test begins now, the contest. You all know the rules. Come up one by one and draw. One fights sixty, and so on down."

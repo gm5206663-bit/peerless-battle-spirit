@@ -2,7 +2,7 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 

@@ -848,3 +848,11 @@ One more thing his every level is best' foundation it could be not normal becaus
   - under Bai Heng's pressure his soul stirs unbidden and stands against the weight (A4, canon ch.25);
   - when it bursts out at the edge of death, its light stops the knife a finger from his heart (A4, canon ch.11).
 - Every `## Soul` note now points to the master design 3.7 codes.
+
+## 2026-12-04 — message 58 (verbatim)
+
+> Next chapter
+
+**Sara's reading:** write Chapter 08, the second test (novel ch.27–30), from the novel, manhua and donghua, with Qin Yan driving it: every soul before his shown in the canon words; his soul shown in full and judged by Xiao Qingxue by grade, type and leaning, as canon judges souls (message 56); Qin Nan's reveal kept his.
+
+**Done:** Chapter 08 "True Self" (D37–D39; O055–O057; C118–C122); `canon/SCENE_COVERAGE_008.md`; `canon/MANHUA_COVERAGE_CH39-41.md`.

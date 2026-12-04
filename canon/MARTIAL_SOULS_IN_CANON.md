@@ -2,7 +2,7 @@
 
 **Owns: everything the canon shows a martial soul doing, read from the novel's original text (`work_tmp/nov/` ch.1–32) and the chapters read before (ch.66, 158, 161, 180, 276, 307, 313–314, 369–370, 379, 429, 471, 581, 992; facts C020, C078–C082, C086), with every soul the canon names and what it does. This is the ground for Qin Yan's True Self Martial Spirit (`foundation/QIN_YAN_MASTER_DESIGN.md` Part 3).**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 > **The author, message 56:** "You don't even understand what his martial soul do, go check canon information and others All things of others martial soul and degine properly"
 

@@ -2,7 +2,7 @@
 
 **Owns: the one complete, readable design of Qin Yan. It covers who he is; how he looks; his martial soul (True Self Martial Spirit and the Scarlet Flame Saber); his Adaptation Talent; his seven natural gifts; his martial skills; his body and realm; what he carries; and where each of these is going. The soul's codes A1–A8 (Part 3.7) are the ones used in every chapter's `## Soul` notes; `MARTIAL_SOUL.md` §10 follows them. The older files (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC.md`, `TECHNIQUES.md`, `QIN_YAN_COMPLETE_DESIGN.md`) keep their detail, sources and history. Where they and this file differ, this file wins.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 > **The author, message 55:** "Please degine martial soul and adaption telent and his others All things properly"
 >

@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-04 — Chapter 08 "True Self" drafted (Sara; message 58)
+
+**Asked:** "Next chapter".
+
+**Done:**
+- Read novel ch.27–30 in full, manhua ch.39–41 in part (`canon/MANHUA_COVERAGE_CH39-41.md`); C118–C122.
+- Chapter 08 "True Self": the second test. Changkong's white tiger and Fang Rulong's golden hammer in the canon words and verdicts.
+- The butterfly of a known eighth rank: the Fang ask which is the lie, seven or eight; Bai Heng rules a soul that changes grade a demon art (D37, O055), which restores the canon rout.
+- Changkong slaps away Qin Yan's offered hand and kneels to Fang Rulong; the Great Elder's line defects (D38, O056).
+- Qin Yan claims his turn; Bai Heng presses the Innate peak aura on him alone; the soul guards him and he stands; Xiao Qingxue judges it by grade, type and leaning and admits him (D39, O057); he bars the defectors' return.
+- Qin Nan's "Wait", questions and God of War Soul kept whole.
+
+**Why:** canon weight (messages 35–38): a Yellow eighth rank in the row must change the scene, so the canon despair needed a new cause on the page; the soul is judged in the canon's own form (message 56).
+
+---
+
 ## 2026-12-04 — Chapters 01–07 brought into line with the canon soul (Sara; message 57)
 
 **Asked:** "Frist correct all chapters".

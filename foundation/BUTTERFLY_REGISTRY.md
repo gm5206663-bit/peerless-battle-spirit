@@ -2,7 +2,7 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -65,6 +65,9 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The top shelf | Ch07 / D34 | storm | open | Ch07 | the whole arena saw a Fang disciple throw cold-bone root on a false concession and saw the bag; Bai Heng ruled the means uncounted; Qin Yan killed Fang Dahai on the Fang's own rule, the first Fang death of the day; Qin Yan is at the sixth level, above Qin Nan's fifth in plain sight; the Fang pill house is named; Fang Li still means him dead and Bai Heng's eyes rest on him longest |
 | Qin Li carried | Ch07 / D35 | bend | open | Ch07 | Qin Li owes Qin Yan and Qin Shou the setting of his arm; his canon "live and die together" (ch.29) now has a second cause beside his own conscience; Qin Shou crossed the arena in front of every steward |
 | Two of us | Ch07 / D36 | bend | open | Ch07 | Qin Yan stands in the five for the second test (release your martial soul): a Yellow eighth rank martial soul before Xiao Qingxue and Bai Heng; the other Qin entrant beside Changkong is Qin Xianglin only; Changkong owes "In the second test" |
+| Seven or eight | Ch08 / D37 | storm | open | Ch08 | Fang Rulong asked the arena which was the lie, the seven of the ceremony or the eight; Bai Heng ruled a soul that changes grade a lie or a demon art; Xiao Qingxue overturned it the same afternoon but said "whether a martial soul can change its grade, I don't know; the sect will learn it in time": the sect now has a question about Qin Yan |
+| The slapped hand | Ch08 / D38 | bend | open | Ch08 | Changkong slapped away Qin Yan's hand and knelt to Fang Rulong; Qin Tiebao's line and half the stewards are on the Fang side and Qin Yan has barred their return; Qin Lu nodded to Qin Shou and was refused; Changkong's rib debt is now a debt to the Fang |
+| True Self judged | Ch08 / D39 | storm | open | Ch08 | Qin Yan is a Xuanling disciple by Xiao Qingxue's word, the first of the Qin: a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter; Martial Master certain; Bai Heng was overruled in public and hates him; Fang Rulong will kill him in the sect; Bai Heng's "of course" now cuts the Fang |
 
 ## §C · Absorbed
 

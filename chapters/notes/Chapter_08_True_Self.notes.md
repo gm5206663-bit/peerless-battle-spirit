@@ -1,0 +1,160 @@
+# Chapter 08 — True Self · workshop notes
+
+**Owns: the workshop record of `chapters/Chapter_08_True_Self.md`: its card, its canon claims, its looks and its footer.** The chapter file holds the reader's text only (rule 50). The tools read both files as one chapter.
+
+```card
+STATUS: draft
+CANON BASE: novel ch.27–30 (read in full from the QQ abook save in work_tmp/nov, message 58); manhua ch.38 p8–18 (C116), ch.39, ch.40 first sheet, ch.41 last sheet viewed as contact sheets (C122); donghua past 84:00 not yet viewed (P-008)
+EVIDENCE: I
+WITNESS: W-01
+STAGING: O043, O048, O051, O055, O056, O057, D37, D38, D39 (WORKING; BUTTERFLY_REGISTRY; QIN_YAN_MASTER_DESIGN.md Part 3 and 3.5; canon/MARTIAL_SOULS_IN_CANON.md laws 3, 6, 7, 10, 12, 13, 18); U1 short borrowed canon panel (novel ch.27, WRITING §6.3, STORY_LAWS L1)
+OC PRESENT: yes (Qin Yan)
+QIN YAN DRIVES: want="And the second test is to release your martial soul. I haven't released mine yet." · against="Until the sect has looked into it, the Qin boy is no disciple of ours." · choice="Qin Yan stepped between them." · deed="Qin Yan released his martial soul."
+```
+
+## Canon span and how it was carried
+
+Novel ch.27 (the second test announced; Fang Rulong and Changkong trade words; Changkong's white tiger and Xiao Qingxue's verdict; Fang Rulong's six lights and golden hammer, "the first genius of Linshui"), ch.28 (Bai Heng's delight; Xiao Qingxue on the weapon soul and Martial Master; Changkong kneels to Fang Rulong; Fang Li's offer; Qin Tiebao defects first), ch.29 (the defectors threaten the disciples; Qin Tian sends them away; Qin Li's "live and die together"; Qin Nan's "Wait"), ch.30 (Qin Nan's two questions; the test goes on; the other Qin entrant's Yellow fourth rank martial soul; the mockery; the three questions; the God of War Soul released). Ch.29's middle (Fang Rulong asks to slaughter the Qin; Xiao Qingxue refuses; Bai Heng argues) is not carried: a Qin family with a Xuanling disciple of its own cannot be slaughtered on a new disciple's word, and Fang Rulong's killing intent goes to Qin Yan instead (D39).
+
+**Time.** Day 19, the afternoon after the first test. Ch.31–32 (the God of War Soul's lights counted, the turn of the whole contest) open Chapter 09; the manhua shows the lights shown one rank at a time (ch.41, "Yellow sixth rank").
+
+## Claims
+
+Each line: the unit (scene), the fact row, and the exact words in that scene that spend it. `claim_gate.py` ANCHOR checks the words stand in that scene.
+
+- U1 · fact=C118 · "The second test is simple," Bai Heng said. "Release your martial soul."
+- U1 · fact=C118 · "This second test doesn't look at strength. It looks at the grade of your martial soul."
+- U1 · fact=C118 · "Do you really think the Qin have nobody?"
+- U1 · fact=C118 · "When did clowns start jumping up to talk?"
+- U2 · fact=C118 · "A Yellow fifth rank martial soul, a beast soul, for slaughter,"
+- U2 · fact=C118 · "Paired with a strong martial skill, man and beast as one, its power goes a level higher. Not bad."
+- U2 · fact=O056 · "You owe me a rib. You said the second test."
+- U3 · fact=C118 · "Trash has no standing in front of me. Not even the right to speak."
+- U3 · fact=C118 · "a giant hammer like gold took shape"
+- U3 · fact=C118 · "The first genius of Linshui City is me, Fang Rulong! Every other disciple is trash!"
+- U3 · fact=C119 · "His future points straight to Martial Master."
+- U3 · fact=O055 · "So which is the lie? The seven, or the eight?"
+- U3 · fact=O055 · "Until the sect has looked into it, the Qin boy is no disciple of ours."
+- U4 · fact=C119 · "And trash has no right to live in front of me!"
+- U4 · fact=C119 · "The martial world was the strong eating the weak."
+- U4 · fact=O056 · "Qin Yan stepped between them."
+- U4 · fact=O056 · "Changkong slapped the hand away."
+- U4 · fact=C119 · "I'll be your ox and your horse!"
+- U4 · fact=C119 · "My son Changkong's choice is my choice!"
+- U4 · fact=O056 · "Qin Shou did not nod back."
+- U5 · fact=C120 · "Go. The Qin family is finished."
+- U5 · fact=C120 · "I'm Qin. We live and die together!"
+- U5 · fact=O057 · "Elder Xiao is the sect,"
+- U6 · fact=O057 · "A martial soul made by a demon art is a cloud,"
+- U6 · fact=O057 · "And the figure behind him knelt as he knelt, and its light fell round him."
+- U6 · fact=O057 · "A human soul in its owner's own likeness, holding a saber. For slaughter."
+- U6 · fact=O057 · "He can enter the Xuanling Sect."
+- U6 · fact=O057 · "If you put one foot back on the Qin side today, I'll take it off at the ankle."
+- U7 · fact=C120 · "Wait. Two elders, I have something to ask."
+- U7 · fact=C121 · "If worldly people die, they die."
+- U7 · fact=C121 · "Fine. Since you want fairness so much, you'll have it."
+- U7 · fact=C121 · "Do you know how long I've waited for this day?"
+- U7 · fact=C121 · "The God of War Soul, released!"
+
+## Looks
+
+Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
+
+- "a huge green-eyed white tiger rose out of them" · V-015
+- "a giant hammer like gold took shape" · novel ch.27 text (a giant hammer like gold); the manhua's crimson hammer (C122) not followed, the novel rules
+- "A figure of yellow light stood up inside them, twice as tall as a man and more" · foundation/QIN_YAN_MASTER_DESIGN.md 3.5 (the figure)
+- "scarlet fire running the length of the straight blade from the dark iron guard to the point" · foundation/QIN_YAN_MASTER_DESIGN.md 3.5 (the saber)
+- "Its hands on the hilt were as clear as his own hands" · foundation/QIN_YAN_MASTER_DESIGN.md 3.4 (the eighth rank: the hands and the saber sharpened)
+- "a towering, ancient figure in the shape of a man rose from the ground behind him" · novel ch.30 text (a towering, tall, ancient human figure rising from the ground)
+
+- "Five yellow lights, a Yellow fifth rank martial soul!" · novel ch.27 text (five yellow lights, a Yellow fifth rank martial soul)
+- "Changkong's neck went red" · reaction
+- "His long purple hair hung loose down his back" · V-008
+- "His black hair was tied up high with the small silver crown piece" · V-016
+- "The plain cloth tie in his black hair" · V-017
+- "six yellow lights blazed up" · novel ch.27 text (six yellow lights rise behind Fang Rulong)
+- "Six yellow lights…" · novel ch.27 text (six yellow lights, a Yellow sixth rank martial soul?)
+- "How many yellow lights rose behind him that day?" · foundation/QIN_YAN_MASTER_DESIGN.md (seven at the awakening)
+- "Fang Rulong's eyes went red." · reaction
+- "smoothing his plum silk" · foundation/CAST.md §9.5 (plum silk, better than a steward should wear)
+- "his face was white" · novel ch.29 text (Qin Li, weak breath, a pale face)
+- "His eyes were blood-red." · novel ch.29 text (Qin Li's eyes blood-red)
+- "Behind him the yellow lights rose one after another." · foundation/QIN_YAN_MASTER_DESIGN.md (3.5, the lights)
+- "It was his own shape, broad in the shoulder, with roughly tied hair" · V-017
+- "Eight yellow lights!" · foundation/QIN_YAN_MASTER_DESIGN.md (3.5, the lights)
+- "The eight yellow lights went out behind him" · foundation/QIN_YAN_MASTER_DESIGN.md (3.5, the lights)
+- "Four yellow lights rose behind him, a Yellow fourth rank martial soul." · novel ch.30 text (the other Qin entrants, Yellow fourth rank martial souls)
+
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
+
+- held · "He did not release his martial soul." · Bai Heng has just called it a demon art; he will not wave it at the man who said so, and stands in Fang Rulong's intent with his own body
+- shown · A6 · "A pressure fell over the arena."
+- shown · A8 · "Its hands on the hilt were as clear as his own hands"
+- shown · A4 · "And the figure behind him knelt as he knelt, and its light fell round him."
+- shown · A1 · "He came up off the stone on that foot, slowly, and the figure stood up with him."
+- shown · A5 · "the Scarlet Flame Saber came out of the figure's grip and into his own"
+- shown · A1 · "The figure's empty hands made every part of it with him, at the same moment, to the width of a hair."
+- shown · A2 · "Fire hissed along the edge"
+
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9).
+
+- playful · "You forgot one,"
+- playful · "Five is a lot of lights to count. After five a man needs both hands. Take your time."
+- playful · "Is it scattering yet? I can't see behind me."
+- playful · "Start counting,"
+- bold · "Count to five and see."
+- bold · "Unless the Xuanling Sect calls a soul a demon art before it's even looked at it?"
+- loyal · "He's Qin,"
+- loyal · "Then I'll fall over Qin,"
+- loyal · "Young master," Qin Yan said to Qin Nan, "take your time. I'd like to see it too."
+- ruthless · push=Qin Tiebao led his line over to the Fang in front of the arena and his son slapped away Qin Yan's hand to kneel to Fang Rulong; now he tries to walk back · "If you put one foot back on the Qin side today, I'll take it off at the ankle."
+- ruthless · push=Qin Lu crossed to the Fang and mocks the young master from the Fang side · "You've been in the Fang a short while, and you've already learned to bark."
+- adaptive · "He did not release his martial soul."
+- adaptive · "He thought about it for a heartbeat."
+
+## Design notes (why each new thing happens)
+
+- **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The canon span is the turn of the selection, and its last beat, the God of War Soul, is Qin Nan's and stays his whole: his silence, his two questions, his three lines, his soul (U7). Qin Yan drives everything between. He wants one thing: his turn in the second test before Xiao Qingxue. Fang Rulong and Bai Heng act on him (the question of seven or eight; the ruling), and so does Changkong (the slapped hand). He chooses: to stand in Fang Rulong's intent for a Qin he dislikes; to claim his turn from the platform; to stand up under an Innate peak; to bar the men who left. His deeds change things: the Qin have a Xuanling disciple, the defectors are stranded on the Fang side, and Bai Heng's "of course" now cuts the Fang too.
+- **Why the canon rout still happens (D38; canon weight, messages 35–38).** A Yellow eighth rank martial soul in the row would stop the canon's despair. So the Fang need a second knife after the powder failed (O051, D34): the world's belief that a soul's grade is fixed for life (law 18; Ch04 "How can a martial soul change?"). Bai Heng, colluding with the Fang (C063) and still angry at Fang Dahai's death, turns it into a ruling. With the ruling standing, the canon's cause is back: the Qin have no disciple today, and the Fang will. Qin Tiebao's line was always against the head (D32: "the Great Elder's line must answer it in the selection"), so it goes first, as in canon.
+- **Changkong's knee (O056).** The canon has him kneel out of terror. Here a hand is offered first, and he slaps it away: he would rather kneel to Fang Rulong than be saved by the steward's son who took his place nineteen days ago. That is his canon pride and his canon cowardice together, with a new cause on the page.
+- **Qin Yan's soul, judged by canon law (message 56, rule 69).** Every beat of U6 is a canon soul function from `canon/MARTIAL_SOULS_IN_CANON.md`. The pressure that falls when it rises (law 12). The guard under a will (law 13, ch.11 and ch.25: Qin Nan endured Bai Heng's pressure only with the God of War Soul in him). The weapon taken into the hand (law 7). Moving as one with no martial skill (law 10: Changkong would need White Tiger Pounces). Xiao Qingxue's verdict in the canon's own form: grade, type, leaning, then future (C118, C119). The Talent's share is the breath that takes less each time (O042), and it is not credited to the soul.
+- **The verdict's measure.** The canon gives a Yellow sixth rank martial soul "straight to Martial Master" and a Mystic grade soul Martial Sovereign "without accident" (ch.180). A Yellow eighth rank sits between, so "Martial Master is certain, Martial Sovereign not out of reach." On the grade change she says only what she knows: she judges what stands in front of her.
+- **Ruthless when pushed (message 49, rule 64).** Qin Tiebao turning back after the verdict is the push: he left the family in front of the arena to save himself, and his son slapped the hand Qin Yan held out. So the joke stops ("I'll take it off at the ankle"), and the men of his line stay on the Fang side. Qin Lu barking at the young master from the Fang side gets one line, not a blow.
+- **Qin Nan's "Wait" (C120, C121).** It stands in canon words. Bai Heng tries to close the test on two names, which gives Qin Nan his canon question a cause on this page. His first question ("may a Xuanling disciple destroy worldly families?") now has a second edge, which Qin Yan sees and Fang Li sees: the Qin have a disciple too.
+- **What is held back.** Ch.29's slaughter request (see above). The manhua's clash of tiger and hammer (C122) is not followed; the novel has no blow struck. The God of War Soul's lights are not counted here; ch.31 is Chapter 09's.
+- **The other Qin entrant (D36).** Qin Xianglin alone releases a Yellow fourth rank martial soul; the novel's second such entrant is Qin Dalong, whose place is Qin Yan's.
+- **Length.** About 5,400 words, under the 6,000 of WRITING §1: four novel chapters, one of them (ch.29's middle) not carried.
+
+## Footer
+### State
+- Location: the Fang family, Linshui City (the Fang arena below the white jade platform)
+- Time: afternoon of day 19 (the Xuanling selection at the Fang family; the second test, to the God of War Soul's release)
+- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul since day 14, released at the end of the second test before the whole arena; its grade not yet read); in the five
+- Qin Yan realm: 6 (since day 19, bout seventeen); held under Bai Heng's Innate peak pressure in the second test without falling; Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), made in the air with the Scarlet Flame Saber in his hand before Xiao Qingxue
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); weighed in the second test (O057): Bai Heng's demon-art charge, his pressure on the figure, the guard and the stand, the saber in hand and the draw cut made with the empty-handed figure; Xiao Qingxue's verdict, a Yellow eighth rank martial soul, a human soul in its owner's own likeness holding a saber, for slaughter, man and soul as one with no martial skill; admitted to the Xuanling Sect
+- Wounds: Qin Yan's rib knit and aching, his left arm prickling where the powder lay, a nosebleed under Bai Heng's pressure; Qin Li crippled (the arm bound); Fang Dahai dead by Qin Yan's hand; a Fang disciple's right arm broken by Qin Yan; Qin Hong's right arm burned
+### Butterflies shown
+- B36 the eighth rank seen in bout seventeen (D34) and the Fang's mark (O051) -> Fang Rulong's question of seven or eight and Bai Heng's ruling that bars Qin Yan [D37]
+- B37 Bai Heng's ruling and nineteen days of Changkong's envy -> the slapped hand, Changkong on his knees, Qin Tiebao's line and half the stewards over to the Fang [D38]
+- B38 Qin Yan's claim of his turn -> the soul weighed under an Innate peak, the verdict, a Qin disciple in the Xuanling Sect, the defectors barred, Bai Heng's "of course" turned on the Fang [D39]
+### Wires
+SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: none
+### Panels
+- U1 Fang Rulong — canon: novel ch.27 / C118
+- U2 Qin Yan — home | AU: D38 / C118, O056
+- U3 Qin Yan — home | AU: D37 / C118, C119, O055
+- U4 Qin Yan — home | AU: D38 / C119, O056
+- U5 Qin Yan — home | AU: D38 / C120, O057
+- U6 Qin Yan — home | AU: D39 / O057
+- U7 Qin Yan — home | AU: D39 / C120, C121
+### Discoveries
+- O055 Bai Heng's ruling: KNOWN by the whole arena; overturned by Xiao Qingxue's verdict the same afternoon
+- O057 Qin Yan admitted to the Xuanling Sect: KNOWN by the whole arena (Xiao Qingxue's word)
+- W-FORECAST used: the defectors throw the Martial King's forecast (C011) at Qin Nan before his soul rises; the fall it promised is about to turn
+- O056 the defectors: KNOWN by the whole arena; Qin Yan has barred their return
+- Qin Nan's God of War Soul: released before the whole arena; its grade not yet read (Chapter 09); Qin Yan still holds the cut across Qin Yu's back to himself (S-09)
+SPECTATOR TEST: PASS

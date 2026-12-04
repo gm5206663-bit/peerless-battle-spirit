@@ -2,7 +2,7 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 07 -->
+<!-- SYNC: Chapter 08 -->
 
 Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
 
