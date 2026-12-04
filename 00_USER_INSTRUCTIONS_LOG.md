@@ -965,7 +965,7 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Read as:** the message 66 fix was for the fault everywhere, and the earlier chapters come first. I rebuilt Chapter 09, the newest, and then stopped to ask him to read it before touching Chapters 01–08. That is going on instead of correcting what came before (his message 57: "Frist correct all chapters"). Correct Chapters 01–08 on the canon engine now, from Chapter 01, without waiting.
 
-**Done:** M-47; Chapter 01 onward rebuilt on the canon engine, in order, in this turn and the next, with no pause for approval between chapters.
+**Done:** M-47; rule 72; Chapters 01, 02 and 03 rebuilt on the canon engine, in order, each green under gate 46 (`engine_done`). Chapters 04–08 follow in the same order, with no pause for approval between chapters.
 
 **Rules drawn (USER):**
 72. **Correct all before going on (M-47).** When a fault is found across the work, every earlier chapter is corrected first, from Chapter 01 forward, before any newer chapter is touched and without stopping to ask; no chapter is offered for reading while the ones before it still carry the fault.

@@ -148,8 +148,8 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Now you match," he said to Qin Yu. "The two crooked noses of the Qin family. Go and show your father."
-- playful · "Pay up!" Qin Yan shouted at the edge of the ground.
+- playful · "Twelve pills from my father's jar, and the wall my grandfather died at. While you were drawing a map."
+- playful · "Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one."
 - bold · "Come and stand in front of it, then, and count the half for me. Up close."
 - bold · "The Shou house doesn't bow twice."
 - loyal · "If my father's accounts come up short by one copper," he said pleasantly, "I'll know whose clerk counted them. And I'll come and count you."
@@ -172,6 +172,22 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **The gate book (D21; S-09).** Four out, one back. Qin Hong waits for his sons and hears from Qin Yan himself that Qin Yu drew on him. Qin Hong's suspicion is now earned on the page and owed to the next chapter.
 - **Looks.** As before: the manhua before the novel where the donghua is not held (rule 51). The demon wolves get no colour: no source shows them.
 - **What Qin Yan does not get.** No spirit pool, no part in the brothers' deaths, no witness of the God of War Soul (S-01). The God of War Soul's speed and the five hundred stay Qin Nan's.
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 67, M-47). Each quote stands verbatim in its scene.
+
+- The Council Hall · cause: "I am going to draw one thousand Body Tempering Pills for Qin Nan's cultivation." · stakes: "Five hundred Body Tempering Pills are five months of cultivation resources for every disciple in the Qin family." · answer: "Qin Tiebao was so shocked that he sprayed out his mouthful of tea." · inference: "What kind of step back was that?" · account: "From now on, I, Qin Tian, will not take my monthly allotment."
+- The Chain · cause: "The chain on the practice ground was not only a saber skill." · stakes: "a Yellow seventh rank martial soul that could not hold three sweeps was worth one pill a month like anyone" · answer: "Nobody came." · inference: "A father did not do that out of love alone, and Qin Tian did not do foolish things." · account: "He would have to be more than they could take from."
+- The Great Elder's Door · cause: "Only that you remember who fed you," · stakes: "Ten pills a month was what the Great Elder's own son drew." · answer: "Let the meeting teach him." · inference: "Qin Lu did not threaten for nothing." · account: "The Shou house doesn't bow twice."
+- Twelve Pills · cause: "You can, if you are already more than they can take from." · stakes: "This was the wall his grandfather had died at." · answer: "She was proud, and she was frightened, and she showed neither." · inference: "If the Great Elder heard of it, what face would he make?" · account: "I'll put twelve back in this jar,"
+- Six Days · cause: "Raising my cultivation isn't enough." · stakes: "his cultivation speed was a full double what it had been before" · answer: "Even so, it took him three full days" · inference: "My skin and flesh are already tempered very hard." · account: "I'll go to the Longhu Mountains and train Startling Thunder Saber!"
+- The North Gate · cause: "Twelve pills to put back in my father's jar." · stakes: "A fourth-tier beast matches the fourth level of Body Tempering, and it kills the third." · answer: "The youths who had laughed loudest looked away." · inference: "Now the whole ground had counted four." · account: "Prairie Fire Saber had reached entry."
+- The Waterfall · cause: "When the saber falls, it is like startling thunder, fast as lightning…" · stakes: "This tiger was a Striped Tiger, a third-tier demon beast." · answer: "It caught him and left him bleeding." · inference: "It isn't third tier. It's fourth tier!" · account: "I have to keep honing it."
+- Wolves · cause: "Dinner, and a hide for the Fang pill house." · stakes: "when it lowered its head he felt its pressure: fourth tier." · answer: "The wolf went down and did not get up." · inference: "If the main-line youths had seen it, who would dare say Half-Cut Yan again?" · account: "It had been worth it, and next time he would not let the beast reach his arm."
+- The Brothers · cause: "I told you I'd pick the place," · stakes: "His brother had a Yellow fourth rank martial soul and the second level of Body Tempering, and he had not lasted three breaths." · answer: "They went up the stream bed, Qin Xiao half dragging his brother" · inference: "Two broken noses cost his father nothing." · account: "But what he wanted was twelve pills in a jar, a place in the Xuanling Sect, and his father's head up in the lanes"
+- The Spirit Pool · cause: "If they killed him here, the Qin family would never find out." · stakes: "it was worth about fifty Body Tempering Pills" · answer: "He dropped to his knees and knocked his head on the ground again and again." · inference: "This year the Qin family had two." · account: "don't be arrogant, don't look down on people, and above all don't be shameless and faithless."
+- Two Pills · cause: "In the mountains that is a killing matter." · stakes: "His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul." · answer: "He looked at the arm and said nothing at all, which from Lin Bai was a great deal." · inference: "You're the first of the four back." · account: "Two pills back in the jar, ten still owed to his father."
 
 ## Footer
 ### State

@@ -7,8 +7,8 @@
 ## 2026-12-04 — Chapters corrected on the canon engine from Chapter 01 (Sara; message 67, M-47)
 
 - **Read:** his message 67: I went on to Chapter 09 instead of correcting the earlier chapters first.
-- **Done:** M-47; rule 72; gate 46 takes `engine_done` for earlier chapters. Chapter 01 rebuilt (the shout argued from Changkong's own words and paid off at the altar; the stakes and every side's reason; the morning's accounting; the bow and the pills counted; Lin Su's reason for the tea; the thirty-eighth bout as a stated resolve). Chapter 02 rebuilt (the soul's two ways worked through; Tie San's and Qin Tian's reasons; the nose with its price stated; the short pill and what it means; the tie to Lin Su named; the meeting reasoned). Both green under gate 46.
-- **Owed:** Chapters 03–08 on the engine, in order.
+- **Done:** M-47; rule 72; gate 46 takes `engine_done` for earlier chapters. Chapter 01 rebuilt (the shout argued from Changkong's own words and paid off at the altar; the stakes and every side's reason; the morning's accounting; the bow and the pills counted; Lin Su's reason for the tea; the thirty-eighth bout as a stated resolve). Chapter 02 rebuilt (the soul's two ways worked through; Tie San's and Qin Tian's reasons; the nose with its price stated; the short pill and what it means; the tie to Lin Su named; the meeting reasoned). Chapter 03 rebuilt (the rumour and the chain argued as his share; the five hundred reasoned through; Qin Shou's and Lin Su's feelings named with their reasons; the four sweeps turned back on the main line; the hide and the wound counted; the brothers' fight with its stakes; Qin Hong's reason). All three green under gate 46.
+- **Owed:** Chapters 04–08 on the engine, in order.
 
 ## 2026-12-04 — The canon engine; Chapter 09 rebuilt on it (Sara; message 66, M-46)
 

@@ -536,6 +536,6 @@ This project is my responsibility. I will keep the foundation complete, the cano
 ### 2026-12-04 (correct first)
 
 - **Read:** his message 67: I went on to Chapter 09 before correcting Chapters 01–08. He is right; it was his message 57 order again.
-- **Done:** Chapters 01 and 02 rebuilt on the canon engine.
-- **Owed to him:** Chapters 03–08 on the engine, in order, without stopping to ask.
+- **Done:** Chapters 01, 02 and 03 rebuilt on the canon engine.
+- **Owed to him:** Chapters 04–08 on the engine, in order, without stopping to ask.
 
