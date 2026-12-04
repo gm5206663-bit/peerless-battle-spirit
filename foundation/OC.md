@@ -2,6 +2,9 @@
 
 **Owns: Qin Yan's profile, family, appearance, wants, voice law, never-list, checkpoint state and authority labels. USER marks his words. WORKING marks Sara's design under his delegation, and he can override it at any time.**
 
+> **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
+
+
 <!-- SYNC: Chapter 07 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"

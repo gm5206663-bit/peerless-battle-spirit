@@ -116,12 +116,12 @@ def style_gate(rep, ch, owed):
 
 # ---- gate 44 (rule 66, message 53, M-38) -------------------------------------------------
 # SOUL   the notes' '## Soul' section says what True Self Martial Spirit did in the chapter:
-#        '- shown · A1..A5 or awakening or draw · "quote"' (verbatim from the prose) or
+#        '- shown · A1..A7 or awakening or draw · "quote"' (verbatim from the prose) or
 #        '- held · "quote" · <why it stayed in>'. At least one line; every 'shown' line names
 #        an ability from foundation/MARTIAL_SOUL.md §10.2 (or the awakening, or drawing qi).
 #        His words, message 53: "What you ever properly design his martial soul or show in fight"
 SLINE = re.compile(r'^-\s*(shown|held)\s*·\s*(.*)$')
-ABIL = re.compile(r'\b(A[1-5]|awakening|draw)\b')
+ABIL = re.compile(r'\b(A[1-7]|awakening|draw)\b')
 
 
 def soul_gate(rep, ch):
@@ -140,7 +140,7 @@ def soul_gate(rep, ch):
         if not q or q.group(1) not in ch.prose:
             rep.bad(f"{ch.name}: SOUL {kind} line quote not verbatim in the prose: {rest[:80]}")
         if kind == "shown" and not ABIL.search(rest.split('"')[0]):
-            rep.bad(f"{ch.name}: SOUL shown line names no ability (A1-A5, awakening, draw): {rest[:80]}")
+            rep.bad(f"{ch.name}: SOUL shown line names no ability (A1-A7, awakening, draw): {rest[:80]}")
         if kind == "held" and len(rest.split('"')[-1].strip(" ·")) < 8:
             rep.bad(f"{ch.name}: SOUL held line gives no reason: {rest[:80]}")
     if not n:

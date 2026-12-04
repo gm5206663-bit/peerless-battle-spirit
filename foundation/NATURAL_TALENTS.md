@@ -2,6 +2,9 @@
 
 **Owns: Qin Yan's natural gifts: what a natural gift is in the world of Peerless Battle Spirit, the gifts canon itself names, the seven he has and why, what each one was before his awakening and what it became after, and how each shows on the page. He delegated the design (message 6, OPEN-14). The set is WORKING (O029, replacing O012): his to override.**
 
+> **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
+
+
 <!-- SYNC: Chapter 06 -->
 
 > **The author, 2026-12-03 (message 5):** "… and also natural telents file and others many"

@@ -460,3 +460,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** `AUDIT_2026-12-04.md`; the soul designed (`foundation/MARTIAL_SOUL.md` §10) and shown in Chapter 07; eleven fixes across Ch01–Ch07 and the records.
 - **Owed to him:** Chapter 08, the second test, with his soul shown in full; the Drive mirror.
 
+### 2026-12-04 (the master design session)
+
+- **Read:** his message 55: design the martial soul, the Talent and everything else of his properly.
+- **Logged:** message 55 verbatim; M-40; rule 68.
+- **What the mistake truly was:** I had written guards, not a design. A reader of my files learned what Qin Yan is never, and could not say what his soul does, what his Talent does on an ordinary day, or where his saber is going.
+- **Done:** `foundation/QIN_YAN_MASTER_DESIGN.md`, one file, readable at a glance, every power tied to canon and to the cause that opens it.
+- **Owed to him:** Chapter 08 written from the master design; the Drive mirror.
+

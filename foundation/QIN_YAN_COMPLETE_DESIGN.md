@@ -2,6 +2,9 @@
 
 **Owns: the single author-facing design of Qin Yan as a fighter and a person. Stage by time; body; martial soul and Talent (how they work, what they can and cannot do); weapons as objects; every technique with its function, boundary, who has seen it and what it has cost or earned him; combat benchmark against a baseline and against the named cast; senses, movement, defence, recovery; skills outside fighting; fortune and relationships; future design; how he looks in PBS's own visual style (text only); knowledge firewall; and §16, the ripple ledger, which records where every designed fact has already left a mark.**
 
+> **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
+
+
 <!-- SYNC: Chapter 00 -->
 
 House model: Hmm `XUAN_YUAN_COMPLETE_DESIGN.md` (authority note → stage → foundation → spirit → body → Talent → weapon → techniques with boundaries → benchmark → cast comparison → senses → skills → fortune → future → firewall), SL3 `LIN_HAO_STATUS` (a self-made stroke is recorded with the witness who saw it and what they said), Naagin `CHARACTERS.md` and `FIX_AHANA_ROOT` (a fact the serial has changed must be carried into every sentence it touches: RIPPLE). Replaces the old `OC_DESIGN.md` picture sheet (M-13).

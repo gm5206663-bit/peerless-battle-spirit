@@ -43,7 +43,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 
 | Folder | Holds |
 |---|---|
-| `foundation/` | the living modules, including the OC's file family (`OC.md`, `ADAPTATION_TALENT.md`, `MARTIAL_SOUL.md`, `NATURAL_TALENTS.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`, `OC_SUGGESTIONS.md`); index in `foundation/FOUNDATION.md` |
+| `foundation/` | the living modules, including `QIN_YAN_MASTER_DESIGN.md` (the one complete design of Qin Yan, message 55) and the OC's file family (`OC.md`, `ADAPTATION_TALENT.md`, `MARTIAL_SOUL.md`, `NATURAL_TALENTS.md`, `OC_FOUNDATIONS.md`, `OC_STATUS_PANEL.md`, `ADAPTATION_TALENT_LOG.md`, `OC_SUGGESTIONS.md`); index in `foundation/FOUNDATION.md` |
 | `canon/` | the evidence; index in `CANON.md` §9 |
 | `chapters/` | `Chapter_NN_*.md`, the reader's text only (title and titled scenes, rule 50); `notes/Chapter_NN_*.notes.md`, the workshop notes (card, claims, footer); and `ACCEPTED.json` (the author's acceptances, by hash) |
 | `tools/` | the checker suite and support tools (below) |

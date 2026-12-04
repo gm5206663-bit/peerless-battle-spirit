@@ -2,6 +2,9 @@
 
 **Owns: what the Adaptation Talent is in the world of Peerless Battle Spirit; the whole law (it keeps, refines, grows, raises, evolves, joins and brings forth everything of his); what it does to each part of him (body, appearance, senses, mind, heart, martial soul, spiritual energy, natural gifts, martial skill, the Scarlet Flame Saber); what it costs; how it changed at his awakening; how it rises with his realm; and how it reaches the page. His natural gifts live in `NATURAL_TALENTS.md`; the list of everything he is built from lives in `OC_FOUNDATIONS.md`; his state now lives in `OC_STATUS_PANEL.md`; dated changes live in `ADAPTATION_TALENT_LOG.md`.**
 
+> **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
+
+
 <!-- SYNC: Chapter 03 -->
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent (create a adaption telent file and make this world accordingly version …)" · "He same age as Qin Nan"

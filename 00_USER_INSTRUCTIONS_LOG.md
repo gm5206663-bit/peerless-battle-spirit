@@ -797,3 +797,14 @@ One more thing his every level is best' foundation it could be not normal becaus
 66. **His martial soul, shown (M-38, M-39).** In every chapter he fights, the page says what True Self Martial Spirit did, by ability (`foundation/MARTIAL_SOUL.md` §10.2), or why it stayed in. When it comes out it is shown the canon way: the yellow lights, the figure, its pressure on those near, the crowd, the grade said aloud.
 67. **Sara audits herself against the canon (M-39).** Before a chapter is called done it is compared scene by scene with its canon chapter and with every one of his messages; the findings go in the chapter's notes or an audit file.
 
+## 2026-12-04 — message 55 (verbatim)
+
+> Please degine martial soul and adaption telent and his others All things properly
+
+**Sara's reading:** the design was spread over a dozen files, written mostly as what each thing is never, with IDs in every line and the future left blank. He wants it designed properly: one clear, complete, concrete design of his martial soul, his Adaptation Talent and everything else of his, built on canon, readable at a glance and pointing forward.
+
+**Done:** `foundation/QIN_YAN_MASTER_DESIGN.md` (nine parts: who he is and his five traits; how he looks now and at each wall; True Self Martial Spirit: how it rises, its look at each grade, the Scarlet Flame Saber, seven powers by stage with canon behind each, costs, grade rises; the Adaptation Talent: ten ways it works, how it grows with his realm, costs, who knows, how it reaches the page; his seven gifts now and next; his martial skills now and next, his own skill named Reckoning Saber; his realm road and what he carries; how the parts fit; what every chapter owes). `MARTIAL_SOUL.md` §10.2 gains A6 and A7; gate 44 takes A1–A7; every older design file points to the master design.
+
+**Rules drawn (USER):**
+68. **One master design (M-40).** `foundation/QIN_YAN_MASTER_DESIGN.md` is the design of Qin Yan. It says what each thing is and does, concretely, before what it is not; every new power, skill, gift or change is designed there first, with its canon ground and the cause that opens it.
+

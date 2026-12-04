@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — Qin Yan's master design (Sara; message 55, M-40)
+
+**Asked:** "Please degine martial soul and adaption telent and his others All things properly".
+
+**Done:** `foundation/QIN_YAN_MASTER_DESIGN.md`: his traits, looks, martial soul (seven powers, look at each grade, the saber, grade rises), Adaptation Talent (ten ways, growth, costs, who knows), gifts, martial skills (his own named Reckoning Saber), realm road, what he carries, how it all fits. Older files point to it; `MARTIAL_SOUL.md` §10.2 gains A6–A7; gate 44 reads A1–A7; rule 68.
+
+---
+
 ## 2026-12-04 — Full self-audit; the martial soul designed and shown (Sara; messages 53–54, M-38, M-39)
 
 **Asked:** "What you ever properly design his martial soul or show in fight"; "correct properly, not just this but everything … compare with canon things".
