@@ -509,3 +509,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** Chapter 09 "Turning the Tide". The hard problem was canon's "only one disciple" after Xiao Qingxue had already admitted Qin Yan: she now says on the page that he stands on her word and the assessment's place is Qin Nan's, so Fang Rulong loses it with a cause. Qin Yan pays the arm he promised Qin Li, and the sentence is carried out whole after it.
 - **Owed to him:** his reading and acceptance of Chapters 01–09; the Drive mirror of the older notes and foundation files.
 
+### 2026-12-04 (the verdict rebuilt)
+
+- **Read:** his message 62: "I declare that this Xuanling assessment's champion is Qin Nan. / Why?"
+- **Done:** there was no why. I had kept canon's champion and built a reason to hold it up. Rebuilt the verdict by the grade: both taken, Qin Yan named first, no first between equals; M-43.
+- **Owed to him:** his reading and acceptance of Chapters 01–09.
+

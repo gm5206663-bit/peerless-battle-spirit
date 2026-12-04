@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 09 -->
 
-**After Chapter 09.** Qin Yan: Body Tempering level six; True Self Martial Spirit, Yellow eighth rank; Xuanling disciple on Xiao Qingxue's word; on the road out of Linshui on day 20 with Qin Nan; rib aching (Lin Su's salve). Debts paid: Qin Li's arm. Owed: bout thirty-eight, in the sect.
+**After Chapter 09.** Qin Yan: Body Tempering level six; True Self Martial Spirit, Yellow eighth rank; Xuanling outer disciple (named first in the verdict, O058); on the road out of Linshui on day 20 with Qin Nan; rib aching (Lin Su's salve). Debts paid: Qin Li's arm. Owed: bout thirty-eight, in the sect.
 
 Learned from the Soul Land and DBZ status panels: a writer needs one glance at the OC's present state before every scene. A panel is a **view**, not a source; when it disagrees with the footer or OC.md, the panel is wrong.
 

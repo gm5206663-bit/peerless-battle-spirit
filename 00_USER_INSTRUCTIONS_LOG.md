@@ -892,3 +892,15 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** Chapter 09 "Turning the Tide" (D40–D45; O058–O063; C123–C127); `canon/SCENE_COVERAGE_009.md`; `canon/MANHUA_COVERAGE_CH42-44.md`; `canon/DONGHUA_COVERAGE_S1.md` extended to 97:00; the Chapter 08 and 09 sync.
 
+## Message 62 (2026-12-04)
+
+> I declare that this Xuanling assessment's champion is Qin Nan.
+>
+>
+>
+> Why?
+
+**Read as:** the verdict line in Chapter 09 "Turning the Tide" has no cause in the story as it stands: Qin Yan's soul is the same grade, was shown first and was already named by Bai Heng, so canon's champion is forced canon (rule 70, M-42).
+
+**Done:** M-43; the verdict rebuilt from the grade (both taken, Qin Yan named first, "Which is first, the sect will see"); O058, D40 and every synced file corrected.
+

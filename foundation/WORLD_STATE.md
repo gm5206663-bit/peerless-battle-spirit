@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 09 -->
 
-**After Chapter 09 (day 20).** Linshui City: the Fang family destroyed and exiled; the Qin the city's only power. The Qin family: the Great Elder's line gone, its seats bare; Qin Shou keeps the storeroom; Qin Tian and Tie San hold the house. The Xuanling Sect takes two Qin: Qin Nan (champion, outer disciple) and Qin Yan (on Xiao Qingxue's word). On the road: Xiao Qingxue, Bai Heng, Qin Nan, Qin Yan.
+**After Chapter 09 (day 20).** Linshui City: the Fang family destroyed and exiled; the Qin the city's only power. The Qin family: the Great Elder's line gone, its seats bare; Qin Shou keeps the storeroom; Qin Tian and Tie San hold the house. The Xuanling Sect takes two Qin: Qin Yan and Qin Nan, outer disciples, the same grade, no first between them. On the road: Xiao Qingxue, Bai Heng, Qin Nan, Qin Yan.
 
 The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
 

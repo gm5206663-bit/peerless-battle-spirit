@@ -7,7 +7,7 @@
 
 <!-- SYNC: Chapter 09 -->
 
-**Chapters 08–09 (day 19–20).** Qin Yan is a Xuanling disciple on Xiao Qingxue's word as an outer-sect elder (O057, O058): a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter. He barred the defectors ("I'll take it off at the ankle"), collected Qin Li's arm from Fang Rulong with two strokes on one line and the Scarlet Flame Saber in his hand (O060), told Xiao Qingxue the eighth rank came at the drained pool (O062), and left Linshui beside Qin Nan on the morning of day 20 with Lin Su's bundle. Body Tempering level six; rib aching.
+**Chapters 08–09 (day 19–20).** Qin Yan is a Xuanling outer disciple, admitted by Xiao Qingxue and named first in the verdict (O057, O058): a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter. He barred the defectors ("I'll take it off at the ankle"), collected Qin Li's arm from Fang Rulong with two strokes on one line and the Scarlet Flame Saber in his hand (O060), told Xiao Qingxue the eighth rank came at the drained pool (O062), and left Linshui beside Qin Nan on the morning of day 20 with Lin Su's bundle. Body Tempering level six; rib aching.
 
 > **The author, 2026-12-03 (message 5):** "Oc had adaption telent …" · "He same age as Qin Nan"
 >

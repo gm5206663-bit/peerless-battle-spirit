@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-04 — Chapter 09's verdict rebuilt (Sara; message 62, M-43)
+
+**Asked:** "I declare that this Xuanling assessment's champion is Qin Nan. / Why?"
+
+**Done:**
+- The verdict in "Turning the Tide" rebuilt: Xiao Qingxue rules by grade, as the assessment always has; Bai Heng's two names (Fang Rulong and Qin Yan) lose the sixth to Qin Nan's eight; "this Xuanling assessment takes Qin Yan and Qin Nan. Outer disciples!" Asked which is first: "The same grade. Which is first, the sect will see." Qin Yan: "She said my name first."
+- The invented split (Qin Yan on her word, the one place to Qin Nan) removed from the chapter, O058, D40, the registry and every synced file; the city's news no longer calls Qin Nan champion.
+
+**Why:** canon's champion had no cause once Qin Yan's eight stood first; keeping it was forced canon behind a made-up reason.
+
+---
+
 ## 2026-12-04 — Chapter 09 "Turning the Tide" drafted (Sara; message 61)
 
 **Asked:** "Next chapter".

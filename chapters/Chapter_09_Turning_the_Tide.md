@@ -110,13 +110,13 @@ Her own martial soul was a Yellow eighth rank martial soul. In the whole Xuanlin
 
 Qin Nan clasped his fists. "This disciple didn't hide it on purpose. Elder Xiao, with this grade, may I become a disciple of the Xuanling Sect?"
 
-Xiao Qingxue looked at him for a long moment. Then she looked at Qin Yan, and back.
+Xiao Qingxue did not answer him at once. She turned her head and looked at Bai Heng.
 
-"The sect gave this assessment one place," she said. "Qin Yan enters the Xuanling Sect on my word as an outer-sect elder. That word is mine, and the sect will hear it from me. It does not take the assessment's place."
+"Elder Bai closed the second test with two names," she said. "Fang Rulong and Qin Yan. The two best martial souls in the row. Then there was one he had not seen yet."
 
 The whole arena listened.
 
-"The assessment's place goes to the best soul in it. As an elder of the outer sect, I declare that this Xuanling assessment's champion is Qin Nan. Outer disciple!"
+"The grade of the martial soul decides it. Two Yellow eighth rank martial souls stand above a Yellow sixth rank. As an elder of the outer sect, I declare that this Xuanling assessment takes Qin Yan and Qin Nan. Outer disciples!"
 
 Qin Nan stood below the platform with the wind in his black hair, tied up high with the small silver crown piece.
 
@@ -124,11 +124,19 @@ The Fang line stood stunned.
 
 Qin Tian's hands were shaking. "Nan'er… you've reached this point…"
 
+A disciple on the Qin seats shouted before anyone could stop him. "Elder Xiao! Which of them is first?"
+
+Xiao Qingxue looked at the two of them, one at the foot of the platform, one by the Qin seats. "The same grade. Which is first, the sect will see."
+
+Qin Yan grinned at Qin Nan's back. "She said my name first."
+
+Qin Nan did not turn round. "Heh."
+
 "No!" Fang Rulong's voice rose to a scream. "I'm the Xuanling disciple! Elder Bai named me! Fang Rulong and Qin Yan, he said it, the whole arena heard it! I won't accept this!"
 
 Nobody answered him. On the platform Bai Heng's eyes had gone very still.
 
-Two Yellow eighth rank martial souls, both Qin. Xiao Qingxue's word on one and the sect's place for the other. And his own martial soul only a Yellow sixth rank.
+Two Yellow eighth rank martial souls, both Qin, both going to the sect. And his own martial soul only a Yellow sixth rank.
 
 Qin Nan turned to him.
 
@@ -278,7 +286,7 @@ Under Bai Heng's own eyes, the Fang, Qin Tiebao, and all the rest chose to cripp
 
 That same evening the news went through Linshui City like a wind.
 
-The waste of the Qin family, the famous Yellow first rank trash, was a peerless genius with a Yellow eighth rank martial soul, and the champion of the Xuanling assessment! And a branch-line steward's son of the same family had shown a Yellow eighth rank martial soul too, been taken by the elder's own word, and opened the arm of the Fang's first genius with one cut!
+The waste of the Qin family, the famous Yellow first rank trash, was a peerless genius with a Yellow eighth rank martial soul, taken by the Xuanling Sect! And a branch-line steward's son of the same family had shown a Yellow eighth rank martial soul before him, been taken with him, and opened the arm of the Fang's first genius with one cut!
 
 One of Linshui's two great families had been wiped out in a single afternoon. The Qin were the true overlords of Linshui City now.
 

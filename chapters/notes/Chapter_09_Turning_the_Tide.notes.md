@@ -14,7 +14,7 @@ QIN YAN DRIVES: want="The Fang owe Qin Li an arm." · against="I'm not convinced
 
 ## Canon span and how it was carried
 
-Novel ch.31 (six, seven, eight yellow lights; Fang Rulong's denial; Xiao Qingxue's reasoning; Qin Nan's test of how many would betray), ch.32 (Xiao Qingxue's own eighth rank; the one place and the champion; Bai Heng's turn; the account; Changkong's plea and "Shut up"; the speech and the sentence), ch.33 (the sentence carried out; the city's news; the council hall; Xiao Qingxue's doubt on the walk; the wall). All three are carried whole in order. The manhua ch.44 adds Bai Heng's attempt to follow the tour and the pavilion over the lotus pond (C126); the donghua adds Xiao Qin's farewell at the departure (C127).
+Novel ch.31 (six, seven, eight yellow lights; Fang Rulong's denial; Xiao Qingxue's reasoning; Qin Nan's test of how many would betray), ch.32 (Xiao Qingxue's own eighth rank; the two names and the verdict (canon's one place and champion altered, O058); Bai Heng's turn; the account; Changkong's plea and "Shut up"; the speech and the sentence), ch.33 (the sentence carried out; the city's news; the council hall; Xiao Qingxue's doubt on the walk; the wall). All three are carried whole in order. The manhua ch.44 adds Bai Heng's attempt to follow the tour and the pavilion over the lotus pond (C126); the donghua adds Xiao Qin's farewell at the departure (C127).
 
 **Time.** Afternoon of day 19 to the morning of day 20. Novel ch.34 ("Hundred Mystic Eight Steps", the road) opens Chapter 10.
 
@@ -29,8 +29,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U1 · fact=C126 · "It wore armour, and a horned helm"
 - U1 · fact=O055 · "I have said all I know of demon arts today,"
 - U2 · fact=C124 · "You… hid it really deep!"
-- U2 · fact=O058 · "Qin Yan enters the Xuanling Sect on my word as an outer-sect elder."
-- U2 · fact=C124 · "I declare that this Xuanling assessment's champion is Qin Nan. Outer disciple!"
+- U2 · fact=O058 · "I declare that this Xuanling assessment takes Qin Yan and Qin Nan. Outer disciples!"
+- U2 · fact=C124 · "Elder Xiao, with this grade, may I become a disciple of the Xuanling Sect?"
 - U2 · fact=C124 · "This elder's cultivation is low, but against worldly people it is more than enough."
 - U2 · fact=C124 · "Now your Fang family owes me an account."
 - U2 · fact=O059 · "Changkong," Qin Yan said pleasantly. "Look where your foot is."
@@ -104,14 +104,14 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Six, Seven, Eight · canon: the Qin youths stare at the God of War Soul with no other hope · now: "And the Qin youths looked at one another, and then, all of them at once, they looked at Qin Yan."
 - Six, Seven, Eight · canon: Fang Rulong's "a trick!" goes unanswered by the platform · now: "I have said all I know of demon arts today,"
 - Six, Seven, Eight · canon: a Yellow eighth rank is beyond anything Linshui has seen today · now: "Eight. The same as his."
-- Turning the Tide · canon: "only one disciple", so the Fang lose everything to Qin Nan alone · now: "Qin Yan enters the Xuanling Sect on my word as an outer-sect elder."
+- Turning the Tide · canon: "only one disciple" and "Qin Nan champion", so the Fang lose everything to Qin Nan alone · now: "Elder Bai closed the second test with two names,"
 - Turning the Tide · canon: Fang Rulong is the only rival for the place · now: "Elder Bai named me! Fang Rulong and Qin Yan, he said it, the whole arena heard it!"
-- Turning the Tide · canon: Bai Heng turns on the Fang because Qin Nan alone outranks his soul · now: "Two Yellow eighth rank martial souls, both Qin."
+- Turning the Tide · canon: Bai Heng turns on the Fang because Qin Nan alone outranks his soul · now: "Two Yellow eighth rank martial souls, both Qin, both going to the sect."
 - Turning the Tide · canon: Changkong pleads as a Qin son who knelt in terror · now: "His foot hung over the line of stone where the Qin seats began."
 - None of You Are Qin · canon: the defectors hear their sentence for the first time from Qin Nan · now: "Qin Yan told you where your feet go. He was being kind."
 - None of You Are Qin · canon: Qin Lu goes with the rest unnoticed · now: "For eighteen years Qin Shou had bowed to him, in the square and the lane and at the storeroom door."
 - An Arm for Qin Li · canon: nobody comes up, and every Fang cripples himself in silence · now: "I'm not convinced!"
-- An Arm for Qin Li · canon: the city's news is Qin Nan's alone · now: "And a branch-line steward's son of the same family had shown a Yellow eighth rank martial soul too"
+- An Arm for Qin Li · canon: the city's news is Qin Nan's alone · now: "And a branch-line steward's son of the same family had shown a Yellow eighth rank martial soul before him"
 - The Council Hall · canon: the hall holds Qin Tian, the two elders, the disciples, Tie San and Qin Nan · now: "Qin Yan sat at the end of the row, beside his father."
 - The Council Hall · canon: nothing changes in the Qin household but Qin Nan's departure · now: "I want them on an honest man's belt."
 - Qingxue · canon: Xiao Qingxue's doubt is for Qin Nan alone · now: "Is the elder's question for me too?"
@@ -149,8 +149,8 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 ## Design notes (why each new thing happens)
 
-- **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The canon span is Qin Nan's turn, and its beats stay his in canon words: the lights, "are you convinced?", the champion, "Shut up", the speech, the sentence, the thunderbolt story, the walk, the wall. Qin Yan drives every scene in between. He wants one thing that is his: the arm he promised Qin Li in Ch07 ("I'll collect it for you"). The sentence gives him the moment and Fang Rulong acts against him ("I'm not convinced!"). He chooses to release his soul only when the opening comes, and his deed changes Linshui's news (two Yellow eighth rank martial souls) and pays a debt.
-- **The one place (O058, rule 70).** Canon's "this assessment takes only one disciple" is false as it stands, because Xiao Qingxue already said of Qin Yan "He can enter the Xuanling Sect" (O057) and Bai Heng closed the test on "Fang Rulong and Qin Yan". So Xiao Qingxue says on the page what the two already mean: the assessment has one place; Qin Yan stands on her word as an elder, which she answers for herself. The canon outcome (Qin Nan champion, Fang Rulong out) keeps its canon cause and gains a second loser's line: "Elder Bai named me!"
+- **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The canon span is Qin Nan's turn, and its beats stay his in canon words: the lights, "are you convinced?", his request to enter the sect, "Shut up", the speech, the sentence, the thunderbolt story, the walk, the wall. Qin Yan drives every scene in between. He wants one thing that is his: the arm he promised Qin Li in Ch07 ("I'll collect it for you"). The sentence gives him the moment and Fang Rulong acts against him ("I'm not convinced!"). He chooses to release his soul only when the opening comes, and his deed changes Linshui's news (two Yellow eighth rank martial souls) and pays a debt. A canon beat stays his only where Qin Yan's deeds leave it true; the champion did not (M-43).
+- **Two names, two eights (O058, rule 70, rebuilt message 62, M-43).** Canon's "this assessment takes only one disciple" and "Qin Nan champion" are false here: Qin Yan's Yellow eighth rank was shown first, Xiao Qingxue said "He can enter the Xuanling Sect" (O057), and Bai Heng closed the test on "Fang Rulong and Qin Yan". The assessment's own measure is the grade (Ch08: "The grade of the martial soul was everything"), and two equal grades give no ground to put either boy first, nor any to keep canon's champion. So the eight that comes later pushes out the six: "this Xuanling assessment takes Qin Yan and Qin Nan", Qin Yan named first because he was shown first; asked which is first, Xiao Qingxue refuses to rank equals ("Which is first, the sect will see"), which feeds bout thirty-eight. The draft of message 61 had kept canon's champion with an invented split (Qin Yan on her word, the assessment's one place to Qin Nan); that split existed only to save the canon line and contradicted Bai Heng's two names, and is gone.
 - **Bai Heng (C124).** His soul is a Yellow sixth rank. In canon one Yellow eighth rank turns him. Here there are two, both Qin, one he pressed with his own aura an hour before. The nod comes faster, and he does not look at the Fang once. Qin Yan remembers the mountain: Bai Heng goes onto his list as he goes onto Qin Nan's.
 - **Changkong (O059).** He already knelt to Fang Rulong after slapping Qin Yan's hand, and Qin Yan barred every defector's return at the ankle. So he pleads to Qin Nan as a Fang dog changing masters again, and his foot stops over the line when he sees Qin Yan. Qin Nan's "Shut up" stands.
 - **The arm (O060, D42; message 53, show the soul in fights).** Qin Nan's sentence opens a door ("Whoever isn't convinced, come up"). Fang Rulong is to be crippled anyway, and Qin Yan has just named the debt; that is the cause for him to come up when canon's Fang folded. Qin Nan steps back because Qin Yan asked first and the debt is Qin Li's. The fight is short and built from canon law: a weapon soul taken into the hand (law 7, A5), the soul moving with him with no martial skill (law 10, A1), the pressure when it rises (law 12, A6), the scarlet flame (A2). The Talent's share is the watching: five breaths over Qin Li read properly. He does not kill: death was Qin Nan's offer, and Xiao Qingxue refused worldly killing in canon (C120). Fang Rulong then cripples himself, so the canon sentence is carried out whole.
@@ -164,12 +164,12 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 ### State
 - Location: the Qin family and the wall of Linshui City; the road out of Linshui
 - Time: afternoon of day 19 (the God of War Soul's lights, the verdict and the sentence; the council hall; the pavilion) to the morning of day 20 (the wall)
-- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul, released and read before the whole city; champion of the Xuanling assessment, outer disciple)
+- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul, released and read before the whole city; taken by the Xuanling assessment with Qin Yan, outer disciple)
 - Qin Yan realm: 6 (since day 19, bout seventeen); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), used on Fang Rulong with the Scarlet Flame Saber in his hand; Drifting Step under a hammer
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released a second time on day 19 against Fang Rulong's golden hammer: the pressure, the Scarlet Flame Saber in his hand, the empty-handed figure moving with him, two strokes on one line; Xuanling disciple on Xiao Qingxue's word
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released a second time on day 19 against Fang Rulong's golden hammer: the pressure, the Scarlet Flame Saber in his hand, the empty-handed figure moving with him, two strokes on one line; Xuanling outer disciple, named first in the verdict beside Qin Nan
 - Wounds: Qin Yan's rib aching (salve in Lin Su's bundle); Fang Rulong's right arm opened wrist to elbow and his cultivation crippled by his own hand; the Fang, Qin Tiebao's line, Changkong and Qin Lu crippled and exiled; Qin Li's right arm crippled
 ### Butterflies shown
-- B39 Qin Yan's admission by Xiao Qingxue's word (D39) and Bai Heng's close -> the assessment's one place goes to Qin Nan, Fang Rulong loses it, Bai Heng turns on the Fang before two Yellow eighth rank Qin [D40]
+- B39 Qin Yan's admission (D39) and Bai Heng's close on two names -> Qin Nan's eight pushes Fang Rulong out; the assessment takes Qin Yan and Qin Nan, no first between them, Bai Heng turns on the Fang before two Yellow eighth rank Qin [D40]
 - B40 Qin Yan's bar on the defectors (D39) -> Changkong's foot stops over the line; Qin Nan's speech names the bar; Qin Lu looks to Qin Shou [D41]
 - B41 the debt to Qin Li (D35, Ch07) and Qin Nan's sentence -> Fang Rulong comes up; Qin Yan collects the arm; the city counts two Yellow eighth rank martial souls [D42]
 - B42 Qin Shou's ended bow (W-FATHER-BOW) and the Great Elder's line in exile -> the storeroom keys; a bow to the head [D43]
@@ -189,9 +189,9 @@ SPENT: W-SECT-CLOCK, W-ELDER-LINE, W-FATHER-BOW, W-FORECAST, W-QN-JOY | ALIVE: W
 ### Discoveries
 - W-QN-JOY spent: Qin Nan's hidden joy at a "trash" soul is answered before the whole city
 - Qin Nan's God of War Soul: KNOWN by the whole city as a Yellow eighth rank martial soul (the thunderbolt and the secret art as the reason); S-01 now public in its grade only
-- O058 the one place: KNOWN by the whole arena (Xiao Qingxue's word)
+- O058 two names, two eights: KNOWN by the whole arena (Xiao Qingxue's verdict)
 - O060 Fang Rulong's arm: KNOWN by the whole city
 - O062 Qin Yan's account of the eighth rank: KNOWN by Xiao Qingxue and Qin Nan
 - S-09: Qin Yan KNOWN (the God of War Soul stood behind the cut across Qin Yu's back); kept, never told
-- W-FORECAST spent: the fall the Martial King's forecast promised has turned into the city's champion
+- W-FORECAST spent: the fall the Martial King's forecast promised has turned into a Xuanling disciple
 SPECTATOR TEST: PASS

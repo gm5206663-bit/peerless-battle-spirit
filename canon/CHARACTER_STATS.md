@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 09 -->
 
-**Chapters 08–09 (day 19–20).** Qin Nan: Body Tempering level five; God of War Soul read as a Yellow eighth rank martial soul before the city (C123); champion, outer disciple (C124). Qin Yan: Body Tempering level six; Yellow eighth rank martial soul (O057). Fang Rulong: Body Tempering level four, Yellow sixth rank weapon soul, crippled (O060). Xiao Qingxue: her own soul a Yellow eighth rank martial soul (C124). Bai Heng: peak of the Innate realm, a Yellow sixth rank martial soul (C124).
+**Chapters 08–09 (day 19–20).** Qin Nan: Body Tempering level five; God of War Soul read as a Yellow eighth rank martial soul before the city (C123); outer disciple with Qin Yan (O058). Qin Yan: Body Tempering level six; Yellow eighth rank martial soul (O057). Fang Rulong: Body Tempering level four, Yellow sixth rank weapon soul, crippled (O060). Xiao Qingxue: her own soul a Yellow eighth rank martial soul (C124). Bai Heng: peak of the Innate realm, a Yellow sixth rank martial soul (C124).
 
 Why this file exists: in the Soul Land kit an ensemble sat frozen at one rank for forty-nine chapters, and two invented numbers (a spiritual power and a punch) spread into seventeen chapters before anyone checked them against the source. A number is the easiest claim to make and the hardest to unmake. So every number lives here once, the chapters cite it, and `canon/facts.json` holds the evidence.
 
