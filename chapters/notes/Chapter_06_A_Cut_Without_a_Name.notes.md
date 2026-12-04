@@ -121,7 +121,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Mine's whole too," Qin Yan said pleasantly. "Yours, I'm not sure. You should have it looked at."
+- playful · "A palm for a palm, young master. That's fair."
 - playful · "Afterwards they'll call me what I tell them."
 - bold · "Write me in, steward."
 - bold · "Come to the arena, head Fang, and count the lights yourself."
@@ -146,6 +146,19 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **Qin Nan's thought (U4).** At his own eighth rank he thinks of the strapped arm and the question about the Longhu. He knows Qin Yan felt something; he knows no more. S-09 for Qin Nan: he suspects that Qin Yan suspects.
 - **What Qin Yan does not get.** No pills, no sixth level, no saber intent, no rules from the head, no Xuanling place yet, no sight of what Qin Nan saw on the platform. The eighth rank, the fifth level and great success stay Qin Nan's.
 - **Looks.** Fang Li, the Fang gate, the platform and Fang Rulong are the novel's (ch.17, ch.20). Elder Ying's white hair is the novel's (ch.4). Qin Shou's grey robe is `foundation/OC.md` and CAST §9.1.
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
+
+- One Move · cause: "At this family meeting, Brother Changkong is impeaching Qin Tian." · stakes: "Of all who had awakened this year, only Qin Changkong and Qin Yan stood above him" · answer: "Qin Hai's mouth opened, and nothing came out." · inference: "So what if Qin Nan had only a Yellow first rank martial soul?" · account: "Which of them on this practice ground could stand beside either one?"
+- Ten to Go · cause: "Before the Great Elder decides what to do about this house." · stakes: "Something to buy, or something to break before it grows." · answer: "No more bowing." · inference: "Then nobody in the Great Elder's quarter has anything left to buy from this house" · account: "A feeling was not a witness."
+- Two Days · cause: "We want the Qin family wiped out clean, with nothing left behind to trouble us later." · stakes: "If the gossip is true, he does not walk out of the arena." · answer: "The bloodthirsty light in his eyes was answer enough." · inference: "Our pill house bought a fourth-tier demon wolf hide from a Qin boy a few days ago. The same name." · account: "Let's see what road the Qin family has left."
+- The Last Ten Pills · cause: "Rather than wait for their revenge, pack your things." · stakes: "Fang Rulong had awakened a Yellow sixth rank martial soul" · answer: "I won't use him for it." · inference: "Why? Qin Nan had a feeling that when the Xuanling Sect came in five days, the Fang would make a great move." · account: "That one had the same grade now, and that one had felt something."
+- Elder Ying's Book · cause: "Two people in this family have watched it start at my hip eight times." · stakes: "A middle-grade martial skill, made by his own hand at sixteen!" · answer: "He left the space blank and closed the book." · inference: "A boy who would not name his own skill until it had beaten someone who knew it was a boy who meant to use it." · account: "Qin Yan now had a cut that two men in this family would not see coming."
+- Thirty Names · cause: "He will not send a disciple with a strapped arm and a broken rib into an arena tomorrow." · stakes: "Without a place at the Fang gate, it was a soul for a steward's yard." · answer: "Write me in, steward." · inference: "A thirtieth place cost less than that." · account: "Changkong had put everything into that palm. The bone had held."
+- Ten Cun of Rain · cause: "My notes on Startling Thunder Saber." · stakes: "The fifth level of Body Tempering: blades could not pierce it, water and fire could not harm it." · answer: "He had not expected him to stay home." · inference: "Took Changkong's palm on a broken rib in front of the whole practice ground and didn't move his feet." · account: "Man and saber as one, at great success."
+- The Fang Gate · cause: "Qin Yan would not give them that." · stakes: "The seat would be lost at the Fang family today, or it would not." · answer: "It was more than any elder had done." · inference: "This was a slap across his face." · account: "Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight."
 
 ## Footer
 ### State
