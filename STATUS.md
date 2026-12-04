@@ -76,3 +76,5 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 1. He reads Chapters 01 to 06 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet.
 2. On his word "Next chapter": Chapter 07, the selection itself (novel ch.21 on): the platform, Xiao Qingxue and Bai Heng, the lots and the first round, with Qin Yan driving (the thirtieth name, Changkong's "I'll hit it again", the Fang's mark, the unnamed cut).
 3. Owed and not blocking: the Drive read (P-008); manhua ch.6 pages 1–27. Chapter 07 reads novel ch.21 on, manhua ch.33 on and the donghua from 67:15 on before drafting (gate 42).
+
+- Drive (message 70): Chapter 10 `1J3IqjORamlab7soMnG7EFFb0EwgkbjR9` (chapters), its notes `1II0nPqfJneQHgd2YIDlyzHGk-O3O9NNz` (notes). Still owed to Drive: notes for Ch01–04, 06, 08; the logs, RULES, CANON.md, kept_lines, facts.json, the tools and STYLE_CANON.
