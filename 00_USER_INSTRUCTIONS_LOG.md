@@ -969,3 +969,12 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Rules drawn (USER):**
 72. **Correct all before going on (M-47).** When a fault is found across the work, every earlier chapter is corrected first, from Chapter 01 forward, before any newer chapter is touched and without stopping to ask; no chapter is offered for reading while the ones before it still carry the fault.
+
+## Message 68 (2026-12-04)
+
+> Continue
+
+**Read as:** go on with the message 66–67 correction: Chapters 04–08 rebuilt on the canon engine, in order, without stopping between them.
+
+**Done:** see HISTORY (message 68).
+

@@ -128,12 +128,12 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "I ate rice. A lot of rice. You should try it, young master. It might do something for the third level."
-- playful · "I'll buy two and feed one to you."
-- bold · "I'm flattered," Qin Yan said. "Every day? I haven't thought of you once."
+- playful · "If you want my face, young master, do the same."
+- playful · "Twelve days of thinking about it," Qin Yan said, "and you've reached the third level. I've reached the fourth. Maybe think less."
+- bold · "Say elixir in the hall tomorrow, and you'll have to tell the elders who sold it."
 - bold · "Then I'll stand in front of it until he comes out."
 - loyal · "I'd rather walk him up the stream bed than have him walk into the hall with my name."
-- loyal · "Let him say it. I'll say mine louder."
+- loyal · "I'd rather walk him up the stream bed than have him walk into the hall with my name."
 - ruthless · push=Qin Hong pins him with the Iron Spear through the shoulder on a guess, meaning to kill · "Point a spear at me again, and I'll bury you next to them."
 - ruthless · push=same · "Don't leave out the spear."
 - adaptive · "He had been under it for twenty breaths, and it was taking less of him with every one."
@@ -150,6 +150,19 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **The gate book (D25).** Qin Hong has the guard write "Found by Qin Yan". He will tell the hall all of it, the eighth rank included; a runner is already going to the Great Elder. The family meeting and the share (A5) are Chapter 05.
 - **Looks.** The manhua for this span is not viewed; Fang Xue's look is the novel's (ch.9), Changkong's is the novel's (ch.12), Qin Hong's is the cast sheet's. No colour for the demon beasts or the cave.
 - **What Qin Yan does not get.** No spirit pool, no palm print, no Fang Xue, no man and saber as one. The God of War Soul and its speed stay Qin Nan's; Qin Nan's own eighth rank (ch.18) and his level five (ch.19) stay his.
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
+
+- Three Double-Hours · cause: "Until they came, there was nowhere better than the Longhu Mountains to hone himself." · stakes: "Tempering the organs was the most dangerous step in the Body Tempering realm." · answer: "He went slowly anyway." · inference: "A whole spirit pool, swallowed in three double-hours!" · account: "A low-grade skill with a middle grade's power."
+- Ten to Go · cause: "If those boys aren't home by the family meeting, whose name do you think he says first?" · stakes: "Ten pills was six more fourth-tier wolves" · answer: "She did not need to say the rest." · inference: "So that was the game. Not his share. His father's books." · account: "I'd rather walk him up the stream bed than have him walk into the hall with my name."
+- The Steward's Door · cause: "Because if they're hurt, it's two days to find them without me and one with me." · stakes: "At the family meeting he'll ask the hall what a Yellow seventh rank martial soul is worth to the Qin family" · answer: "A father did not weigh pride against that." · inference: "Two missing boys, hung round his neck in front of the whole hall!" · account: "I'm going to go and find his sons."
+- The Stream Bed · cause: "If I'd wanted them dead, steward, I wouldn't have stopped at noses." · stakes: "In front of the elders, it would have to have a name." · answer: "The junior guard shut up." · inference: "Qin Yu walks long," · account: "It went in and settled, and the wall inside him pressed back, and did not open."
+- Fang Xue · cause: "Break his arms and legs." · stakes: "A Yellow sixth rank martial soul appeared in Linshui once in ten years." · answer: "Not one of the three even saw it!" · inference: "So the Fang family was hiding a genius!" · account: "And your brother is no match for me."
+- Iron Spear · cause: "And a pool drunk dry." · stakes: "How could a sweep at the fourth level stop a spear at the sixth? Two whole levels!" · answer: "men fear most what has no name" · inference: "Half-Cut Yan had finally finished his cut" · account: "He would make them say it to his face."
+- The Palm Print · cause: "Somebody of the Martial King realm had stood here once and struck this rock" · stakes: "No ordinary cultivator at the fifth level of Body Tempering could have stopped that cut." · answer: "The God of War Soul rose from his back by itself" · inference: "The will of a Martial King." · account: "He had only just stepped into it, but he had stepped in."
+- The Gate Book · cause: "Write that he found them." · stakes: "Who burned a steward at the sixth level?" · answer: "Somebody was already running to the Great Elder's front room." · inference: "it would be Qin Hong's name that stood beside the lie" · account: "It would be harder to argue with its own steward's hand."
 
 ## Footer
 ### State
