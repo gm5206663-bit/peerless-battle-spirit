@@ -99,6 +99,10 @@ CLAIMS = """
 - bold · "I came to ask for the dawn bout,"
 - loyal · "Make him cut first."
 - ruthless · no push · nobody pushes him in this chapter
+
+## Soul
+
+- held · "Make him cut first." · a dawn bout with a clan brother does not need it
 """
 
 CARD = """# Chapter 01 — Test · notes
@@ -363,6 +367,8 @@ MUTATIONS = [
     ("voice: no playful line (gate 43)", "voice_check", sub(NOTES, '- playful · "Make him cut first."\n', ""), "no 'playful' line", True),
     ("voice: ruthless with no push named (gate 43)", "voice_check", sub(NOTES, "- ruthless · no push · nobody pushes him in this chapter", '- ruthless · "Make him cut first."'), "must name its push", True),
     ("soft: the OC spares an enemy (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", "and took the wooden token.", "and spared him, and took the wooden token."), "SOFT", True),
+    ("soul: no Soul section (gate 44)", "voice_check", sub(NOTES, "## Soul\n", "## Spirit\n"), "no '## Soul' section", True),
+    ("soul: shown line names no ability (gate 44)", "voice_check", sub(NOTES, '- held · "Make him cut first." · a dawn bout with a clan brother does not need it', '- shown · "Make him cut first."'), "names no ability", True),
     ("style: no crowd stack (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", '"Is he mad?"\n\n', ""), "no crowd stack", True),
     ("revision record incomplete", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\n"), "RECORD", True),
     ("revision authorised unquoted", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\nDate: 2026-01-02\nAuthorised: fix it\nBefore: abc\nReason: r\n"), "QUOTE", True),
