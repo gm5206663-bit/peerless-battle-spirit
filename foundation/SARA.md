@@ -460,6 +460,15 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** `AUDIT_2026-12-04.md`; the soul designed (`foundation/MARTIAL_SOUL.md` §10) and shown in Chapter 07; eleven fixes across Ch01–Ch07 and the records.
 - **Owed to him:** Chapter 08, the second test, with his soul shown in full; the Drive mirror.
 
+### 2026-12-04 (the chapter alignment session)
+
+- **Read:** his message 57: correct every chapter first.
+- **Done:** read every soul passage in Ch01–07 against `canon/MARTIAL_SOULS_IN_CANON.md`:
+  - the Talent's work in Ch04 is no longer logged as the soul's;
+  - the Guard, owner and soul as one, and Resonance now happen on the page where canon says they would;
+  - the awakening names his soul's type as canon names Changkong's.
+- **Owed to him:** Chapter 08; the Drive mirror of the notes and foundation files.
+
 ### 2026-12-04 (the canon soul session)
 
 - **Read:** his message 56: I did not understand what his martial soul does; check the canon and every other soul, then design it.

@@ -45,6 +45,9 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "The yellow light took part of the weight before it reached him" · foundation/QIN_YAN_MASTER_DESIGN.md 3.3 A4 (the soul guards its owner under a pressure, novel ch.11, ch.25)
+- "scarlet fire ran along the plain iron edge" · foundation/QIN_YAN_MASTER_DESIGN.md 3.3 A3 (owner and soul as one, novel ch.66); Old Notch per OC.md
+
 - "Eight! A Yellow eighth rank martial soul!" · foundation/MARTIAL_SOUL.md (the eighth rank at Body Tempering level five, O042)
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
@@ -101,11 +104,12 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - shown · A1 · "the figure's flame following his saber's line"
-- shown · A4 · "He had been under it for twenty breaths, and it was taking less of him with every one."
-- shown · A3 · "Then eight yellow lights rose behind him."
+- shown · A4 · "The yellow light took part of the weight before it reached him, and his knees straightened."
+- shown · A3 · "for that one stroke he and his soul were not two"
+- shown · A8 · "Its hands on the hilt had come out as clear as his own hands."
 
 ## Voice
 

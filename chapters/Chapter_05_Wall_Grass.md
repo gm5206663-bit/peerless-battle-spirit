@@ -294,6 +294,8 @@ When the black iron saber began to hum, he had felt it.
 
 Not heard it. Felt it, the way he felt Old Notch's edge in the dark or the Scarlet Flame Saber in his martial soul's hand. For one heartbeat another man's blade had been inside his saber sense as plainly as his own, and he had known the cut before it came: where it would start, the line it would run, the weight that came down behind it.
 
+It had not reached so far before the drained pool. When the eighth light rose, the figure's hands on the hilt had come out as clear as his own, and since that morning his saber sense had gone past his own hand.
+
 He had seen that line yesterday morning. Across the back of a white robe with gold trim, beside a drained pool. One cut, from above, heavy, and nothing before it or after it.
 
 Qin Yan looked at the black iron saber in Qin Nan's hand, and then at nothing.

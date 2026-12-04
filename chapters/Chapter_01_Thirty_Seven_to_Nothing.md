@@ -274,7 +274,7 @@ At that moment, every elder and disciple in the square felt a pressure, heavier 
 
 Qin Yan opened his eyes. He lifted his right hand, and the figure behind him lifted its right hand.
 
-"Seven… seven yellow lights!" The Second Elder's white beard was shaking, and his face was full of a wild excitement far greater than he had shown for Changkong. "A Yellow seventh rank martial soul! Heavens, in my Qin family!"
+"Seven… seven yellow lights!" The Second Elder's white beard was shaking, and his face was full of a wild excitement far greater than he had shown for Changkong. "A Yellow seventh rank martial soul! A human martial soul in his own likeness, with a saber in its hand! Heavens, in my Qin family!"
 
 "It has his face!" someone shouted. "The soul has his face!"
 

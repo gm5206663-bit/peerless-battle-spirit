@@ -4,6 +4,22 @@
 
 ---
 
+## 2026-12-04 — Chapters 01–07 brought into line with the canon soul (Sara; message 57)
+
+**Asked:** "Frist correct all chapters".
+
+**Done:**
+- Ch01: type named at the awakening.
+- Ch03: matched skill.
+- Ch04: Guard, A8 and A3 at the drained pool.
+- Ch05: saber sense tied to the eighth rank.
+- Ch07: Guard under Bai Heng's pressure and at the knife.
+- `## Soul` notes re-coded (A1–A8, master design 3.7).
+
+**Why:** the chapters had been written to the message 54–55 soul. Part 3 now follows canon laws, so every page must too.
+
+---
+
 ## 2026-12-04 — the martial soul rebuilt from the canon (Sara; message 56, M-41)
 
 **Asked:** "You don't even understand what his martial soul do, go check canon information and others All things of others martial soul and degine properly".

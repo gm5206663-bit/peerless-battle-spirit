@@ -99,7 +99,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - shown · draw · "Eight yellow lights rose behind him, and the figure sat behind him as he sat"
 - held · "He did not release his martial soul. This was the cut alone." · he is making his own saber skill, which must stand without the soul

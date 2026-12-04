@@ -260,7 +260,7 @@ The smile went off Bai Heng's face.
 
 The pressure came down a breath later.
 
-The aura of the peak of the Innate realm fell on the whole arena at once, a weight with no shape. Hundreds of people could not breathe. Qin Yan's knees pressed into the stone. Beside him his father's face went grey, and Qin Li gave a thin cry.
+The aura of the peak of the Innate realm fell on the whole arena at once, a weight with no shape. Hundreds of people could not breathe. Qin Yan's knees pressed into the stone. Beside him his father's face went grey, and Qin Li gave a thin cry. Inside Qin Yan, without his calling it, his martial soul stirred and stood against the weight with him. Behind him the under-stewards were flat on the stone. He was only on his knees.
 
 And inside Qin Yan, under the weight, the fifth level groaned.
 
@@ -356,7 +356,7 @@ Death was one breath away.
 
 Boom!
 
-Behind Qin Yan, without his calling it, yellow lights burst out one after another. One, two, three… five… seven… eight! A figure of yellow light stood up inside them, twice as tall as a man and more, broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back. It had his face. In its right hand the Scarlet Flame Saber roared up, scarlet fire running the length of the straight blade from the dark iron guard to the point.
+Behind Qin Yan, without his calling it, yellow lights burst out one after another. One, two, three… five… seven… eight! A figure of yellow light stood up inside them, twice as tall as a man and more, broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back. It had his face. In its right hand the Scarlet Flame Saber roared up, scarlet fire running the length of the straight blade from the dark iron guard to the point. Its light fell over him, and the knife at his chest, a finger's width from his heart, could not come that finger closer.
 
 A pressure fell across the whole arena.
 

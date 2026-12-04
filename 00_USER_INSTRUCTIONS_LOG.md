@@ -828,3 +828,23 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Rules drawn (USER):**
 69. **Canon first, then design (M-41).** Before any part of Qin Yan's soul, Talent or skills is designed, Sara reads what the canon shows that kind of thing doing (`canon/MARTIAL_SOULS_IN_CANON.md` for souls), and every ability is set beside a canon example of the same law. A name or a description is not an ability.
+
+## 2026-12-04 — message 57 (verbatim)
+
+> Frist correct all chapters
+
+**Sara's reading:** before Chapter 08, bring Chapters 01–07 into line with the soul rebuilt from the canon in message 56. Every place the soul appears must do what a canon soul does (type, own ability, guard, pressure, owner and soul as one, growth reaching the body), and no Talent work may be credited to the soul.
+
+**Done (chapter by chapter):**
+- **Ch01:** the Second Elder names its type the canon way ("A human martial soul in his own likeness, with a saber in its hand"), as the canon elder named Changkong's beast soul. Its pressure is now logged (A6).
+- **Ch02:** the saber is taken into his hand (message 56).
+- **Ch03:** Prairie Fire, a fire saber skill, comes out heavier with the Scarlet Flame Saber behind it (canon ch.8, a matched martial skill).
+- **Ch04:**
+  - the soul guards him under Qin Hong's momentum (A4, canon ch.11, 25); the "taking less of him" line stays the Talent's;
+  - at the eighth light the figure's hands come out as clear as his own (A8);
+  - the finishing cut is owner and soul as one, the figure going into the cut, not beside it (A3, canon ch.66).
+- **Ch05:** his saber sense reaching Qin Nan's blade is tied to the eighth rank (A8, canon ch.18).
+- **Ch07:**
+  - under Bai Heng's pressure his soul stirs unbidden and stands against the weight (A4, canon ch.25);
+  - when it bursts out at the edge of death, its light stops the knife a finger from his heart (A4, canon ch.11).
+- Every `## Soul` note now points to the master design 3.7 codes.

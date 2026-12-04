@@ -152,11 +152,12 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - shown · awakening · "Behind Qin Yan, among seven separate yellow lights, stood a figure made of yellow light."
 - shown · draw · "But the moment the figure stood up behind him, the spiritual energy of heaven and earth began to roll in toward him from all sides"
 - shown · A1 · "He lifted his right hand, and the figure behind him lifted its right hand."
+- shown · A6 · "At that moment, every elder and disciple in the square felt a pressure, heavier than the white tiger's had been."
 
 ## Voice
 

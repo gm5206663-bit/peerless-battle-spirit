@@ -85,10 +85,10 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - held · "My martial soul isn't yours to call out, Great Elder," · he will not perform his grade on the Great Elder's order before the council; the refusal is the point
-- shown · A1 · "the Scarlet Flame Saber in his martial soul's hand"
+- shown · A8 · "since that morning his saber sense had gone past his own hand"
 
 ## Voice
 

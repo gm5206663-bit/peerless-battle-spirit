@@ -272,7 +272,9 @@ It was not like the wolf's pressure. It was heavier, and colder, and it had a ma
 
 Qin Hong did not hear him. He came across the stones with the spear low.
 
-Qin Yan released his martial soul. Seven yellow lights rose behind him, and his figure rose inside them with the Scarlet Flame Saber, and he swept.
+Qin Yan released his martial soul. Seven yellow lights rose behind him, and his figure rose inside them with the Scarlet Flame Saber. The moment it stood, the momentum on his chest eased. The yellow light took part of the weight before it reached him, and his knees straightened.
+
+He swept.
 
 Prairie Fire rolled out of his hands, one sweep and the second out of the first, the figure's flame following his saber's line. The spear met the first and turned it. It met the second and turned it. It was longer than his saber by a man's height, and every time he swept, the point was already where he meant to be. On the third sweep the spear went under the chain like a snake going under a log, the butt came round, and something in his side broke.
 
@@ -302,11 +304,11 @@ Then eight yellow lights rose behind him.
 
 Eight! A Yellow eighth rank martial soul!
 
-The figure stood up inside them taller than it had ever stood, heavier in the shoulder, and its face was his face as it was now, the face his mother had looked at over the water barrel. The Scarlet Flame Saber in its hand burned up with a sound like a struck forge.
+The figure stood up inside them taller than it had ever stood, heavier in the shoulder, and its face was his face as it was now, the face his mother had looked at over the water barrel. Its hands on the hilt had come out as clear as his own hands. The Scarlet Flame Saber in its hand burned up with a sound like a struck forge.
 
 Qin Hong's spear came down.
 
-Qin Yan met it from the ground. Wood-Cleaving Saber's downward cut beat the point aside and down into the stones, and the cut did not stop. It ran on, his wrist turned over, and Old Notch came back up from a reversed grip along the rising line of his draw cut, up the shaft of the spear, the figure's saber rising with it in the same line, flame and steel together.
+Qin Yan met it from the ground. Wood-Cleaving Saber's downward cut beat the point aside and down into the stones, and the cut did not stop. It ran on, his wrist turned over, and Old Notch came back up from a reversed grip along the rising line of his draw cut, up the shaft of the spear. Behind him the figure did not cut beside him this time. It went into the cut with him, and for that one stroke he and his soul were not two. All its strength came down his arm into Old Notch, and scarlet fire ran along the plain iron edge.
 
 It was the cut he had worked at for eight years. It landed.
 

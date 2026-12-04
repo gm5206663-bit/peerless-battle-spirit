@@ -120,11 +120,12 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - shown · A1 · "The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in."
 - shown · A2 · "and the flame climbed higher with every one"
 - shown · draw · "That night he released his martial soul to draw."
+- shown · A2 · "with the Scarlet Flame Saber behind it, every sweep had come out heavier than any sweep on the practice ground"
 
 ## Voice
 

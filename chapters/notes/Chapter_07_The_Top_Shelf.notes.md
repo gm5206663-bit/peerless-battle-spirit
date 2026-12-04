@@ -146,13 +146,16 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 
 ## Soul
 
-What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
 
 - shown · A4 · "Behind Qin Yan, without his calling it, yellow lights burst out one after another."
 - shown · A2 · "Behind him the flame on the figure's saber climbed higher and higher"
 - shown · A1 · "Behind him the figure raised the Scarlet Flame Saber over its right shoulder in the same movement, and the fire on it roared."
 - shown · A2 · "both edges of the wound were scorched black"
 - held · "Qin Yan did not release his martial soul." · the second test will weigh it; a clan brother who bowed first is not worth it
+- shown · A4 · "Inside Qin Yan, without his calling it, his martial soul stirred and stood against the weight with him."
+- shown · A4 · "Its light fell over him, and the knife at his chest, a finger's width from his heart, could not come that finger closer."
+- shown · A6 · "A pressure fell across the whole arena."
 
 ## Voice
 

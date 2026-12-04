@@ -284,7 +284,7 @@ The wolf went down and did not get up. Behind him the seven yellow lights went o
 
 Six sweeps, at the fourth level, against a fourth-tier beast! If the main-line youths had seen it, who would dare say Half-Cut Yan again?
 
-He sat down where he was. His breath came in rags. Six sweeps with the soul out had cost him more than a whole morning of Prairie Fire. His arm was torn from wrist to elbow.
+He sat down where he was. His breath came in rags. Six sweeps with the soul out had cost him more than a whole morning of Prairie Fire. But Prairie Fire was a saber skill of fire, and with the Scarlet Flame Saber behind it, every sweep had come out heavier than any sweep on the practice ground. His arm was torn from wrist to elbow.
 
 On the practice ground the chain had held at four. With a wolf on his arm it had held at six, and it had not broken; his strength had run out first. Prairie Fire Saber had reached small success.
 
