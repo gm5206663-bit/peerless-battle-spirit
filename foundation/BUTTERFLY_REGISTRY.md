@@ -2,7 +2,7 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -68,6 +68,12 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | Seven or eight | Ch08 / D37 | storm | open | Ch08 | Fang Rulong asked the arena which was the lie, the seven of the ceremony or the eight; Bai Heng ruled a soul that changes grade a lie or a demon art; Xiao Qingxue overturned it the same afternoon but said "whether a martial soul can change its grade, I don't know; the sect will learn it in time": the sect now has a question about Qin Yan |
 | The slapped hand | Ch08 / D38 | bend | open | Ch08 | Changkong slapped away Qin Yan's hand and knelt to Fang Rulong; Qin Tiebao's line and half the stewards are on the Fang side and Qin Yan has barred their return; Qin Lu nodded to Qin Shou and was refused; Changkong's rib debt is now a debt to the Fang |
 | True Self judged | Ch08 / D39 | storm | open | Ch08 | Qin Yan is a Xuanling disciple by Xiao Qingxue's word, the first of the Qin: a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter; Martial Master certain; Bai Heng was overruled in public and hates him; Fang Rulong will kill him in the sect; Bai Heng's "of course" now cuts the Fang |
+| The champion and the word | Ch09 / D40 | storm | open | Ch09 | the Xuanling Sect takes two Qin from Linshui: Qin Nan by the assessment's place, Qin Yan by Xiao Qingxue's word as an elder, which she must answer for to the sect; Bai Heng was overruled twice and now fawns on both; the sect will hear of two Yellow eighth rank martial souls from one family |
+| The foot on the line | Ch09 / D41 | bend | open | Ch09 | Changkong, Qin Tiebao and Qin Lu are crippled and gone from Linshui; Changkong's rib debt and his envy leave with him; the Qin compound has no Great Elder's line |
+| An arm for Qin Li | Ch09 / D42 | storm | open | Ch09 | Fang Rulong is crippled in cultivation and in his right arm, exiled with the Fang; the debt to Qin Li is paid; Linshui saw the figure cut with empty hands; the Fang's hatred now has two Qin names |
+| The keys | Ch09 / D43 | bend | open | Ch09 | Qin Shou keeps the Qin storeroom; the Shou house is the head's now in the open; W-FATHER-BOW answered in a bow to the head |
+| Both | Ch09 / D44 | current | open | Ch09 | Xiao Qingxue has heard from Qin Yan himself that the soul rose a rank under a spear at the drained pool; she suspects both youths of hiding more; Qin Yan holds S-09 alone and has told Qin Nan he will keep the thunderbolt story |
+| In the sect | Ch09 / D45 | current | open | Ch09 | bout thirty-eight is owed in the Xuanling Sect; Qin Yan carries Lin Su's bundle and a promise to test Qin Li's left hand |
 
 ## §C · Absorbed
 

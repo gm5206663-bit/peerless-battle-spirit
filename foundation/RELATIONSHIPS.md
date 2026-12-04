@@ -2,7 +2,9 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
+
+**Chapter 09 moves.** Qin Li: his arm collected ("Collected"; "Learn to cut with your left"). Fang Rulong: right arm opened and cultivation crippled, exiled; the threat "in the sect" is void. Bai Heng: fawns on both Qin; Qin Yan remembers the mountain. Xiao Qingxue: asked him which was true, the seven or the eight ("Both"); "Senior sister will do". Qin Nan: "A thunderbolt? ... I'd tell it the same way"; "Thirty-eight. In the sect." Qin Shou: the storeroom keys; "Send it when you've done something worth sending". Lin Su: the bundle and the tied hair. Changkong, Qin Tiebao, Qin Lu, Qin Hong: crippled and exiled.
 
 ## Ledger
 

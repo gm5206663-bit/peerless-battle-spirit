@@ -2,7 +2,9 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
+
+**Day 19, afternoon (Ch08–09):** the second test; Qin Yan admitted; the God of War Soul's six, seven, eight lights; Qin Nan champion; the sentence; Fang Rulong's arm; the Fang and the Great Elder's line crippled and gone within three sticks of incense; the council hall; the pavilion. **Day 20, morning (Ch09):** the wall; Qin Nan, Qin Yan, Xiao Qingxue and Bai Heng leave Linshui.
 
 Relative time (OPEN-03, resolved under delegation). Branch point: the Qin awakening ceremony, after Qin Nan's reading (O016).
 

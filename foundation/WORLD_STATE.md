@@ -2,7 +2,9 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
+
+**After Chapter 09 (day 20).** Linshui City: the Fang family destroyed and exiled; the Qin the city's only power. The Qin family: the Great Elder's line gone, its seats bare; Qin Shou keeps the storeroom; Qin Tian and Tie San hold the house. The Xuanling Sect takes two Qin: Qin Nan (champion, outer disciple) and Qin Yan (on Xiao Qingxue's word). On the road: Xiao Qingxue, Bai Heng, Qin Nan, Qin Yan.
 
 The world doesn't wait for the OC (D6, D7). `tools/world_tick.py` measures each entity's silence in the prose and prints pressure when it passes the threshold for its kind (near · object · due · far). Goals and implied moves are WORKING readings of canon rows until the reading confirms them.
 

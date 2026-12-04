@@ -3,7 +3,7 @@
 **Owns: what the donghua actually shows, viewed frame by frame, with timestamps.** Text only (rule 36): no images live in the project. Viewed 2026-12-03/04 (message 46), from contact sheets cut at one frame every 15 seconds, deleted after viewing (rule 10). English subtitles are burned into the video; quotes below are those subtitles, cut short. No Chinese characters (rule 55).
 
 - **Source:** YouTube, iQIYI Anime Asia channel, "Peerless Battle Spirit (Super heroic Spirit)" full Season One, video id `zbnNw5pRAn8` (about 20 hours 13 minutes in all, many episodes).
-- **Viewed so far:** 0:00–83:15 (episodes 1–11; 50:15–67:15 in message 46, 67:15–83:15 in message 48). Earlier note: 0:00–50:15 (episodes 1–6 opening). The rest of the season is not yet viewed; it lies beyond the arc being written (Ch01–07 sit inside novel ch.1–21).
+- **Viewed so far:** 0:00–83:15 and 84:00–97:00 (episodes 1–13 opening; 50:15–67:15 in message 46, 67:15–83:15 in message 48, 84:00–97:00 in message 61). 83:15–84:00 not viewed. Earlier note: 0:00–50:15 (episodes 1–6 opening). The rest of the season is not yet viewed; it lies beyond the arc being written (Ch01–07 sit inside novel ch.1–21).
 - **Use:** the donghua is a visual and staging source only. The novel stays the law for order, words and facts; where the donghua changes things (below), the chapters follow the novel and may borrow only looks and staging.
 
 ## Episode 1 (0:00–about 10:45)
@@ -82,3 +82,17 @@
 - The Great Elder Qin Tiebao keeps the manhua's look (stiff red hair, white beard, a red and black robe worked with gold; V-023, V-038), not the donghua's fur-collared elder.
 - Qin Tian's look in the donghua (a purple robe with a gold crane roundel) is NOT used: the manhua's Qin Tian (white hair and beard, blue robe with gold border) is the project's (V-021), as the manhua is the earlier and the novel's closer picture.
 - The Longhu range under a dome of blue light; a glowing blue spirit pool among crystals (night). The manhua's grey-ringed pool (V-026) stays the project's daytime look.
+
+## Episodes 12–13 (84:00–97:00, viewed message 61 from a cut 84:00–97:00, frames every 10 s)
+- 84:00–84:30 a donghua-only clash: Fang Rulong's hammer in red-gold flame against the God of War Soul, a golden armoured giant with a flaming saber; Fang Rulong thrown down on the paving.
+- 84:40–85:00 a moustached man in blue; Xiao Qingxue (black hair with silver ornaments, white robe) close: "We're both at the eighth rank."
+- 85:10 the soul in gold with ring lights round it; 85:20 Xiao Qin (bobbed black hair, pale blue) cheering among youths in purple; 85:30–86:20 Qin Nan on the paving circle: "can control the lives of the worldly people?"; Bai Heng: "I can help you"; "to destroy my family".
+- 86:30–88:00 the Fang head (black hair in a topknot, grey fur collar) pleads among robed men: "Was it a momentary mistake?", "Linshui City has been suffering for a long time", "the antidote immediately", "someone in the Qin family had an affair with you", "you can still stay in Linshui City?" (donghua-only staging).
+- 88:10 the Fang walk out in a line; 88:20–89:20 a teahouse and street talk ("I said the rumours couldn't be trusted"); a beggar with eggs; the city at dusk.
+- 89:30–90:10 the Qin council hall: Qin Tian (black beard, fur collar, purple robe; differs from the manhua's white-haired head) "to have a genius"; 90:20 title card, episode thirteen.
+- 90:30–91:50 the council hall: Xiao Qingxue, Tie San (shaved sides, arms folded), Qin Nan: "I just didn't want to alert them"; Xiao: "We don't have time."
+- 92:00–93:50 a red-railed veranda over water: "Since you have the secret technique of a martial spirit class"; chibi Qin Nan: "A woman's intuition is so scary"; Xiao: "Even if you have an eighth-class martial spirit, don't be arrogant"; "Just like the flowing water".
+- 94:00–95:10 the gate and the wall at dawn: Xiao Qin: "I'll come back to visit you often"; "I wish Young Master Qin Nan a bright future"; Qin Tian and Tie San on the wall: "are not from me".
+- 95:20–96:00 grassland; Xiao Qingxue meditating: "You haven't learned martial arts yet" (novel ch.34).
+- Used in Chapter 09: Xiao Qin's farewell at the departure (C127). The clash, the Fang head's pleading and the antidote are not followed.
+

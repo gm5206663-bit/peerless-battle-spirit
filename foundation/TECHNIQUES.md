@@ -5,7 +5,9 @@
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
 
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
+
+**Chapters 08–09.** Qin Yan's unnamed middle-grade saber martial skill (O048), two strokes on one line, made with the Scarlet Flame Saber in his hand before Xiao Qingxue (Ch08) and used on Fang Rulong's right arm (Ch09, O060); Drifting Step under a golden hammer (Ch09). Qin Nan: the God of War Soul's six, seven, eight lights shown (Ch09).
 
 No ability is just a name (K7). Grades come from canon or are marked `AU-defined: O###` (K9). Mastery uses the canon's own words (ch.158; rule 54): not learned · not yet entered (not yet in) · entry · small success · great success · perfection · subtle mastery · n/a. OC rows arrive with the brief (OPEN-01). The Adaptation Talent row is his (message 5, O001).
 

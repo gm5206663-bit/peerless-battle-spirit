@@ -2,7 +2,9 @@
 
 **Owns: the OC's one-screen status panel (station, soul, realm, body, techniques, wounds, resources, knowledge), refreshed every sync from the last chapter footer and `foundation/OC.md`. It never holds a fact that its home file doesn't.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
+
+**After Chapter 09.** Qin Yan: Body Tempering level six; True Self Martial Spirit, Yellow eighth rank; Xuanling disciple on Xiao Qingxue's word; on the road out of Linshui on day 20 with Qin Nan; rib aching (Lin Su's salve). Debts paid: Qin Li's arm. Owed: bout thirty-eight, in the sect.
 
 Learned from the Soul Land and DBZ status panels: a writer needs one glance at the OC's present state before every scene. A panel is a **view**, not a source; when it disagrees with the footer or OC.md, the panel is wrong.
 

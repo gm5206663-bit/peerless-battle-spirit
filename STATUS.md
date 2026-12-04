@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 09 -->
 
 ## Position
 
@@ -10,6 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_09_Turning_the_Tide.md — draft (message 61, "Next chapter"): seven titled scenes, Qin Yan home in all seven, with Qin Nan's canon beats through his eyes; novel ch.31–33 whole; manhua ch.42–44 and donghua 84:00–97:00 looks; the lights, the champion and the one place (D40), the sentence (D41), Qin Li's arm (D42), the keys (D43), the doubt (D44), the wall (D45)
 - Chapter_08_True_Self.md — draft (message 58, "Next chapter"): seven titled scenes, Qin Yan home in six; novel ch.27–30 whole except ch.29's slaughter request; manhua ch.38–41 looks; the second test to the God of War Soul's release; Qin Yan's True Self Martial Spirit judged by grade, type and leaning (O057)
 - Chapter_07_The_Top_Shelf.md — draft (message 48, "Okay next chapter"): eight titled scenes, Qin Yan home in five; novel ch.21–26 whole with the manhua ch.33–38 and donghua 67:00–83:15 looks: the lots, Qin Hai crushed, Qin Li crippled and carried off by Qin Yan and his father (D35), Qin Nan's bow and kills, Bai Heng's palm and Xiao Qingxue, the thunder cut; bout seventeen: cold-bone root on a false concession, the sixth level at the edge of death, his own cut lands, he kills Fang Dahai on the Fang's own rule and shows the bag (D34); he breaks a conceding Fang disciple's arm for Qin Li's and stands in the five (D36). Rewritten in message 49 in the canon style with his real voice. Unaccepted until his word.
 - Chapter_06_A_Cut_Without_a_Name.md — draft (message 45, "Next chapter"): eight titled scenes, Qin Yan home in four (62% of the words); novel ch.17–20 whole: Qin Hai and the runner, the Fang secret room, Qin Nan's eighth rank, fifth level and saber intent in two short panels; Qin Yan forbids the bow, the strap changes his draw and Elder Ying grades it middle grade with the name blank, he takes Changkong's palm on the rib to be written in as the thirtieth, stands behind the head at dawn, and is named by Fang Li at the Fang gate; no breakthrough, the drawing went to his wounds
@@ -21,12 +22,13 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Current state
 
-- Location: the Fang family, Linshui City (the Fang arena below the white jade platform)
-- Time: afternoon of day 19 (the Xuanling selection at the Fang family; the second test, to the God of War Soul's release)
-- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul since day 14, released at the end of the second test before the whole arena; its grade not yet read); in the five
-- Qin Yan realm: 6 (since day 19, bout seventeen); held under Bai Heng's Innate peak pressure in the second test without falling; Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), made in the air with the Scarlet Flame Saber in his hand before Xiao Qingxue
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); weighed in the second test (O057): Bai Heng's demon-art charge, his pressure on the figure, the guard and the stand, the saber in hand and the draw cut made with the empty-handed figure; Xiao Qingxue's verdict, a Yellow eighth rank martial soul, a human soul in its owner's own likeness holding a saber, for slaughter, man and soul as one with no martial skill; admitted to the Xuanling Sect
-- Wounds: Qin Yan's rib knit and aching, his left arm prickling where the powder lay, a nosebleed under Bai Heng's pressure; Qin Li crippled (the arm bound); Fang Dahai dead by Qin Yan's hand; a Fang disciple's right arm broken by Qin Yan; Qin Hong's right arm burned
+- Location: the Qin family and the wall of Linshui City; the road out of Linshui
+- Time: afternoon of day 19 (the God of War Soul's lights, the verdict and the sentence; the council hall; the pavilion) to the morning of day 20 (the wall)
+- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul, released and read before the whole city; champion of the Xuanling assessment, outer disciple)
+- Qin Yan realm: 6 (since day 19, bout seventeen); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), used on Fang Rulong with the Scarlet Flame Saber in his hand; Drifting Step under a hammer
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released a second time on day 19 against Fang Rulong's golden hammer: the pressure, the Scarlet Flame Saber in his hand, the empty-handed figure moving with him, two strokes on one line; Xuanling disciple on Xiao Qingxue's word
+- Wounds: Qin Yan's rib aching (salve in Lin Su's bundle); Fang Rulong's right arm opened wrist to elbow and his cultivation crippled by his own hand; the Fang, Qin Tiebao's line, Changkong and Qin Lu crippled and exiled; Qin Li's right arm crippled
+- message 61 answered ("Next chapter"): Chapter 09 "Turning the Tide" drafted from novel ch.31–33 with manhua ch.42–44 and donghua 84:00–97:00 (D40–D45; O058–O063; C123–C127); the Chapter 08 content sync done with it
 - message 59 answered ("This entire scene copy of canon and it's forced canon"): M-42; rule 70; gate 45; Chapter 08 "Release Your Martial Soul" rebuilt from the butterflies and the same fault fixed through the chapter; the butterfly pass over Chapters 01–07 done in message 60 (five scenes corrected, gate 45 from Chapter 01)
 - message 58 answered ("Next chapter"): Chapter 08 "True Self" drafted from novel ch.27–30 with manhua ch.38–41: the second test; Fang Rulong's Yellow sixth rank martial soul; the Fang's question of seven or eight and Bai Heng's demon-art ruling (D37); Changkong slaps away Qin Yan's hand and kneels, the Great Elder's line defects (D38); Qin Yan's soul weighed under Bai Heng's pressure and judged by Xiao Qingxue, admitted to the Xuanling Sect (D39); Qin Nan's "Wait" and the God of War Soul; unaccepted until his word
 - message 57 answered ("Frist correct all chapters"): Chapters 01–07 re-aligned to the canon soul (Ch01, 03, 04, 05, 07 edited; Ch02 in message 56); Chapter 08 next

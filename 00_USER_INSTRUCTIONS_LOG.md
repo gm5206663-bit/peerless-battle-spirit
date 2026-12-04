@@ -883,3 +883,12 @@ One more thing his every level is best' foundation it could be not normal becaus
 - 58 titled scenes read against Qin Yan's earlier deeds; each now has a `## Butterfly pass` line in its notes, and gate 45 runs from Chapter 01 (`butterfly_pass_from: 1`).
 - Corrected: Ch01 "The Red Flame Blade" (Qin Nan leaves a square where one voice followed him); Ch03 "The Spirit Pool" (both brothers' noses broken, the steward's brat in their plan); Ch04 "Fang Xue" (her scorn names the steward's son who took the ceremony); Ch05 "The Door" (Qin Nan sees the one man on his father's side); Ch07 "One Against Sixty" (Bai Heng remembers Fang Li's whisper of an eighth rank).
 - Found already rebuilt from the butterflies in earlier passes: Ch02 "The Broken Gate", "Father"; Ch03 "The Council Hall", Qin Yu's kneel; Ch05 "The Steward's Witness", "Five Days", "Wall-Grass"; Ch06 "One Move", "Two Days", "The Last Ten Pills", "Ten Cun of Rain", "The Fang Gate"; Ch07 "The White Jade Platform", "Five Breaths", "Kill Without Mercy", "Two of Us", "Five Names".
+
+## Message 61 (2026-12-04)
+
+> Next chapter
+
+**Read as:** Chapter 09, novel ch.31 "Yellow Light Surging", ch.32 "Turning the Tide" and ch.33 "Going to the Sect", from the novel, manhua and donghua, Qin Yan driving, every scene checked against his deeds before canon goes on the page (rule 70).
+
+**Done:** Chapter 09 "Turning the Tide" (D40–D45; O058–O063; C123–C127); `canon/SCENE_COVERAGE_009.md`; `canon/MANHUA_COVERAGE_CH42-44.md`; `canon/DONGHUA_COVERAGE_S1.md` extended to 97:00; the Chapter 08 and 09 sync.
+

@@ -4,6 +4,20 @@
 
 ---
 
+## 2026-12-04 — Chapter 09 "Turning the Tide" drafted (Sara; message 61)
+
+**Asked:** "Next chapter".
+
+**Done:**
+- Read novel ch.31–33 in full; manhua ch.42–44 every sheet (`canon/MANHUA_COVERAGE_CH42-44.md`); donghua 84:00–97:00 as frames; C123–C127.
+- Chapter 09 "Turning the Tide", seven titled scenes, every one with its butterfly line (rule 70): the lights counted on an arena that has already seen one Yellow eighth rank; the assessment's one place to Qin Nan while Qin Yan stands on Xiao Qingxue's word (O058, D40); the sentence on men Qin Yan already barred (O059, D41); Qin Yan collects Qin Li's arm from Fang Rulong (O060, D42); the storeroom keys to Qin Shou (O061, D43); Xiao Qingxue's doubt reaches both (O062, D44); two youths leave from the wall (O063, D45).
+- The Chapter 08 content sync owed since message 58 done with Chapter 09's in STORY, ARC_01, OC, KNOWLEDGE, TECHNIQUES, RELATIONSHIPS, TIMELINE, WORLD_STATE, OC_PANEL and CHARACTER_STATS.
+- W-QN-JOY, W-FORECAST, W-SECT-CLOCK, W-ELDER-LINE, W-FATHER-BOW spent; D21 and D24 paid (Qin Hong exiled).
+
+**Why:** canon's "only one disciple" was false once Xiao Qingxue had admitted Qin Yan; the Ch07 promise "I'll collect it for you" was owed; the sentence's "come up" gave Fang Rulong a cause to fight when canon's Fang folded.
+
+---
+
 ## 2026-12-04 — The butterfly pass over Chapters 01–07 (Sara; message 60, rule 70)
 
 **Asked:** "Check others also and correct if needed".

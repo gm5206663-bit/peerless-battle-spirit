@@ -502,3 +502,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 60: check the other chapters for the same forced canon.
 - **Done:** read all 58 scenes of Chapters 01–07 against what Qin Yan had done by then; corrected five places where canon's premise had outlived his deeds; wrote the butterfly line for every scene and turned gate 45 on from Chapter 01.
 - **Owed to him:** his reading and acceptance of Chapters 01–08; the Drive mirror of the older notes and foundation files.
+
+### 2026-12-04 (the verdict session)
+
+- **Read:** his message 61: next chapter. Novel ch.31–33 in full; manhua ch.42–44 every sheet; donghua 84:00–97:00 as frames.
+- **Done:** Chapter 09 "Turning the Tide". The hard problem was canon's "only one disciple" after Xiao Qingxue had already admitted Qin Yan: she now says on the page that he stands on her word and the assessment's place is Qin Nan's, so Fang Rulong loses it with a cause. Qin Yan pays the arm he promised Qin Li, and the sentence is carried out whole after it.
+- **Owed to him:** his reading and acceptance of Chapters 01–09; the Drive mirror of the older notes and foundation files.
+
