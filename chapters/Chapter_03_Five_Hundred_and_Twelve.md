@@ -48,7 +48,7 @@ Main-line youths came to the edge of the ground to watch the new first genius an
 
 "Half-Cut Yan," one of them said loudly on the third morning. "Still half."
 
-"Seven yellow lights, and he can't hold three sweeps!"
+"A Yellow seventh rank martial soul, and he can't hold three sweeps!"
 
 "A steward's son is a steward's son."
 

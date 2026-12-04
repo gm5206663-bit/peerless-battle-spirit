@@ -452,3 +452,11 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** the growth law; the caps removed and now caught by a gate; Chapter 03 shows the first signs after the wolves; the first rise and his own skill planned in Arc 1.
 - **Owed to him:** his reading of Chapters 01–03.
 
+### 2026-12-04 (the audit session)
+
+- **Read:** his messages 53 and 54: had I ever designed his martial soul or shown it in a fight; and there are many mistakes like that, I should find them myself by comparing with canon, and I have never fully done what he said.
+- **Logged:** messages 53–54 verbatim; M-38, M-39; rules 66–67; gate 44.
+- **What the mistake truly was:** I let the gates decide when I was done. Reading canon ch.1 and ch.8 beside my chapters showed in minutes what no gate asked: the soul missing at the edge of death, the light-counting exclamation, the weight of a Yellow seventh rank never stated.
+- **Done:** `AUDIT_2026-12-04.md`; the soul designed (`foundation/MARTIAL_SOUL.md` §10) and shown in Chapter 07; eleven fixes across Ch01–Ch07 and the records.
+- **Owed to him:** Chapter 08, the second test, with his soul shown in full; the Drive mirror.
+

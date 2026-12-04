@@ -115,6 +115,13 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "Pink petals from the blossom tree had blown across the bricks around him" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · A1 · "He cut, and it cut in the same line at the same moment"
+- held · "Qin Yan did not even bother to release his martial soul." · Qin Xiao has no cultivation; a fist is the insult (ch.15 precedent: Qin Nan will not waste his soul on Changkong)
+
 ## Voice
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").

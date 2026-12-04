@@ -264,7 +264,7 @@ Someone gasped. In the elders' seats, men were getting to their feet.
 
 The Second Elder's voice cracked on the word.
 
-Seven yellow lights! In the whole history of the Qin family, when had anyone ever seen such a thing?
+A Yellow seventh rank martial soul! In all of Linshui such a martial soul appears perhaps once in fifty years. In the whole history of the Qin family, when had anyone ever seen such a thing?
 
 Behind Qin Yan, among seven separate yellow lights, stood a figure made of yellow light. It was his own shape: broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back for practice. It was much bigger than he was, and he looked small sitting under it, the way Changkong had looked under the tiger. It had his face.
 
@@ -308,7 +308,7 @@ The Second Elder pointed at him with a shaking hand. "Qin Yan! Good! Good! From 
 
 Changkong's face had gone white. A short while ago he had called himself the first genius of the Qin family. How long had that lasted? Less than the time to drink a cup of tea! He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
 
-A steward's brat, above him? Changkong's nails dug into his palms. "Seven yellow lights, so what? A steward's son has no pills and no backing. Give him a month and see who is still standing."
+A steward's brat, above him? Changkong's nails dug into his palms. "A Yellow seventh rank martial soul, so what? A steward's son has no pills and no backing. Give him a month and see who is still standing."
 
 The youths who had crowded around Changkong began to move. They came to the foot of the altar steps, all smiles.
 

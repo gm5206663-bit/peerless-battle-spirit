@@ -59,6 +59,13 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "yellow lights burst out one after another" · foundation/MARTIAL_SOUL.md (§10.1, §3.2; designed message 54)
+- "A figure of yellow light stood up inside them, twice as tall as a man and more" · foundation/MARTIAL_SOUL.md (§10.1, §3.2; designed message 54)
+- "scarlet fire running the length of the straight blade from the dark iron guard to the point" · foundation/MARTIAL_SOUL.md (§10.1, §3.2; designed message 54)
+- "Bai Heng's half-closed eyes opened" · reaction
+- "both edges of the wound were scorched black" · foundation/MARTIAL_SOUL.md (§10.1, §3.2; designed message 54)
+- "Only then did the eight yellow lights go out behind him" · foundation/MARTIAL_SOUL.md (§10.1, §3.2; designed message 54)
+
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
 
 - "Her long purple dress fitted close at the waist, and in the morning sun its cloth gave off a faint glow against her white skin." · novel ch.21 text (a purple long dress glowing in the sun, white skin)
@@ -137,6 +144,16 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "his face was black as the bottom of a pot" · reaction
 - "Fang Rulong's face went purple" · reaction
 
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · A4 · "Behind Qin Yan, without his calling it, yellow lights burst out one after another."
+- shown · A2 · "Behind him the flame on the figure's saber climbed higher and higher"
+- shown · A1 · "Behind him the figure raised the Scarlet Flame Saber over its right shoulder in the same movement, and the fire on it roared."
+- shown · A2 · "both edges of the wound were scorched black"
+- held · "Qin Yan did not release his martial soul." · the second test will weigh it; a clan brother who bowed first is not worth it
+
 ## Voice
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9).
@@ -176,7 +193,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - Time: past noon of day 19 (the Xuanling selection at the Fang family; the first test over, the second about to begin)
 - Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19); in the five
 - Qin Yan realm: 6 (since day 19, bout seventeen, at the edge of death under cold-bone root, after Bai Heng's pressure cracked the wall; settled at once); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), landed on Fang Dahai; in the five
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; not released at the selection yet; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; came out at bout seventeen at the edge of death, before the whole arena, Bai Heng and Xiao Qingxue (message 54, M-38): eight yellow lights, the pressure bending Fang knees, its flame burning the cold-bone root out of him and following his draw cut (abilities A1, A2, A4, `foundation/MARTIAL_SOUL.md` §10); eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Yan's rib knit and aching, his left arm prickling where the powder lay; Qin Li crippled (the arm set and bound by Qin Yan and Qin Shou); Fang Dahai dead by Qin Yan's hand; a Fang disciple's right arm broken by Qin Yan; Qin Hong's right arm burned
 ### Butterflies shown
 - B33 the Fang's intent (O051) and the Fang pill house (D19) -> cold-bone root thrown on a false concession; the sixth level at the edge of death; Fang Dahai killed on the Fang's own rule, the bag shown to the platform [D34]

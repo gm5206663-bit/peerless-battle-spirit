@@ -70,10 +70,12 @@
       "home_doc": "WRITING.md",
       "gates": [
         12,
-        43
+        43,
+        44
       ],
       "reads": [
-        "WRITING.md"
+        "WRITING.md",
+        "foundation/MARTIAL_SOUL.md"
       ]
     },
     {

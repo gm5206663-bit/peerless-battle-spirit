@@ -51,9 +51,19 @@ USER lines are his words (O008, O009). WORKING lines are Sara's design built on 
 - **Why it is earned for him when Qin Nan's was not:** Qin Nan takes Red Flame Blade into his hand on its first night (ch.2, C086), because that soul *is* the blade. Qin Yan's soul is the man; the saber is in the man's hand (§2). Moving it from the spirit's hand to his own is a step the self-form adds, so it is earned.
 - **Canon precedent (C078):** Huang Que takes his Broken Sword weapon soul into his hand and fights with it at man and weapon as one perfection ("The sword in my hand: man and sword as one", ch.158). Qin Nan's Red Flame Blade floats behind him and is drawn back into his body at will (ch.1). So a soul weapon in the hand is canon; what it costs Qin Yan to earn it is ours.
 
-### 3.2 How the saber looks (WORKING; recorded message 27, rule 52)
+### 3.2 How the saber looks (designed message 54, M-38; WORKING, his to override)
 
-At awakening, the saber is **single-edged, scarlet, and wrapped in flame**, held in the figure's right hand. Nothing else is fixed yet: its length, guard and hilt are not designed, and the chapter does not give them. The look is kept apart from the Red Flame Blade's (dark red, curved, gold ring pommel, gold cloud guard, yellow flame: manhua ch1 p27, ch2 p41) so the two are never mixed up on the page. Derivation: "scarlet" is in its name (O015); "flame" is in its name. Row: V-018.
+The earlier entry said only "single-edged, scarlet, wrapped in flame" and left the rest blank. That was a gap, not caution: the soul is ours to design (O018), and a reader must be able to see it. Designed now, kept apart from the Red Flame Blade (dark red, curved, gold ring pommel, gold cloud guard, yellow flame: manhua ch1 p27, ch2 p41):
+
+| Part | The Scarlet Flame Saber | The Red Flame Blade (canon, never this) |
+|---|---|---|
+| Blade | long and straight-backed, single-edged, broad near the hilt and narrowing to a clipped point; as long as the figure's arm from shoulder to fingertip | curved |
+| Colour | scarlet steel, brighter along the edge | dark red |
+| Flame | scarlet-red, running along the edge from hilt to point; low when he holds back, roaring up the length of the blade when he puts strength in (O030) | yellow |
+| Guard | a plain round guard of dark iron, no ornament | gold, cloud-shaped |
+| Hilt | long enough for two hands, wrapped in plain dark cord, no ring | gold ring pommel |
+
+It is a working man's saber made of fire: the saber of a boy who has used a notched practice saber for eight years (Old Notch), as he would see a saber of his own. **It grows with the figure (R1):** at the Yellow eighth rank it is longer and heavier in proportion, and its flame burns higher at rest. Row: V-018.
 
 ### 3.1 The name: RULED Scarlet Flame Saber (O015)
 
@@ -240,3 +250,48 @@ His words (message 32): "qin yan awakening 7th grade is like joke, like he go ba
 ## 9. Rows
 
 `TECHNIQUES.md`: True Self Martial Spirit; Scarlet Flame Saber. Facts: O008, O009, O013, O015, O027, O034, O035, O036, C089–C093, C020, C022, C040, C041, C078–C082.
+
+## 10. What it does: the design (message 54, M-38; WORKING, his to override)
+
+> **The author, message 53:** "What you ever properly design his martial soul or show in fight"
+
+Sections 1–9 say what True Self Martial Spirit is and is never, its grade, and how fast it lets him cultivate. They never said what it does in a fight beyond "a mirror, rough and costly". This section is that design. Every ability is built on something canon shows a martial soul doing, and every rise needs a cause on the page (O039, O042).
+
+### 10.1 What the world sees when it comes out (canon's own way, novel ch.1, ch.8, ch.15)
+
+Canon shows every strong martial soul the same way, and his is shown the same way: a roar or boom as it rises; the yellow lights blazing one after another and counted by those who see them; the soul's **pressure** falling on everyone near, so that weaker men want to kneel and their eyes sting at the lights (ch.8, Qin Yu before the God of War Soul); the grade said aloud ("a Yellow eighth rank martial soul!"); the narrator's measure of what it is worth in Linshui; the enemy remembering, too late, what he said before.
+
+| Grade | Lights | The figure | Pressure |
+|---|---|---|---|
+| Yellow seventh rank (day 0–13) | seven | about twice his height, his face, his tied hair and practice-tied sleeves, in yellow light | felt by everyone near; Body Tempering levels one and two are pressed back a step (Ch01) |
+| Yellow eighth rank (day 13–) | eight | taller and heavier in the shoulder, its face his face as it is now (O041); the saber longer and burning higher | a man at his own level or below feels his knees want to bend; a disciple two levels down cannot meet its eyes |
+
+### 10.2 The five abilities
+
+Each has a canon precedent and a stage. "Stage" is mastery of the soul itself, not of a martial skill.
+
+| # | Ability | What it does on the page | Canon precedent | Stage now | Grows by |
+|---|---|---|---|---|---|
+| A1 | **Mirror** | out, the figure moves when he moves: the same cut in the same line at the same moment, its Scarlet Flame Saber cutting with his. Its strength adds to his | souls fight with their owners (Qin Xiao's sword soul seized in hand, ch.8; Changkong's tiger moving with him, ch.15) | **entered** (Ch02 post) → **small success** (Ch03 wolf: six sweeps held) | holding it longer each fight; the cost falls as he grows |
+| A2 | **Flame that climbs** | the saber's flame is low at the first cut and climbs with every cut chained to the last; each sweep of Prairie Fire Saber with the soul out burns hotter than the one before, so a long chain ends in a roar of fire. What it cuts is scorched black along the wound | a martial skill matched to a soul's nature grows stronger (Qin Xiao's Autumn Water Sword with a sword soul, "its power even greater", ch.8); fire-natured martial skill (ch.194); his fire affinity (O030) | shown Ch03 (six sweeps), Ch04 (the burn on Qin Hong's arm) | Prairie Fire's mastery; the soul's grade |
+| A3 | **Owner and soul as one** | for one cut, man and soul are not two: the figure's strength goes into his blow instead of beside it, and the cut lands with both | the novel's owner and soul as one (Changkong's White Tiger Pounce: "man and beast, as if no longer two", ch.15; Young Master Yinsha, ch.66) | **touched once**: the joined cut on Qin Hong (Ch04), at the edge of death; not yet at will | each edge of death fixes it further (O042) until he can call it; then it joins his own saber skill and lifts it a grade |
+| A4 | **The soul takes what he survives** | it is himself, so what he lives through with it out, it keeps: a pressure he has stood under presses on him less (Ch04: Qin Hong's momentum took less of him every breath; Ch05: the family head's Innate pressure, and he could breathe); a poison he has burned through holds him less the next time | R7 (O042); the Talent reaches the soul through him (R3) | shown Ch04, Ch05; Ch07 (cold-bone root burned out by the soul's flame) | every survived pressure and wound; never a free immunity, only less of the same thing |
+| A5 | **The saber in his hand** | he draws the Scarlet Flame Saber out of the figure's hand into his own; the figure stands empty-handed behind him and he fights with a saber of fire | Huang Que's Broken Sword in his own hand, man and sword as one (ch.158, C078); Qin Nan takes the Red Flame Blade into his hand (ch.2) | **not yet** | earned on a page, after A3 is called at will |
+
+### 10.3 Costs (R6)
+
+- Out and moving, it spends breath fast. At Body Tempering level two one cut with it felt like ten of his strongest; at level five six sweeps emptied him; at level six he can hold it through a whole bout.
+- When it goes back in after a hard fight his legs go, and the hunger after is a wolf's (Ch03, Ch04).
+- If it is broken, it wounds him as Qin Nan's shattered Red Flame Blade wounded Qin Nan (ch.2, C086).
+
+### 10.4 How it rises (O037, O042)
+
+Its grade rises by one rank when what he has become outgrows it, and the rise comes where he is pushed hardest: at the edge of death, in a fight. One more yellow light; the figure taller and heavier; the saber longer, its flame higher. Seven to eight came at the drained pool (Ch04). The next rank comes the same way, never on a schedule and never without a page. Above the Yellow tenth rank lies the Mystic grade, whose light is cyan (C080); that is far ahead and needs its own great cause.
+
+### 10.5 What it must do in every chapter he fights (rule 66)
+
+- When his life is on the line it comes out, and the page shows it the canon way (§10.1): the lights, the pressure, the people who see it.
+- In every fight where it is out, the page says which ability it used (§10.2) and what it cost.
+- When it stays in, the page says why (a family that would read the grade; a contest that measures it next; an opponent not worth it, as Qin Nan says of Changkong, ch.15).
+- Each chapter's notes carry a `## Soul` section quoting the prose (gate 44).
+

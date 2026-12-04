@@ -31,6 +31,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 | `PROBLEMS.md` | every known problem (P-NNN), BLOCK, DEBT or RISK |
 | `STATUS.md` | position, chapter ledger, current state, next step |
 | `HISTORY.md` | the dated decision log (append-only) |
+| `AUDIT_2026-12-04.md` | the full self-audit against canon and every message (message 54, M-39): findings, fixes, what is still owed |
 | `STYLE_GOLD.md` | patterns measured from accepted chapters, motif and cliff banks (empty until a chapter is accepted) |
 | `CRAFT.md` | non-canon practice specimens on the canon cast; never chapters |
 | `AUDIT_2026-12-03.md` | the founding integrity audit (a record) |

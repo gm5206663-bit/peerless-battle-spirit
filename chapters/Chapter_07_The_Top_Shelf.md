@@ -354,9 +354,27 @@ Qin Yan caught it on the flat of his saber a finger's width from his robe. His k
 
 Death was one breath away.
 
+Boom!
+
+Behind Qin Yan, without his calling it, yellow lights burst out one after another. One, two, three… five… seven… eight! A figure of yellow light stood up inside them, twice as tall as a man and more, broad in the shoulder, with roughly tied hair and the sleeves of a robe tied back. It had his face. In its right hand the Scarlet Flame Saber roared up, scarlet fire running the length of the straight blade from the dark iron guard to the point.
+
+A pressure fell across the whole arena.
+
+Fang Dahai's knife hand shook. In the front rows of both families, disciples leaned back without knowing why, and more than one Fang disciple at the first and second levels found his knees bending under him.
+
+"A Yellow eighth rank martial soul! It's true!"
+
+"Two ranks above Fang Rulong!"
+
+"The soul has his face!"
+
+On the white jade platform, Bai Heng's half-closed eyes opened. A short while ago he had called it gossip. Linshui has not seen a Yellow eighth rank martial soul in a hundred years? It was standing in front of him, with a saber of fire in its hand! Beside him Xiao Qingxue sat up straight for the first time that morning.
+
+In the Fang seats Fang Li's face changed completely. A Yellow eighth rank martial soul! Two ranks above his Rulong!
+
 And at that moment, the full fifth level broke.
 
-It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held for two days poured outward at once. Heat went through him from the belly up, through his chest, through the dead side. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
+It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held for two days poured outward at once. Behind him the flame on the figure's saber climbed higher and higher, and the same heat went through him from the belly up, through his chest, through the dead side. His soul was himself. Its fire was his fire, and it burned through him the way it burned along the blade. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
 
 The wall to the sixth level split from top to bottom, and he went through it on one knee on the grey stone with a knife at his chest.
 
@@ -366,9 +384,9 @@ Fang Dahai felt the change through the knife. His eyes went wide. "Impossible—
 
 "Thanks for the medicine," Qin Yan said, and stood up.
 
-He brought the saber up and over his right shoulder in one movement, both hands on the hilt now, the left hand shaking with needles and holding anyway. It came down as Wood-Cleaving Saber comes down, and at the bottom the grip turned and the same edge rose along the same line. Two strokes and one line.
+He brought the saber up and over his right shoulder in one movement, both hands on the hilt now, the left hand shaking with needles and holding anyway. Behind him the figure raised the Scarlet Flame Saber over its right shoulder in the same movement, and the fire on it roared. It came down as Wood-Cleaving Saber comes down, and at the bottom the grip turned and the same edge rose along the same line. Two strokes and one line.
 
-Fang Dahai saw it start. He brought the knife up to meet the downward cut, and met it, and the rising cut came under his guard, took the knife out of his hand and laid his forearm open from the wrist to the elbow.
+Fang Dahai saw it start. He brought the knife up to meet the downward cut, and met it, and the rising cut came under his guard, took the knife out of his hand and laid his forearm open from the wrist to the elbow. The scarlet flame went along the same line a hair behind the steel, and both edges of the wound were scorched black.
 
 The knife rang on the stone, spinning. Fang Dahai fell to his knees clutching his arm, blood running between his fingers, and his face was grey with terror.
 
@@ -403,6 +421,8 @@ The Fang disciples stared, faces white. The Qin disciples stared, mouths open. E
 How bold! How ruthless!
 
 "You…" Fang Li shot to his feet, his face twisted. "You dare kill a disciple of my Fang family?"
+
+Only then did the eight yellow lights go out behind him, and the figure with them. His legs shook once. He did not let them fold.
 
 Qin Yan bent, slit the dead man's left sleeve open from cuff to elbow with the saber point, and lifted out what was in it: a small cloth bag tied at the neck, grey dust on its outside. He caught it on the flat of the blade and held it up, high, toward the white jade platform, so that the whole arena could see it.
 
@@ -562,7 +582,7 @@ The bouts ran on past noon. Qin Yan fought once more, against Qin Dalong of the 
 
 "I'll go quick," Qin Yan said. "That's easier on everyone."
 
-It took three exchanges. On the third Qin Dalong found the flat of a saber against the side of his neck and his own saber on the stone. Qin Yan gave him a hand up, and Qin Dalong took it with a rueful laugh.
+Qin Yan did not release his martial soul. The second test would weigh it in front of everyone soon enough, and a clan brother who bowed first did not deserve it. It took three exchanges. On the third Qin Dalong found the flat of a saber against the side of his neck and his own saber on the stone. Qin Yan gave him a hand up, and Qin Dalong took it with a rueful laugh.
 
 Then the referee read the names of the five who would go on to the second test.
 

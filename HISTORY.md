@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — Full self-audit; the martial soul designed and shown (Sara; messages 53–54, M-38, M-39)
+
+**Asked:** "What you ever properly design his martial soul or show in fight"; "correct properly, not just this but everything … compare with canon things".
+
+**Done:** `AUDIT_2026-12-04.md` (11 findings, all fixed); `foundation/MARTIAL_SOUL.md` §3.2 (the saber) and §10 (how it shows, abilities A1–A5, costs, rises); the soul shown in Chapter 07 bout seventeen; Ch01, Ch03, Ch04 light-counting exclamations rewritten; Ch01 canon weight; Ch02 nose line and held reason; D18, D34, RELATIONSHIPS Qin Yu row, STATUS; gate 44 and rules 66–67.
+
+---
+
 ## 2026-12-03 — Chapters 01–06 corrected to his real voice and the canon style (Sara; message 50, M-37)
 
 **Asked:** "Correct all chapters".

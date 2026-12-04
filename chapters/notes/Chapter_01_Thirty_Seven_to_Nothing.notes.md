@@ -38,8 +38,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 ## Looks
 
 - "Qin Yan cracked his knuckles." · foundation/OC.md (his hands, saber calluses)
-- "Seven yellow lights!" · foundation/MARTIAL_SOUL.md (seven yellow lights at the awakening, O009)
-- "Seven yellow lights, so what?" · foundation/MARTIAL_SOUL.md (O009)
+- "A Yellow seventh rank martial soul! In all of Linshui such a martial soul appears perhaps once in fifty years." · foundation/MARTIAL_SOUL.md (seven yellow lights at the awakening, O009)
+- "A Yellow seventh rank martial soul, so what?" · foundation/MARTIAL_SOUL.md (O009)
 - "The bald youth's face went red to the ears." · reaction
 - "Changkong's face went from white to purple." · reaction
 
@@ -149,6 +149,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the edge of the square stood two tall black pillars carved with runes, and on the day of the ceremony the runes glowed blue" · V-040 (donghua zbnNw5pRAn8 3:00–6:45)
 - "Pink blossom hung over the back wall" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 - "His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9; ch27 p14)
+
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · awakening · "Behind Qin Yan, among seven separate yellow lights, stood a figure made of yellow light."
+- shown · draw · "But the moment the figure stood up behind him, the spiritual energy of heaven and earth began to roll in toward him from all sides"
+- shown · A1 · "He lifted his right hand, and the figure behind him lifted its right hand."
 
 ## Voice
 

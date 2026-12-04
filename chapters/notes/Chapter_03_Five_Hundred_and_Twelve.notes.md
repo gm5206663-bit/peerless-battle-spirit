@@ -53,7 +53,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
-- "Seven yellow lights, and he can't hold three sweeps!" · foundation/MARTIAL_SOUL.md (O009)
+- "A Yellow seventh rank martial soul, and he can't hold three sweeps!" · foundation/MARTIAL_SOUL.md (O009)
 - "Qin Shou's face went white." · reaction
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
@@ -117,6 +117,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "His black hair was tied up high with the small silver crown piece" · V-016
 - "On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it" · V-042 (donghua zbnNw5pRAn8 25:45–28:30)
+
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · A1 · "The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in."
+- shown · A2 · "and the flame climbed higher with every one"
+- shown · draw · "That night he released his martial soul to draw."
 
 ## Voice
 

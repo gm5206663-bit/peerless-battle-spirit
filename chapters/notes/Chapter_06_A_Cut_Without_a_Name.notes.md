@@ -97,6 +97,13 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform" · V-039 (manhua ch31 p20)
 - "Banners hung from poles round the arena, and pink blossom trees stood among them" · V-044 (donghua zbnNw5pRAn8 63:45–64:45)
 
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · draw · "Eight yellow lights rose behind him, and the figure sat behind him as he sat"
+- held · "He did not release his martial soul. This was the cut alone." · he is making his own saber skill, which must stand without the soul
+
 ## Voice
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").

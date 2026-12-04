@@ -71,7 +71,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Then eight yellow lights rose behind him." · foundation/ADAPTATION_TALENT.md §2.4 (the rise: one more yellow light); USER message 40, O037 (one more yellow light at a rise); O043; canon frame: a soul that rises grows when it comes out (C079)
 - "The figure stood up inside them taller than it had ever stood, heavier in the shoulder" · O037 (the figure taller and heavier at a rise, as the God of War Soul grew, C079); O043; foundation/MARTIAL_SOUL.md §5.6
 - "its face was his face as it was now" · foundation/ADAPTATION_TALENT.md §2.4 and §8 (at the rise the figure is his changed face, ARC_01) (at the rise his soul's figure is his changed face); O041
-- "Eight yellow lights." · foundation/ADAPTATION_TALENT.md §2.4; O043
+- "A Yellow eighth rank martial soul." · foundation/ADAPTATION_TALENT.md §2.4; O043
 - "a long black line" · foundation/NATURAL_TALENTS.md §3a (fire affinity: the flame grows with his strength, O030); foundation/MARTIAL_SOUL.md §5.6
 - "twice a man's height and some fifteen feet deep" · novel ch.11 two men tall, about five metres deep, given in feet (rule 53)
 - "the old map" · novel ch.11 an old map
@@ -98,6 +98,14 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Green vines of light twined round his hands as he spoke" · V-030 (manhua ch15 p2)
 - "Its mouth opened high in a cliff of red-brown rock beside a waterfall, hung with grass and vines" · V-031 (manhua ch17 p2)
 - "The print blazed blue, and a vast palm of blue light came down out of the rock" · V-031 (manhua ch18 p2)
+
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- shown · A1 · "the figure's flame following his saber's line"
+- shown · A4 · "He had been under it for twenty breaths, and it was taking less of him with every one."
+- shown · A3 · "Then eight yellow lights rose behind him."
 
 ## Voice
 

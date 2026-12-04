@@ -760,3 +760,40 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Done:** Chapters 01–06 rewritten one file at a time, each with a `## Voice` section in its notes and gate 43 passing (`style.voice_rewrite_owed` emptied). Events that changed: Ch02, the lane: Qin Xiao's nose broken a second time for the joke about the bow (D16); Ch03, the stream bed: Qin Yu's nose broken by the flat of Old Notch for his arrow, the edge at his throat, "next time I take the arm that draws" (D20); Ch04, the drained pool: Qin Hong told "point a spear at me again, and I'll bury you next to them" with the edge drawing blood (D24); Ch05, the hall: Qin Yan names Qin Lu's threat, asks the Great Elder how many of his own pills he gave up, and promises to "open" whoever opens his father's books (D26); Ch06, the roster: Changkong's palm on the rib returned with the fifth level, three steps back (D30). Every chapter gained narrator exclamations and questions; Ch04 its crowd stack at the north gate.
 
 **Rules drawn:** none new (rules 64–65 applied to every chapter).
+
+## 2026-12-03 — message 51 (verbatim)
+
+> Resume the app preview on port 8765. Inspect the existing processes first, then repair the setup and start the server if needed.
+
+**Sara's reading:** bring the study studio back as a live preview.
+
+**Done:** an orphaned studio (started outside the preview tools, running code older than the last edits) held 8765; stopped it and started `tools/studio_server.py --port 8765` as the "Study studio" preview; page, summary and notes answer 200; `tools/test_studio.py` ok.
+
+## 2026-12-03 — message 52 (verbatim)
+
+> What level on yan is
+
+**Sara's reading:** Qin Yan's current realm and soul.
+
+**Done:** answered from STATUS: Body Tempering level six (day 19, bout seventeen); True Self Martial Spirit a Yellow eighth rank martial soul since day 13; Prairie Fire Saber at small success; his own middle-grade saber skill, unnamed.
+
+## 2026-12-03 — message 53 (verbatim)
+
+> What you ever properly design his martial soul or show in fight
+
+**Sara's reading:** a pointed question, and the honest answer is no. `foundation/MARTIAL_SOUL.md` is mostly what the soul is *not*, plus cultivation speed; what it *does* is one line ("a mirror, rough and costly"). The saber's length, guard and hilt were never designed. No soul ability, no soul-joined martial skill, no stage reached. On the page it fights three times, each briefly (Ch02 the post, Ch03 the wolf, Ch04 Qin Hong) and never in Chapter 07's eleven bouts. Logged as M-38.
+
+**Done:** answered honestly; M-38 logged.
+
+## 2026-12-04 — message 54 (verbatim)
+
+> There is lots of problems and mistakes like this please understand and correct properly,not just this but everything, you can see your mistakes and problems when you even compare with canon things, you can learn there is tooo many mistakes and problems seriously Sara, you don't even did fully what i said you ever
+
+**Sara's reading:** not only the martial soul. Sara must compare her own work with the canon herself, find every problem, and carry out every order he has given in full, without waiting to be told each one.
+
+**Done:** the full self-audit in `AUDIT_2026-12-04.md` (11 findings fixed); `foundation/MARTIAL_SOUL.md` §3.2 and §10 designed; the soul shown in Chapter 07's bout seventeen; the non-canon "seven yellow lights" exclamations rewritten in Ch01, Ch03, Ch04; the canon weight (once in fifty years) stated in Ch01; gate 44 and a `## Soul` section in every chapter's notes; M-39.
+
+**Rules drawn (USER):**
+66. **His martial soul, shown (M-38, M-39).** In every chapter he fights, the page says what True Self Martial Spirit did, by ability (`foundation/MARTIAL_SOUL.md` §10.2), or why it stayed in. When it comes out it is shown the canon way: the yellow lights, the figure, its pressure on those near, the crowd, the grade said aloud.
+67. **Sara audits herself against the canon (M-39).** Before a chapter is called done it is compared scene by scene with its canon chapter and with every one of his messages; the findings go in the chapter's notes or an audit file.
+

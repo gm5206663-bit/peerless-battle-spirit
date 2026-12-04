@@ -83,6 +83,13 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it" · V-032 (manhua ch20 p3); V-042 (donghua zbnNw5pRAn8 40:15–46:45)
 - "Over the white he wore a dark open over-robe with a high collar" · V-033 (manhua ch20 p4)
 
+## Soul
+
+What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
+
+- held · "My martial soul isn't yours to call out, Great Elder," · he will not perform his grade on the Great Elder's order before the council; the refusal is the point
+- shown · A1 · "the Scarlet Flame Saber in his martial soul's hand"
+
 ## Voice
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").

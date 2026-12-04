@@ -210,7 +210,7 @@ Qin Xiao's face twitched, but his friends were watching. Three yellow lights ros
 
 Qin Yan moved. Two steps, and he was inside the sword's reach before it could turn. His right hand closed on Qin Xiao's wrist and twisted. Qin Xiao cried out, and the sword behind him jerked and lost its line. Qin Yan drove him back against the gateway wall with a forearm across his chest and drew back his left fist.
 
-The second level of Body Tempering against no cultivation at all. There was nothing Qin Xiao could do.
+The second level of Body Tempering against no cultivation at all. There was nothing Qin Xiao could do. Qin Yan did not even bother to release his martial soul. For a mouth like this, a fist was enough.
 
 "You joke about my father," Qin Yan said, "and I fix your nose. That was the deal two years ago. You forgot it."
 
@@ -384,7 +384,7 @@ Qin Yan was climbing the pavilion steps when Qin Yu came out through the doors w
 
 Qin Yu stopped. He had silver hair tied in a high ponytail with a jade ornament, and a sharp face.
 
-"Qin Yan." His eyes were red at the rims. "You twisted my brother's wrist in the lane this morning. Now the waste says he beat him too. In one morning."
+"Qin Yan." His eyes were red at the rims. "You broke my brother's nose in the lane this morning. Now the waste says he beat him too. In one morning."
 
 "He walked into both."
 

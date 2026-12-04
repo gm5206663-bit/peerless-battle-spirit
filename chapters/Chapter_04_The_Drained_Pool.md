@@ -318,7 +318,7 @@ Qin Yan came up off the ground. Old Notch stopped with its edge against the side
 
 Nobody moved.
 
-"Eight," the junior guard said, in a voice gone high and strange. "Steward. Eight yellow lights."
+"Eight," the junior guard said, in a voice gone high and strange. "Steward. A Yellow eighth rank martial soul."
 
 "It was seven. It was seven at the ceremony!"
 
