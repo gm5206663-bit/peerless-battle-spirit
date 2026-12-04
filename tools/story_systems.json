@@ -69,7 +69,8 @@
       "system": "voice",
       "home_doc": "WRITING.md",
       "gates": [
-        12
+        12,
+        43
       ],
       "reads": [
         "WRITING.md"
@@ -119,7 +120,8 @@
       "home_doc": "canon/SCENE_COVERAGE_001.md",
       "gates": [
         3,
-        28
+        28,
+        42
       ],
       "reads": [
         "canon/RESEARCH.md"

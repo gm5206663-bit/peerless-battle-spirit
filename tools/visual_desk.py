@@ -21,8 +21,9 @@ Registry: canon/visual_registry.json
           chapter notes' '## Looks', each listed phrase stands verbatim in the prose, and
           each names a real source: 'novel ch.N <the novel's words>', 'manhua chN pM' (a
           page recorded in canon/MANHUA_COVERAGE_*.md), a V-### row that exists, a
-          foundation/<FILE>.md that exists, or 'reaction' (a face, eyes or ears changing
-          colour with feeling). A look nobody can source is invention, and fails.
+          foundation/<FILE>.md that exists, or 'reaction' (a face, eyes, neck or a whole crowd
+          side changing colour with feeling: the canon narrator writes these everywhere,
+          message 49, rule 65). A look nobody can source is invention, and fails.
   MEDIA   no image/video files anywhere in the project tree (references are text only;
           pictures live on Drive, never in the workshop: USER rule 36, M-13)
 Also writes canon/VISUAL_REVIEW.md with --write.
@@ -170,8 +171,8 @@ def trace(rep, ids):
             if not ok:
                 rep.bad(f"TRACE {ch.name}: \"{phrase[:40]}\" has a bad source ({why})")
                 bad += 1
-            if src.strip() == "reaction" and not re.search(r"\b(face|eyes|ears|cheeks)\b", phrase):
-                rep.bad(f"TRACE {ch.name}: 'reaction' is only for a face, eyes or ears changing colour: \"{phrase[:40]}\"")
+            if src.strip() == "reaction" and not re.search(r"\b(face|faces|eyes|ears|cheeks|neck|side|lips)\b", phrase):
+                rep.bad(f"TRACE {ch.name}: 'reaction' is only for people's faces, eyes, necks or a crowd side changing with feeling: \"{phrase[:40]}\"")
                 bad += 1
         phrases = [p for p, _ in lines]
         for sent in C.sentences(ch.prose):

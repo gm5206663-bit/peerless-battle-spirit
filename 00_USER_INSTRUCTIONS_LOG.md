@@ -735,3 +735,19 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Rules drawn:** none new (rule 64 still free).
 
+## 2026-12-03 — message 49 (verbatim)
+
+> You never show real personality of oc never ever
+>
+> You just make everything peaceful, healthly and balance nonsense , you force this clearly, it's one of the mistake that repeatedly to do that's why it's problem now'
+>
+> You completely put aside canon style style style style style style style style style style style style style style
+
+**Sara's reading:** a serious correction, repeated many times because it has been repeated many times. Qin Yan's personality is his own words from message 6 (playful, bold, ruthless when angered and pushed, adaptive, extremely loyal), and I wrote him grim, patient and merciful, choosing the peaceful, balanced outcome every time. And the prose is not Jipin Yaonie's: the canon narrator stands over the whole arena, goes into enemies' heads, lets the crowd react out loud, exclaims and asks, and turns sneers back on the sneerer. I had banned all of that in my own rules.
+
+**Done:** `foundation/STYLE_CANON.md` written from novel ch.21–26 read again; WRITING §1 (rule 52 no longer forbids crowd reactions) and §6 (the canon narrator replaces "one mind per unit") rewritten; gate 43 in `tools/voice_check.py`; Chapter 07 rewritten in the canon style with his real voice; Chapters 01–06 marked as rewrites owed (they trip gate 43 and WARN until rewritten).
+
+**Rules drawn (USER):**
+64. **His real personality, every chapter (M-37).** Qin Yan is playful, bold, ruthless when angered and pushed, adaptive and extremely loyal, on the page, in his own lines and deeds. He jokes and grins, in danger and in front of enemies and elders; he says the dangerous thing out loud; when someone tries to kill him or hurts his people, the joke stops and he finishes it. No forced peace, no balance, no mercy for its own sake, no "wise" silence, no enduring in place of acting. He is never cruel to someone who did nothing to him.
+65. **The canon style (M-37).** Write the way Jipin Yaonie writes Peerless Battle Spirit: the canon narrator over the whole scene, going into any head (enemies' sneers, the crowd's fear); the arena reacts on its faces and in stacks of short lines; the narrator exclaims, asks and explains; face-slapping (a sneer or rule turned back on its owner in public); short paragraphs, simple words, plain stock comparisons. `foundation/STYLE_CANON.md` is the checklist.
+

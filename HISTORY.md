@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — His real voice and the canon style; Chapter 07 rewritten (Sara; message 49, M-37)
+
+**Why:** his words: "You never show real personality of oc never ever / You just make everything peaceful, healthly and balance nonsense … You completely put aside canon style".
+**Found:** Qin Yan written grim and merciful in every chapter against his own five words (message 6); WRITING §6 (one head per scene) and rule 52's text (no crowd reactions) banned the canon narrator; no gate checked the traits.
+**Done:** `foundation/STYLE_CANON.md` (from novel ch.21–26); WRITING §1 and §6 and the OC never-list rewritten; gate 43 (`voice_check.py` VOICE, SOFT, STYLE); visual_desk's `reaction` source widened to faces, necks and crowd sides; Chapter 07 rewritten: the canon narrator, crowd stacks, enemies' thoughts; Qin Yan teases Changkong and Fang Dahai, tells Fang Dahai he knows, kills him when he begs to concede a second time (on Fang Rulong's own rule and Fang Li's own words), breaks a conceding Fang disciple's arm for Qin Li's, mocks Fang Rulong with his own count. D34, D36, O052, O054 and every state file updated. Chapters 01–06 marked as rewrites owed (`style.voice_rewrite_owed`).
+
 ## 2026-12-03 — Chapter 07 "The Top Shelf" drafted from every source (Sara; message 48)
 
 **Why:** his words: "Okay next chapter".

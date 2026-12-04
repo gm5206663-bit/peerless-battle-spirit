@@ -38,6 +38,14 @@ Frost lay white on the clan courtyard before the bell, and the old post by the g
 
 Elder Wu laughed and pushed off the gatepost.
 
+"The dawn bout?"
+
+"Is he mad?"
+
+"The challenger will eat him alive!"
+
+How bold! Who in the clan had ever asked the elders for the time of a bout? And at dawn?
+
 ## Before the Elders
 
 The clan sat in a row under the eaves. Mo Han bowed, then spoke before the steward could dismiss him. "Dawn favours no one. Noon favours the challenger, and the clan loses face if the bout looks bought."
@@ -84,6 +92,13 @@ CLAIMS = """
 - "Frost lay white on the clan courtyard" · V-001
 - "a ring of white spread under his heel" · V-001
 - "Night came down wet and grey" · V-001
+
+## Voice
+
+- playful · "Make him cut first."
+- bold · "I came to ask for the dawn bout,"
+- loyal · "Make him cut first."
+- ruthless · no push · nobody pushes him in this chapter
 """
 
 CARD = """# Chapter 01 — Test · notes
@@ -121,7 +136,7 @@ FILES = {
     "foundation/WORLD_STATE.md": "# W\n\n**Owns: test world.**\n\n## World registry\n\n| ID | Entity | Kind | Probes | Goal | Implied move |\n|---|---|---|---|---|---|\n| E01 | the elders | near | elder | order | rule on the bout |\n",
     "foundation/KNOWLEDGE.md": "# K\n\n**Owns: test secrets.**\n\n## Ledger\n\n| ID | Secret | Label | Knows | Suspects | Does not know | Probes | Discovery path |\n|---|---|---|---|---|---|---|---|\n| S-01 | the frost seal | WORKING | Mo Han | — | Elder Wu | frost seal | a slip in a fight |\n",
     "foundation/TECHNIQUES.md": "# T\n\n**Owns: test techniques.**\n\n## Ledger\n\n| Technique | Type | Origin | Label | Grade | Mastery | Current execution | Requirements & cost | Growth path | Row |\n|---|---|---|---|---|---|---|---|---|---|\n| Frost Palm | palm skill | family art | WORKING | AU-defined: O001 | entry | a ring of frost | cold hands | deeper frost | O001 |\n",
-    "canon/SCENE_COVERAGE_001.md": "# SC\n\n**Owns: test coverage.**\n\n## Source inventory\n\n| Beat | Type | Source | Status | Notes |\n|---|---|---|---|---|\n| the bout | retained | ep 1 | read | C001 |\n\n## Adaptation inventory\n\n| Medium | Source | Status | Used for |\n|---|---|---|---|\n| donghua | ep 1 | viewed | staging |\n| novel | ch.1 | read | events |\n",
+    "canon/SCENE_COVERAGE_001.md": "# SC\n\n**Owns: test coverage.**\n\n## Source inventory\n\n| Beat | Type | Source | Status | Notes |\n|---|---|---|---|---|\n| the bout | retained | ep 1 | read | C001 |\n\n## Adaptation inventory\n\n| Medium | Source | Status | Used for |\n|---|---|---|---|\n| donghua | ep 1 | viewed | staging |\n| manhua | ch1 | viewed | looks |\n| novel | ch.1 | read | events |\n",
     "canon/facts.json": json.dumps({"witnesses": [{"id": "W-01", "class": "P", "source": "t"}], "facts": [
         {"id": "C001", "claim": "The clan holds bouts at the courtyard.", "class": "P", "witness": "W-01", "grade": "verified", "owner": "CANON.md", "status": "canon"},
         {"id": "C002", "claim": "The clan once banished every sword student from the city forever.", "class": "P", "witness": "W-01", "grade": "withdrawn", "owner": "CANON.md", "status": "canon"}],
@@ -315,7 +330,7 @@ MUTATIONS = [
     ("look cites a missing row", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · V-999'), "bad source", True),
     ("look cites an unrecorded manhua page", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · manhua ch1 p3'), "bad source", True),
     ("look cites nothing", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · it felt right'), "bad source", True),
-    ("reaction used for scenery", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · reaction'), "only for a face", True),
+    ("reaction used for scenery", "visual_desk", sub(NOTES, '"Night came down wet and grey" · V-001', '"Night came down wet and grey" · reaction'), "is only for people's faces", True),
     ("subject shown with no source look", "visual_desk", jset("canon/visual_registry.json", lambda x: x.update(reviews=[])), "SEEN", True),
     ("subject review not met", "visual_desk", jset("canon/visual_registry.json", lambda x: x["reviews"][0].update(verdict="pending")), "SEEN", True),
     ("media kept", "visual_desk", write("canon/still.png", "x"), "MEDIA", True),
@@ -345,6 +360,10 @@ MUTATIONS = [
     ("open gap in a character file fails", "completeness_check", sub("foundation/CAST.md", "| History | a clerk |", "| History | a clerk |\n| Voice | read owed |"), "CP5", True),
     ("card has no looks line", "completeness_check", sub("foundation/CAST.md", "| Looks | plain, ink on the fingers; clerks forget he is there |\n", ""), "CP2", True),
     ("full card (control)", "completeness_check", sub("foundation/CAST.md", "| Age | 40 |", "| Age | 41 |"), "CP", False),
+    ("voice: no playful line (gate 43)", "voice_check", sub(NOTES, '- playful · "Make him cut first."\n', ""), "no 'playful' line", True),
+    ("voice: ruthless with no push named (gate 43)", "voice_check", sub(NOTES, "- ruthless · no push · nobody pushes him in this chapter", '- ruthless · "Make him cut first."'), "must name its push", True),
+    ("soft: the OC spares an enemy (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", "and took the wooden token.", "and spared him, and took the wooden token."), "SOFT", True),
+    ("style: no crowd stack (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", '"Is he mad?"\n\n', ""), "no crowd stack", True),
     ("revision record incomplete", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\n"), "RECORD", True),
     ("revision authorised unquoted", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\nDate: 2026-01-02\nAuthorised: fix it\nBefore: abc\nReason: r\n"), "QUOTE", True),
 ]
