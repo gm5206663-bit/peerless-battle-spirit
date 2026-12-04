@@ -808,3 +808,23 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Rules drawn (USER):**
 68. **One master design (M-40).** `foundation/QIN_YAN_MASTER_DESIGN.md` is the design of Qin Yan. It says what each thing is and does, concretely, before what it is not; every new power, skill, gift or change is designed there first, with its canon ground and the cause that opens it.
 
+
+## 2026-12-04 — message 56 (verbatim)
+
+> You don't even understand what his martial soul do, go check canon information and others All things of others martial soul and degine properly
+
+**Sara's reading:** my message 55 soul was described, not understood. I named things ("Mirror", "Climbing Flame") without first learning what a martial soul does in this world. Canon souls each have a type, a leaning and an ability of their own that grows stronger with grade (ch.2, ch.10). A weapon soul is wielded on its first day (ch.2, ch.8). Every soul gives off pressure, guards its owner and can come out by itself (ch.8, ch.11, ch.25), and its growth reaches the owner's body (ch.18). Moving as one with a soul is the hardest thing a martial skill teaches (ch.15). He wants the soul designed from all of that.
+
+**Done:**
+- `canon/MARTIAL_SOULS_IN_CANON.md`: 22 laws and every soul the canon names, each with what it does.
+- `foundation/QIN_YAN_MASTER_DESIGN.md` Part 3 redesigned on those laws:
+  - type and leaning;
+  - its own ability, which is that it is himself: Union, the scarlet flame, the saber in hand from day one, and Resonance (each grade rise gives his body something);
+  - what every soul does, done by his: drawing energy, pressure, guard, owner and soul as one, one body, the Second Self;
+  - what each grade gives;
+  - how a judge reads it.
+- Codes A1–A8; `MARTIAL_SOUL.md` §10 rebuilt.
+- Chapter 02 now takes the saber into his hand, as canon weapon souls are.
+
+**Rules drawn (USER):**
+69. **Canon first, then design (M-41).** Before any part of Qin Yan's soul, Talent or skills is designed, Sara reads what the canon shows that kind of thing doing (`canon/MARTIAL_SOULS_IN_CANON.md` for souls), and every ability is set beside a canon example of the same law. A name or a description is not an ability.

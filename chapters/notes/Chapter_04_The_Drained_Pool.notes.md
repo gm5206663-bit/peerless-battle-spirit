@@ -148,7 +148,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B24 the brothers let go on day 10, the pool drained by Qin Nan on day 11 -> Qin Hong finds his sons at the dry pool, attacks, and meets a Yellow eighth rank martial soul [D24]
 - B25 "Found by Qin Yan" in the gate book -> Qin Hong will speak in the hall; a runner to the Great Elder [D25]
 ### Wires
-SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO, W-EIGHTH | RESTED: W-SECT-CLOCK, W-SABER-HAND
+SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO, W-EIGHTH | RESTED: W-SECT-CLOCK
 ### Panels
 - U1 Qin Nan — canon: novel ch.9 / C097, C091
 - U2 Qin Yan — home | AU: D21 / O041

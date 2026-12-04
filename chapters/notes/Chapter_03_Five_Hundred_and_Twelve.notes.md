@@ -173,7 +173,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B20 "I'll pick the place" -> a stream bed below the second ridge; one sweep breaks the ice arrow; Qin Yu's nose broken; the brothers go on to the pool [D20]
 - B21 four out through the north gate, one back with blood on his sleeve -> Qin Hong at the guardhouse hears that Qin Yu drew on Qin Yan [D21]
 ### Wires
-SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO | RESTED: W-SECT-CLOCK, W-SABER-HAND
+SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO | RESTED: W-SECT-CLOCK
 ### Panels
 - U1 Qin Nan — canon: novel ch.6 / C094, C028, C027; AU: D11
 - U2 Qin Yan — home | AU: D14 / O029, O034

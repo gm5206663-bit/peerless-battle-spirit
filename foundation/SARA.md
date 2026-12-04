@@ -460,6 +460,14 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** `AUDIT_2026-12-04.md`; the soul designed (`foundation/MARTIAL_SOUL.md` §10) and shown in Chapter 07; eleven fixes across Ch01–Ch07 and the records.
 - **Owed to him:** Chapter 08, the second test, with his soul shown in full; the Drive mirror.
 
+### 2026-12-04 (the canon soul session)
+
+- **Read:** his message 56: I did not understand what his martial soul does; check the canon and every other soul, then design it.
+- **Logged:** message 56 verbatim; M-41; rule 69.
+- **What the mistake truly was:** I gave the soul names, not functions. I never asked first what a soul does in this world: its type, its leaning, its own ability growing with grade, its pressure, its guard, its reach into the body. I also kept the saber out of his hand as a "stage", when every canon weapon soul is held on its first day.
+- **Done:** `canon/MARTIAL_SOULS_IN_CANON.md`; Part 3 rebuilt law by law; Chapter 02 fixed.
+- **Owed to him:** Chapter 08, where Xiao Qingxue judges his soul by type and leaning as she judged Changkong's; the Drive mirror.
+
 ### 2026-12-04 (the master design session)
 
 - **Read:** his message 55: design the martial soul, the Talent and everything else of his properly.

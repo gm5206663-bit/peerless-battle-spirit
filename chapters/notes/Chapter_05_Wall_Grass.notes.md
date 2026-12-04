@@ -131,7 +131,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B27 the head's twenty on day 1 and the empty storeroom after the five hundred -> twenty a month from next month, set by the head in the open hall [D27]
 - B28 the cut across Qin Yu's back seen at the drained pool, and saber sense -> in the hall Startling Thunder's hum touches it; "Who else in the Qin family cut like that?" [D28]
 ### Wires
-SPENT: W-GREAT-ELDER-NO, W-PILL-POOL | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: W-SABER-HAND
+SPENT: W-GREAT-ELDER-NO, W-PILL-POOL | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: none
 ### Panels
 - U1 Qin Nan — canon: novel ch.12 / C102, C034
 - U2 Qin Yan — home | AU: D25, D26 / C101, O043

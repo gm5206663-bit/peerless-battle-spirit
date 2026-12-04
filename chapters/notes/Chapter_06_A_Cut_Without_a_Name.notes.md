@@ -148,7 +148,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B31 the Yellow eighth rank martial soul and the hide sold to the Fang pill house -> Fang Li knows his name and means him not to leave the arena; at the gate he names him [D31]
 - B32 the refusal in the hall and the head's "I won't forget it" -> at dawn Qin Yan crosses the practice ground and stands behind the family head before Qin Nan comes; his father nods to Qin Lu instead of bowing [D32]
 ### Wires
-SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: W-SABER-HAND
+SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: none
 ### Panels
 - U1 Qin Hai — canon: novel ch.17 / C106
 - U2 Qin Yan — home | AU: D29 / O049

@@ -4,6 +4,23 @@
 
 ---
 
+## 2026-12-04 — the martial soul rebuilt from the canon (Sara; message 56, M-41)
+
+**Asked:** "You don't even understand what his martial soul do, go check canon information and others All things of others martial soul and degine properly".
+
+**Done:**
+- Read every martial soul passage in the novel ch.1–32 and the later chapters on file.
+- Wrote `canon/MARTIAL_SOULS_IN_CANON.md` (22 laws; every named soul and what it does).
+- Redesigned `foundation/QIN_YAN_MASTER_DESIGN.md` Part 3: a human-shaped soul in its owner's likeness, armed with a saber, for slaughter.
+  - **Its own ability is that it is himself:** A1 Union with no martial skill; A2 the scarlet flame; A5 the saber in hand from day one; A8 Resonance, where each grade rise gives his body a new ability (the eighth rank widened his saber sense).
+  - **What every soul does:** A6 pressure, A4 guard, A3 owner and soul as one, one body, and A7 Second Self.
+- Rebuilt `MARTIAL_SOUL.md` §10; gate 44 reads A1–A8.
+- Chapter 02: he takes the Scarlet Flame Saber into his hand at the post. W-SABER-HAND spent.
+
+**Why:** canon souls are understood by what they do (ch.2: "every soul's own ability, stronger with grade"). The old design was names.
+
+---
+
 ## 2026-12-04 — Qin Yan's master design (Sara; message 55, M-40)
 
 **Asked:** "Please degine martial soul and adaption telent and his others All things properly".

@@ -186,7 +186,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B4 the soul draws heaven-and-earth energy the moment it wakes, and Qin Yan breaks through to Body Tempering level one on the altar -> a Yellow fifth rank who has not broken through stands below a branch-line disciple in grade and realm; the elders' runners come to the Shou yard; the hall has a thing it has never seen [D04]
 - B3 Lin Su's tea for "the boy who got my grade" -> a jar on Qin Nan's step on the night of his sacrifice [D03]
 ### Wires
-SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK, W-SABER-HAND
+SPENT: — | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-TEA-JAR, W-QIN-LU-BOW | RESTED: W-SECT-CLOCK
 ### Panels
 - U1 Qin Yan — home | canon: novel ch.1 / C003, C004, C005, C053
 - U2 Qin Yan — home | canon: novel ch.1–2 / C007, C009, C011, C040

@@ -200,7 +200,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B34 Qin Shou's ended bow (W-FATHER-BOW) and Qin Li crippled -> father and son kneel on the arena and carry Qin Li to the bench while the elders flatter [D35]
 - B35 the thirtieth name (D30) and the sixth level -> Qin Yan in the five in Qin Dalong's place; the conceding Fang disciple's arm broken and sent to Fang Rulong; Changkong's debt moved to the second test [D36]
 ### Wires
-SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: W-SABER-HAND
+SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: none
 ### Panels
 - U1 Xiao Qingxue — canon: novel ch.21 / C112
 - U2 Qin Yan — home | AU: D34 / O052

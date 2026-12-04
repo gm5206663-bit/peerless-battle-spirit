@@ -1,6 +1,6 @@
 # QIN_YAN_MASTER_DESIGN — Qin Yan, his martial soul, his Adaptation Talent, and everything else of his
 
-**Owns: the one complete, readable design of Qin Yan. It covers who he is; how he looks; his martial soul (True Self Martial Spirit and the Scarlet Flame Saber); his Adaptation Talent; his seven natural gifts; his martial skills; his body and realm; what he carries; and where each of these is going. The numbering of the soul's powers (1–7) is the same as `MARTIAL_SOUL.md` §10.2 and the A1–A7 in every chapter's `## Soul` notes. The older files (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC.md`, `TECHNIQUES.md`, `QIN_YAN_COMPLETE_DESIGN.md`) keep their detail, sources and history. Where they and this file differ, this file wins.**
+**Owns: the one complete, readable design of Qin Yan. It covers who he is; how he looks; his martial soul (True Self Martial Spirit and the Scarlet Flame Saber); his Adaptation Talent; his seven natural gifts; his martial skills; his body and realm; what he carries; and where each of these is going. The soul's codes A1–A8 (Part 3.7) are the ones used in every chapter's `## Soul` notes; `MARTIAL_SOUL.md` §10 follows them. The older files (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC.md`, `TECHNIQUES.md`, `QIN_YAN_COMPLETE_DESIGN.md`) keep their detail, sources and history. Where they and this file differ, this file wins.**
 
 <!-- SYNC: Chapter 07 -->
 
@@ -77,77 +77,112 @@ His martial soul has his face, so every change shows on it too.
 
 ## Part 3. The martial soul: True Self Martial Spirit
 
-### 3.1 What it is
+**Built on the canon (message 56).** Everything a martial soul does in Peerless Battle Spirit has been read from the novel and set out in `canon/MARTIAL_SOULS_IN_CANON.md`: 22 laws, and every soul the canon names with what it does. A canon soul has a **type**, a **leaning** (what it is for), **an ability of its own that grows stronger with grade** (ch.2), a weapon that is **wielded** if it is a weapon soul (ch.2, ch.8), **pressure** (ch.8), a **guard** over its owner (ch.11, 25), and **growth that reaches the owner's body** (ch.18). True Self Martial Spirit is designed on each of these, one by one.
 
-**It is himself in martial form (USER).** It is not a beast, a weapon, an ancestor or a guest. When it rises, a figure of yellow light in his own shape stands behind him: his face, his tied hair, his practice-tied sleeves, his stance, larger than he is. The Scarlet Flame Saber is in its right hand. It has no voice and no will of its own. It does what he does, and in time what he would do. Because it is himself, everything that changes him changes it.
+### 3.1 What kind of soul it is
 
-It is a human-shaped martial soul, as the God of War Soul is a human figure (canon). The difference can be seen at a glance: the God of War Soul is a tall blurred figure in red scale armour with no face of its own. True Self Martial Spirit is sharp, has Qin Yan's face, wears his plain robe and holds a straight saber of fire.
+| Canon question | True Self Martial Spirit | Canon it stands beside |
+|---|---|---|
+| **Type** | a **human-shaped martial soul in its owner's own likeness, armed with a weapon**: his own shape in yellow light, his face, his tied hair, his practice-tied sleeves, holding the Scarlet Flame Saber | human-shaped souls: the God of War Soul (blurred, faceless, ch.3), Gong Yang's nine figures (ch.276). Nobody else's soul is himself |
+| **Leaning** | **for slaughter**, a fighting soul, like the sword, bow and beast souls; not a searching or charming soul | ch.10, ch.27 |
+| **Grade** | Yellow seventh rank at the ceremony; **Yellow eighth rank since day 13** | a Yellow seventh rank appears once in fifty years in Linshui (ch.8); the God of War Soul is also a Yellow eighth rank now (ch.18) |
+| **Its root** | the canon says a soul is "born together with oneself" and its shattering is "one's own body shattering" (ch.2). For others the soul is like a part of the body. **For Qin Yan it is the whole of him.** That is its primary characteristic (USER, message 6: resonance between the spirit and its owner) | ch.2 |
 
-### 3.2 How it rises (the canon way, every time)
+### 3.2 Its ability of its own (canon law 3: every soul has one, stronger with grade)
 
-Canon shows a strong martial soul in the same order (ch.1, ch.8), and his is written in that order:
-1. a boom or a roar;
-2. the yellow lights blaze up one after another;
-3. the figure stands up inside them, the saber's fire roaring along the blade;
-4. **its pressure** falls on everyone near, the eyes of the weak sting at the lights, and their knees want to bend;
-5. someone cries the grade aloud ("A Yellow eighth rank martial soul!");
-6. the crowd answers in a stack of short lines, and the narrator states what the grade is worth in Linshui;
-7. his enemy remembers too late what he said before.
+The Frost Bow shoots ice; Mist Grass senses everything within ten metres; the God of War Soul devours pills. **True Self Martial Spirit's own ability is that it is himself.** Everything it does comes from that one fact, in three parts:
 
-### 3.3 Its look at each grade
+**(1) Union: it moves as he moves, with no martial skill (A1).**
+In canon, a soul moving in step with its owner is the hardest thing there is. Changkong needed White Tiger Pounces, a high-grade martial skill "the hardest to master", before man and tiger could move as one (ch.15), and Xiao Qingxue says that with such a skill a beast soul's power "goes a level higher" (ch.27). Qin Yan's soul does it from the first day without any martial skill, because there is no "other" for it to keep step with. When it is out and he cuts, it cuts the same line at the same moment with the Scarlet Flame Saber, and its strength goes into the cut beside his. Two edges land where one was aimed.
+- **Its weakness:** its blade follows his exactly. A man who reads his line reads both blades, so Union adds strength, not surprise.
+- **Its cost:** it spends his breath. At level two one cut felt like ten of his strongest. At level six he holds it through a whole bout.
 
-| Grade | Lights | The figure | The Scarlet Flame Saber | Pressure |
-|---|---|---|---|---|
-| Yellow seventh rank (day 0–13) | seven yellow lights | about twice his height, his face at sixteen | as long as the figure's arm; the flame low at rest | felt by everyone near; the lowest levels step back |
-| **Yellow eighth rank (day 13, now)** | eight yellow lights | taller and heavier in the shoulder, its face his face as it is now | longer and heavier, the flame burning higher even at rest | men at his level or below feel their knees want to bend; those two levels below cannot meet its eyes |
-| Yellow ninth rank | nine | taller again; the edges of the figure sharp and no longer blurred at all | the flame runs off the point in a tongue of fire | a crowd goes quiet when it rises |
-| Yellow tenth rank | ten | the figure stands as tall as a hall's roof | the flame runs up the figure's arm | it presses on the Innate realm's weaker men |
-| Mystic grade (beyond) | **cyan** light, as canon gives the Mystic grade (C080) | changed in kind: what it becomes is written when its cause comes | — | — |
+**(2) The Scarlet Flame Saber: a weapon soul, wielded (A2, A5).**
+It is part of the soul, and like every weapon soul in canon it can be **taken into his hand from the first day** (Qin Nan, ch.2; Qin Xiao and Qin Yu, ch.8). He has two ways to fight with it:
 
-Canon measures for the reader: a Yellow fifth rank is a genius "once in three years" in Linshui (ch.1); a Yellow seventh rank appears "once in fifty years in all of Linshui" (ch.8); Bai Heng calls a Yellow eighth rank something Linshui has not seen "in a hundred years" (Ch07). A Yellow tenth rank draws about three times as fast as a Yellow ninth rank (ch.161). A Mystic grade soul reaches Martial Sovereign "without accident" (ch.180), and only four youths in the Luohe Kingdom hold one.
+| Way | What happens | When he uses it |
+|---|---|---|
+| **Behind him** | the figure holds the saber and cuts in step with him (Union) while he cuts with Old Notch: two edges, the figure's strength added to his | now, most of the time: it lands harder |
+| **In his hand (A5)** | he takes the Scarlet Flame Saber into his own hand, and the figure stands behind him empty-handed, still moving with him, its strength flowing into his arm; the fire is on his own edge | when he has no saber; when he wants fire on his own cut; and later, when Owner and Soul as One is his at will, as the stronger way |
 
-### 3.4 The Scarlet Flame Saber
+- **Its nature (canon law 8):** the saber carries scarlet fire, as the Frost Bow carries ice, because of his gift of fire affinity. The flame is low at rest and **climbs with every cut chained to the last (A2)**. A long chain of Prairie Fire Saber ends in a roar of fire, and what it cuts is scorched black. It burns away poison and cold in his body (Ch07).
+- **Matched martial skill (canon law 9):** every saber martial skill he uses with the soul out is stronger for it, as Autumn Water Sword is with Qin Xiao's sword soul (ch.8). A fire-natured saber skill would match it best of all.
+- **Looks:** see 3.5.
+
+**(3) Resonance: what he becomes, it becomes; what it becomes, he becomes (A8).**
+- **From him to it.** His realm, his martial skills, his face, his scars and his will all show in the figure. As he grows, its strength grows past the usual measure of its rank.
+- **From it to him (canon law 15).** When the God of War Soul reached the Yellow eighth rank, the outline of its eyes appeared and Qin Nan's own sight became ten times sharper: "the soul's advance can affect the flesh body and bring other abilities" (ch.18). True Self Martial Spirit does this with its whole figure. **Every rise of its grade sharpens one part of the figure, and the same part of him gains a new ability.**
+  - **The Yellow eighth rank (day 13):** the figure's hands and the saber in them came out sharp and clear. The next day his saber sense reached another man's blade for the first time (Qin Nan's black iron saber, Ch05, day 14). He now feels where other men's edges are as he feels his own.
+  - **The ninth, the tenth and beyond:** see the table in 3.4.
+
+### 3.3 What every canon soul does, done by his (A3, A4, A6, A7)
+
+| Canon function | What his does | Canon | Where he is (day 19) |
+|---|---|---|---|
+| **Draws spiritual energy** | sits behind him as he sits, and the white mist gathers; a Yellow eighth rank's speed, all of it taken in whole by the Talent | ch.2, 6, 161 | every night |
+| **Pressure (A6)** | its pressure falls on all near when it rises; weaker men's knees want to bend | ch.8, 15 | shown Ch01, Ch07; at the Yellow tenth rank he can turn it on one man |
+| **Guard (A4)** | it shields his body and mind under a pressure or a will, and when his life is in danger it **comes out by itself**, as the God of War Soul did at the palm print (ch.11) | ch.11, 25 | Ch04 (Qin Hong's momentum), Ch07 (it burst out unbidden at the edge of death); at the Yellow ninth rank its light can wrap him at will |
+| **Owner and soul as one (A3)** | for one blow man and soul are not two: the figure's whole strength goes into his cut, not beside it. For him it is closer than for anyone, but it is still the strongest blow and costs the most | ch.66 | touched once, at the edge of death (Ch04); not yet at will. At will, it becomes his soul martial skill, True Self, One Saber (Part 6) |
+| **One body with him** | a blow to the soul is a blow to him; if it is broken he is broken, worse than Qin Nan when the Red Flame Blade shattered, because it is all of him | ch.2, 429 | his greatest weakness, and an enemy who learns it will strike the figure |
+| **Mysteries learned by living with it (A7)** | in time, the figure can step away from him and cut its own line: the cut he would make if he stood where it stands, two Qin Yans in one fight. Like Leng Aotian's giant hand, it is learned by living with the soul, not given | ch.313 | far ahead: the Innate realm and the Mystic grade |
+
+### 3.4 What each grade gives (canon law 3: the higher the grade, the stronger its own ability)
+
+| Grade | Lights | The figure | Union and the saber | What reaches his body (Resonance) | Pressure |
+|---|---|---|---|---|---|
+| Yellow seventh rank (day 0–13) | seven | about twice his height, his face at sixteen | Union and the saber from day one; one cut costs ten | his comprehension raised at the awakening | lower levels step back |
+| **Yellow eighth rank (day 13–)** | eight | taller, heavier in the shoulder, its face his face now | Union through a whole bout; the flame higher even at rest | **the hands and the saber sharpened: saber sense reaches other men's blades** (Ch05) | knees bend at his level and below |
+| Yellow ninth rank | nine | edges sharp and clear all over | the in-hand saber as strong as the figure's | **the figure's light wraps him: the Guard at will**, so blows and wills strike its light first | a crowd falls silent |
+| Yellow tenth rank | ten | as tall as a hall's roof | the flame runs up the figure's arm | **the figure's eyes grow clear: he reads a man's next move in his shoulders before it starts** | **pressure on one man (A6)** |
+| Mystic grade (cyan light) | cyan | changed in kind | — | **the Second Self (A7)** opens; what else comes is written when its cause comes | presses souls of lower grade |
+
+Canon measures for the reader: a Yellow fifth rank is a genius "once in three years" in Linshui (ch.1); a Yellow seventh rank appears "once in fifty years" (ch.8); a Yellow tenth rank draws about three times as fast as a Yellow ninth rank (ch.161); a Mystic grade soul reaches Martial Sovereign "without accident", and only four youths in the Luohe Kingdom hold one (ch.180).
+
+### 3.5 How it looks, and how it rises on the page
+
+**The figure.** His own shape in yellow light, larger than he is, with his face as it is now, his tied hair, his practice-tied sleeves and his stance. It is sharp-edged and never blurred, which is the plain difference from the faceless God of War Soul in red scale armour.
+
+**The Scarlet Flame Saber.**
 
 | Part | Design |
 |---|---|
 | Blade | long and straight-backed, single-edged, broad near the hilt and narrowing to a clipped point |
 | Colour | scarlet steel, brighter along the edge |
-| Flame | scarlet-red, running along the edge from hilt to point; it climbs higher with every chained cut and roars up when he puts his strength in; what it cuts is scorched black |
+| Flame | scarlet-red along the edge from hilt to point; it climbs with every chained cut |
 | Guard | a plain round guard of dark iron |
 | Hilt | long enough for two hands, wrapped in plain dark cord, with no ring |
-| Never | Qin Nan's Red Flame Blade, which is dark red and curved, with a gold ring pommel, a gold cloud guard and yellow flame |
+| Never | the Red Flame Blade: dark red, curved, gold ring pommel, gold cloud guard, yellow flame |
 
-It is a working man's saber made of fire: the saber a boy who has used a notched practice saber for eight years would see as his own. The flame comes from his natural gift of fire affinity. The martial soul itself has no fixed element.
+**How it rises (canon ch.1, ch.8).** A boom; the yellow lights blaze one after another; the figure stands up in them with the saber's fire roaring; its pressure falls on everyone near; someone cries the grade; the crowd answers in a stack of short lines; the narrator gives the grade's worth in Linshui.
 
-### 3.5 What it does: its powers, by stage
-
-"Stage" is how far he has mastered the soul itself, written in canon's mastery words: entry, small success, great success, perfection.
-
-| # | Power | What it does | Canon it stands on | Where he is (day 19) | What opens the next step |
-|---|---|---|---|---|---|
-| 1 | **Mirror** | out, the figure cuts when he cuts, in the same line at the same moment, and its strength adds to his | souls fight beside their owners (Qin Xiao's sword soul, ch.8; Changkong's tiger, ch.15) | **great success**: he held it through a whole bout at level six (Ch07) | perfection: it costs him almost nothing at rest |
-| 2 | **Climbing Flame** | each cut chained to the last burns hotter, so a long chain ends in a roar of fire; wounds are scorched black | a martial skill matched to a soul's nature is stronger (Autumn Water Sword with a sword soul, ch.8) | **small success**: six sweeps on the wolf (Ch03); the flame burned the poison out (Ch07) | Prairie Fire Saber's mastery, and a fire-natured martial skill |
-| 3 | **Owner and Soul as One** | for one blow man and soul are not two: the figure's whole strength goes into his cut instead of beside it | the canon's own (Changkong's White Tiger Pounces, "man and beast, as if no longer two", ch.15) | **touched once**, at the edge of death (Ch04); not yet at will | the next edge of death fixes it; at will it becomes the heart of his first soul martial skill (5.3) |
-| 4 | **The Soul Takes What He Survives** | what he lives through with it out, it keeps: a pressure he has stood under presses less on him next time; a poison he has burned through holds him less; a kind of blade he has met is read sooner | the Talent working through the soul (Part 4) | **small success**: Qin Hong's momentum (Ch04), the family head's pressure (Ch05), the cold-bone root (Ch07) | every pressure and wound survived |
-| 5 | **The Saber in His Hand** | he takes the Scarlet Flame Saber out of the figure's hand into his own and fights with a saber of fire; the figure stands empty-handed behind him, ready to guard | Huang Que fights with his own Broken Sword soul in hand, "man and sword as one" (ch.158); Qin Nan takes the Red Flame Blade into his hand (ch.2) | not yet | Owner and Soul as One at will, then Body Tempering level seven or a fight that demands it |
-| 6 | **True Self Pressure** | he turns the soul's pressure on one man instead of on everyone; the man's knees bend and his guard drops for a breath | the God of War Soul's pressure makes Qin Yu want to kneel (ch.8); Bai Heng's pressure stifles an arena (ch.24) | not yet | Yellow ninth rank, or meeting a greater pressure and surviving it |
-| 7 | **The Second Self** | the figure steps away from him and cuts its own line, the cut he would make if he stood where it stands; two Qin Yans in one fight | Changkong's tiger pounces apart from him (ch.15); Qin Xiao's sword soul flies on its own (ch.8) | far ahead | the Innate realm, and a mind that can hold two lines at once |
-
-**What it costs:**
-- Out and moving, it spends his breath. At level two one cut felt like ten of his strongest; at level six he holds it through a bout.
-- After a hard fight his legs go when it returns to his body, and he eats like a wolf.
-- If it is broken, it wounds him, as the shattered Red Flame Blade wounded Qin Nan (ch.2).
-
-**When it stays in, the page says why:** a fight not worth it ("trash like you doesn't deserve my martial soul", Qin Nan, ch.15); a test that will weigh it next; a cut of his own that must stand alone; a family that should not read its grade yet.
+**How a judge reads it (canon ch.27).** When Xiao Qingxue judges it at the second test, she names its grade, type and leaning, as she named Changkong's: "Yellow eighth rank. A human-shaped soul in its owner's own likeness, holding a saber, for slaughter. Man and soul move as one with no martial skill at all."
 
 ### 3.6 How its grade rises
 
-The world believes a martial soul's grade is fixed for life, and canon breaks that only by great causes: the God of War Soul, which devours pills, and Gong Yang's inheritance (C080). Qin Yan's road is his own. **When what he has become outgrows its rank, the Talent remakes the soul to fit him, and its grade rises one rank.**
+The world believes grade is fixed for life (ch.161), and canon breaks that only by great causes: the God of War Soul devours pills (ch.3, 18), and Gong Yang had an inheritance (ch.276). Qin Yan's road is his own, through the Adaptation Talent (USER, message 40). **When what he has become outgrows its rank, the soul is remade to fit him, and its grade rises one rank.**
+- **Signs before:** its lights burn brighter, the figure stands clearer, and it draws faster.
+- **The moment:** at a wall of his body and the edge of death together. The lights go out, and for a heartbeat nothing is there. Then one more light rises than before. Then something reaches his body (3.4).
+- **Already on the page:** seventh to eighth rank at the drained pool (Ch04); his saber sense reached outward the next day (Ch05).
+- **Pills do not raise its grade:** that is the God of War Soul's road and stays Qin Nan's alone.
 
-- **The signs before:** its lights burn brighter, the figure stands clearer, it draws faster.
-- **The moment:** almost always where he is pushed hardest, at a wall of his body and at the edge of death together. The lights go out, and for a heartbeat there is nothing. Then one more light rises than before.
-- **Already on the page:** Yellow seventh to eighth rank at the drained pool, at level five, under Qin Hong's spear (Ch04).
-- **The next ones:** never on a schedule. Each needs a wall and a fight that truly could kill him. Each is an earthquake in whatever city sees it, with its butterflies.
+### 3.7 The codes used in chapter notes
+
+`## Soul` lines in each chapter's notes use these codes:
+
+| Code | Meaning |
+|---|---|
+| A1 | Union |
+| A2 | Scarlet flame |
+| A3 | Owner and soul as one |
+| A4 | Guard |
+| A5 | Saber in his hand |
+| A6 | Pressure |
+| A7 | Second Self |
+| A8 | Resonance (what reaches his body) |
+| draw | cultivation |
+| awakening | the ceremony |
+
+The Adaptation Talent is **not** part of the soul. Taking pressure in, reading a fight, and coming back from death changed are the Talent's work (Part 4), even when they happen with the soul out.
 
 ---
 
@@ -287,9 +322,9 @@ He stops only for a cause the page shows: no pills, no time, a wound, a wall.
 ## Part 8. How the parts fit together
 
 - **The soul is himself**, so all the Talent does to him it does to the soul, and every change of his body and face shows on the soul.
-- **The Talent works through the soul**: what he survives with the soul out, the soul keeps (power 4).
-- **His gifts feed the soul's powers**: fire affinity gives the flame, saber sense gives the Mirror its line, combat instinct gives Owner and Soul as One its moment, and physique pays the cost.
-- **His skills feed the soul**: Prairie Fire feeds the Climbing Flame; Reckoning Saber will become the cut made with the Saber in His Hand; True Self, One Saber is the soul and the skill made one.
+- **The Talent remakes the soul**: when he outgrows its rank, its grade rises (3.6); the soul's own ability never does the Talent's work.
+- **His gifts feed the soul's powers**: fire affinity gives the flame, saber sense was widened by its eighth rank, combat instinct gives Owner and Soul as One its moment, and physique pays the cost.
+- **His skills feed the soul**: Prairie Fire feeds the scarlet flame's climb (A2); Reckoning Saber will become the cut made with the saber in his hand; True Self, One Saber is the soul and the skill made one.
 - **Pressure feeds everything**: the hardest days make the biggest changes, in body, soul, skill and gift together.
 - **His character steers it all**: the Talent leans where his deepest want points, so what grows fastest in him is whatever lets him stand between his people and the people who would bend them.
 

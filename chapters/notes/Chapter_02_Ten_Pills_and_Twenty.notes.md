@@ -48,6 +48,9 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "It was heavier than Old Notch and hot along the edge, and the flame ran down the blade to the dark iron guard" · foundation/QIN_YAN_MASTER_DESIGN.md 3.2, 3.5 (the saber; a weapon soul taken into the hand, novel ch.2, ch.8)
+- "It split along one line, scorched black." · foundation/QIN_YAN_MASTER_DESIGN.md 3.2 (the scarlet flame scorches what it cuts)
+
 - "Qin Shou's face went white." · reaction
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source: `novel ch.N` with the novel's words, `manhua chN pM` (a page in `canon/MANHUA_COVERAGE_CH1-5.md`), a `V-###` row, a design file, or `reaction`.
@@ -120,6 +123,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; abilities: `foundation/MARTIAL_SOUL.md` §10.2).
 
 - shown · A1 · "He cut, and it cut in the same line at the same moment"
+- shown · A5 · "The Scarlet Flame Saber came out of the figure's grip and into his own."
 - held · "Qin Yan did not even bother to release his martial soul." · Qin Xiao has no cultivation; a fist is the insult (ch.15 precedent: Qin Nan will not waste his soul on Changkong)
 
 ## Voice
@@ -169,7 +173,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - B17 the Great Elder's line counting the twenty -> Qin Lu sits in at the storeroom; nineteen, counted again, twenty [D17]
 - B18 a twisted wrist and a broken sword on one brother in one morning -> Qin Yu names the Longhu: "I'll pick the place" [D18]
 ### Wires
-SPENT: W-TEA-JAR | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-QIN-LU-BOW, W-PILL-POOL | RESTED: W-SECT-CLOCK, W-SABER-HAND
+SPENT: W-TEA-JAR, W-SABER-HAND | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-QIN-LU-BOW, W-PILL-POOL | RESTED: W-SECT-CLOCK
 ### Panels
 - U1 Qin Yan — home | AU: D08, D10 / O032, O033, O034
 - U2 Qin Nan — canon: novel ch.3 / C025, C088

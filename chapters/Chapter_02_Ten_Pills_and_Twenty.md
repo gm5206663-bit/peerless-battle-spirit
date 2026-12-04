@@ -38,6 +38,14 @@ He withdrew his martial soul. His arms were heavy and his breath was short, as t
 
 "Costly," he told Old Notch. "But it cuts."
 
+He set Old Notch against the wall, released his martial soul once more and reached back with a thought, the way any disciple with a weapon soul takes it into his hand. The Scarlet Flame Saber came out of the figure's grip and into his own. It was heavier than Old Notch and hot along the edge, and the flame ran down the blade to the dark iron guard and stopped short of his fingers. Behind him the figure stood empty-handed, and when he lifted his arm, it lifted its arm.
+
+He cut what was left of the post. It split along one line, scorched black.
+
+One saber of fire, or two edges at once? Qin Yan looked at the two cuts and grinned. Two edges hit harder. He gave the saber back to the figure's hand, withdrew his martial soul and picked up Old Notch.
+
+"You stay on my belt," he told it. "He can carry the pretty one."
+
 Tie San stood at the gate in his black clothes. He had seen it. Even that cold face had changed. He looked at the scorched halves of the post, then at Qin Yan.
 
 "The family head is waiting."
