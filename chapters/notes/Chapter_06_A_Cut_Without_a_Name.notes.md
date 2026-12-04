@@ -97,6 +97,19 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform" · V-039 (manhua ch31 p20)
 - "Banners hung from poles round the arena, and pink blossom trees stood among them" · V-044 (donghua zbnNw5pRAn8 63:45–64:45)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- One Move · canon: the practice ground speaks only of Changkong and the waste · now: "What about Qin Yan?"
+- Ten to Go · kept · no canon premise: Qin Yan's own day (D29)
+- Two Days · canon: the Fang plan for Changkong and the Qin's growing disciples only · now: "If the gossip is true, he does not walk out of the arena."
+- The Last Ten Pills · canon: Qin Nan raises his soul to the eighth rank alone in the family · now: "That one had the same grade now"
+- Elder Ying's Book · kept · no canon premise: Qin Yan's middle-grade cut (D29)
+- Thirty Names · kept · no canon premise: the thirtieth name (D30)
+- Ten Cun of Rain · canon: Qin Tian tells his son the rules and nothing else · now: "And this morning Qin Yan made Qin Lu write him in as the thirtieth."
+- The Fang Gate · canon: Qin Tian stands alone on the practice ground and goes to the Fang with his son and Tie San · now: "Qin Yan stopped behind the family head's left shoulder, set his feet and stood there."
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

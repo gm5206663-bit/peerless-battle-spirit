@@ -18,7 +18,7 @@ Chapter 05 is drafted (2026-12-03, message 44) with Qin Yan driving: every retai
 | The Xuanling Sect chose Changkong in advance; selection in five days, early, every three years and two since; no Qin disciple ever entered | retained | novel Ch.13 | read | C103, C060 |
 | The head's speech: five years, the family stronger, "as his father I had to say yes" | retained | novel Ch.13 | read | C103, C057 |
 | The Second and Third Elders back Changkong; the stewards' jeers; the pills should have gone to Changkong | retained | novel Ch.13 | read | C103; look V-023 |
-| "So that's how it is… then I agree to—"; the doors explode | retained | novel Ch.13 | read | C103 |
+| "So that's how it is… then I agree to—"; the doors explode | altered | novel Ch.13 | read | C103; butterfly pass (message 60, D26): Qin Yan stands alone at the foot of the seat when the doors go |
 | "You all want to impeach my father?"; the Great Elder's tenth level; Changkong's yes; "if I am not a waste…"; "a waste like you has no right to talk to me"; the fourth level pins Changkong; "Are you a waste?" | retained | novel Ch.14 | read | C104 |
 | "Impossible!"; the fortunate encounter in the Longhu; the head's joy; the hall's scorn returns | retained | novel Ch.15 | read | C104 |
 | Changkong's duel for the impeachment; the head forbids; Qin Nan accepts | retained | novel Ch.15 | read | C104 |

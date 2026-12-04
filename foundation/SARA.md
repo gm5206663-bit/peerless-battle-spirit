@@ -497,3 +497,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** found the cause (I designed one big butterfly and let every other scene run on the canon's rails), rewrote the scene from the changed world, fixed the same fault in the crowds and in Xiao Qingxue's line, and built gate 45 so every scene names its canon premise and what changed.
 - **Owed to him:** the same butterfly pass over Chapters 02–07; the Drive mirror of the older notes and foundation files.
 
+### 2026-12-04 (the butterfly pass session)
+
+- **Read:** his message 60: check the other chapters for the same forced canon.
+- **Done:** read all 58 scenes of Chapters 01–07 against what Qin Yan had done by then; corrected five places where canon's premise had outlived his deeds; wrote the butterfly line for every scene and turned gate 45 on from Chapter 01.
+- **Owed to him:** his reading and acceptance of Chapters 01–08; the Drive mirror of the older notes and foundation files.

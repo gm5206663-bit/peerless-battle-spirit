@@ -144,6 +144,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "his face was black as the bottom of a pot" · reaction
 - "Fang Rulong's face went purple" · reaction
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- The White Jade Platform · canon: Bai Heng knows of no talent in Linshui but Changkong and Fang Rulong · now: "A Yellow eighth rank martial soul,"
+- Forty-Four · kept · no canon premise: the lot box and the smell of the root (D34)
+- One Against Sixty · canon: Bai Heng knows no talent in Linshui but Changkong and Fang Rulong · now: "and a steward's son Fang Li had whispered of over the morning tea"
+- One Against Sixty · canon: Qin Nan crushes Qin Hai and sits alone · now: ""His sleeve," Qin Nan said quietly. "What's in it?""
+- Five Breaths · canon: Qin Li lies crippled while the Qin elders flatter Bai Heng, and nobody goes to him · now: "He went down the steps and across the grey stone to where Qin Li lay, and knelt."
+- Bout Seventeen · kept · no canon premise: Qin Yan against Fang Dahai (D34)
+- Kill Without Mercy · canon: Bai Heng's fury is for Qin Nan alone · now: "Twice in one morning!"
+- Two of Us · canon: Fang Huo concedes and is killed, and the Fang conceders in other bouts walk away · now: "Tell them there are two of us."
+- Five Names · canon: the five are Qin Nan, Fang Rulong, Changkong and two Qin entrants with Yellow fourth rank souls · now: "Qin Yan of the Qin."
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

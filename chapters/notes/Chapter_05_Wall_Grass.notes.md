@@ -83,6 +83,18 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it" · V-032 (manhua ch20 p3); V-042 (donghua zbnNw5pRAn8 40:15–46:45)
 - "Over the white he wore a dark open over-robe with a high collar" · V-033 (manhua ch20 p4)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- Five Hundred Jade Bottles · kept · Qin Nan and Tie San alone; Tie San's anger is the canon's and Qin Yan has no part in the five hundred
+- The Steward's Witness · canon: the hall turns on the family head over the five hundred alone · now: "A Yellow eighth rank martial soul."
+- Five Days · canon: the Great Elder impeaches the head with the stewards behind him; nobody stands by Qin Tian · now: "My martial soul isn't yours to call out, Great Elder,"
+- The Door · canon: Qin Nan breaks into a hall where nobody stands on his father's side · now: "Only one man in the hall stood on the family head's side of it."
+- Startling Thunder · kept · Qin Nan arrives after Qin Yan's refusal and speaks of what he saw; his canon words stand
+- Wall-Grass · canon: the family head's thanks go to his son alone · now: "The meeting was to set your share."
+- The Steps · kept · no canon premise: Qin Yan and Qin Nan on the steps (D28)
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

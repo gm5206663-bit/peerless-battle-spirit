@@ -28,7 +28,7 @@ Chapter 03 is drafted (2026-12-03, message 37) and rebuilt with Qin Yan driving 
 | The Striped Tiger, third tier; one cut in mid-air; small success; a lone wolf | retained | novel Ch.7 | read | C077, C095; look from manhua ch.8 (V-024) |
 | Two days of fighting; the demon ape, fourth tier; badly wounded; the skill stronger | retained | novel Ch.7 | read | C095; staged from manhua ch.9 and ch.10 p25–32 (V-025) |
 | The search for spirit herbs; the spirit pool, fifty pills' worth | retained | novel Ch.7 | read | C091; look from manhua ch.9–10 (V-026) |
-| The brothers' voices; the old map; their faces freeze | retained | novel Ch.7 | read | C030; look from manhua ch.10 p1–8 (V-027) |
+| The brothers' voices; the old map; their faces freeze | altered | novel Ch.7 | read | C030; look from manhua ch.10 p1–8 (V-027); butterfly pass (message 60): both noses broken, Qin Yan named in their plan (D16, D20) |
 | Qin Yu at level two, Qin Xiao at level one; they mean to kill him where the family cannot see; "not fit to know" | retained | novel Ch.8 | read | C096 |
 | Qin Xiao's Autumn Water Sword against Collapsing Fist; Qin Xiao killed | retained | novel Ch.8 | read | C096 |
 | The Frost Bow's ice arrow broken with half his strength; "a Yellow first rank within days already defies heaven" | retained | novel Ch.8 | read | C096, C090 |

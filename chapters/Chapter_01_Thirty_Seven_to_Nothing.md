@@ -356,7 +356,7 @@ Qin Nan went straight back to his own courtyard.
 
 It was a courtyard paved with grey brick. A red-pillared pavilion with lattice panels and a grey tiled roof stood under a green tree, with low halls behind it. Pink blossom hung over the back wall.
 
-His face had stayed calm the whole way, and he felt no anger. This was the way of the world. Only strength earned respect. Still, the faces of the family's disciples and elders in that square left his heart a little cold.
+His face had stayed calm the whole way, and he felt no anger. This was the way of the world. Only strength earned respect. Only one voice had followed him to the gate. The rest left his heart a little cold.
 
 "Forget it. Why argue with them?" Qin Nan thought. "First let me see what cultivating feels like with this soul."
 

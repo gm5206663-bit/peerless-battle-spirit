@@ -356,9 +356,9 @@ Two voices rang out from the trees behind him.
 
 "Why would I lie to you? I saw it on an old map."
 
-"Good. With this spirit pool, we brothers are sure to break through again! Then I'll give Qin Nan a good beating!"
+"Good. With this spirit pool we're sure to break through! Then Qin Nan gets a beating, and the steward's brat after him!"
 
-Two figures came out of the trees. Both had silver hair, and both wore dark green robes with cream collars. When they saw the spirit pool, joy came over their faces. When they saw Qin Nan beside it, their faces froze.
+Two figures came out of the trees. Both had silver hair, and both wore dark green robes with cream collars. Both had noses swollen crooked, one from a lane in the Qin compound, one from a stream bed the day before. When they saw the spirit pool, joy came over their faces. When they saw Qin Nan beside it, their faces froze.
 
 "Qin Nan, what are you doing here?" Qin Xiao asked before he could think.
 

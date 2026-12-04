@@ -13,7 +13,7 @@ Chapter 04 is drafted (2026-12-03, message 43) with Qin Yan driving: every retai
 | Collapsing Fist with a hidden force, a low grade at a middle grade's power; sharper senses, about sixty feet | retained | novel Ch.9 | read | C097 |
 | The five hundred need time; he stays to hone; fourth-tier and a fifth-tier beast; the God of War Soul and understanding | retained | novel Ch.9 | read | C097, C028 |
 | The Fang family: a hundred years, Innate experts, the rumour of a Yellow eighth rank, the quiet ceremony | retained | novel Ch.9 | read | C098, C035 |
-| Fang Xue, the Fang head's youngest daughter, with three guards at level three; the old map and the broken cave | retained | novel Ch.9 | read | C098, C059; look from novel ch.9 |
+| Fang Xue, the Fang head's youngest daughter, with three guards at level three; the old map and the broken cave | altered | novel Ch.9 | read | C098, C059; look from novel ch.9; butterfly pass (message 60, D02): her scorn names the steward's son who took the ceremony |
 | Mist Grass finds him within thirty feet; "a lesson" | retained | novel Ch.10 | read | C098 |
 | "Kneel and apologise"; limbs and dantian; the fourth level's momentum; three Yellow first rank martial souls joined into one strike; one Startling Thunder cut | retained | novel Ch.10 | read | C098 |
 | Fang Xue begs; her father and Fang Rulong's Yellow sixth rank martial soul, never announced; "who would know?"; "your brother is no match for me" | retained | novel Ch.11 | read | C099 |

@@ -11,7 +11,7 @@ Chapter 07 is drafted (2026-12-03, message 48) with Qin Yan driving: Xiao Qingxu
 | Xiao Qingxue on the white jade platform meets Qin Nan's gaze; he bears it and gauges both elders; Bai Heng's white robe, gold cuffs, three gold dragons | retained | novel Ch.21 | read | C112 |
 | Fang Li introduces the two elders; Bai Heng's "your fortune ... begin quickly"; the lots, one against sixty, thirty out | retained | novel Ch.21 | read | C112 |
 | Qin Nan draws one against Qin Hai; Qin Hai begs him to concede; "Noisy"; saber intent; Qin Hai concedes | retained | novel Ch.21–22 | read | C112 |
-| Bai Heng on the fifth level and great success; Fang Li's Yellow first rank martial soul and Longhu luck; Bai Heng loses interest | retained | novel Ch.22 | read | C113 |
+| Bai Heng on the fifth level and great success; Fang Li's Yellow first rank martial soul and Longhu luck; Bai Heng loses interest | altered | novel Ch.22 | read | C113; butterfly pass (message 60, D31): Bai Heng recalls Fang Li's whisper of an eighth rank |
 | Fang Rulong against Qin Li: five breaths, the concession, the blow on "five"; trash has no right to concede | retained | novel Ch.22 | read | C113 |
 | Qin Tian protests; Fang Li: life and death are not counted; Bai Heng: trash should die, the Qin are ants, no revenge; Changkong begs pardon; the elders flatter | retained | novel Ch.23 | read | C113 |
 | Xiao Qingxue's disgust and her curiosity at Qin Nan's cold eyes | altered | novel Ch.23 | read | C113, D35; carried in U1 as her wish to know what he will do; the flattery is seen from Qin Yan's knees in U4 |

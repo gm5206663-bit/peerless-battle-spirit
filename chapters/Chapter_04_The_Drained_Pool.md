@@ -204,7 +204,7 @@ Qin Nan meant to go round them. He had gone only a little way when one of the gu
 
 Qin Nan came out. His black hair was tied up high with the small silver crown piece, and the hem of his robe was torn from the mountains. A lesson, he thought. Never trust his cultivation so far that he stopped being careful.
 
-Fang Xue came across the clearing with the other two guards at her back and looked him up and down. "Qin Nan? The Qin family's waste? Following me?" Her lip curled. "Kneel and apologise, and maybe I'll let you crawl home."
+Fang Xue came across the clearing with the other two guards at her back and looked him up and down. "Qin Nan? The Qin family's waste? The one whose place a steward's son took at his own ceremony?" Her lip curled. "The whole city knows. A Yellow seventh rank martial soul from a branch yard, and a Yellow first rank martial soul from the head's house. And now the waste is following me?" "Kneel and apologise, and maybe I'll let you crawl home."
 
 "I wasn't following you," Qin Nan said. "I'm leaving."
 

@@ -118,6 +118,21 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "Pink petals from the blossom tree had blown across the bricks around him" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- Three Pills · kept · no canon premise: the Shou house the morning after (D08, D10)
+- The God of War Soul · kept · Qin Nan alone in his courtyard; nothing Qin Yan has done can reach his waking, and the canon beat stands whole
+- The Family Head · kept · no canon premise: the family head and Qin Yan (D05)
+- The Nose · kept · no canon premise: Qin Yan and Qin Xiao in the lane (D16)
+- The Broken Gate · canon: Qin Xiao comes for the pills full of pride, owing nobody · now: "dried blood under a nose swollen crooked"
+- Twenty Counted · kept · no canon premise: the storeroom count (D16, D17)
+- The Martial Skill Pavilion · kept · Qin Yu has not yet met Qin Yan; the canon quarrel stands, and its sequel is Qin Yan's scene after it (D18)
+- Prairie Fire · kept · no canon premise: Qin Yan at the pavilion (D09, D18)
+- Father · canon: Qin Tian's visit and the pills concern his son alone · now: "This morning Qin Yan of the Shou yard asked me whether I had been to see you."
+- Twenty Pills · kept · no canon premise: the Shou house (D08)
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

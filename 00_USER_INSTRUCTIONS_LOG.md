@@ -873,3 +873,13 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Rules drawn (USER):**
 70. **Butterflies before canon, scene by scene (M-42).** Before a canon beat goes onto the page, every thought, line and reaction in it is checked against what Qin Yan has already done. A canon premise that his deeds have made false is not carried over; the scene is rebuilt from the changed world, and the change is shown on the page. Gate 45.
 
+## Message 60 (2026-12-04)
+
+> Check others also and correct if needed
+
+**Read as:** rule 70 over Chapters 01–07, scene by scene: every canon premise, thought, line and reaction checked against what Qin Yan had done by then, and corrected where his deeds made it false.
+
+**Done:**
+- 58 titled scenes read against Qin Yan's earlier deeds; each now has a `## Butterfly pass` line in its notes, and gate 45 runs from Chapter 01 (`butterfly_pass_from: 1`).
+- Corrected: Ch01 "The Red Flame Blade" (Qin Nan leaves a square where one voice followed him); Ch03 "The Spirit Pool" (both brothers' noses broken, the steward's brat in their plan); Ch04 "Fang Xue" (her scorn names the steward's son who took the ceremony); Ch05 "The Door" (Qin Nan sees the one man on his father's side); Ch07 "One Against Sixty" (Bai Heng remembers Fang Li's whisper of an eighth rank).
+- Found already rebuilt from the butterflies in earlier passes: Ch02 "The Broken Gate", "Father"; Ch03 "The Council Hall", Qin Yu's kneel; Ch05 "The Steward's Witness", "Five Days", "Wall-Grass"; Ch06 "One Move", "Two Days", "The Last Ten Pills", "Ten Cun of Rain", "The Fang Gate"; Ch07 "The White Jade Platform", "Five Breaths", "Kill Without Mercy", "Two of Us", "Five Names".

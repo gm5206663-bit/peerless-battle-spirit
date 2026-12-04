@@ -102,6 +102,19 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Its mouth opened high in a cliff of red-brown rock beside a waterfall, hung with grass and vines" · V-031 (manhua ch17 p2)
 - "The print blazed blue, and a vast palm of blue light came down out of the rock" · V-031 (manhua ch18 p2)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- Three Double-Hours · kept · Qin Nan alone in the pool; the canon beat stands whole
+- Ten to Go · kept · no canon premise: Qin Yan's own day (D21)
+- The Steward's Door · kept · no canon premise: Qin Hong's door (D22, D23)
+- The Stream Bed · kept · no canon premise: the search (D23)
+- Fang Xue · canon: Fang Xue mocks the Qin family's waste as if the Qin had nobody else that year · now: "The one whose place a steward's son took at his own ceremony?"
+- Iron Spear · kept · no canon premise: the drained pool (D24)
+- The Palm Print · kept · Qin Nan alone in the cave; the canon beat stands whole
+- The Gate Book · kept · no canon premise: Qin Yan at the gate (D25)
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

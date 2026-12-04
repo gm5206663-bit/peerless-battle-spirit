@@ -118,6 +118,23 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "His black hair was tied up high with the small silver crown piece" · V-016
 - "On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it" · V-042 (donghua zbnNw5pRAn8 25:45–28:30)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- The Council Hall · canon: the Great Elder fights the five hundred for his son's sake alone · now: "Qin Yan has a Yellow seventh rank martial soul, and you gave him twenty in a single day on your own word."
+- The Chain · kept · no canon premise: Qin Yan's own day (D14)
+- The Great Elder's Door · kept · no canon premise: the Great Elder's offer (D12)
+- Twelve Pills · kept · no canon premise: the jar (D13)
+- Six Days · kept · Qin Nan alone at cultivation; the canon pace stands (C089)
+- The North Gate · kept · no canon premise: Qin Yan leaves for the Longhu (D14, D19)
+- The Waterfall · kept · Qin Nan alone in the mountains; nothing of Qin Yan's reaches the waterfall
+- Wolves · kept · no canon premise: Qin Yan's wolf fight (D19)
+- The Brothers · kept · no canon premise: Qin Yan meets Qin Xiao and Qin Yu in the stream bed (D20)
+- The Spirit Pool · canon: the brothers come only for Qin Nan and the pool, and Qin Yu has never seen a seventh rank · now: "Both had noses swollen crooked"
+- The Spirit Pool · canon: a Yellow seventh rank once in fifty years, and Qin Yu kneels to the first he has seen · now: "He had watched the first rise behind Qin Yan at the ceremony"
+- Two Pills · kept · no canon premise: Qin Yan comes home (D19, D21)
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

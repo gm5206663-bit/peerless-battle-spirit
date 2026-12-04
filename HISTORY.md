@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-04 — The butterfly pass over Chapters 01–07 (Sara; message 60, rule 70)
+
+**Asked:** "Check others also and correct if needed".
+
+**Done:**
+- Every titled scene of Ch01–07 checked against Qin Yan's earlier deeds and given a `## Butterfly pass` line; gate 45 now runs from Chapter 01.
+- Five carried-over canon premises corrected (Ch01 the square at Qin Nan's back; Ch03 the brothers at the pool; Ch04 Fang Xue's scorn; Ch05 the doors; Ch07 Bai Heng's "what talent could Linshui have").
+
+**Why:** M-42 found in Chapter 08 had to be looked for in every earlier chapter; the gate makes the check permanent.
+
+---
+
 ## 2026-12-04 — Chapter 08 rebuilt from the butterflies (Sara; message 59, M-42)
 
 **Asked:** "Release Your Martial Soul / This entire scene copy of canon and it's forced canon, completely putting aside butterfly effects and others All things in".
@@ -524,4 +536,3 @@ Represented in OC_HISTORY §2, §4, §8, §9 and §11, and in RELATIONSHIPS, KNO
 - OPEN: 01 partly resolved; ★ picks on every entry; 11–14 added.
 
 **Open:** every OC choice beyond his three facts.
-

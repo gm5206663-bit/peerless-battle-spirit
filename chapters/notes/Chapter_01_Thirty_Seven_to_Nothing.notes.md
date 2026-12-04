@@ -150,6 +150,17 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Pink blossom hung over the back wall" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 - "His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9; ch27 p14)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42; checked in message 60).
+
+- The Awakening Ceremony · canon: every eye on the ceremony belongs to the main line; Changkong's tiger crushes the square · now: "By his third breath he was standing straight under it, and his grin had only grown wider."
+- The First Genius of Linshui · canon: Qin Nan walks out of the square alone and no one speaks for him · now: ""Thirty-seven to nothing, young master!""
+- Qin Yan's Martial Soul · kept · no canon premise: Qin Yan's own awakening, the first butterfly (D02)
+- The Red Flame Blade · canon: Qin Nan leaves a square that turned its back on him to the last man · now: "Only one voice had followed him to the gate."
+- Father and Son · kept · no canon premise: the Shou house that night (D02, D04)
+- Tea at the Young Master's Gate · kept · no canon premise: Qin Yan's own night (D03)
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).

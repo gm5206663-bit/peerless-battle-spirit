@@ -188,6 +188,8 @@ It was Qin Nan. His black hair was tied up high with the small silver crown piec
 
 Every man in the hall stared. Nobody had imagined that anyone would kick in the doors of the council hall, and least of all the Qin family's famous waste.
 
+Only one man in the hall stood on the family head's side of it. At the foot of the stone seat Qin Yan stood facing the stewards, his left arm strapped across his chest. Qin Nan's eyes rested on him for an instant, and moved on.
+
 "You all want to impeach my father?" Qin Nan said coldly.
 
 "Nan'er, you—" Qin Tian recovered first, and his face changed. "What are you doing? This is no place for you. Get out at once—"

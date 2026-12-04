@@ -136,7 +136,7 @@ Below, every Qin face looked at Qin Hai with something close to pity. Qin Hai ha
 
 Beside the arena a Fang servant struck the gold gong that hung from a red post, and the sound rolled out over the stone.
 
-To Bai Heng these bouts meant nothing. The sect looked at martial souls. Apart from Qin Changkong and Fang Rulong, what talent could a place as small as Linshui have?
+To Bai Heng these bouts meant nothing. The sect looked at martial souls. Apart from Qin Changkong and Fang Rulong, and a steward's son Fang Li had whispered of over the morning tea, what talent could a place as small as Linshui have? A Yellow eighth rank in this town. He would believe it when the lights rose.
 
 "Qin Nan, you…" Qin Hai backed away a step, then another. Then his eyes steadied. "Qin Nan, concede this bout to me. Once I'm a Xuanling disciple I'll give you every good thing you want, wealth for the rest of your life. You only have a Yellow first rank martial soul. You'll never get in. Give me the chance, and I'll repay you a hundredfold."
 
