@@ -210,8 +210,9 @@ def butterfly_gate(rep, ch, start):
 ENGINE_KEYS = ("cause", "stakes", "answer", "inference", "account")
 
 
-def engine_gate(rep, ch, start):
-    if not start or ch.num < start:
+def engine_gate(rep, ch, start, done=()):
+    # 'engine_done' lists earlier chapters already rebuilt on the engine (rule 72, M-47: Chapter 01 forward)
+    if ch.num not in done and (not start or ch.num < start):
         return
     sec = re.search(r"(?ms)^## Engine\s*\n(.*?)(?=^## |\Z)", ch.meta)
     if not sec:
@@ -261,7 +262,7 @@ def run():
         style_gate(rep, ch, owed)
         soul_gate(rep, ch)
         butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
-        engine_gate(rep, ch, cfg.get("engine_from"))
+        engine_gate(rep, ch, cfg.get("engine_from"), set(cfg.get("engine_done", [])))
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")
     return rep

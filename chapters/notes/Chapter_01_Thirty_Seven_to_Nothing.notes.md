@@ -9,7 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O009, O010, O028, O016, O018, O019, O020, O021, O022, O025, DF-20 (WORKING; ceremony staging foundation/MARTIAL_SOUL.md §7.1; his life foundation/OC_HISTORY.md); U4 a borrowed canon panel, Qin Nan's courtyard (novel ch.2, WRITING §6.3)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="That's the count, and I'm not letting a rock settle my account!" · against="A second grade is fine. A third is good. Don't hope for too much." · choice="He pushed the jade bottle back across the table." · deed="Thirty-seven to nothing, young master!"
+QIN YAN DRIVES: want="A stone on an altar doesn't settle my account with you!" · against="A second grade is fine. A third is good. Don't hope for too much." · choice="He pushed the jade bottle back across the table." · deed="Thirty-seven to nothing, young master!"
 ```
 
 ## Claims
@@ -28,7 +28,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U3 · fact=C027 · "He looked at Qin Yan for a long time without any expression."
 - U3 · fact=C011 · "The Martial King only said the young master's martial soul would be Yellow fifth rank or above!"
 - U3 · fact=C060 · "my Qin family will finally have someone to send!"
-- U5 · fact=C076 · "as many as the Great Elder's son drew in a whole month."
+- U5 · fact=C076 · "Ten was what the Great Elder's own son drew in a whole month."
 - U5 · fact=C005 · "A Yellow fifth rank martial soul appears in Linshui only once in three years!"
 - U4 · fact=C033 · "flesh first, then sinew and bone, then the organs, then the blood."
 - U4 · fact=C024 · "Even his father did not know it."
@@ -37,7 +37,6 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
-- "Qin Yan cracked his knuckles." · foundation/OC.md (his hands, saber calluses)
 - "A Yellow seventh rank martial soul! In all of Linshui such a martial soul appears perhaps once in fifty years." · foundation/MARTIAL_SOUL.md (seven yellow lights at the awakening, O009)
 - "A Yellow seventh rank martial soul, so what?" · foundation/MARTIAL_SOUL.md (O009)
 - "The bald youth's face went red to the ears." · reaction
@@ -172,17 +171,28 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 ## Voice
 
-His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters"); rebuilt on `foundation/CANON_ENGINE.md` in message 67 (M-46, M-47).
 
-- playful · "Five," he said quietly. "He'll want that written over his door."
+- playful · "Heaven hasn't decided mine yet. Wait until I come down from that altar before you count me."
 - playful · "Three masters in one morning. Your tongue must be tired. Rest it."
-- playful · "Count them again if you like, young master. Slowly. It'll feel like more."
+- playful · "Heaven counted to seven. Didn't you say you would wait for me to come down from the altar? I've come down."
 - bold · "Thirty-seven to nothing, young master!"
-- bold · "Or better, I'll take it back myself, and tell Qin Lu to his face that the Shou house doesn't sell."
-- loyal · "For thirty-seven fights he never once stayed away from me,"
+- bold · "I'll take this back to Qin Lu myself tomorrow, and tell him to his face: the Shou house doesn't sell."
+- loyal · "For thirty-seven fights he never once stayed away from me."
 - loyal · "Let the Great Elder's line mark me. I'll mark them back."
 - ruthless · no push · nobody tries to hurt him or his own in this chapter; Qin Lu's bow is answered by sending the pills back
 - adaptive · "By his third breath he was standing straight under it"
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 67, M-47). Each quote stands verbatim in its scene.
+
+- The Awakening Ceremony · cause: "Today the martial soul would decide whether the gap between him and the young master was a step or a mountain." · stakes: "A branch disciple drew one Body Tempering Pill a month." · answer: "Everyone also knew he had fought the young master thirty-seven times and never once stayed down." · inference: "A Yellow fifth rank martial soul appeared in Linshui City only once in three years" · account: "Either way, he meant to climb it."
+- The First Genius of Linshui · cause: "Today the whole family had turned its back on him in a single breath." · stakes: "A branch-line disciple, who had not even awakened yet, shouting for the waste of the Qin family while the Great Elder's son stood in glory!" · answer: "He knew what the Great Elder's line did to a branch house that crossed them." · inference: "a crowd could leave in one breath" · account: "I won't be one of the ones who didn't."
+- Qin Yan's Martial Soul · cause: "Such a soul could not be left lying where the head's line could pick it up." · stakes: "In all of Linshui such a martial soul appears perhaps once in fifty years." · answer: "Every one of them had heard him say it." · inference: "Heaven had decided." · account: "He counted what the morning had given him."
+- The Red Flame Blade · cause: "That was why he had not been sad for a moment in the square." · stakes: "And the higher my own soul's grade, the smaller the chance it wakes." · answer: "Only one voice had followed him to the gate." · inference: "So the grade of a martial soul really does matter…" · account: "Now. I'll use this blade as the sacrifice."
+- Father and Son · cause: "Qin Lu bowed in front of the whole family to tell everyone he means to pick it up." · stakes: "Ten was what the Great Elder's own son drew in a whole month." · answer: "He would not now teach his son to turn his back on the one man who had always faced him." · inference: "The boy had understood it anyway, and kept it for three years." · account: "three pills tonight might carry him to the second level of Body Tempering before dawn."
+- Tea at the Young Master's Gate · cause: "Somebody in this family should not turn their back." · stakes: "no branch-line disciple went there without a reason" · answer: "To knock now would be to make the young master answer the door to pity." · inference: "That debt was not paid by a stone on an altar." · account: "Qin Yan meant to collect the thirty-eighth bout, whatever soul the young master carried into it."
 
 ## Footer
 ### State

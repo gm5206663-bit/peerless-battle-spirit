@@ -56,29 +56,29 @@ Changkong's face was full of wild joy. He looked up at the white tiger over his 
 
 In the back rows, among the branch-family youths, a tall youth watched the tiger and grinned.
 
-"Five," he said quietly. "He'll want that written over his door."
-
 The tiger's pressure lay on the back rows as heavily as on the front, and the youths around him were still hunched under it. It had hit him the same as everyone. By his third breath he was standing straight under it, and his grin had only grown wider.
 
 This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the youths around him and broad in the shoulder. His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
 
-On his left stood Qin Shi, the smith's son, big, square and plain, with cropped hair and forearms flecked with forge burns. Qin Shi coughed to hide a laugh. On his right stood Qin Wan, a thin, sharp-featured girl with ink on her left cuff and her hair pinned up with a writing brush.
+He had his reasons to grin. A Yellow fifth rank martial soul meant ten Body Tempering Pills a month, the Great Elder's backing, and a place at the next Xuanling selection. Changkong would never let the family forget it. But Qin Yan did not look at the tiger the way a branch disciple looks at his betters. He looked at it the way he looked at a man before a bout: how strong was it, and how would he beat it?
 
-"If I get a hammer," Qin Shi whispered, "my father will cry."
+On his left stood Qin Shi, the smith's son, big, square and plain, with cropped hair and forearms flecked with forge burns. On his right stood Qin Wan, a thin, sharp-featured girl with ink on her left cuff and her hair pinned up with a writing brush.
 
-"Happy crying or sad crying?"
+Neither of them was grinning. For the branch lines, the altar decided a whole life. A branch disciple drew one Body Tempering Pill a month. A Yellow third rank martial soul could earn a guard's post and a little more. A Yellow second rank meant the ledgers until the day you died.
 
-"With my father it's the same face."
+"Third rank," Qin Shi muttered. "Heaven, only give me third rank, and my father can stop worrying."
 
-"You talk too much when you're nervous," Qin Wan said, without looking at Qin Yan.
+"I'm not asking heaven for anything," Qin Yan said. "Whatever stands up behind me, I'll cut my own road with it."
 
-"I'm not nervous." Qin Yan cracked his knuckles. "I'm hungry. Different thing."
+Qin Wan glanced at him and said nothing. Everyone in the branch rows knew Qin Yan talked like that. Everyone also knew he had fought the young master thirty-seven times and never once stayed down.
 
 Qin Yan looked toward the back. His father stood among the under-stewards. He had a long, thin face that nobody remembered, mild eyes, a steward's plain grey robe and ink on the first two fingers of his right hand. He was looking anywhere but at the Great Elder's seat.
 
 Three years ago, the Great Elder's people had pressed his father to falsify the accounts. His father refused, took the blame for a "shortfall", lost a third of his pay, and bowed to them in the yard. Qin Yan had watched it all, and he had not forgotten one moment of it. One day, he had promised himself, Qin Lu would bow back. Lower.
 
 That morning, while Qin Yan ran his saber stances in their narrow yard, his father had told him twice: "A second grade is fine. A third is good. Don't hope for too much."
+
+His father had reason to say it. A branch house with no backing could not afford a son who hoped too high and fell. But Qin Yan had made up his mind long ago. Today the martial soul would decide whether the gap between him and the young master was a step or a mountain. Either way, he meant to climb it.
 
 ## The First Genius of Linshui
 
@@ -196,37 +196,45 @@ The moment he left, the crowd closed around Changkong, all smiles.
 
 A bald, heavy youth in a black robe over white pushed his way to the front of them. "Right! Qin Nan isn't fit to be our young master!" he shouted.
 
-Qin Yan's chest went tight. It was the same as the day his father bowed: one man standing alone, and everyone else watching. He looked at the black robe walking away and suddenly understood. Qin Nan's "everything" had been a crowd, and a crowd could leave in one breath.
+Qin Yan's chest went tight. It was the same as the day his father bowed: one man standing alone, and everyone else watching. He looked at the black robe walking away and understood. Qin Nan's "everything" had been a crowd, and a crowd could leave in one breath.
 
-Before he had decided anything, he heard his own voice.
+And he would not accept it. For eight years the young master had never once refused him a bout, though the whole main line told him a branch steward's son was not worth his time. Today the whole family had turned its back on him in a single breath. Qin Yan would not be one of them.
 
 "Thirty-seven!"
 
 His shout rang across the square. Heads turned.
 
-"Thirty-seven to nothing, young master!" Qin Yan shouted at the black robe. "That's the count, and I'm not letting a rock settle my account!"
+"Thirty-seven to nothing, young master!" Qin Yan shouted at the black robe. "That's the count! A stone on an altar doesn't settle my account with you!"
 
 At the gate, Qin Nan's step stopped for a moment. He did not turn around. Then he was gone.
 
-"That counts as a step," Qin Yan said to the empty gate. "I'm writing it down."
+The whole square turned to look at the branch rows.
 
-Changkong turned his head and found Qin Yan at once. For years he had watched the Tally from the edge of the practice ground, to measure Qin Nan.
+A branch-line disciple, who had not even awakened yet, shouting for the waste of the Qin family while the Great Elder's son stood in glory!
 
-"Half-Cut Yan," he sneered. "The young master's whetstone, crying over his stone."
+Changkong found him at once. For years he had watched the Tally from the edge of the practice ground, to measure Qin Nan.
 
-The main-line youths laughed. They called Qin Yan that because of a draw cut he had tried in eight fights and never once landed.
+"Half-Cut Yan," he sneered. The main-line youths laughed. They called Qin Yan that because of a draw cut he had tried in eight fights and never once landed. "A branch steward's whelp with no martial soul, shouting in front of a Yellow fifth rank martial soul? The young master is trash now. A whetstone for trash is trash too!"
 
-"Somebody has to," Qin Yan said. "You're busy counting to five."
+"Young master Changkong," Qin Yan said, loud enough for the whole square, "you said it yourself a moment ago. A martial soul is decided by heaven, and nothing else counts. Heaven hasn't decided mine yet. Wait until I come down from that altar before you count me."
+
+The square stirred.
+
+"He's mad!"
+
+"A branch disciple, talking back to young master Changkong today of all days?"
+
+"Wait till his soul comes out a second rank. Then let's hear him talk!"
+
+Changkong's eyes went cold. "Good. I'll wait," he thought. "When that brat comes down with a Yellow second rank martial soul, I'll make him kneel and take every word back."
 
 "Silence!" the Second Elder shouted, his white beard shaking. "One more word from the branch rows and house law will punish you!"
 
-Qin Yan looked for his father at the back. Qin Shou had closed his eyes.
-
-A branch-line disciple, shouting at the Great Elder's son in front of the whole family? Had he lost his mind?
+At the back, Qin Shou had closed his eyes. He knew what the Great Elder's line did to a branch house that crossed them. Three winters ago he had paid for it himself.
 
 "Have you gone mad?" Qin Wan hissed. "You couldn't say it afterwards?"
 
-"Afterwards," Qin Yan said, "he'd be gone." He grinned at her. "Besides, did you see Changkong's face? Worth a beating."
+"Afterwards he'd be gone," Qin Yan said. "Thirty-seven times he never refused me. Today nobody followed him. I won't be one of the ones who didn't."
 
 ## Qin Yan's Martial Soul
 
@@ -234,11 +242,7 @@ The rest of the main line came up one by one. Then came the branch families.
 
 Three yellow lights rose behind Qin Shi, and in them floated an Iron Hammer, a Yellow third rank martial soul. It was a square-headed iron hammer as long as he was tall. He came down the steps grinning all over his face, and at the back his father, the smith Qin Gang, was crying. Qin Yan whooped, and the Second Elder glared him quiet.
 
-Two yellow lights rose behind Qin Wan, and in them floated an Ink Brush, a Yellow second rank martial soul: a long writing brush with a black tip. A clerk's soul, exactly what she had feared. She came back with a stiff face and said nothing.
-
-"A brush is better than a hammer," Qin Yan whispered. "You can write things about him."
-
-"Shut up, Yan," she said, but the corner of her mouth moved.
+Two yellow lights rose behind Qin Wan, and in them floated an Ink Brush, a Yellow second rank martial soul: a long writing brush with a black tip. A clerk's soul, exactly what she had feared: the ledgers for life. She came back with a stiff face and said nothing.
 
 "Qin Yan!"
 
@@ -306,7 +310,7 @@ The square exploded, louder than it had for the tiger, louder than for anything 
 
 The Second Elder pointed at him with a shaking hand. "Qin Yan! Good! Good! From today, you are the first genius of my Qin family!" He turned to the crowd, his voice ringing. "When the Xuanling Sect comes to choose disciples again, my Qin family will finally have someone to send!"
 
-Changkong's face had gone white. A short while ago he had called himself the first genius of the Qin family. How long had that lasted? Less than the time to drink a cup of tea! He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
+Changkong's face had gone white. A short while ago he had told the whole square that heaven decides a martial soul. Heaven had decided. A short while ago he had called himself the first genius of the Qin family. How long had that lasted? Less than the time to drink a cup of tea! He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
 
 A steward's brat, above him? Changkong's nails dug into his palms. "A Yellow seventh rank martial soul, so what? A steward's son has no pills and no backing. Give him a month and see who is still standing."
 
@@ -332,9 +336,11 @@ Behind them, Changkong stood with far fewer people around him than before.
 
 "Seven," Changkong said through his teeth as Qin Yan passed. "For a steward's brat."
 
-"Seven," Qin Yan agreed, and held up seven fingers as he passed. "Count them again if you like, young master. Slowly. It'll feel like more."
+Qin Yan stopped in front of him.
 
-Changkong's face went from white to purple.
+"Young master Changkong. A martial soul is decided by heaven, and nothing else counts. Your words, not mine." He held up seven fingers. "Heaven counted to seven. Didn't you say you would wait for me to come down from the altar? I've come down."
+
+Changkong's face went from white to purple. The youths who had laughed at "Half-Cut Yan" a short while ago looked at their feet. Every one of them had heard him say it.
 
 In the elders' seats, the Great Elder Qin Tiebao had risen to his feet. A Yellow seventh rank martial soul in a branch steward's house? Such a soul could not be left lying where the head's line could pick it up. He was an old man with a ruddy face, dressed in a robe of gold silk. He looked at Qin Yan for a long time without any expression.
 
@@ -347,6 +353,10 @@ Qin Yan's heart went cold. He knew what a bow cost in this family. He had watche
 His father stood very still among the under-stewards. Qin Yan knew that face. It was the face his father wore when the numbers in a ledger came out wrong. He could not tell if his father was proud or afraid.
 
 Proud or afraid, Qin Yan decided, it made no difference. If the Great Elder's line wanted something back for that bow, let them come and ask him for it. He called the figure back. It went back into his body, and the seven yellow lights were gone.
+
+He counted what the morning had given him. A Yellow seventh rank martial soul, two ranks above Changkong's. The first level of Body Tempering, before anyone else in Linshui had even begun. The Second Elder's word that the Qin would send him to the Xuanling Sect. Against all of it: a branch house with no pills and no backing, the Great Elder's line watching him, and a bow that would have to be paid for.
+
+And the young master, walking out alone with a Yellow first rank martial soul. Waste soul or not, the thirty-eighth bout was still owed.
 
 But the square did not go back to what it had been. Every eye followed him to the branch rows, and the branch rows made room for him.
 
@@ -452,29 +462,23 @@ The teahouse was in an uproar. A Yellow seventh rank martial soul! In little Lin
 
 The Shou yard was a narrow three-room courtyard on the east wall, by the outer storehouses. It shared a well with two other branch households. Herb racks lined the edge of the roof, and in one corner stood a wooden post scarred by eight years of saber cuts. Until that day, nobody important had ever come through its gate.
 
-Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
+Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. A Yellow seventh rank martial soul was the greatest thing to happen to the Qin family in his lifetime, and he meant the boy to remember who had come first. He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
 
-After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see Qin Yan, who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it, as many as the Great Elder's son drew in a whole month.
+After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see the youth who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it.
+
+Ten pills! A branch disciple drew one a month. Ten was what the Great Elder's own son drew in a whole month.
 
 "A small gift from the Great Elder," the servant said, "for the family's new genius."
 
-At dusk Tie San came to the gate. He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way. His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms.
+At dusk Tie San came to the gate. He was a middle-aged man in black, with darkish skin and a cold face, and the people in the lane stepped out of his way. His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms. He was the family head's own man, and the second strongest in the Qin family after the head himself.
 
 "The family head will see Qin Yan and his father tomorrow morning," he said. He looked at Qin Yan once, and went.
 
-Between visitors, Qin Yan ate four bowls of rice and was still hungry. His whole body ached, and his robe was still damp with the morning's sweat.
+Between visitors, Qin Yan ate four bowls of rice and was still hungry. His whole body ached, and his robe was still damp with the morning's sweat. The breakthrough on the altar had taken everything his body had.
 
 When the last visitor had gone, Qin Shou shut the gate and sat down at the table in the ledger room. Qin Lu's jade bottle stood in front of him, unopened. For a long time he only looked at his ink-stained hands.
 
-"This morning I told you a third was good," Qin Shou said at last.
-
-"You said it twice."
-
-"Qin Lu bowed to me today."
-
-"I saw," Qin Yan said.
-
-"Do you know what that bow means?"
+"Qin Lu bowed to me today," he said at last. "Do you know what that bow means?"
 
 "That they want something."
 
@@ -484,31 +488,27 @@ Qin Yan sat down across from him.
 
 "Then let them bend down. I'm not lying in the street."
 
-"Don't joke about this."
+He pushed the jade bottle back across the table.
 
-"I'm not joking." The grin was gone from Qin Yan's face. He pushed the jade bottle back across the table. "Three years ago you bowed so they couldn't make you lie. I watched you do it. If they want to buy me with the same hand that pushed your head down, they can keep their pills. Send it back tomorrow."
-
-"Or better, I'll take it back myself, and tell Qin Lu to his face that the Shou house doesn't sell."
+"Three winters ago, they wanted you to make the head's spending look like theft. You refused, took the shortfall on yourself, and bowed to them in the yard so the Shou house would not have to lie. I watched you do it. If they think they can buy me with the same hand that pushed your head down, they can keep their pills. I'll take this back to Qin Lu myself tomorrow, and tell him to his face: the Shou house doesn't sell."
 
 Qin Shou stared at his son. His eyes were red.
 
-"Today, when the elder counted seven," he said slowly, "I was proud. And I was afraid. Both at once. I still am."
+He had never once told the boy why he bowed that winter. The boy had understood it anyway, and kept it for three years.
 
-"Me too," Qin Yan said. "But mostly proud."
+"When the elder counted seven," Qin Shou said slowly, "I was proud. And I was afraid. I still am. Half the elders and stewards of this family stand behind the Great Elder. The Shou house has nobody."
 
-His father nodded slowly. Then his face became serious again.
+"The Shou house has a Yellow seventh rank martial soul now," Qin Yan said. "Let them count that."
+
+His father was silent for a while. Then his face became serious again.
 
 "Stay away from the young master for a while," Qin Shou told him. "The Great Elder's line is watching the head's house now. A branch-line disciple who shouts for Qin Nan in front of the whole family is easy to mark."
 
-"No," Qin Yan said at once.
+"No," Qin Yan said at once. "For thirty-seven fights he never once stayed away from me. He could have. Everyone told him I wasn't worth his time. I won't stay away from him the first day he has nothing. Let the Great Elder's line mark me. I'll mark them back."
 
-His father blinked.
+Qin Shou did not answer that. But he did not tell him to stop, either. He had bowed once so the Shou house would not lie. He would not now teach his son to turn his back on the one man who had always faced him.
 
-"For thirty-seven fights he never once stayed away from me," Qin Yan said. "He could have. Everyone told him I wasn't worth his time."
-
-"Let the Great Elder's line mark me. I'll mark them back."
-
-Qin Shou did not answer that. But he did not tell him to stop, either.
+Qin Yan picked up the Second Elder's bottle. Three pills, given freely, by a man who had promised to speak for him at the meeting. Those he would keep. With a Yellow seventh rank martial soul drawing spiritual energy for him, three pills tonight might carry him to the second level of Body Tempering before dawn.
 
 ## Tea at the Young Master's Gate
 
@@ -516,17 +516,13 @@ It was late when his mother, Lin Su, found him by the well. She was a herbalist'
 
 "For the young master," she said. "His martial soul is Yellow first rank, the same as mine."
 
-Qin Yan looked at her. When his mother was sixteen, she had awakened a Yellow first rank martial soul at the city office altar. Her father had paid for it with a whole season's pills. He had always known that. But he had never once thought about how she felt on the walk home that day.
+Qin Yan looked at her. When his mother was sixteen, she had awakened a Yellow first rank martial soul at the city office altar. Her father had paid for it with a whole season's pills. He had always known that. He had never once thought about the walk home she made that day.
 
-"Go," she said. "Before it gets cold. Your father won't ask where you went."
-
-The grin came back. "And if he throws it at me?"
-
-"Then duck," said Lin Su.
+"Today the whole family turned its back on that boy," Lin Su said. "I know what that walk home is like. Somebody in this family should not turn their back. Go, before it gets cold. Your father won't ask where you went."
 
 The main line's courtyards were only a short walk from the Shou yard, but no branch-line disciple went there without a reason. Qin Nan's gatehouse had a painted beam and red pillars. Tonight its light was out and the gate was shut. Nobody was there at all.
 
-Qin Yan raised his hand to knock, then stopped. A man who walked out alone wanted to be left alone. Qin Yan had learned that from his own father.
+Qin Yan raised his hand to knock, then stopped. A man who walked out alone wanted to be left alone. His own father had taught him that, three winters ago, without a word. To knock now would be to make the young master answer the door to pity.
 
 He put the jar down on the top step and listened.
 
@@ -534,4 +530,6 @@ There was no sound behind the gate. Not a footstep, not a lamp, not a voice.
 
 "Sleep, then," Qin Yan said quietly. "Thirty-eight is still owed."
 
-Then he walked home and did not look back.
+Yellow first rank or not, the young master was the only man in Linshui who had beaten him thirty-seven times and never once looked down on him for it. That debt was not paid by a stone on an altar. Qin Yan meant to collect the thirty-eighth bout, whatever soul the young master carried into it.
+
+He walked home and did not look back.
