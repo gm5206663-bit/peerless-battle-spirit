@@ -74,7 +74,7 @@ Every head turned to the back wall at once. The stewards who had walked past Qin
 
 Qin Yan had seen this once before, on the day of the ceremony, when the crowd that had stood around Changkong came over to him all smiles. It had not got any prettier.
 
-"Uncle," he said to the steward who lived across from somewhere, "yesterday you didn't know which house was mine. A Yellow eighth rank martial soul hasn't changed where I live. It has only changed where you look."
+"Uncle," he said to the steward who lived across from somewhere, "yesterday you didn't know which house was mine. A Yellow eighth rank martial soul hasn't changed where I live. It has only changed where you look. Your house moves fast."
 
 Somebody choked on a laugh. The steward's face went red.
 
@@ -310,7 +310,7 @@ Qin Hong was sitting among the stewards with his burned arm in his lap, watching
 
 Nobody objected. Several stewards said it was too few.
 
-"Next month," Qin Yan said. "Not this one. The storeroom's five months short." He glanced at the stewards who had said it was too few. "Unless the uncles who say it's too few want to pay this month's out of their own shares."
+"Next month," Qin Yan said. "Not this one. The storeroom's five months short." He glanced at the stewards who had said it was too few. "Unless the uncles who say it's too few want to pay this month's out of their own shares. They love me so much."
 
 Not one of them met his eyes.
 
@@ -326,7 +326,7 @@ The family head had gone on ahead to speak with Tie San, who stood at the bottom
 
 "You stood by my father."
 
-"He gave me twenty pills when nobody else would." Qin Yan came down to the step above him. "And he paid for your five hundred out of his own fifteen while the hall called it theft. I don't stand with the men who shout loudest, young master. I stand with the men who pay."
+"He gave me twenty pills when nobody else would." Qin Yan came down to the step above him. "And he paid for your five hundred out of his own fifteen while the hall called it theft. I don't stand with the men who shout loudest, young master. I stand with the men who pay." He grinned. "And you kicked the doors in. I wanted to do that. You stole it."
 
 Qin Nan looked at him for a moment. He had always known Qin Yan was stubborn. Thirty-seven times on the practice ground had taught him that. He had not known until this morning that the stubbornness ran the same way in a hall full of elders. His eyes went to the strapped arm. "I heard you found Qin Xiao and Qin Yu."
 
@@ -354,4 +354,4 @@ And a cut across a dead boy's back that he had felt again this morning from the 
 
 Who else in the Qin family cut like that?
 
-He knew the answer, and he did not say it, even to himself, in words. The young master had come back from the Longhu with a fortunate encounter and a saber that hummed. Qin Yu had drawn on Qin Yan in a stream bed; on that same day, by the same logic, he could have drawn on the young master by a pool. If the young master had killed them, he had done it for a reason, and the reason had been Qin Yu's to give. Qin Yan would not put that in front of a steward who had already put a spear through the wrong man.
+He knew the answer. The young master had come back from the Longhu with a fortunate encounter and a saber that hummed. Qin Yu had drawn on Qin Yan in a stream bed; on that same day, by the same logic, he could have drawn on the young master by a pool. If the young master had killed them, he had done it for a reason, and the reason had been Qin Yu's to give. Qin Yan would not put that in front of a steward who had already put a spear through the wrong man.

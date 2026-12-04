@@ -128,7 +128,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - playful · "Five is a lot of lights to count. After five a man needs both hands. Take your time."
 - playful · "Is it scattering yet? I can't see behind me."
 - playful · "I know it's hard," Qin Yan went on, kindly. "Five is a lot of lights to count.
-- bold · "Go through me, then. In front of Elder Xiao, after what you did to Qin Li this morning."
+- bold · "Count to five and see. Go through me, in front of Elder Xiao, after what you did to Qin Li this morning."
 - bold · "Unless the Xuanling Sect calls a soul a demon art before it's even looked at it?"
 - loyal · "He's Qin,"
 - loyal · "Then I'll fall over Qin,"
@@ -158,10 +158,10 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Release Your Martial Soul · cause: "But the second test did not weigh strength. It weighed the martial soul." · stakes: "Once the souls were weighed, Xiao Qingxue would have no reason left to shield either of them." · answer: "His father had said one thing to him over that cup of tea as well" · inference: "This test was the last place left where he could take that back." · account: "And every man there had seen whose martial soul was the highest grade in the row."
 - The White Tiger · cause: "Good, I'll go first!" · stakes: "Five yellow lights, a Yellow fifth rank martial soul!" · answer: "Thank you, Elder Xiao!" · inference: "An elder stronger than Bai Heng had judged his martial soul with her own mouth!" · account: "You owe me a rib. You said the second test."
 - The Hammer · cause: "I hid it to give you all a surprise." · stakes: "Two ranks below our Brother Yan!" · answer: "So which is the lie? The seven, or the eight?" · inference: "If he could not answer it, the eighth light would not make him a genius." · account: "Until the sect has looked into it, the Qin boy is no disciple of ours."
-- On His Knees · cause: "Now you're the trash. And trash has no right to live in front of me!" · stakes: "She was here to take disciples for the Xuanling Sect, and a Yellow sixth rank martial soul would stand well in the sect." · answer: "Go through me, then." · inference: "If he struck down the Qin boy before his soul was weighed, the whole arena would say the Fang were afraid of the answer." · account: "Then from today you're not Qin, and I don't owe you anything."
+- On His Knees · cause: "Now you're the trash. And trash has no right to live in front of me!" · stakes: "She was here to take disciples for the Xuanling Sect, and a Yellow sixth rank martial soul would stand well in the sect." · answer: "Count to five and see." · inference: "If he struck down the Qin boy before his soul was weighed, the whole arena would say the Fang were afraid of the answer." · account: "Then from today you're not Qin, and I don't owe you anything."
 - Live and Die Together · cause: "Join the Fang. Otherwise I'll make you wish you were dead." · stakes: "We live and die together!" · answer: "Then I'll fall over Qin," · inference: "What was betrayal, beside a man's life?" · account: "Unless the Xuanling Sect calls a soul a demon art before it's even looked at it?"
 - True Self · cause: "A martial soul made by a demon art is a cloud," · stakes: "If he stayed on his knees, the whole arena would remember a soul that broke under an elder" · answer: "He can enter the Xuanling Sect." · inference: "I know of no demon art that makes a soul like that." · account: "If you put one foot back on the Qin side today, I'll take it off at the ankle."
-- Wait · cause: "may he destroy other families as he pleases?" · stakes: "He had forgotten that the Qin had a Xuanling disciple of their own now" · answer: "Fine. Since you want fairness so much, you'll have it." · inference: "Was he saying the test was unfair?" · account: "it was what Qin Yan would face in the thirty-eighth bout."
+- Wait · cause: "may he destroy other families as he pleases?" · stakes: "He had forgotten that the Qin had a Xuanling disciple of their own now" · answer: "Fine. Since you want fairness so much, you'll have it." · inference: "Was he saying the test was unfair?" · account: "Qin Yan would face it in the thirty-eighth bout."
 
 ## Footer
 ### State

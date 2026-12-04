@@ -545,3 +545,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** Chapters 04–08 rebuilt on the canon engine, in order; every chapter from 01 to 09 now stands on it. The soul, Talent, techniques and relationships files open with Engine cards.
 - **Owed to him:** the in-body rewrite of those files under the cards; his reading.
 
+### 2026-12-04 (a fix never undoes a fix)
+
+- **Read:** his message 69, "You start forget many things we corrected". He is right: I had applied rule 71 by replacing his corrected lines instead of adding to them, and Qin Yan came out quieter than the boy he had fixed.
+- **Done:** M-48; rule 73; gate 47. Every chapter from 01 to 08 diffed against the message 66 text; his voice put back beside the reasons; the invented "every lane" bow corrected.
+- **Owed to him:** the design-file bodies; his reading.
+

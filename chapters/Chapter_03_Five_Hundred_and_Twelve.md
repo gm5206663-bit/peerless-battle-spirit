@@ -60,6 +60,10 @@ Qin Shi came every morning after the forge, sat on the edge of the ground with h
 
 "Third morning, broken at two, eleven times," she said. "The main line has a bet on whether you hold three before the meeting."
 
+"Which way did you bet?"
+
+"Against you," Qin Wan said. "Somebody has to make money out of this family."
+
 She folded the scrap. "Qin Lu's men are telling the yards the meeting will give you the ordinary one. One a month, like everyone. They say the head's twenty were the last."
 
 Qin Shi spoke for the first time that morning. "Then hold three."
@@ -82,7 +86,7 @@ The head knew something about his son that the family did not. And five hundred 
 
 Two things followed, and Qin Yan saw both. The young master was hiding something, and the thirty-eighth bout would be worth more than he had thought. And he could not walk into that meeting waiting to be given a share. He would have to be more than they could take from.
 
-He laughed out loud. "Good. Let them shout."
+He laughed out loud. "Good. Let them shout. Thirty-eight is going to be worth the wait."
 
 ## The Great Elder's Door
 
@@ -192,7 +196,7 @@ Prairie Fire Saber had reached entry.
 
 Four sweeps! The main line had bet on three before the meeting, and he had done four with days to spare.
 
-"Half-Cut Yan, you said," Qin Yan called to the edge of the ground. "Still half, you said. Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one."
+"Half-Cut Yan, you said," Qin Yan called to the edge of the ground. "Still half, you said. Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one. And whoever bet against me, pay my cousin double. She bet wrong too, but she's family."
 
 The youths who had laughed loudest looked away. The rumour had been that a Yellow seventh rank martial soul could not hold three. Now the whole ground had counted four.
 
@@ -296,7 +300,9 @@ He sat down where he was. His breath came in rags. Six sweeps with the soul out 
 
 On the practice ground the chain had held at four. With a wolf on his arm it had held at six, and it had not broken; his strength had run out first. Prairie Fire Saber had reached small success.
 
-He counted it through. One fourth-tier hide, whole: forty at the Fang pill house, two pills toward his father's twelve. Prairie Fire Saber one stage higher. A torn arm that would cost him days. It had been worth it, and next time he would not let the beast reach his arm.
+"One fourth-tier hide," he told Old Notch. "Whole. Forty."
+
+He counted it through: forty at the Fang pill house, two pills toward his father's twelve. Prairie Fire Saber one stage higher. A torn arm that would cost him days. It had been worth it, and next time he would not let the beast reach his arm.
 
 He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed, the way his grandfather had taught him on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast.
 
@@ -346,7 +352,7 @@ Qin Yu's eyes were wide above his bloody hands.
 
 Qin Yan looked at him for a breath. Then he laughed.
 
-"Out here, an arrow at the chest is paid for with a life," he said to Qin Yu. "Today I'm taking a nose. Go and show your father." He took his foot off the man's chest. "Next time you draw on me, I take the arm that draws. Then the throat. Run to your pool."
+"Out here, an arrow at the chest is paid for with a life," he said to Qin Yu. "Today I'm taking a nose. Now you two match. The two crooked noses of the Qin family. Go and show your father." He took his foot off the man's chest. "Next time you draw on me, I take the arm that draws. Then the throat. Run to your pool."
 
 They went up the stream bed, Qin Xiao half dragging his brother, and neither of them looked back.
 
@@ -420,7 +426,7 @@ Qin Hong turned his head. "You saw my sons?"
 
 Qin Hong's face went dark. "You…"
 
-"He put an arrow at my chest, steward," Qin Yan said. "In the mountains that is a killing matter. I took a nose for it. Ask him."
+"He put an arrow at my chest, steward," Qin Yan said. "In the mountains that is a killing matter. I gave him back a nose. Ask him which of us was cheaper."
 
 Qin Hong looked at the bound arm, and the dried blood on the sleeve, and the pelts. His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul. He had told them not to. He was still looking when Qin Yan went in through the gate.
 
@@ -430,6 +436,6 @@ At home, Qin Yan went into the ledger room while his father was out and found th
 
 He counted it through. Two pills back in the jar, ten still owed to his father. The fourth level. Prairie Fire Saber one stage higher. A cut that eight years had never landed, landing at last. And the young master and the two brothers were still out in the Longhu Mountains, and none of them had come back.
 
-"Ten to go," he told the jar.
+"Ten to go," he told the jar, and grinned. "And a wolf paid for two. Next time I'll find a meaner wolf."
 
 His mother found the arm at supper. Then the shouting started, and he let her shout, because he had earned it.

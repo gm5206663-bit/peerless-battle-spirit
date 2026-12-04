@@ -112,7 +112,7 @@ Qin Nan's eyes went to him and away. "Fang Dahai. The Fang's oldest disciple. A 
 
 "What?"
 
-"I drew him." Qin Yan stretched his legs out and grinned. "He's brought cold-bone root in his sleeve. If I say so now, it's my word against the Fang's. If he throws it in the arena, the whole of Linshui sees it."
+"I drew him." Qin Yan stretched his legs out and grinned. "He's brought me a gift in his sleeve. Cold-bone root. It would be rude not to accept it. If I say so now, it's my word against the Fang's. If he throws it in the arena, the whole of Linshui sees it."
 
 Qin Nan looked at him properly then. Qin Yan was still grinning, but his eyes were not.
 
@@ -216,7 +216,7 @@ Fang Rulong walked past them on his way off the arena. Qin Yan did not get up.
 
 Fang Rulong stopped and looked down at him. "And?"
 
-"He conceded on four, and you struck on five. If you meet me in the arena, I'll count for you the same way."
+"I'm good with numbers. He conceded on four, and you struck on five. If you meet me in the arena, I'll count for you the same way."
 
 For a moment Fang Rulong only stared. Then he laughed out loud. "A steward's son, counting with me? Then count carefully, so you know how many breaths you have left." He walked on.
 
@@ -242,7 +242,7 @@ The stewards were bowing behind the Great Elder now, all of them in a row. Qin L
 
 Qin Yan looked up at them from the stone and almost laughed. A Qin disciple lay crippled at his knees, and his elders were praising the man who had done it. What a family. What a fine, loyal family.
 
-At the far end of the row Qin Shou did not bow. For three winters he had bowed to Qin Lu in every lane of the compound. He would not bow over a Qin boy with his chest broken. He came down the steps.
+At the far end of the row Qin Shou did not bow. Three winters ago he had bowed to Qin Lu once, in his own yard, rather than write a lie. He would not bow over a Qin boy with his chest broken. He came down the steps.
 
 The whole arena watched him come. A steward with ink on his fingers, in his grey robe, walking out alone in front of the Great Elder, the Fang and two elders of the Xuanling Sect. Qin Lu's smile froze on his face. Qin Shou knelt down on Qin Li's other side and did not look up at the platform once.
 
@@ -462,7 +462,7 @@ Qin Yan walked back to the Qin seats with his left hand still shaking. The Qin d
 
 "Sixth level," Qin Nan said very low.
 
-"Just now. The poison pushed me through it." Qin Yan dropped onto the bench. "The Fang meant it to kill me. It broke my wall instead."
+"Just now. The poison pushed me through it." Qin Yan dropped onto the bench. "The Fang meant it to kill me. It broke my wall instead. Very generous family."
 
 "You killed him."
 
@@ -472,7 +472,7 @@ Qin Nan looked at him for a long moment. He had killed Qin Xiao and Qin Yu for t
 
 "Thirty-eight is still owed."
 
-"After the selection." Qin Yan grinned at him. "Don't die before then. I want to win it from you, not from your grave."
+"After the selection." Qin Yan grinned at him. "Don't die before then. I'd hate to win by default."
 
 Behind them, on the bench, Qin Li had turned his head to watch. His eyes were red. At the end of the Qin seats Qin Shou stood with his hands folded again, and when Qin Yan looked at him, his father nodded once.
 
@@ -552,7 +552,7 @@ He took the youth's right arm, the same arm Qin Li had lost, and broke it across
 
 The crack went right round the arena. The thin youth screamed and curled up on the steps.
 
-"There. You're alive, because you threw nothing. You lost the arm because your young master made the rule." Qin Yan straightened up and looked across at the Fang seats, at Fang Rulong, and his voice carried. "Take the arm back to your young master. Tell them there are two of us."
+"There. You're alive, because you threw nothing. You lost the arm because your young master made the rule. That's more than Qin Li's breath was worth to Fang Rulong." Qin Yan straightened up and looked across at the Fang seats, at Fang Rulong, and his voice carried. "Take the arm back to your young master. Tell them there are two of us."
 
 The youth crawled away down the steps, sobbing.
 

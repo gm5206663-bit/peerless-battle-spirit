@@ -52,7 +52,7 @@ Qin Shou had made up his mind by the time they reached home. He shut the gate of
 
 "Twice," he said. "Once in this yard on the fourth day, and that was between us and Qin Lu. And today in the open hall, with the Great Elder looking at you and thirty stewards counting."
 
-"He asked me a question in front of thirty stewards," Qin Yan said. "If I had said his words, the family head would have lost his seat on my tongue, and the Great Elder would have owned me for the rest of my life. So I answered it. Loudly. Did you see the Great Elder's face, father? He meant to use me, and the whole hall watched it fail."
+"He asked me a question in front of thirty stewards," Qin Yan said. "If I had said his words, the family head would have lost his seat on my tongue, and the Great Elder would have owned me for the rest of my life. So I answered it. Loudly. Did you see the Great Elder's face, father? He meant to use me, and the whole hall watched it fail. I'll remember that face on my deathbed."
 
 Lin Su came out of the kitchen with a bowl in both hands. She looked at the strapped arm, then at her husband's face, and set the bowl down on the stone table without a word. The smell reached Qin Yan from across the yard. Bitter.
 
@@ -82,7 +82,7 @@ After dark Qin Shou brought the jar up from under the floor. Two pills rolled in
 
 "Take them. For the selection."
 
-Qin Yan put the lid back on. "Ten to go," he said, and put the jar back under the floor himself. "I said I would put twelve back, father. I'm filling it, not emptying it. Those two are yours."
+Qin Yan put the lid back on. "Ten to go," he said, and put the jar back under the floor himself. "I said I would put twelve back, father. I'm filling it, not emptying it. Those two are yours. Keep your hands off my debt, father."
 
 His father opened his mouth, shut it, and laughed for the first time in days. He had saved those pills one a month, staying below the wall that had killed his own father, and he had given them up in one night. Now his son was paying them back one wolf at a time, and would not take even two of them back for himself.
 
@@ -292,7 +292,7 @@ He breathed in, slowly, all the way. Then he breathed out.
 
 It was an open palm, to the same place on the left side of the chest, with the fifth level of Body Tempering behind it. Changkong flew back three steps, landed on his heels and doubled over coughing.
 
-"You said you would find out whether my rib was whole," Qin Yan said. "Now the whole practice ground knows. A palm for a palm, young master. That's fair."
+"You said you would find out whether my rib was whole," Qin Yan said. "Now the whole practice ground knows. A palm for a palm, young master. Mine's whole. Yours, I'm not sure. You should have it looked at."
 
 "You hit him!"
 
@@ -382,7 +382,7 @@ Qin Tian looked over the ground. "Good. Everyone knows the rules. Everyone is he
 
 At the compound gate the under-stewards had come out to watch the party go. Qin Shou stood among them in his grey robe. When Qin Lu passed him, Qin Shou did not bow. He nodded, once, the way one steward nods to another, and Qin Lu's smooth face twitched.
 
-Qin Yan understood what that nod was. For three winters his father had bowed to Qin Lu in every lane of the compound. Today, in front of the under-stewards, he had stopped. Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight.
+Qin Yan understood what that nod was. Three winters ago his father had bowed to that man in the Shou yard. Today, in front of the under-stewards, he had nodded to him as an equal. Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight. Qin Yan grinned at Qin Lu's back all the way down the lane.
 
 Soon a grand gate of red wood rose ahead of them, with a gold plaque above it bearing two great characters: Fang Family. Five rows of servants in red robes stood before it. A long red carpet set with round gold medallions ran down the steps between them.
 

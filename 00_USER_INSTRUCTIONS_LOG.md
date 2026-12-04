@@ -969,6 +969,7 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Rules drawn (USER):**
 72. **Correct all before going on (M-47).** When a fault is found across the work, every earlier chapter is corrected first, from Chapter 01 forward, before any newer chapter is touched and without stopping to ask; no chapter is offered for reading while the ones before it still carry the fault.
+73. **A fix never undoes a fix (M-48).** A rebuild is diffed against the text it replaces, and every removed or changed line is read against all his earlier orders and the whole M-log before it goes. His corrected lines are kept; a new rule (such as rule 71) is added to them, never put in their place. Every spoken line of Chapters 01–09 is held in `canon/kept_lines.json`; gate 47 (`voice_check.py` KEEP) fails a chapter that drops one without a `## Retired lines` reason. His words, message 69: "You start forget many things we corrected"
 
 ## Message 68 (2026-12-04)
 
@@ -978,3 +979,11 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** Chapters 04, 05, 06, 07 and 08 rebuilt on the canon engine, in order, each pushed when green; the soul, Talent, techniques and relationships files given Engine cards in the CANON_ENGINE §4 order; see HISTORY (message 68).
 
+
+## Message 69 (2026-12-04)
+
+> You start forget many things we corrected
+
+**Read as:** the message 67–68 rebuild broke corrections he had already made (his earlier messages and M-01 to M-47). Every line changed in messages 67–68 is audited against the whole correction record, and every breach is repaired at the root.
+
+**Done:** M-48, rule 73, gate 47. The message 67–68 rebuild diffed line by line against the message 66 text; his voice lines that rule 71 had replaced with explanation were put back in all eight chapters, beside the reasons; three "three winters" lines that contradicted OC_HISTORY (one bow, in the Shou yard) corrected; see HISTORY (message 69).

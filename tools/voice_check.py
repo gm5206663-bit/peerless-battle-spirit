@@ -11,6 +11,7 @@ because length is natural, not a quota.
 
 Usage: python3 tools/voice_check.py [--quiet]
 """
+import json
 import re
 import statistics
 import sys
@@ -244,6 +245,33 @@ def engine_gate(rep, ch, start, done=()):
             rep.bad(f"{ch.name}: ENGINE scene '{title}' has no complete engine line (gate 46)")
 
 
+KEEP_FILE = "canon/kept_lines.json"
+
+
+def keep_gate(rep, ch):
+    """Gate 47 (rule 73, M-48): a rebuild never drops a corrected line silently.
+    Every spoken line recorded in canon/kept_lines.json for this chapter must still stand in
+    the prose, or be listed under '## Retired lines' in the notes as `- "quote" · why: <reason>`."""
+    path = C.root() / KEEP_FILE
+    if not path.exists():
+        return
+    kept = json.loads(path.read_text(encoding="utf-8")).get("Chapter_%02d" % ch.num, [])
+    if not kept:
+        return
+    notes = ch.meta
+    retired = {}
+    m = re.search(r"(?ms)^## Retired lines\n(.*?)(?=^## |\Z)", notes)
+    if m:
+        for q, why in re.findall(r'^- "(.+?)" · why: (.+)$', m.group(1), re.M):
+            retired[q] = why.strip()
+    for q in kept:
+        if q in ch.prose:
+            continue
+        if retired.get(q):
+            continue
+        rep.bad(f"{ch.name}: KEEP corrected line dropped with no recorded reason (gate 47, M-48): \"{q[:70]}\"")
+
+
 def run():
     rep = C.Report("voice_check (layer 5 · voice, reported)")
     cfg = C.config()
@@ -263,6 +291,7 @@ def run():
         soul_gate(rep, ch)
         butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
         engine_gate(rep, ch, cfg.get("engine_from"), set(cfg.get("engine_done", [])))
+        keep_gate(rep, ch)
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")
     return rep

@@ -148,6 +148,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the edge of the square stood two tall black pillars carved with runes, and on the day of the ceremony the runes glowed blue" · V-040 (donghua zbnNw5pRAn8 3:00–6:45)
 - "Pink blossom hung over the back wall" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 - "His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9; ch27 p14)
+- "Qin Yan cracked his knuckles." · foundation/OC.md (his hands, saber calluses)
 
 ## Butterfly pass
 
@@ -187,7 +188,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 67, M-47). Each quote stands verbatim in its scene.
 
-- The Awakening Ceremony · cause: "Today the martial soul would decide whether the gap between him and the young master was a step or a mountain." · stakes: "A branch disciple drew one Body Tempering Pill a month." · answer: "Everyone also knew he had fought the young master thirty-seven times and never once stayed down." · inference: "A Yellow fifth rank martial soul appeared in Linshui City only once in three years" · account: "Either way, he meant to climb it."
+- The Awakening Ceremony · cause: "Today the martial soul would decide whether the gap between him and the young master was a step or a mountain." · stakes: "A branch disciple drew one Body Tempering Pill a month." · answer: "And whatever stands up behind me, I'll cut my own road with it." · inference: "A Yellow fifth rank martial soul appeared in Linshui City only once in three years" · account: "Either way, he meant to climb it."
 - The First Genius of Linshui · cause: "Today the whole family had turned its back on him in a single breath." · stakes: "A branch-line disciple, who had not even awakened yet, shouting for the waste of the Qin family while the Great Elder's son stood in glory!" · answer: "He knew what the Great Elder's line did to a branch house that crossed them." · inference: "a crowd could leave in one breath" · account: "I won't be one of the ones who didn't."
 - Qin Yan's Martial Soul · cause: "Such a soul could not be left lying where the head's line could pick it up." · stakes: "In all of Linshui such a martial soul appears perhaps once in fifty years." · answer: "Every one of them had heard him say it." · inference: "Heaven had decided." · account: "He counted what the morning had given him."
 - The Red Flame Blade · cause: "That was why he had not been sad for a moment in the square." · stakes: "And the higher my own soul's grade, the smaller the chance it wakes." · answer: "Only one voice had followed him to the gate." · inference: "So the grade of a martial soul really does matter…" · account: "Now. I'll use this blade as the sacrifice."

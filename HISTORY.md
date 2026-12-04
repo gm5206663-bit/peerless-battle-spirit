@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-04 — The rebuild audited against every earlier correction (Sara; message 69, M-48)
+
+- **Read:** his message 69, "You start forget many things we corrected": the message 67–68 rebuild broke corrections he had already made.
+- **Found:** `git diff c86fcf9..6609234` over Chapters 01–08. Rule 71 had been applied by replacing lines instead of adding to them. About fifty of Qin Yan's own playful and bold lines (messages 6, 39 and 49; M-31, M-37) had become explanations or accountings, so he read pacified again. Ch06 and Ch07 said his father "bowed to Qin Lu in every lane for three winters", against OC_HISTORY (one bow, in the Shou yard), and Ch02 put the bow in Qin Lu's yard. Ch04 had a riddle line ("men fear most what has no name") and Ch05 had a line that said he did not think a thing in words and then thought it in words.
+- **Done:** every dropped line restored beside its new reason, so each scene keeps both the canon engine and his voice. Examples: Ch01 "He'll want that written over his door", the hammer and crying exchange, "That counts as a step", "Count them again if you like… It'll feel like more", "Then duck". Ch02 "Bow to him, not me…", "Now it's crooked from both sides". Ch03 "Somebody has to make money out of this family", "The two crooked noses of the Qin family". Ch04 "I ate rice…", "I haven't thought of you once". Ch05 "Your house moves fast", "You stole it". Ch06 "Keep your hands off my debt, father". Ch07 "Very generous family", "I'd hate to win by default". Ch08 "Want me to count slower for you?", "Thirty-eight, he thought, and grinned". Bow lines corrected in Ch02, Ch06 and Ch07; the riddle line cut; notes Voice and Engine quotes realigned.
+- **Checked:** the Engine card claims against the chapters: "Yours reaches", "Live and die together", "Martial Master is certain", the figure twice his height (Ch07), Bai Heng at the peak of the Innate realm (C063), Qin Hong's gate-book entry. All stand.
+- **Built:** rule 73; gate 47 (`voice_check.py` KEEP) holding every spoken line of Chapters 01–09 in `canon/kept_lines.json` (1,061 lines); a selftest mutation (125, 0 problems); a live test on Chapter 01 turned red and was reverted. The story-systems map now lists gates 46 and 47 for voice_check.
+- **Owed:** the in-body rewrite of the four design files under their cards; cards for NATURAL_TALENTS and the master design; Drive copies; his reading.
+
 ## 2026-12-04 — Chapters 04–08 rebuilt on the canon engine (Sara; message 68)
 
 - **Read:** his message 68, "Continue": go on with the correction, in order, without stopping.

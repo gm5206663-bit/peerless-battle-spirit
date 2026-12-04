@@ -389,6 +389,7 @@ MUTATIONS = [
     ("engine: no Engine section (gate 46)", "voice_check", sub(NOTES, "## Engine\n", "## Mechanics\n"), "no '## Engine' section", True),
     ("engine: a step missing (gate 46)", "voice_check", sub(NOTES, ' · inference: "Dawn, then,"', ''), "has no inference quote", True),
     ("engine: quote outside its scene (gate 46)", "voice_check", sub(NOTES, 'stakes: "Noon favours the challenger', 'stakes: "Night came down wet'), "not verbatim in that scene", True),
+    ("keep: a corrected line dropped (gate 47)", "voice_check", write("canon/kept_lines.json", json.dumps({"Chapter_01": ["A line the rebuild silently dropped."]})), "KEEP corrected line dropped", True),
     ("style: no crowd stack (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", '"Is he mad?"\n\n', ""), "no crowd stack", True),
     ("revision record incomplete", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\n"), "RECORD", True),
     ("revision authorised unquoted", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\nDate: 2026-01-02\nAuthorised: fix it\nBefore: abc\nReason: r\n"), "QUOTE", True),

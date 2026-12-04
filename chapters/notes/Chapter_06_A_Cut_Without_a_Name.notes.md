@@ -121,7 +121,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "A palm for a palm, young master. That's fair."
+- playful · "Mine's whole. Yours, I'm not sure. You should have it looked at."
 - playful · "Afterwards they'll call me what I tell them."
 - bold · "Write me in, steward."
 - bold · "Come to the arena, head Fang, and count the lights yourself."

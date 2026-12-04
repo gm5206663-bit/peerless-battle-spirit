@@ -20,7 +20,7 @@ Fang Rulong walked to the front of the row. He did not look at Qin Nan first. He
 
 "Qin Yan. 'Tell them there are two of us,' you said." He turned the smile on Qin Nan. "The first test is over. This second test doesn't look at strength. It looks at the grade of your martial soul. When it's over, we'll count again and see how many of you there are."
 
-"Count all you like, young master Fang. Whatever grade you've hidden, the arena saw eight lights behind me this morning. You can't count them away."
+"Count all you like, young master Fang. Want me to count slower for you? One. Two. Whatever grade you've hidden, the arena saw eight lights behind me this morning. You can't count them away."
 
 A few Qin youths laughed out loud before they could stop it.
 
@@ -182,7 +182,7 @@ Fang Rulong stopped.
 
 "Get out of my way."
 
-"Go through me, then. In front of Elder Xiao, after what you did to Qin Li this morning."
+"Count to five and see. Go through me, in front of Elder Xiao, after what you did to Qin Li this morning."
 
 Fang Rulong's eyes went red. But the arena had not forgotten the five breaths and Qin Li's arm, and it had not forgotten bout seventeen either. And the elder's question had not been answered yet. If he struck down the Qin boy before his soul was weighed, the whole arena would say the Fang were afraid of the answer. Fang Rulong stood with his hammer up and did not come one step further.
 
@@ -204,7 +204,7 @@ The whole arena stared. Who would have believed it? Qin Changkong, the genius wi
 
 Qin Yan looked down at the hand Changkong had slapped. Then he looked at Changkong's back.
 
-"So that's your answer," he said quietly. "Then from today you're not Qin, and I don't owe you anything."
+"So that's your answer," he said quietly. "All right. Then from today you're not Qin, and I don't owe you anything."
 
 Fang Rulong burst out laughing, wild and proud. "Trash!"
 
@@ -406,7 +406,7 @@ On the Fang side, Fang Rulong's eyes were bloodshot. He let the hammer go out be
 
 "Qin Yan," he said. "When we're both in the sect, I'll kill you."
 
-"In the sect you'll have no Fang seats behind you," Qin Yan said. "Come and try then."
+"In the sect you'll have no Fang seats behind you," Qin Yan said. "Come and try then. Start counting. I'll wait."
 
 He let his martial soul go. The eight yellow lights went out behind him, and the figure with them. His legs shook once, and held.
 
@@ -502,7 +502,9 @@ Then he lifted his head to the platform. "Two elders. Do you know how long I've 
 
 Qin Yan's hand closed on Old Notch's hilt without his meaning it to. Somewhere in his saber sense a blade was waking that he had felt before, beside a drained pool, across Qin Yu's back.
 
-It was the same blade. Whatever stood up behind Qin Nan now, it was what had cut Qin Yu down by the drained pool, and it was what Qin Yan would face in the thirty-eighth bout.
+It was the same blade. Whatever stood up behind Qin Nan now, Qin Yan would face it in the thirty-eighth bout.
+
+Thirty-eight, he thought, and grinned.
 
 The last word had barely left Qin Nan's mouth when a momentum surged up behind him. Yellow light blazed out, and a towering, ancient figure in the shape of a man rose from the ground behind him and hung there, looking down on the earth.
 

@@ -121,6 +121,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/SOURCE_DOSSIER.md` | the per-episode source hunt and coverage matrix |
 | `canon/EP001_BEATS.md` | episode 1's beat ledger (empty shell until viewed). One per episode as each is viewed |
 | `canon/excerpts/` | short canon passages kept only for the copy check (`lint_prose.py` CANON COPY); never published prose |
+| `canon/kept_lines.json` | every spoken line of the corrected Chapters 01–09 (message 69 snapshot); gate 47 fails a rebuild that drops one without a `## Retired lines` reason (rule 73, M-48) |
 
 ## Where the downloaded study material lives (message 64)
 

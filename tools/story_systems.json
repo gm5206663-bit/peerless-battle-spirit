@@ -72,10 +72,13 @@
         12,
         43,
         44,
-        45
+        45,
+        46,
+        47
       ],
       "reads": [
         "WRITING.md",
+        "canon/kept_lines.json",
         "foundation/MARTIAL_SOUL.md"
       ]
     },

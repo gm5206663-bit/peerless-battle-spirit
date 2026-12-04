@@ -52,7 +52,7 @@ His father came home after dark. Qin Shou heard about the arm first and the nort
 
 His father rubbed his face with both hands. "Yan'er. Qin Hong is steward of the guard roster. He sits in the Great Elder's front room every morning. He's the one who wrote the complaint when you broke Qin Xiao's nose. If those boys aren't home by the family meeting, whose name do you think he says first?"
 
-"Mine." Qin Yan met his eyes. "And I'll answer it. I saw them, I broke a nose, and they went on alive. That's the truth, and I'll say it in front of anyone."
+"Mine." Qin Yan shrugged. "Let him say it. I'll say mine louder. I saw them, I broke a nose, and they went on alive. That's the truth, and I'll say it in front of anyone."
 
 "In the hall. In front of the elders. In the same meeting that's meant to set your share." Qin Shou looked at the floor of the ledger room, at the board that was not quite flush. "And Qin Lu has been waiting for a reason to open my accounts."
 
@@ -92,11 +92,11 @@ Qin Changkong wore white this morning, the cuffs worked with gold, his long purp
 
 "I know. Half the main line knows where you're going." Changkong looked him over, slowly, from the plain cloth tie in his black hair down to his boots, and his eyes stayed a moment on Qin Yan's face. "They say your face changed. The servants talk about nothing else. Some say an elder's house slipped you something. Some say you found an old cave in the mountains and ate whatever was in it. Which is it?"
 
-"Neither." Qin Yan grinned. "Twelve pills from my father's jar, a wolf's teeth in my arm, and every night drawing until dawn. If you want my face, young master, do the same."
+"Neither." Qin Yan grinned. "I ate rice. A lot of rice. You should try it, young master. It might do something for the third level."
 
 "Of course." Changkong stepped a little closer. "You said something at the ceremony, twelve days ago. About the people who used to crowd round me. You said it loudly, so the whole square heard. Then your martial soul came out, seven yellow lights rose behind you in front of the whole square, and you broke through on the spot while I stood there with nothing." The smile stayed where it was. "I've thought about that every day since."
 
-"Twelve days of thinking about it," Qin Yan said, "and you've reached the third level. I've reached the fourth. Maybe think less."
+"I'm flattered," Qin Yan said. "Every day? I haven't thought of you once. Twelve days of thinking, and you've reached the third level. I've reached the fourth. Maybe think less."
 
 Changkong's smile stiffened. A steward's whelp, mocking him to his face in the main-line lane? Let him laugh. The meeting would settle it.
 
@@ -178,7 +178,7 @@ The junior guard leaned toward the senior one. He kept his voice low, but the ov
 
 "Shut up," the senior one said.
 
-"There's no elixir," Qin Yan said into the dark. "Twelve pills from my father's floorboard and five nights without sleep. Say elixir in the hall tomorrow, and you'll have to tell the elders who sold it."
+"An elixir," Qin Yan said into the dark, cheerfully. "If you find who sells it, tell me. I'll buy two and feed one to you. And say elixir in the hall tomorrow, and you'll have to tell the elders who sold it."
 
 The junior guard shut up. A rumour was cheap in a barracks. In front of the elders, it would have to have a name.
 
@@ -352,7 +352,7 @@ The eight yellow lights went out behind him, and the figure with them. His legs 
 
 Qin Hong stood over him for a long time. Then he turned away and knelt by his sons again, and the two guards came down into the hollow and did not look at Qin Yan at all, the way men do not look straight at something they are afraid of.
 
-The guards were not afraid of the boy's saber. They were afraid of what they had seen behind it. A martial soul that changed its grade in the middle of a fight was something no one in Linshui had heard of, and men fear most what has no name.
+The guards were not afraid of the boy's saber. They were afraid of what they had seen behind it. A martial soul that changed its grade in the middle of a fight was something no one in Linshui had heard of.
 
 Qin Yan bound his shoulder one-handed with the last of his sleeve. His side hurt when he breathed. Under the hurt, everything that had come up through him in the fight was still there. None of it had gone out with the lights.
 
