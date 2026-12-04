@@ -4,33 +4,43 @@
 
 "The second test is simple," Bai Heng said. "Release your martial soul."
 
-His voice was as stern as ever. But the Qin side noticed something strange. The anger had gone from his face. In its place was a kind of gladness, and under the gladness, a killing intent waiting to be let out.
+His voice was as stern as ever. But the Qin side noticed something strange. All through the last bouts his face had been dark with anger. Now the anger had gone out of it. In its place was a kind of gladness, and under the gladness, something cold.
 
-Why would he be glad? Hadn't Qin Nan just defied him in front of everyone?
+Why would he be glad? Two Qin disciples had slapped his face in front of the whole arena today!
 
-In fact Bai Heng was more than glad. With Xiao Qingxue watching, he could not touch Qin Nan in the first test. But the second test did not weigh strength. It weighed grade. And what was Qin Nan? A waste with a Yellow first rank martial soul! Once the grades were read, Xiao Qingxue would have no reason left to shield him, and then Bai Heng would teach the boy what it meant to offend an elder of the Xuanling Sect.
+Only a few people had seen the reason. While the bouts ran past noon, Fang Li had gone up onto the platform with a cup of tea in both hands, as a host should. He had bent to Bai Heng's ear and talked for as long as it takes to drink that cup. Nobody heard a word of it. They only saw Bai Heng's eyes go down the row of five and stop on one young man, and the corner of his mouth lift.
 
-Fang Rulong walked up to the front of the row and gave Qin Nan a mocking smile.
+In fact Bai Heng was more than glad. One Qin brat had killed Fang Yu under his eyes. Another had killed Fang Dahai, smiled at him after, and broken a conceding Fang disciple's arm on top of it. With Xiao Qingxue watching, he could touch neither of them in the first test. But the second test did not weigh strength. It weighed the martial soul.
 
-"Qin Nan, the first test is over. Now I want to see what you can still do. This second test doesn't look at strength. It looks at the grade of your martial soul."
+And Qin Nan? A waste with a Yellow first rank martial soul. As for the other one, Fang Li had just told him a very interesting thing about the Qin family's awakening ceremony nineteen days ago.
 
-Even now, he did not dare mock Qin Nan too hard. He was afraid of what Qin Nan might say back. So he swallowed his killing intent and waited. Once everything was settled, there would be time to settle accounts.
+Once the souls were weighed, Xiao Qingxue would have no reason left to shield either of them.
+
+Fang Rulong walked to the front of the row. He did not look at Qin Nan first. He looked at the young man with the knit rib and the shaking left hand, and he smiled.
+
+"Qin Yan. 'Tell them there are two of us,' you said." He turned the smile on Qin Nan. "The first test is over. This second test doesn't look at strength. It looks at the grade of your martial soul. When it's over, we'll count again and see how many of you there are."
+
+"Two. Want me to count slower for you? One. Two."
+
+A few Qin youths laughed out loud before they could stop it.
+
+Fang Rulong's eyes went cold, but the smile stayed where it was. He swallowed his killing intent. His father had said one thing to him over that cup of tea as well: in the second test, let the boy talk. The more he talked now, the further he would fall.
 
 Qin Nan glanced at him sideways and said nothing. His black hair was tied up high with the small silver crown piece, and not one strand of it moved. His face was as cold and calm as ever.
 
 It was Changkong who spoke. "Fang Rulong, stop sneering. Do you really think the Qin have nobody? Today I want to see what kind of martial soul you awakened, to make you so arrogant."
 
-Changkong no longer feared Fang Rulong at all. Earlier, with Bai Heng favouring the Fang, he had been careful. But Elder Xiao had stood up for the Qin since then. And there was a rumour that Fang Rulong had a Yellow fifth rank martial soul. Even if it was true, so what? With his trump card, Changkong was sure he could beat him.
+All afternoon Changkong had stood in another man's shadow. Through the first test the Qin youths had shouted one name, and it had not been his. A steward's son had taken bout seventeen and the whole arena with it, and the arena had seen what stood up behind him. For a year Changkong had been the genius of the Great Elder's line, the one disciple whose name stood level with Qin Nan's. This test was the last place left where he could take that back. There was a rumour that Fang Rulong had a Yellow fifth rank martial soul. Even if it was true, so what? With his trump card, Changkong was sure he could beat him.
 
-As Changkong's momentum rose, the Qin side's rose with it. The Qin elders and stewards looked across at the Fang with open contempt.
+"The Qin have somebody," Fang Rulong said. His eyes went to the end of the row and came back. "Not you. When did clowns start jumping up to talk?"
 
-To enter the Xuanling Sect, backing was one thing. The grade of the martial soul was everything.
+The Qin side went quiet.
 
-"When did clowns start jumping up to talk?" Fang Rulong said. He did not even look at Changkong.
+Changkong's face flushed with anger. His long purple hair hung loose down his back, and his hands had closed into fists. He did not look down the row. Everyone else did.
 
-Changkong's face flushed with anger. His long purple hair hung loose down his back, and his hands had closed into fists.
+On the Qin seats the arena could see the family split in two. Qin Tiebao and the men of his line were shouting for Changkong, red in the face. The head's stewards and the branch yards were looking past Changkong, at the steward's son.
 
-Fang Rulong looked past him then, down the row, to the young man with the knit rib and the shaking left hand. His eyes stayed there a long time. He said nothing at all.
+To enter the Xuanling Sect, backing was one thing. The grade of the martial soul was everything. And every man there had seen whose martial soul was the highest grade in the row.
 
 ## The White Tiger
 
@@ -42,11 +52,13 @@ Five yellow lights, a Yellow fifth rank martial soul!
 
 The arena grew hot at once. The Qin youths shouted. On the Fang side the stewards and elders looked a little sour.
 
-"A Yellow fifth rank martial soul! In Linshui that's the top!"
+"A Yellow fifth rank martial soul! That's our Changkong!"
 
 "Look at that tiger!"
 
-"The Fang have nothing like it!"
+"The Great Elder's line has a genius after all!"
+
+The shouts came from the Great Elder's seats. The branch-line youths looked at the tiger, then at the end of the row, and kept quiet.
 
 "A Yellow fifth rank martial soul, a beast soul, for slaughter," Xiao Qingxue said lightly. "Paired with a strong martial skill, man and beast as one, its power goes a level higher. Not bad."
 
@@ -100,7 +112,7 @@ The last words rang over the arena.
 
 At this moment the Fang finally showed their fangs!
 
-"A Yellow sixth rank martial soul! Not one in ten years in Linshui!"
+"A Yellow sixth rank martial soul! The Fang hid this?"
 
 "So that's why he crippled Qin Li!"
 
@@ -108,9 +120,9 @@ At this moment the Fang finally showed their fangs!
 
 "Ha ha ha, good! Well said!" Bai Heng threw his head back and laughed. "In all Linshui you are the first genius! Elder Xiao, what do you think of this disciple?"
 
-"Not bad," Xiao Qingxue said, and nodded slightly. "A Yellow sixth rank martial soul, a weapon soul, for slaughter. His future points straight to Martial Master. I didn't think little Linshui had such talent. This trip wasn't wasted."
+"Not bad," Xiao Qingxue said, and nodded slightly. "A Yellow sixth rank martial soul, a weapon soul, for slaughter. His future points straight to Martial Master."
 
-Her words were still light. But against what she had said of Changkong, there were more of them.
+Her words were still light. As she said them, her eyes went past Fang Rulong to the end of the row and rested there.
 
 On the Qin side, someone laughed. It was a short, foolish sound, and he stopped it at once. But the next man heard it and understood, and then the whole Qin side understood.
 
@@ -120,7 +132,7 @@ A Yellow sixth rank martial soul? The Qin had a Yellow eighth rank martial soul 
 
 "Count the lights again, Fang Rulong!"
 
-Fang Rulong kept smiling. He had expected this. He turned to Qin Yan for the first time and looked him up and down.
+Fang Rulong kept smiling. He had expected this. He turned to Qin Yan and looked him up and down.
 
 "A Yellow eighth rank martial soul," he said. "Yes. The Fang looked into it before today. He awakened at the Qin family's ceremony nineteen days ago. How many yellow lights rose behind him that day? Ask anyone in the Qin family. Seven." He spread his hands to the platform. "Elders, a martial soul is granted by heaven, and it stays the same for life. Every child in the Canglan continent knows it. So which is the lie? The seven, or the eight?"
 
@@ -130,7 +142,7 @@ Qin Yan looked at Fang Rulong with interest. So that was the knife the Fang had 
 
 "Elder Bai," Fang Li said, rising in the Fang seats. "The young master only asks what any man would ask."
 
-Bai Heng's half-closed eyes opened. He had seen the eight lights himself that morning, and his anger had not eased since the boy killed Fang Dahai under his nose and smiled at him after. Now Fang Rulong had handed him a rope.
+Bai Heng leaned forward in his chair. He had seen the eight lights himself that morning, and his anger had not eased since the boy killed Fang Dahai under his nose and smiled at him after. Now Fang Rulong had asked, before the whole arena, the question Fang Li had put in his ear over the tea.
 
 "He's right," Bai Heng said. "In all the records of the Xuanling Sect, there's no martial soul that changes its grade. A soul that was seven at its awakening and eight half a month later is either a lie told at the ceremony, or a demon art. The Xuanling Sect does not take a demon art into its gate." His spectacles flashed. "Until the sect has looked into it, the Qin boy is no disciple of ours."
 
@@ -144,7 +156,7 @@ Fang Rulong turned back to Changkong, and his face became savage.
 
 His killing intent rolled out over Changkong.
 
-The Qin side shuddered. They had never imagined that the first thing Fang Rulong did after releasing his soul would be to kill the Qin family's genius.
+The Qin side shuddered. They had never imagined that the first thing Fang Rulong did after releasing his soul would be to kill Changkong.
 
 Changkong's whole body went cold. He looked up at the platform and screamed, "Elder Xiao, stop him! My martial soul is lower than his, but I still have a Yellow fifth rank martial soul! I'm a top genius!"
 
@@ -180,7 +192,7 @@ Qin Yan turned his back on him, which was the most insulting thing he could thin
 
 Changkong looked at the hand.
 
-For three heartbeats he looked at it. A steward's brat. The steward's brat who had taken his place as the first genius of the Qin family nineteen days ago, who had made the whole square laugh at him, who had stood in the five in Qin Dalong's place and teased him in front of Elder Xiao. And Bai Heng had just said that brat's soul was a lie. If the elder had his way, the brat would not even go to the sect. Fang Rulong would.
+For three heartbeats he looked at it. A steward's brat. The steward's brat who had taken his place as the first genius of the Qin family nineteen days ago, who had made the whole square laugh at him, who had stood in the five in Qin Dalong's place and teased him in front of Elder Xiao. Fang Rulong had looked straight past Changkong at that brat and said: the Qin have somebody, not you. And Bai Heng had just said that brat's soul was a lie. If the elder had his way, the brat would not even go to the sect. Fang Rulong would.
 
 Changkong slapped the hand away.
 

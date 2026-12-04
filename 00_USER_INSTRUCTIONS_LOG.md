@@ -856,3 +856,20 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Sara's reading:** write Chapter 08, the second test (novel ch.27–30), from the novel, manhua and donghua, with Qin Yan driving it: every soul before his shown in the canon words; his soul shown in full and judged by Xiao Qingxue by grade, type and leaning, as canon judges souls (message 56); Qin Nan's reveal kept his.
 
 **Done:** Chapter 08 "True Self" (D37–D39; O055–O057; C118–C122); `canon/SCENE_COVERAGE_008.md`; `canon/MANHUA_COVERAGE_CH39-41.md`.
+
+## 2026-12-04 — message 59 (verbatim)
+
+> Release Your Martial Soul
+>
+> This entire scene copy of canon and it's forced canon, completely putting aside butterfly effects and others All things in
+
+**Sara's reading:** the opening scene of Chapter 08 carried the canon's thoughts and reactions as if Qin Yan had never been there: Bai Heng glad only at Qin Nan's first rank, Fang Rulong mocking only Qin Nan, Changkong the fearless pride of the Qin, the whole Qin side rising behind him, and later the crowd calling a fifth rank "the top" and Xiao Qingxue saying "this trip wasn't wasted" after she had already seen an eighth rank. Every one of those was made false by Chapters 01–07. Fix the scene, find the same fault everywhere in the chapter, and make it impossible to repeat.
+
+**Done:**
+- "Release Your Martial Soul" rewritten from the butterflies: Fang Li's tea and whisper on the platform turn Bai Heng's anger to gladness (the seed of the seven-or-eight attack, O055); Bai Heng now hates two Qin, not one; Fang Rulong goes to Qin Yan first ("Tell them there are two of us, you said") and Qin Yan counts for him; Changkong speaks from the shadow of a steward's son, and Fang Rulong's "clowns" now comes with "The Qin have somebody. Not you"; the Qin seats split, the Great Elder's line shouting for Changkong, the rest looking past him.
+- The same fault fixed in the rest of the chapter: the crowd at the white tiger, the crowd at the hammer, Xiao Qingxue's "this trip wasn't wasted", "the Qin family's genius", "for the first time", Bai Heng's "rope".
+- Gate 45 (`voice_check.py` BUTTERFLY): from Chapter 08 on, every titled scene needs a `## Butterfly pass` line naming the canon premise it inherits and the words on the page that show what the butterflies made of it.
+
+**Rules drawn (USER):**
+70. **Butterflies before canon, scene by scene (M-42).** Before a canon beat goes onto the page, every thought, line and reaction in it is checked against what Qin Yan has already done. A canon premise that his deeds have made false is not carried over; the scene is rebuilt from the changed world, and the change is shown on the page. Gate 45.
+

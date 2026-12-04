@@ -103,6 +103,12 @@ CLAIMS = """
 ## Soul
 
 - held · "Make him cut first." · a dawn bout with a clan brother does not need it
+
+## Butterfly pass
+
+- The Frozen Post · kept · a training dawn with no canon beat behind it
+- Before the Elders · canon: the elders set the bout at noon · now: "Dawn, then,"
+- On the Roof · kept · his own night, no canon premise to carry
 """
 
 CARD = """# Chapter 01 — Test · notes
@@ -160,6 +166,7 @@ CONFIG = {
     "ensemble": [{"name": "Elder Wu", "probes": ["Elder Wu"], "window": 3}],
     "skills": [{"name": "Frost Palm", "probes": ["Frost Palm"], "window": 3}],
     "sentient_subjects_forbidden": ["God of War Soul"],
+    "butterfly_pass_from": 1,
     "locks": [{"pattern": "everything was about to change", "reason": "banned cliff"}],
     "confession_patterns": ["nobody noticed (him|her)"],
     "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
@@ -369,6 +376,9 @@ MUTATIONS = [
     ("soft: the OC spares an enemy (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", "and took the wooden token.", "and spared him, and took the wooden token."), "SOFT", True),
     ("soul: no Soul section (gate 44)", "voice_check", sub(NOTES, "## Soul\n", "## Spirit\n"), "no '## Soul' section", True),
     ("soul: shown line names no ability (gate 44)", "voice_check", sub(NOTES, '- held · "Make him cut first." · a dawn bout with a clan brother does not need it', '- shown · "Make him cut first."'), "names no ability", True),
+    ("butterfly: no Butterfly pass section (gate 45)", "voice_check", sub(NOTES, "## Butterfly pass\n", "## Ripples\n"), "no '## Butterfly pass' section", True),
+    ("butterfly: a scene with no line (gate 45)", "voice_check", sub(NOTES, "- On the Roof · kept · his own night, no canon premise to carry\n", ""), "has no butterfly line", True),
+    ("butterfly: quote outside its scene (gate 45)", "voice_check", sub(NOTES, 'now: "Dawn, then,"', 'now: "Make him cut first."'), "not verbatim in that scene", True),
     ("style: no crowd stack (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", '"Is he mad?"\n\n', ""), "no crowd stack", True),
     ("revision record incomplete", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\n"), "RECORD", True),
     ("revision authorised unquoted", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\nDate: 2026-01-02\nAuthorised: fix it\nBefore: abc\nReason: r\n"), "QUOTE", True),

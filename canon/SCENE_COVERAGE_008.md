@@ -8,7 +8,7 @@ Chapter 08 is drafted (message 58) with Qin Yan driving: Bai Heng opens it from 
 
 | Beat | Type | Source | Status | Notes |
 |---|---|---|---|---|
-| Bai Heng: the second test is simple, release your martial soul; his gladness and killing intent; Fang Rulong to Qin Nan on grade over strength; Changkong: "Do you really think the Qin have nobody?"; "clowns" | retained | novel Ch.27 | read | C118 |
+| Bai Heng: the second test is simple, release your martial soul; his gladness and killing intent; Fang Rulong to Qin Nan on grade over strength; Changkong: "Do you really think the Qin have nobody?"; "clowns" | altered | novel Ch.27 | read | C118 on the page; O055 (Fang Li's whisper is the cause of Bai Heng's gladness; Bai Heng hates two Qin), O056 (Fang Rulong goes to Qin Yan first; "The Qin have somebody. Not you"; the Qin seats split); rebuilt message 59, M-42 |
 | Changkong's five yellow lights and white tiger; Xiao Qingxue's verdict (beast soul, for slaughter, man and beast as one); Changkong's pride | retained | novel Ch.27 | read | C118; Qin Yan's "You forgot one" added (O056) |
 | Fang Rulong: trash has no standing; third level to fourth; six yellow lights, a giant hammer like gold; the apology and "the first genius of Linshui" | retained | novel Ch.27 | read | C118 |
 | Bai Heng's delight; Xiao Qingxue: weapon soul, for slaughter, straight to Martial Master; this trip was not wasted | retained | novel Ch.28 | read | C119 |

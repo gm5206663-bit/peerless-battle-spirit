@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE and gate 44 SOUL (enforced).
+"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE, gate 44 SOUL and gate 45 BUTTERFLY (enforced).
 
 For each drafted chapter: words, median sentence length, dialogue share, and, once the
 OC is configured, the spectator proxy: OC sentences with active verbs vs watcher verbs.
@@ -147,6 +147,59 @@ def soul_gate(rep, ch):
         rep.bad(f"{ch.name}: SOUL section has no shown/held line (gate 44)")
 
 
+# ---- gate 45 (rule 70, message 59, M-42) -------------------------------------------------
+# BUTTERFLY  from config 'butterfly_pass_from' on, the notes carry '## Butterfly pass': for every
+#        titled scene of the chapter at least one line
+#        '- <Scene title> · canon: <the canon premise the scene inherits> · now: "quote"'
+#        (the quote verbatim inside that scene, showing what the butterflies made of the premise)
+#        or '- <Scene title> · kept · <why the premise still stands, after the butterflies>'.
+#        His words, message 59: "This entire scene copy of canon and it's forced canon,
+#        completely putting aside butterfly effects"
+BLINE = re.compile(r'^-\s*(.+?)\s*·\s*(canon:|kept)\s*(.*)$')
+
+
+def scenes(prose):
+    parts = re.split(r"(?m)^## (.+)$", prose)
+    return {parts[i].strip(): parts[i + 1] for i in range(1, len(parts) - 1, 2)}
+
+
+def butterfly_gate(rep, ch, start):
+    if not start or ch.num < start:
+        return
+    sec = re.search(r"(?ms)^## Butterfly pass\s*\n(.*?)(?=^## |\Z)", ch.meta)
+    if not sec:
+        rep.bad(f"{ch.name}: BUTTERFLY no '## Butterfly pass' section in the notes (gate 45, M-42: forced canon?)")
+        return
+    sc = scenes(ch.prose)
+    done = set()
+    for line in sec.group(1).splitlines():
+        m = BLINE.match(line.strip())
+        if not m:
+            continue
+        title, kind, rest = m.groups()
+        if title not in sc:
+            rep.bad(f"{ch.name}: BUTTERFLY line names no scene of the chapter: {title[:60]}")
+            continue
+        if kind == "canon:":
+            if " · now:" not in " " + rest and "· now:" not in rest:
+                rep.bad(f"{ch.name}: BUTTERFLY '{title}' line has no 'now:' part")
+                continue
+            premise = rest.split("· now:")[0].strip()
+            q = re.search(r'"([^"]+)"', rest.split("· now:")[-1])
+            if len(premise) < 8:
+                rep.bad(f"{ch.name}: BUTTERFLY '{title}' names no canon premise")
+            if not q or q.group(1) not in sc[title]:
+                rep.bad(f"{ch.name}: BUTTERFLY '{title}' quote not verbatim in that scene: {rest[-60:]}")
+                continue
+        elif len(rest.strip(" ·")) < 8:
+            rep.bad(f"{ch.name}: BUTTERFLY '{title}' kept with no reason")
+            continue
+        done.add(title)
+    for title in sc:
+        if title not in done:
+            rep.bad(f"{ch.name}: BUTTERFLY scene '{title}' has no butterfly line (gate 45: what did the butterflies change here?)")
+
+
 def run():
     rep = C.Report("voice_check (layer 5 · voice, reported)")
     cfg = C.config()
@@ -164,6 +217,7 @@ def run():
         voice_gate(rep, ch, owed)
         style_gate(rep, ch, owed)
         soul_gate(rep, ch)
+        butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")
     return rep

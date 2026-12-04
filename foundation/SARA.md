@@ -490,3 +490,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 58: next chapter. Novel ch.27–30 in full; manhua ch.39–41 in part.
 - **Done:** Chapter 08 "True Self". The hard problem was the known eighth rank: Fang Rulong's "first genius" cannot stand beside it, so the Fang and Bai Heng attack the soul itself (grade believed fixed for life, law 18). Changkong's knee now has a slapped hand before it. Qin Yan's soul is weighed under an Innate peak and judged as canon judges souls.
 - **Owed to him:** the rest of manhua ch.39–41 and the donghua past 84:00; the Drive mirror of the notes and foundation files.
+
+### 2026-12-04 (the forced canon session)
+
+- **Read:** his message 59: the opening scene of Chapter 08 is a copy of canon with the butterflies put aside.
+- **Done:** found the cause (I designed one big butterfly and let every other scene run on the canon's rails), rewrote the scene from the changed world, fixed the same fault in the crowds and in Xiao Qingxue's line, and built gate 45 so every scene names its canon premise and what changed.
+- **Owed to him:** the same butterfly pass over Chapters 02–07; the Drive mirror of the older notes and foundation files.
+

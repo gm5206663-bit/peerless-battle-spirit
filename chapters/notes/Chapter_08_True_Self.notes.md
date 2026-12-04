@@ -26,6 +26,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U1 · fact=C118 · "This second test doesn't look at strength. It looks at the grade of your martial soul."
 - U1 · fact=C118 · "Do you really think the Qin have nobody?"
 - U1 · fact=C118 · "When did clowns start jumping up to talk?"
+- U1 · fact=O055 · "Fang Li had just told him a very interesting thing about the Qin family's awakening ceremony nineteen days ago."
+- U1 · fact=O056 · "The Qin have somebody,"
 - U2 · fact=C118 · "A Yellow fifth rank martial soul, a beast soul, for slaughter,"
 - U2 · fact=C118 · "Paired with a strong martial skill, man and beast as one, its power goes a level higher. Not bad."
 - U2 · fact=O056 · "You owe me a rib. You said the second test."
@@ -67,6 +69,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Its hands on the hilt were as clear as his own hands" · foundation/QIN_YAN_MASTER_DESIGN.md 3.4 (the eighth rank: the hands and the saber sharpened)
 - "a towering, ancient figure in the shape of a man rose from the ground behind him" · novel ch.30 text (a towering, tall, ancient human figure rising from the ground)
 
+- "red in the face" · reaction
 - "Five yellow lights, a Yellow fifth rank martial soul!" · novel ch.27 text (five yellow lights, a Yellow fifth rank martial soul)
 - "Changkong's neck went red" · reaction
 - "His long purple hair hung loose down his back" · V-008
@@ -85,6 +88,24 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "The eight yellow lights went out behind him" · foundation/QIN_YAN_MASTER_DESIGN.md (3.5, the lights)
 - "Four yellow lights rose behind him, a Yellow fourth rank martial soul." · novel ch.30 text (the other Qin entrants, Yellow fourth rank martial souls)
 
+## Butterfly pass
+
+Scene by scene: the canon premise each scene inherits, and what the butterflies have made of it on this page (gate 45, rule 70, M-42). A scene that copies a canon premise the butterflies have broken fails here first.
+
+- Release Your Martial Soul · canon: Bai Heng is glad only because Qin Nan is a Yellow first rank waste; Fang Rulong mocks Qin Nan alone; Changkong's momentum lifts the Qin side · now: "Fang Li had just told him a very interesting thing about the Qin family's awakening ceremony nineteen days ago."
+- Release Your Martial Soul · canon: Changkong is the Qin's pride and fears nobody · now: "All afternoon Changkong had stood in another man's shadow."
+- Release Your Martial Soul · canon: "clowns", said to the Qin's best · now: "The Qin have somebody,"
+- Release Your Martial Soul · canon: the Qin side rises as one behind Changkong · now: "On the Qin seats the arena could see the family split in two."
+- The White Tiger · canon: the whole Qin side cheers a Yellow fifth rank as Linshui's top · now: "The shouts came from the Great Elder's seats."
+- The White Tiger · canon: Changkong owes nobody · now: "You owe me a rib."
+- The Hammer · canon: a Yellow sixth rank makes Fang Rulong the first genius and crushes the Qin · now: "So which is the lie? The seven, or the eight?"
+- The Hammer · canon: Xiao Qingxue's "this trip wasn't wasted" crowns Fang Rulong · now: "her eyes went past Fang Rulong to the end of the row and rested there."
+- On His Knees · canon: Changkong kneels out of terror alone · now: "Changkong slapped the hand away."
+- On His Knees · canon: the Qin defect because Fang Rulong will be the only disciple · now: "The elder has spoken. The Qin have no disciple in the Xuanling Sect today."
+- Live and Die Together · canon: Qin Li stands alone in conscience · now: "Qin Yan walked over and stood beside Qin Li, on his right, the bound side."
+- True Self · canon: none; the scene is born of the eighth rank (D39) · now: "Qin Yan released his martial soul."
+- Wait · canon: Bai Heng's "of course" serves the Fang only · now: "He had forgotten that the Qin had a Xuanling disciple of their own now"
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -102,6 +123,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9).
 
+- playful · "Want me to count slower for you? One. Two."
 - playful · "You forgot one,"
 - playful · "Five is a lot of lights to count. After five a man needs both hands. Take your time."
 - playful · "Is it scattering yet? I can't see behind me."
@@ -144,7 +166,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 ### Wires
 SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH, W-SECT-CLOCK | RESTED: none
 ### Panels
-- U1 Fang Rulong — canon: novel ch.27 / C118
+- U1 Qin Yan — home | AU: D37 / C118, O055, O056
 - U2 Qin Yan — home | AU: D38 / C118, O056
 - U3 Qin Yan — home | AU: D37 / C118, C119, O055
 - U4 Qin Yan — home | AU: D38 / C119, O056

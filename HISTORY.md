@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-04 — Chapter 08 rebuilt from the butterflies (Sara; message 59, M-42)
+
+**Asked:** "Release Your Martial Soul / This entire scene copy of canon and it's forced canon, completely putting aside butterfly effects and others All things in".
+
+**Done:**
+- "Release Your Martial Soul" rewritten: Fang Li's whisper to Bai Heng seeds the seven-or-eight attack; Bai Heng hates two Qin; Fang Rulong goes to Qin Yan first; Changkong speaks from Qin Yan's shadow ("The Qin have somebody. Not you"); the Qin seats split.
+- The same fault fixed in the other scenes (the crowds at the tiger and the hammer, Xiao Qingxue's "this trip wasn't wasted").
+- Rule 70; gate 45 (`voice_check.py` BUTTERFLY), with three selftest mutations.
+
+**Why:** a scene that copies canon thoughts the OC has already made false is forced canon; the gates had no eye for it.
+
+---
+
 ## 2026-12-04 — Chapter 08 "True Self" drafted (Sara; message 58)
 
 **Asked:** "Next chapter".
