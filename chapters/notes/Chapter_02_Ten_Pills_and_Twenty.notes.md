@@ -9,7 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O028, O032, O033, O034, O035, O036, D05, D06, D07, D08, D09, D10, D16, D17, D18 (WORKING; MARTIAL_SOUL.md §7.1 step 8; CAST §9.1 the pill jar S-08; BUTTERFLY_REGISTRY A2, A4; PB-02, PB-05, PB-07); U2, U5, U7, U9 short borrowed canon panels in Qin Nan's courtyard and the pavilion (novel ch.3–5, WRITING §6.3, STORY_LAWS L1)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="I'm not walking in there as someone who got lucky once." · against="The family meeting settles the rest, and meetings can be long." · choice="If my twenty come out of their ones, twenty of them go without this month so that I can eat. Then I don't want them." · deed="The fist came down."
+QIN YAN DRIVES: want="He meant to walk into that hall a level higher than he had come down from the altar." · against="The family meeting settles the rest, and meetings can be long." · choice="If my twenty come out of their ones, twenty of them go without this month so that I can eat. Then I don't want them." · deed="The fist came down."
 ```
 
 ## Canon span and how it was carried
@@ -145,12 +145,12 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Costly," he told Old Notch. "But it cuts."
-- playful · "Now it's crooked from both sides. That's straight."
-- playful · "And next month, have the clerk count before I get here. It saves time."
+- playful · "Or have you forgotten how you got that nose?"
+- playful · "Then the thirty-eighth bout will be worth something,"
+- playful · "So can winters, steward Qin Lu. Three winters ago my father stood one out in your yard."
 - bold · "Family head," Qin Yan said. "Where do the twenty come from?"
-- bold · "Then he'll feel the draught."
-- loyal · "Bow to him, not me. He did the hard part. He raised me."
+- bold · "Then let it stay open. The Shou house won't walk through it."
+- loyal · "Qin Yan would not walk in front of him."
 - loyal · "Qin Yan turned back."
 - ruthless · push=Qin Xiao mocks his father's bow in the lane, the old insult he was warned about · "The fist came down."
 - adaptive · "He had learned no martial skill for this. The figure had simply moved when he moved."
@@ -168,6 +168,21 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **The climb (message 36, M-28; O034).** Three pills and a night of drawing to level two; twenty in one night to level three. His father says five tonight; he takes all twenty (his flaw, on the page).
 - **The split post (D10; MARTIAL_SOUL §5.6).** He tests the soul's own shape on purpose at grey light; Tie San sees it.
 - **The jar under the floor (S-08) stays unspent.**
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 67, M-47). Each quote stands verbatim in its scene.
+
+- Three Pills · cause: "He meant to walk into that hall a level higher than he had come down from the altar." · stakes: "A Yellow seventh rank martial soul drew spiritual energy faster than any lower rank." · answer: "In all his years at the family head's side he had never seen such a thing." · inference: "If the family heard, who would believe it?" · account: "That was where his training would go."
+- The God of War Soul · cause: "The first thing now is to see what this God of War Soul really is…" · stakes: "This cultivation speed must be dozens of times faster than my old Yellow first rank Red Flame Blade!" · answer: "He joined his mind with it." · inference: "The God of War Soul had reached the Yellow sixth rank." · account: "With this God of War Soul, my dream of becoming strong is no longer empty talk."
+- The Family Head · cause: "Because a gift from that side of the family is a debt, family head." · stakes: "He was the only man in the Qin family who had reached the Innate realm." · answer: "Speaking like that to the family head, the only Innate cultivator in the Qin family?" · inference: "was not a boy the Great Elder could buy" · account: "Now the twenty are the family head's order, and nobody can say they came out of the branch line's bowls."
+- The Nose · cause: "Your father must have bowed very low for that." · stakes: "The second level of Body Tempering against no cultivation at all." · answer: "Neither of them did." · inference: "And Qin Xiao was going there because Qin Yan had put him against a wall." · account: "Now the whole lane knows the price."
+- The Broken Gate · cause: "Your Body Tempering Pills." · stakes: "Today I'll show you the gap between a Yellow third rank martial soul and a Yellow first rank martial soul!" · answer: "His martial soul had taken a heavy blow, and his body was hurt along with it." · inference: "So… the God of War Soul can devour pills and raise its grade!" · account: "If he had enough pills, couldn't the God of War Soul rise to the Mystic grade"
+- Twenty Counted · cause: "He came from me," · stakes: "Ten pills could not carry a Yellow first rank martial soul through a level in one night." · answer: "The two men by the door had stopped grinning." · inference: "Everyone in the storeroom understood what had just happened." · account: "From today, Qin Yan decided, he would count everything that came to the Shou house"
+- The Martial Skill Pavilion · cause: "Anyone who wants to go up must have the first level of Body Tempering." · stakes: "Whoever broke the rule lost the right to enter it for life." · answer: "Qin Yu's anger drained away at once." · inference: "It seems the ten pills the family head forced through for you worked very well." · account: "This is the one!"
+- Prairie Fire · cause: "The pavilion gave books to whoever reached them first, and that was not him." · stakes: "a middle-grade saber skill of wide, sweeping cuts" · answer: "none of them could tell what they were seeing" · inference: "So that was why the jar had come." · account: "This skill did not stop at all."
+- Father · cause: "But the God of War Soul could devour pills and raise its grade" · stakes: "All the disciples of the Qin family together drew only about a hundred pills a month" · answer: "Shock showed on Qin Tian's face." · inference: "It was outrageous." · account: "If I could have two hundred, or even five hundred, that would be even better!"
+- Twenty Pills · cause: "Qin Lu does nothing carelessly." · stakes: "His grandfather had died trying to reach it." · answer: "Five tonight. Five tomorrow. Your grandfather went too fast." · inference: "If he walked into that meeting at the fourth level, no argument they had would stand." · account: "Level four before the meeting,"
 
 ## Footer
 ### State

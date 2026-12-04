@@ -8,7 +8,7 @@ The disciple himself was not in any market.
 
 When Qin Yan came back from the young master's gate, he did not go to bed. He shut the door of his room, sat down cross-legged on the floor and took out the bottle the elder had brought that morning. Three Body Tempering Pills lay inside.
 
-"Three," he said to the bottle. "Tomorrow the family head looks at me. I'm not walking in there as someone who got lucky once."
+Tomorrow the family head would look at him. Qin Yan knew what that look would weigh: whether the altar had been luck once, or whether he was worth the family's pills. He meant to walk into that hall a level higher than he had come down from the altar.
 
 He sank his mind into his body. Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand. Then the figure sat down cross-legged behind him, as he sat.
 
@@ -36,17 +36,17 @@ He had learned no martial skill for this. The figure had simply moved when he mo
 
 He withdrew his martial soul. His arms were heavy and his breath was short, as though he had made his strongest cut ten times over.
 
-"Costly," he told Old Notch. "But it cuts."
+It cut, but it cost. He could not do that many times in one fight.
 
 He set Old Notch against the wall, released his martial soul once more and reached back with a thought, the way any disciple with a weapon soul takes it into his hand. The Scarlet Flame Saber came out of the figure's grip and into his own. It was heavier than Old Notch and hot along the edge, and the flame ran down the blade to the dark iron guard and stopped short of his fingers. Behind him the figure stood empty-handed, and when he lifted his arm, it lifted its arm.
 
 He cut what was left of the post. It split along one line, scorched black.
 
-One saber of fire, or two edges at once? Qin Yan looked at the two cuts and grinned. Two edges hit harder. He gave the saber back to the figure's hand, withdrew his martial soul and picked up Old Notch.
+Qin Yan looked at the two cuts and worked it through. With the saber in the figure's hand, one edge of fire cut with him. With the saber in his own hand, his edge burned, and the figure's empty hands cut beside it on the same line: two strokes landing as one. The second way hit harder. Both cost him breath he did not yet have. That was where his training would go.
 
-"You stay on my belt," he told it. "He can carry the pretty one."
+He gave the saber back to the figure's hand, withdrew his martial soul and picked up Old Notch. Old Notch would stay on his belt for every day that did not need more.
 
-Tie San stood at the gate in his black clothes. He had seen it. Even that cold face had changed. He looked at the scorched halves of the post, then at Qin Yan.
+Tie San stood at the gate in his black clothes. He had seen it. Even that cold face had changed. A martial soul that cut with its owner, without any martial skill? In all his years at the family head's side he had never seen such a thing. He looked at the scorched halves of the post, then at Qin Yan.
 
 "The family head is waiting."
 
@@ -94,7 +94,7 @@ Qin Shou had walked these lanes with his eyes down for sixteen years. Today peop
 
 What a change! Yesterday these same people had not known the under-steward's name.
 
-Qin Yan found he was walking half a step in front of his father. He dropped back beside him, put an arm round his shoulders and grinned at the bowing lane. "Bow to him, not me. He did the hard part. He raised me."
+Qin Yan found he was walking half a step in front of his father. He dropped back beside him at once. The bows in this lane were for a Yellow seventh rank martial soul. For sixteen years his father had kept the outer accounts honest when nobody bowed to him at all. Qin Yan would not walk in front of him.
 
 Tie San led them to the main hall, the tall hall of red and gold with the dark green tiled roof, and took them in under the plaque that read "Qin Manor".
 
@@ -122,7 +122,7 @@ He took his hand away.
 
 Qin Shou opened his mouth. Qin Yan answered first.
 
-"Because we don't like owing that side of the family anything."
+"Because a gift from that side of the family is a debt, family head. The Shou house doesn't want to owe it."
 
 "Yan," his father said quietly.
 
@@ -162,6 +162,8 @@ Qin Shou's face went white. Speaking like that to the family head, the only Inna
 
 Qin Tian's thick brows moved a little. He was quiet for a moment.
 
+Proud, but not empty, he thought. A boy who would refuse pills that came out of the branch line's bowls, and send back the Great Elder's ten, was not a boy the Great Elder could buy.
+
 "Yesterday, in the square, you shouted for my son. Tie San says you have fought him thirty-seven times."
 
 "And lost thirty-seven times, family head."
@@ -182,7 +184,7 @@ Outside, under the plaque, Qin Shou let out a long breath. "You asked the family
 
 "One day you will ask the wrong man."
 
-"Then I'll ask louder."
+"I asked him in front of Tie San, father. A man who answers in front of a witness has to keep his word. Now the twenty are the family head's order, and nobody can say they came out of the branch line's bowls."
 
 His father shook his head and went back to his ledgers. Tie San would take Qin Yan to the storeroom at noon. Until then, floor two of the Martial Skill Pavilion was open to him.
 
@@ -198,7 +200,7 @@ Qin Xiao. Qin Yan's grin came out by itself. Two years ago, on the practice grou
 
 "The first genius of the Qin family," Qin Xiao said, and his two friends laughed. "Walking down our lane."
 
-"It's a lane," Qin Yan said. "Move. Or does the nose want a matching side?"
+"It's a lane," Qin Yan said. "Move. Or have you forgotten how you got that nose?"
 
 Qin Xiao did not move. He had awakened a Yellow third rank martial soul yesterday, taken a Body Tempering Pill, and still not broken through.
 
@@ -228,7 +230,9 @@ There was a crack. Qin Xiao's head snapped back against the gateway wall, and bl
 
 Qin Yan dropped him. Qin Xiao slid halfway down the wall, clutching his face, blood running between his fingers.
 
-"There," Qin Yan told him cheerfully. "Now it's crooked from both sides. That's straight." He looked at the two friends, who had backed up against the opposite wall. "Anyone else want to talk about my father?"
+The two friends had backed up against the opposite wall. A Yellow third rank martial soul, released, and it had not lasted one breath against a man who had not even released his own!
+
+"Two years ago you joked about my father, and I broke your nose," Qin Yan told Qin Xiao. "Today you joked again. Now the whole lane knows the price." He looked at the two friends. "Anyone else want to talk about my father?"
 
 Neither of them did.
 
@@ -322,7 +326,9 @@ Qin Yan looked him over from his face to his feet, the way he looked at him acro
 
 "Ten pills," Qin Nan said. "My father's."
 
-It did not add up, and both of them knew it. Qin Yan let it lie and grinned. "Then thirty-eight will be worth something. Your gate needs a carpenter."
+It did not add up, and both of them knew it. Ten pills could not carry a Yellow first rank martial soul through a level in one night. But if the young master wanted it hidden, he had his reasons, and a man did not pry at another man's secret in front of a broken gate. Qin Yan let it lie.
+
+"Then the thirty-eighth bout will be worth something," he said.
 
 Tie San was waiting for him at the end of the lane. "The storeroom."
 
@@ -346,11 +352,15 @@ What a Qin Lu! Even twenty pills on the family head's order, he would not let go
 
 "Careless," Qin Lu said mildly to the clerk. Then, to Qin Yan, "A steward's son counts. Good. The Great Elder counts too. Twenty today. The family meeting settles the rest, and meetings can be long."
 
-"So can winters. We had one."
+"So can winters, steward Qin Lu. Three winters ago my father stood one out in your yard."
 
 Qin Lu's smile did not move. "The Great Elder's door is still open."
 
-Qin Yan put the bottle inside his robe. "Then he'll feel the draught." At the door he turned back and grinned at the two men against the wall. "And next month, have the clerk count before I get here. It saves time."
+Qin Yan put the bottle inside his robe. "Then let it stay open. The Shou house won't walk through it."
+
+The two men by the door had stopped grinning. Everyone in the storeroom understood what had just happened. The Great Elder's line had tried to short the family head's own order by one pill, in front of a steward's son, and the steward's son had caught it aloud.
+
+One pill was nothing. But a line that would steal one pill from the head's order would steal twenty from a branch disciple with no witnesses. From today, Qin Yan decided, he would count everything that came to the Shou house, in front of whoever handed it over.
 
 ## The Martial Skill Pavilion
 
@@ -426,9 +436,9 @@ The disciples around them had stopped reading. The first waste of the Qin family
 
 "The tea was good," Qin Nan said.
 
-"It was my mother's," Qin Yan said. "Don't tell her you drank it cold."
+"It was my mother's," Qin Yan said. "Her martial soul was Yellow first rank too."
 
-Qin Nan looked at him for a moment. Then he walked past him with his book and went down the stairs.
+Qin Nan looked at him for a moment. So that was why the jar had come. He nodded once, walked past him with his book, and went down the stairs.
 
 ## Father
 
@@ -490,6 +500,8 @@ The third level, two days after his awakening! The Great Elder's son had a Yello
 
 The fourth level tempered the organs. His grandfather had died trying to reach it. It would take more than twenty pills and more than one night.
 
-"Before the family meeting," he said to the dark, and grinned. "Level four before the meeting. Let Qin Lu count that."
+He counted it through in the dark. Twenty pills, three levels in two days. At the family meeting the Great Elder's line would try to argue his share down, and they would argue from his level. If he walked into that meeting at the fourth level, no argument they had would stand.
+
+"Level four before the meeting," he said to the dark, and grinned.
 
 Then the hunger came again. He ate three bowls of cold rice standing up and slept until morning.
