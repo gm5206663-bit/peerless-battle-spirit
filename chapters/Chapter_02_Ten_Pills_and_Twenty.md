@@ -12,7 +12,7 @@ When Qin Yan came back from the young master's gate, he did not go to bed. He sh
 
 He sank his mind into his body. Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand. Then the figure sat down cross-legged behind him, as he sat.
 
-At once the spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a white mist. A Yellow seventh rank martial soul drew spiritual energy faster than any lower rank. All of it went into him, and none of it was lost.
+At once the spiritual energy of heaven and earth came rolling in from all sides and gathered around him as a white mist. A Yellow seventh rank martial soul drew spiritual energy faster than any lower rank. All of it went into him, and none of it was lost. How many disciples in Linshui could cultivate like this? Not one!
 
 He swallowed the first pill.
 
@@ -21,6 +21,8 @@ A dense spiritual energy spread through him. The first level of Body Tempering t
 Before first light, a string of crackling sounds ran through his bones, like beans frying in a pan.
 
 The second level of Body Tempering.
+
+One night after his awakening! If the family heard, who would believe it?
 
 He opened his eyes. His breath settled at once, steady and whole. Then the hunger came, and he ate cold rice in the kitchen until the pot was empty.
 
@@ -36,7 +38,7 @@ He withdrew his martial soul. His arms were heavy and his breath was short, as t
 
 "Costly," he told Old Notch. "But it cuts."
 
-Tie San stood at the gate in his black clothes. He had seen it. He looked at the scorched halves of the post, then at Qin Yan.
+Tie San stood at the gate in his black clothes. He had seen it. Even that cold face had changed. He looked at the scorched halves of the post, then at Qin Yan.
 
 "The family head is waiting."
 
@@ -80,7 +82,11 @@ Overnight, what had happened at the ceremony had gone through the whole Qin fami
 
 Branch youths cupped their fists and bowed as he passed. Main-line youths who had called him the young master's whetstone for eight years stepped aside and said nothing. Servants who had never used his name called him young master.
 
-Qin Shou had walked these lanes with his eyes down for sixteen years. Today people bowed to him too, and he did not know what to do with his hands. Qin Yan found he was walking half a step in front of his father. He dropped back beside him and stayed there.
+Qin Shou had walked these lanes with his eyes down for sixteen years. Today people bowed to him too, and he did not know what to do with his hands.
+
+What a change! Yesterday these same people had not known the under-steward's name.
+
+Qin Yan found he was walking half a step in front of his father. He dropped back beside him, put an arm round his shoulders and grinned at the bowing lane. "Bow to him, not me. He did the hard part. He raised me."
 
 Tie San led them to the main hall, the tall hall of red and gold with the dark green tiled roof, and took them in under the plaque that read "Qin Manor".
 
@@ -144,6 +150,8 @@ Qin Tian looked at the son for a long time, and then at the father.
 
 "I'll settle my own trouble, family head. If I can't, I'm not worth a Xuanling place."
 
+Qin Shou's face went white. Speaking like that to the family head, the only Innate cultivator in the Qin family? Was his son tired of living?
+
 Qin Tian's thick brows moved a little. He was quiet for a moment.
 
 "Yesterday, in the square, you shouted for my son. Tie San says you have fought him thirty-seven times."
@@ -178,13 +186,15 @@ He was halfway down the lane when three youths stepped out of a gateway in front
 
 The one in the middle had long pale silver-blue hair and pale blue eyes, and he wore a grey-green long robe with white lapels and grey trousers. His nose still sat a little crooked at the bridge.
 
-Qin Xiao. Two years ago, on the practice ground, he had made a joke about a steward bowing in the yard, and Qin Yan had broken that nose for him. It had cost Qin Yan a day kneeling in the ancestral hall. He had thought it cheap.
+Qin Xiao. Qin Yan's grin came out by itself. Two years ago, on the practice ground, he had made a joke about a steward bowing in the yard, and Qin Yan had broken that nose for him. It had cost Qin Yan a day kneeling in the ancestral hall. He had thought it cheap.
 
 "The first genius of the Qin family," Qin Xiao said, and his two friends laughed. "Walking down our lane."
 
-"It's a lane," Qin Yan said. "Move."
+"It's a lane," Qin Yan said. "Move. Or does the nose want a matching side?"
 
 Qin Xiao did not move. He had awakened a Yellow third rank martial soul yesterday, taken a Body Tempering Pill, and still not broken through.
+
+A steward's brat with a Yellow seventh rank martial soul, so what? Qin Xiao sneered in his heart. Yesterday you were the young master's whetstone. Today you think you can walk down our lane?
 
 "I hear the head is giving you twenty today," he said. "Your father must have bowed very low for that. Lower than last time? The whole yard watched last time."
 
@@ -202,17 +212,21 @@ Qin Yan moved. Two steps, and he was inside the sword's reach before it could tu
 
 The second level of Body Tempering against no cultivation at all. There was nothing Qin Xiao could do.
 
-The fist stopped a finger's width from his nose.
+"You joke about my father," Qin Yan said, "and I fix your nose. That was the deal two years ago. You forgot it."
 
-Qin Yan held it there. The familiar pull was in his arm, the one that never wanted to stop at enough. One more blow, and the nose would be broken from both ends. The lane would see it. By noon the Great Elder's line would be saying that the steward's son brawled in the main-line yards on his first day, and the head's twenty would cost his father another bow.
+The fist came down.
 
-"Say it again," Qin Yan said quietly.
+There was a crack. Qin Xiao's head snapped back against the gateway wall, and blood burst from his nose. He screamed. The sword soul behind him flickered and sank away.
 
-Qin Xiao said nothing. His face had gone white.
+Qin Yan dropped him. Qin Xiao slid halfway down the wall, clutching his face, blood running between his fingers.
 
-Qin Yan let go and stepped back. The sword soul sank away. Qin Xiao slid halfway down the wall and caught himself.
+"There," Qin Yan told him cheerfully. "Now it's crooked from both sides. That's straight." He looked at the two friends, who had backed up against the opposite wall. "Anyone else want to talk about my father?"
 
-"Next time you joke about my father, I won't stop."
+Neither of them did.
+
+Let the Great Elder's line say the steward's son brawled in the main-line yards on his first day. Let them say it loudly. Then everyone would also hear why.
+
+"Next time you joke about my father," Qin Yan told Qin Xiao, "it won't be your nose."
 
 He walked on. Behind him Qin Xiao spat on the paving.
 
@@ -252,7 +266,7 @@ Then there was a loud bang. The gate of his courtyard burst apart.
 
 "Qin Nan, get out here at once, or don't blame me for forgetting old friendship!"
 
-Qin Xiao walked in over the broken gate leaf, rubbing his right wrist. His face was full of pride again. Behind him floated his green long sword, and three yellow lights came from it.
+Qin Xiao walked in over the broken gate leaf, rubbing his right wrist, dried blood under a nose swollen crooked. Yet his face was full of pride again. Behind him floated his green long sword, and three yellow lights came from it.
 
 "Qin Xiao, what do you want?"
 
@@ -320,13 +334,15 @@ Qin Yan tipped the bottle into his palm and counted aloud. The two men by the do
 
 The clerk looked at Qin Lu. Qin Lu only smiled. The clerk counted again, slowly, lifted the ledger, and found the twentieth pill lying underneath it.
 
+What a Qin Lu! Even twenty pills on the family head's order, he would not let go of cleanly.
+
 "Careless," Qin Lu said mildly to the clerk. Then, to Qin Yan, "A steward's son counts. Good. The Great Elder counts too. Twenty today. The family meeting settles the rest, and meetings can be long."
 
 "So can winters. We had one."
 
 Qin Lu's smile did not move. "The Great Elder's door is still open."
 
-Qin Yan put the bottle inside his robe. "Then he'll feel the draught."
+Qin Yan put the bottle inside his robe. "Then he'll feel the draught." At the door he turned back and grinned at the two men against the wall. "And next month, have the clerk count before I get here. It saves time."
 
 ## The Martial Skill Pavilion
 
@@ -462,8 +478,10 @@ The third level of Body Tempering.
 
 It settled at once, firm and whole.
 
+The third level, two days after his awakening! The Great Elder's son had a Yellow fifth rank martial soul and ten pills a month, and he was still trying to reach the first. If he knew, would he cough blood?
+
 The fourth level tempered the organs. His grandfather had died trying to reach it. It would take more than twenty pills and more than one night.
 
-"Before the family meeting," he said to the dark. "Level four before the meeting. Let Qin Lu count that."
+"Before the family meeting," he said to the dark, and grinned. "Level four before the meeting. Let Qin Lu count that."
 
 Then the hunger came again. He ate three bowls of cold rice standing up and slept until morning.

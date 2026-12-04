@@ -36,6 +36,8 @@ The runner caught his breath, his face red. "Qin Nan broke into the council hall
 
 The practice ground went still.
 
+The waste had beaten Changkong? In one move?
+
 "And Qin Yan," the runner said. "Before that, the Great Elder called him up the red carpet in front of the whole hall and told him to say the five hundred pills were his by right. He said no. To the Great Elder's face."
 
 Qin Hai's mouth opened, and nothing came out. A shiver went through him. He was not the only one.
@@ -50,7 +52,7 @@ Qin Shou had made up his mind by the time they reached home. He shut the gate of
 
 "Twice," he said. "Once in this yard on the fourth day, and that was between us and Qin Lu. And today in the open hall, with the Great Elder looking at you and thirty stewards counting."
 
-"He asked me a question," Qin Yan said. "I answered it."
+"He asked me a question," Qin Yan said. "I answered it. Loudly. Did you see the Great Elder's face, father? I'll remember it on my deathbed."
 
 Lin Su came out of the kitchen with a bowl in both hands. She looked at the strapped arm, then at her husband's face, and set the bowl down on the stone table without a word. The smell reached Qin Yan from across the yard. Bitter.
 
@@ -80,7 +82,9 @@ After dark Qin Shou brought the jar up from under the floor. Two pills rolled in
 
 "Take them. For the selection."
 
-Qin Yan put the lid back on. "Ten to go," he said, and put the jar back under the floor himself.
+Qin Yan put the lid back on. "Ten to go," he said, and put the jar back under the floor himself. "Those are yours. I'm filling it, not emptying it. Keep your hands off my debt, father."
+
+His father opened his mouth, shut it, and laughed for the first time in days.
 
 In his own room he sat cross-legged on the bed and released his martial soul, the True Self Martial Spirit. Eight yellow lights rose behind him, and the figure sat behind him as he sat, taller and heavier than it had been before the drained pool, the Scarlet Flame Saber across its knees. Spiritual energy came in from every side and gathered around him as a faint white mist.
 
@@ -90,7 +94,7 @@ While it worked, he thought about the cut.
 
 He could go to Qin Hong tomorrow and tell him. The cut across Qin Yu's back had been heavy, from above, with nothing before it and nothing after, and this morning in the council hall he had felt the same line inside the young master's saber before it fell. Qin Hong would take his spear to the family head's yard. The Great Elder would have what he had wanted from the meeting after all. And all of it would rest on one heartbeat inside his saber sense, which no one else in the Qin family could feel.
 
-A feeling was not a witness.
+A feeling was not a witness. And if it was the young master, what then? Qin Nan had stood for him in the square for thirty-seven fights. Qin Yu had put an arrow at his chest. Qin Yan knew which of those he owed.
 
 He would ask Qin Nan himself. Thirty-eight was still owed. When his shoulder was closed he would ask with a saber, and the answer would be in the way Qin Nan cut.
 
@@ -198,6 +202,8 @@ Elder Ying sat at the door, as he always did, his white hair loose over his shou
 
 "Then watch it twice."
 
+"And if it lands twice, elder, you owe me a name in your book."
+
 Elder Ying looked at him for a long moment. Then he got up and led him round the side of the pavilion to the yard behind it, where an ironwood post stood for disciples to try what they had read. There was no noise and no fighting allowed inside the pavilion. Out here a disciple could cut.
 
 Qin Yan stood in front of the post, pulled the plain cloth tie in his black hair tight, untied the strap and let the left arm hang. He did not release his martial soul. This was the cut alone.
@@ -220,6 +226,8 @@ Elder Ying grunted. "Wounds teach. Most boys don't listen." He walked up to the 
 
 He went back into the pavilion. When Qin Yan followed him to the door, the old man had the pavilion's book open on his knees and was writing.
 
+A middle-grade martial skill, made by his own hand at sixteen! How many disciples in the whole history of the Qin family had done that?
+
 "Qin Yan, sixteen years, a saber martial skill of his own making. Middle grade." Elder Ying blew on the ink. "In all the years this elder has kept the pavilion, only one other disciple of this family brought me a saber of his own at sixteen."
 
 Qin Yan did not have to ask who.
@@ -234,7 +242,7 @@ The brush waited.
 
 Elder Ying looked up at him, and the stern face eased by a hair. He left the space blank and closed the book. "Half-Cut Yan," he said dryly. "So that's what they'll go on calling you until then?"
 
-"They can call me what they like until then."
+"They can call me what they like until then." Qin Yan grinned. "Afterwards they'll call me what I tell them."
 
 He tied the strap back on, because his mother would ask, and went home with the splinter of ironwood in his sleeve.
 
@@ -254,11 +262,13 @@ A roar went up.
 
 Qin Lu rolled up the paper. "And the thirtieth place the Great Elder keeps in his own hand."
 
+Twenty-nine names! The whole practice ground had heard the count.
+
 "Twenty-nine," Qin Wan said, loud enough for the front to hear. "You read twenty-nine. You missed one."
 
 Qin Lu's smile did not move. "The Great Elder cares for the family's Yellow eighth rank martial soul. He will not send a disciple with a strapped arm and a broken rib into an arena tomorrow. In three years the Xuanling Sect comes again, and Qin Yan will go then, whole."
 
-Changkong smiled.
+Changkong smiled. A Yellow eighth rank martial soul, so what? Without a place at the Fang gate, it was a soul for a steward's yard.
 
 Qin Yan stepped out of the crowd. He untied the strap, let it drop on the stones and lifted the left arm straight out from the shoulder. He turned the hand over and back. The pink ridge showed through the torn sleeve.
 
@@ -276,15 +286,27 @@ His feet had not moved.
 
 He breathed in, slowly, all the way. Then he breathed out.
 
-"It's whole," Qin Yan said. "Write me in, steward. Or tomorrow at the Fang gate you can tell the family head and the Xuanling elders why the Qin family left its Yellow eighth rank martial soul at home."
+"It's whole," Qin Yan said. Then he hit Changkong.
+
+It was an open palm, to the same place on the left side of the chest, with the fifth level of Body Tempering behind it. Changkong flew back three steps, landed on his heels and doubled over coughing.
+
+"Mine's whole too," Qin Yan said pleasantly. "Yours, I'm not sure. You should have it looked at."
+
+"You hit him!"
+
+"He hit first. Everyone saw it."
+
+"Heavens, three steps… With one palm!"
+
+Qin Yan turned back to the steward. "Write me in, steward. Or tomorrow at the Fang gate you can tell the family head and the Xuanling elders why the Qin family left its Yellow eighth rank martial soul at home."
 
 There was not a sound on the practice ground. Qin Lu looked at the stones, at the strap, at Changkong's hand. Then he unrolled the paper, took the brush Qin Wan was already holding out to him, and wrote.
 
 "Thirty," Qin Wan said.
 
-Changkong leaned in close. "In the arena I'll hit it again."
+Changkong had straightened up, his face purple. He leaned in close. "In the arena I'll hit it again."
 
-"Then pray for a good lot," Qin Yan said.
+"Then pray for a good lot," Qin Yan said. "Because if you draw me, young master, I won't stop at three steps."
 
 Qin Shi picked up the strap and handed it to him without a word. Qin Yan did not put it on. He walked off the practice ground with his back straight, and only in the lane behind the branch yards, where nobody could see, did he lean on the wall and let the breath out of him in pieces.
 
@@ -336,7 +358,9 @@ Qin Tian did not turn round. "Your rib?"
 
 "Whole, family head."
 
-"Hm." That was all. But the family head's shoulders, which had been very straight, eased by a hair.
+"Hm." That was all.
+
+What a scene! The whole council on one side, and on the other the family head and one branch-line disciple. But the family head's shoulders, which had been very straight, eased by a hair.
 
 Then Qin Nan and Tie San came onto the practice ground together, and the looks changed. The elders and stewards looked at Qin Nan with plain contempt. Some of the disciples looked away. Qin Hai sneered under his breath.
 
@@ -354,7 +378,7 @@ Qin Tian looked over the ground. "Good. Everyone knows the rules. Everyone is he
 
 At the compound gate the under-stewards had come out to watch the party go. Qin Shou stood among them in his grey robe. When Qin Lu passed him, Qin Shou did not bow. He nodded, once, the way one steward nods to another, and Qin Lu's smooth face twitched.
 
-Qin Yan saw it, and kept walking.
+Qin Yan grinned at Qin Lu's back all the way down the lane.
 
 Soon a grand gate of red wood rose ahead of them, with a gold plaque above it bearing two great characters: Fang Family. Five rows of servants in red robes stood before it. A long red carpet set with round gold medallions ran down the steps between them.
 
@@ -370,7 +394,7 @@ Fang Li led them in, talking only with Qin Tian. He asked after Qin Nan. Then hi
 
 "And this must be the young man with the Yellow eighth rank martial soul."
 
-"So they say at the north gate," Qin Yan said.
+"So they say at the north gate," Qin Yan said. "Come to the arena, head Fang, and count the lights yourself."
 
 Fang Li laughed, and the laugh did not reach his eyes. "Brother Qin Tian, the Qin family is lucky this year."
 

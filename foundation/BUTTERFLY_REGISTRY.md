@@ -48,7 +48,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The count at the storeroom | Ch02 / D17 | current | open | Ch03 | Qin Lu knows the boy counts; the family meeting and the accounts are where the Great Elder's line will answer (D12) |
 | "I'll pick the place" | Ch02 / D18 | current | open | Ch03 | spent in Ch03 at the stream bed (D20); what is left of it passes to Qin Hong (D21) |
 | The jar refilled | Ch03 / D19 | current | open | Ch03 | two pills in the jar, ten to go; the fourth-tier hide price is known to the Fang pill house; Prairie Fire's chain broke once on a live beast (small success is next) |
-| The brothers let go | Ch03 / D20 | bend | open | Ch03 | they reached the pool unhurt and died there (canon, ch.8); Qin Yan was the last of the family to see them alive |
+| The brothers sent on with broken noses | Ch03 / D20 | bend | open | Ch03 | Qin Yu's nose broken by the flat of Old Notch for his arrow (message 50); they reached the pool with bows and swords whole and died there (canon, ch.8); Qin Yan was the last of the family to see them alive |
 | The gate book | Ch03 / D21 | storm | open | Ch04 | Qin Hong's suspicion was carried up the stream bed and broken at the drained pool (D23, D24); what is left is "Then who?" (S-09) |
 | Changkong's answer | Ch04 / D22 | current | open | Ch05 | the missing brothers were taken from him in the hall by Qin Hong himself (D26); what Changkong has left is canon's road: beaten by Qin Nan, "I'll be a disciple of the Xuanling Sect" |
 | The steward's door | Ch04 / D23 | bend | open | Ch04 | Qin Yan went to Qin Hong instead of waiting for the hall; the two guards of the roster saw him lead |

@@ -9,7 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O025, O029, O032, O033, O034, O036, D11, D12, D13, D14, D15, D19, D20, D21 (WORKING; MARTIAL_SOUL.md §5.5–§5.8; CAST §9.1 the pill jar S-08, §9.5 Qin Lu; LINSHUI §1 prices; BUTTERFLY_REGISTRY A1, A6; PB-11, PB-15); U1, U5, U7, U10 short borrowed canon panels in the council hall, Qin Nan's courtyard and the Longhu Mountains (novel ch.6–8, WRITING §6.3, STORY_LAWS L1)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="I'll put twelve back in this jar" · against="So will the accounts. Your father knows how easily accounts come up short." · choice="He picked up the pelts instead." · deed="The sixth went through the wolf's neck."
+QIN YAN DRIVES: want="I'll put twelve back in this jar" · against="So will the accounts. Your father knows how easily accounts come up short." · choice="Two broken noses cost his father nothing." · deed="The sixth went through the wolf's neck."
 ```
 
 ## Canon span and how it was carried
@@ -52,6 +52,9 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U10 · fact=C090 · "For a Yellow first rank martial soul, reaching the first level of Body Tempering within days already defied heaven."
 
 ## Looks
+
+- "Seven yellow lights, and he can't hold three sweeps!" · foundation/MARTIAL_SOUL.md (O009)
+- "Qin Shou's face went white." · reaction
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
 
@@ -115,6 +118,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "His black hair was tied up high with the small silver crown piece" · V-016
 - "On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it" · V-042 (donghua zbnNw5pRAn8 25:45–28:30)
 
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "Now you match," he said to Qin Yu. "The two crooked noses of the Qin family. Go and show your father."
+- playful · "Pay up!" Qin Yan shouted at the edge of the ground.
+- bold · "Come and stand in front of it, then, and count the half for me. Up close."
+- bold · "The Shou house doesn't bow twice."
+- loyal · "If my father's accounts come up short by one copper," he said pleasantly, "I'll know whose clerk counted them. And I'll come and count you."
+- loyal · "I'll put twelve back in this jar," he said. "Every one."
+- ruthless · push=Qin Yu looses an ice arrow at his chest in the stream bed, the place Qin Yu picked · "He turned the flat of Old Notch and smashed it across Qin Yu's face."
+- ruthless · push=same · "Next time you draw on me, I take the arm that draws. Then the throat. Run to your pool."
+- adaptive · "Then a fifth rolled out of the fourth, which no morning had ever given him"
+
 ## Design notes (why each new thing happens)
 
 - **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The first build gave Qin Yan 17% of the words: two scenes, then six of Qin Nan's in a row, and everything he had was given to him. Rebuilt: he wants (level four before the meeting; then twelve pills back in his father's jar), people act on him (the main line's jeers, Qin Lu's offer and then his threat to the accounts, the organ wall, three wolves, Qin Yu's arrow), he chooses (refuses the Great Elder; takes the jar on a promise; goes past the second ridge; lets the brothers go), and his body does it (the chain, the wall, the wolves).
@@ -124,7 +141,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - **The jar (D13; S-08; O034).** He refuses it first ("Those are your years"); his father's reason is the meeting and the accounts; he takes it on a promise: "I'll put twelve back in this jar. Every one." For once he does not hurry. Level four before dawn of day 5, as the pace sheets say.
 - **The north gate (D14).** Prairie Fire reaches entry on day 7 before witnesses. Lin Bai's arithmetic (LINSHUI §1: a pill about 20 silver; a pelt 6; a fourth-tier hide whole, 40 to the Fang pill house, WORKING) sends him past the second ridge. Qin Nan says "Alone" for the canon reason (the God of War Soul is his secret, C024); they go different ways, and the guard writes both names.
 - **Wolves (D19).** A fourth-tier beast matches the fourth level (C077); three wolves think together. The chain breaks on the big one; pinned and bitten at the edge of death he goes cold, reads the wolf's pull, the soul comes out faster than ever, and the chain runs to six: Prairie Fire Saber reaches small success in the fight (USER message 42, O042: he grows strongest under pressure, in fights, at the edge of death); it opens the arm the wolf at fifteen opened (S-05); the moving form finishes it at a cost (MARTIAL_SOUL §5.6); he heals fast (A1).
-- **The brothers (D20; PB-15).** Qin Yu picks his place (D18). One sweep breaks an ice arrow from the second level; Qin Xiao reads the fourth level in his breath and pulls his brother on toward "the pool". Qin Yan lets them go unhurt, because what he wants is not up the stream bed. Every canon cause of the spirit pool stands: the map, the hatred of Qin Nan, the two levels, the arrow.
+- **The brothers (D20; PB-15).** Qin Yu picks his place (D18). One sweep breaks an ice arrow from the second level; Qin Xiao reads the fourth level in his breath and pulls his brother on toward "the pool". Qin Yan breaks Qin Yu's nose with the flat of his saber, puts the edge at his throat and sends them on, because two dead main-line sons would cost his father everything and two broken noses cost nothing (message 50 rewrite). Every canon cause of the spirit pool stands: the map, the hatred of Qin Nan, the two levels, the arrow.
 - **Qin Yu's last thought (D15).** "Once in fifty years" stays verbatim (C090); this year the Qin family has two, and the first let him walk away the day before.
 - **The gate book (D21; S-09).** Four out, one back. Qin Hong waits for his sons and hears from Qin Yan himself that Qin Yu drew on him. Qin Hong's suspicion is now earned on the page and owed to the next chapter.
 - **Looks.** As before: the manhua before the novel where the donghua is not held (rule 51). The demon wolves get no colour: no source shows them.
@@ -145,7 +162,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - B14 Prairie Fire chosen on day 1 -> four sweeps roll on day 7 before the main line; Qin Nan says "Alone" at the north gate; both names in the guard's book [D14]
 - B15 a seventh rose behind Qin Yan on ceremony day -> Qin Yu's "once in fifty years" counts two in one year as he dies [D15]
 - B19 the promise over the jar -> Lin Bai's arithmetic; past the second ridge; three demon wolves; two pills in the jar, ten to go [D19]
-- B20 "I'll pick the place" -> a stream bed below the second ridge; one sweep breaks the ice arrow; the brothers go on to the pool unhurt [D20]
+- B20 "I'll pick the place" -> a stream bed below the second ridge; one sweep breaks the ice arrow; Qin Yu's nose broken; the brothers go on to the pool [D20]
 - B21 four out through the north gate, one back with blood on his sleeve -> Qin Hong at the guardhouse hears that Qin Yu drew on Qin Yan [D21]
 ### Wires
 SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-RAYS, W-TALLY-38, W-PILL-POOL, W-GREAT-ELDER-NO | RESTED: W-SECT-CLOCK, W-SABER-HAND

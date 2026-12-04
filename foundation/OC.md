@@ -71,7 +71,7 @@ Complete design, including his look in PBS's own visual style: `QIN_YAN_COMPLETE
 | Adaptive | changes method mid-fight without losing the grin | "Oh, that's how you do it? Again, then." |
 | Extremely loyal | his people are a line; crossing it is the push | "He's mine to argue with. Not yours." |
 
-Checked in every pass (gate 12).
+Checked in every pass (gate 12, and gate 43 since message 49: every chapter's notes carry a `## Voice` section quoting him in all five; rule 64). Chapters 01–07 carry it since message 50.
 
 ## Never-list
 

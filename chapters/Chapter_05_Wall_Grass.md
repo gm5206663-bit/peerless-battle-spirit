@@ -32,7 +32,7 @@ He had almost reached the gate when a furious voice burst out behind him.
 
 A powerful momentum exploded through the courtyard with the words. Tie San turned, and his cold face went blank with shock.
 
-The fourth level of Body Tempering.
+The fourth level of Body Tempering. A Yellow first rank martial soul, at the fourth level? How was that possible?
 
 ## The Steward's Witness
 
@@ -42,7 +42,7 @@ Qin Yan stood against the back wall with his left arm strapped across his chest 
 
 The hall was as he had heard it described. A red carpet worked with gold dragon roundels ran down the middle, and dark wooden tables topped with stone stood on either side. Qin Tian sat in the stone seat at the top. Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it. Below him sat the Great Elder, the Second Elder and the Third Elder, and below them more than thirty stewards. His father sat among the under-stewards along the wall, three places from him, and would not look at him.
 
-His shoulder had closed overnight to a raw ridge of scab. His side hurt every time he breathed in. He breathed in anyway, slowly, and kept his face still.
+His shoulder had closed overnight to a raw ridge of scab. His side hurt every time he breathed in. He breathed in anyway, slowly, and grinned at the steward who stared at his strapped arm until the man looked away.
 
 "The Qin family holds a family meeting once a month," Qin Tian said. His face showed nothing. "We report on the family's affairs and each man gives his view. I find it strange that no one speaks. If no one has anything to say, this meeting is over."
 
@@ -72,7 +72,11 @@ Every head turned to the back wall at once. The stewards who had walked past Qin
 
 "Young master Qin Yan, my house is just across from—"
 
-Qin Yan said nothing. He had seen this once before, on the day of the ceremony, when the crowd that had stood around Changkong came over to him all smiles. It had not got any prettier.
+Qin Yan had seen this once before, on the day of the ceremony, when the crowd that had stood around Changkong came over to him all smiles. It had not got any prettier.
+
+"Uncle," he said to the steward who lived across from somewhere, "yesterday you didn't know which house was mine. Today you live across from it? Your house moves fast."
+
+Somebody choked on a laugh. The steward's face went red.
 
 At the head of the hall, Qin Tian looked at him for a long moment. Something passed over the family head's face that might have been pride, and might have been worry.
 
@@ -92,7 +96,7 @@ A great laugh rang out.
 
 The Great Elder had risen to his feet. "Lost nothing? Qin Tian, the family has only so many Body Tempering Pills a year. You took five hundred for your waste of a son. What about the others? What about a Yellow eighth rank martial soul, standing at the back of this hall with a hole in his shoulder?" He spread his arms. "A family head who pours the family's resources into a waste and leaves its geniuses to bleed in the mountains — I don't think he needs to be family head any longer."
 
-The words went through the hall like thunder.
+The words went through the hall like thunder. Impeach the family head! In front of the whole family meeting!
 
 ## Five Days
 
@@ -114,9 +118,11 @@ The Xuanling Sect. One of the four great sects of the Luohe Kingdom, above the w
 
 "This time it comes early," the Great Elder said.
 
+Chosen in advance by the Xuanling Sect! Who in Linshui had ever had such face?
+
 Qin Yan watched the hall turn a second time in one morning. The warmth that had come his way drained off the stewards' faces and flowed toward Changkong, and Changkong stood in it like a man standing in sunlight. A Yellow eighth rank martial soul was a rumour from a steward's mouth. A Xuanling disciple was a door to the whole kingdom.
 
-Five days. Qin Yan put that away carefully, where he could find it again.
+Five days. Qin Yan put that away carefully, where he could find it again. Changkong had a door to the kingdom? Then Qin Yan would walk through the same door, and step on his heels going in.
 
 Qin Tian drew a long breath. "Everyone here. I took the five hundred for my son, it's true, and I have put up my own resources against them. I have been family head for five years. I won't say I've done great things. I will say the Qin family is stronger now than when I took this seat. When my son fell from genius to waste at the ceremony, he asked me for something for the first time in his life. As his father, I had to say yes." His voice was low. "That is what I have to say. I hope you will go on supporting me."
 
@@ -138,15 +144,21 @@ Qin Yan walked up the red carpet.
 
 He walked slowly, because of the rib, past the stewards' tables and the three elders, and stopped at the foot of the family head's stone seat. Then he turned around and stood there, facing the hall.
 
-"My martial soul isn't yours to call out, Great Elder," he said.
+"My martial soul isn't yours to call out, Great Elder," he said. "I'm not your son's tiger."
 
-The Great Elder's face did not change. His eyes did.
+The Great Elder's face did not change. His eyes did. A branch-line brat, refusing him in front of thirty stewards? When this meeting was done, the Shou house would learn what that cost.
 
-"The day after my awakening," Qin Yan said, "the family head gave me twenty pills on his own word, while the Great Elder's men stood in the storeroom counting them. On the fourth day the Great Elder sent me an offer: ten a month, if my house would bow to his. I said no then. I'm saying it again in front of all of you." He looked along the tables. "I won't be the reason this hall throws out its family head. If the storeroom is short, set my share at nothing this month. I'll bring hides out of the Longhu until it isn't."
+"The day after my awakening," Qin Yan said, "the family head gave me twenty pills on his own word, while the Great Elder's men stood in the storeroom counting them. On the fourth day the Great Elder sent me an offer: ten a month, if my house would bow to his. I said no then. I'm saying it again in front of all of you. And Steward Qin Lu stood in my father's yard and told him how easily accounts come up short." He looked along the tables until the Great Elder's stewards looked away. "Whose were those pills by right? The family head's. He paid for them out of his own fifteen. Great Elder, you shouted the loudest. How many of yours did you give up?"
+
+The hall went dead quiet.
+
+"I won't be the reason this hall throws out its family head. If the storeroom is short, set my share at nothing this month. I'd rather eat wolves than eat out of the Great Elder's hand." He smiled at Qin Lu among the stewards. "And if anyone opens my father's books to get at me, I'll come to his house and open him."
 
 Behind him he heard Qin Tian let out a breath.
 
 "Loyal," the Great Elder said softly. "Loyalty to a man about to lose his seat is cheap, boy. You'll learn."
+
+"Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
 
 The Second Elder rose, his long white hair down over his blue-violet robe, and the bald Third Elder rose with him. "We support what Qin Changkong has said. Qin Tian should not remain family head."
 
@@ -162,7 +174,7 @@ That was all the stewards needed.
 
 The hall boiled. Every face that had been warm toward Qin Yan a moment before was red with anger now, and some showed killing intent, and only fear of the family head's cultivation kept them in their seats.
 
-Qin Yan stood at the foot of the stone seat and watched them, and learned the lesson the Great Elder had meant for him, and a different one.
+Qin Yan stood at the foot of the stone seat with his chin up, and learned the lesson the Great Elder had meant for him, and a different one. Wall-grass! Every one of them. He marked every face in turn, and he would not forget one.
 
 Behind him Qin Tian swayed. His face had gone pale. "Ha… ha ha." The family head laughed up at the roof, and the momentum fell out of him all at once, as if his soul had gone out of his body. "So that's how it is. So that's how it is… Then I agree to—"
 
@@ -252,6 +264,8 @@ Qin Nan cut. A crack like startling thunder went through the hall, and a cold li
 
 One move.
 
+One move! The Yellow fifth rank martial soul who was to enter the Xuanling Sect, beaten in a single cut by the family's waste!
+
 "Nan'er!" Qin Tian was first to understand, half shocked and half overjoyed. "Is that Startling Thunder Saber? The middle-grade martial skill? Ha ha ha! That's my son! It isn't true man and saber as one yet, but you've glimpsed the door!"
 
 A middle-grade martial skill, and the first glimpse of man and saber as one, had beaten a Yellow fifth rank martial soul and a high-grade martial skill.
@@ -292,7 +306,9 @@ Qin Hong was sitting among the stewards with his burned arm in his lap, watching
 
 Nobody objected. Several stewards said it was too few.
 
-"Next month," Qin Yan said. "Not this one. The storeroom's five months short."
+"Next month," Qin Yan said. "Not this one. The storeroom's five months short." He glanced at the stewards who had said it was too few. "Unless these uncles want to pay this month's out of their own. They love me so much."
+
+Not one of them met his eyes.
 
 "Next month," Qin Tian agreed. He studied him a moment longer. "You stood where you stood. I won't forget it."
 
@@ -306,7 +322,7 @@ The family head had gone on ahead to speak with Tie San, who stood at the bottom
 
 "You stood by my father."
 
-"He gave me twenty pills when nobody else would." Qin Yan came down to the step above him. "And I don't like being told what to say."
+"He gave me twenty pills when nobody else would." Qin Yan came down to the step above him. "And I don't like being told what to say." He grinned. "And you kicked the doors in. I wanted to do that. You stole it."
 
 Qin Nan almost smiled. His eyes went to the strapped arm. "I heard you found Qin Xiao and Qin Yu."
 
@@ -314,7 +330,7 @@ Qin Nan almost smiled. His eyes went to the strapped arm. "I heard you found Qin
 
 "In the Longhu."
 
-"Past the second ridge, by a pool somebody had drunk dry." Qin Yan kept his voice even. "I heard you were in the Longhu too. Five days."
+"Past the second ridge, by a pool somebody had drunk dry." Qin Yan said it lightly. "I heard you were in the Longhu too. Five days."
 
 "There's a lot of Longhu."
 
@@ -322,7 +338,7 @@ Qin Nan almost smiled. His eyes went to the strapped arm. "I heard you found Qin
 
 For a moment neither of them said anything. Down at the bottom of the steps, Tie San was bowing his head to the family head, and the family head was laughing.
 
-"Thirty-eight is still owed," Qin Yan said.
+"Thirty-eight is still owed," Qin Yan said. "And this time I'm winning it."
 
 "I know." Qin Nan looked at him, at the fifth level of Body Tempering that came off him now, one level above his own. Something moved behind his eyes and was put away. "When your shoulder's closed."
 

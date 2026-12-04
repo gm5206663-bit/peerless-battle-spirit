@@ -9,7 +9,7 @@ EVIDENCE: I
 WITNESS: W-01, W-10
 STAGING: O028, O032, O033, O034, O035, O036, D05, D06, D07, D08, D09, D10, D16, D17, D18 (WORKING; MARTIAL_SOUL.md §7.1 step 8; CAST §9.1 the pill jar S-08; BUTTERFLY_REGISTRY A2, A4; PB-02, PB-05, PB-07); U2, U5, U7, U9 short borrowed canon panels in Qin Nan's courtyard and the pavilion (novel ch.3–5, WRITING §6.3, STORY_LAWS L1)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="I'm not walking in there as someone who got lucky once." · against="The family meeting settles the rest, and meetings can be long." · choice="If my twenty come out of their ones, twenty of them go without this month so that I can eat. Then I don't want them." · deed="The fist stopped a finger's width from his nose."
+QIN YAN DRIVES: want="I'm not walking in there as someone who got lucky once." · against="The family meeting settles the rest, and meetings can be long." · choice="If my twenty come out of their ones, twenty of them go without this month so that I can eat. Then I don't want them." · deed="The fist came down."
 ```
 
 ## Canon span and how it was carried
@@ -47,6 +47,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U10 · fact=C033 · "The fourth level tempered the organs."
 
 ## Looks
+
+- "Qin Shou's face went white." · reaction
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source: `novel ch.N` with the novel's words, `manhua chN pM` (a page in `canon/MANHUA_COVERAGE_CH1-5.md`), a `V-###` row, a design file, or `reaction`.
 
@@ -89,7 +91,6 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Tie San stood at the gate in his black clothes" · novel ch.18 a middle-aged man in black (C058)
 - "His nose still sat a little crooked at the bridge." · foundation/OC_HISTORY.md (the broken nose at fourteen, DF-09)
 - "a green long sword floated up out of them, five feet long, with a gold guard, wrapped in blue flame" · novel ch.3 a green long sword five chi long; manhua ch5 p4 (jade-green sword, gold eye-guard); manhua ch4 p26 (blue flame)
-- "His face had gone white." · reaction
 - "with a pale green jade bottle on a tray" · manhua ch4 p3 (pale celadon bottle on a tray); novel ch.3 a jade bottle on a tray
 - "Ten small red pills lay inside the bottle." · manhua ch4 p7 (about ten small red pills)
 - "from the tall human-shaped soul" · novel ch.3 the tall human-shaped martial soul
@@ -114,12 +115,26 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "Pink petals from the blossom tree had blown across the bricks around him" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "Costly," he told Old Notch. "But it cuts."
+- playful · "Now it's crooked from both sides. That's straight."
+- playful · "And next month, have the clerk count before I get here. It saves time."
+- bold · "Family head," Qin Yan said. "Where do the twenty come from?"
+- bold · "Then he'll feel the draught."
+- loyal · "Bow to him, not me. He did the hard part. He raised me."
+- loyal · "Qin Yan turned back."
+- ruthless · push=Qin Xiao mocks his father's bow in the lane, the old insult he was warned about · "The fist came down."
+- adaptive · "He had learned no martial skill for this. The figure had simply moved when he moved."
+
 ## Design notes (why each new thing happens)
 
 - **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The first build gave Qin Yan 26% of the words and nothing to do but receive pills. Rebuilt: he wants something (to walk into the main hall as more than luck, then level four before the meeting), people act against him (Qin Xiao in the lane, Qin Lu at the storeroom, Qin Yu on the steps), he chooses (refusing twenty taken from other bowls; stopping his fist; turning back for Qin Nan; fire over thunder; all twenty in one night), and his body does it (the post, the lane, the count, the climb).
 - **The city's talk on day 1 (message 35, M-27).** Kept in the lanes as he walks to the main hall; the opening carries it before he is named (rule 49).
 - **The audience (D05).** The head feels a second level that sits like a year's, names the once-in-fifty-years measure, orders twenty. Qin Yan asks where they come from: a branch son who reads accounts (DF-07) and whose inner want is that no one bends his people (OC.md). The head's answer, "my order, not anyone's bowl", is why the Great Elder says "on your own word" in Chapter 03. He refuses Tie San's protection: "I'll settle my own trouble."
-- **The lane (D16; PB-05).** The broken nose at fourteen was over a joke about the bow; Qin Xiao makes it again. Qin Yan's flaw (no stop at enough) pulls; what stops the fist is the cost to his father. Qin Xiao's own words carry the canon cause of the gate ("one in this house who's lower than me"), and his right wrist is what he rubs as he walks in. Qin Yan turns back for Qin Nan and arrives after the fight, so the canon win, blow and line stay Qin Nan's (L2).
+- **The lane (D16; PB-05).** The broken nose at fourteen was over a joke about the bow; Qin Xiao makes it again. Qin Yan's flaw (no stop at enough) pulls, and this time the fist comes down: the nose is broken from the other side, as promised two years before; the cost to his father is said aloud and accepted (message 50 rewrite, rule 64). Qin Xiao's own words carry the canon cause of the gate ("one in this house who's lower than me"), and his right wrist is what he rubs as he walks in. Qin Yan turns back for Qin Nan and arrives after the fight, so the canon win, blow and line stay Qin Nan's (L2).
 - **At the broken gate.** Qin Yan sees a Yellow first rank break a Yellow third rank the day after, and says so. Qin Nan answers "ten pills, my father's". Qin Yan lets it lie: S-01 holds (he never learns of the God of War Soul in Arc 1), but the question is his.
 - **The storeroom (D17; O036).** The twenty were counted by the Great Elder's men in the first build; now Qin Lu sits in, the clerk's bottle holds nineteen, and the steward's son counts aloud. "So can winters" is the Ledger Winter (S-04).
 - **The steps (D18).** Qin Yu, just warned by Elder Ying, meets the one who twisted his brother's wrist: "The Longhu Mountains don't forbid anything… I'll pick the place." Paid in Chapter 03 (D20).
@@ -143,7 +158,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - B8 the Second Elder's three and the head's twenty -> level two before first light, level three by midnight, all twenty in one night against his father's "five tonight" [D08]
 - B9 a second level the day after awakening -> Elder Ying says it aloud; Qin Yan takes Prairie Fire Saber, not Qin Nan's saber [D09]
 - B10 the soul released at the scarred post -> the figure cuts with him and the post splits, scorched; Tie San sees it and the head names it [D10]
-- B16 the father's bow joked about in the lane -> Qin Yan pins Qin Xiao and stops short; Qin Xiao goes for "one lower"; Qin Yan turns back and reaches the broken gate after the fight [D16]
+- B16 the father's bow joked about in the lane -> Qin Yan pins Qin Xiao and breaks his nose again; Qin Xiao goes for "one lower"; Qin Yan turns back and reaches the broken gate after the fight [D16]
 - B17 the Great Elder's line counting the twenty -> Qin Lu sits in at the storeroom; nineteen, counted again, twenty [D17]
 - B18 a twisted wrist and a broken sword on one brother in one morning -> Qin Yu names the Longhu: "I'll pick the place" [D18]
 ### Wires

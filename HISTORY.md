@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-03 — Chapters 01–06 corrected to his real voice and the canon style (Sara; message 50, M-37)
+
+**Asked:** "Correct all chapters".
+
+**Done:** Chapters 01–06 rewritten one at a time to rules 64–65; each notes file has a `## Voice` section; gate 43 passes for all seven chapters and `style.voice_rewrite_owed` is empty. Changed events: D16 (Qin Xiao's nose broken again), D20 (Qin Yu's nose broken, the warning at the throat), D24 (the threat to Qin Hong), D26 (the Great Elder asked how many of his own he gave up; the threat over his father's books), D30 (Changkong's palm returned). Synced: ADAPTATION_LOG, BUTTERFLY_REGISTRY, CAST, RELATIONSHIPS, SCENE_COVERAGE_002/003/006, the chapter notes, OC.md, STORY_LAWS, STATUS, M-37.
+
 ## 2026-12-03 — His real voice and the canon style; Chapter 07 rewritten (Sara; message 49, M-37)
 
 **Why:** his words: "You never show real personality of oc never ever / You just make everything peaceful, healthly and balance nonsense … You completely put aside canon style".

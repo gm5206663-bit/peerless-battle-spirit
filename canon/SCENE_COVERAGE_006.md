@@ -24,7 +24,7 @@ Chapter 06 is drafted (2026-12-03, message 45) with Qin Yan driving: every retai
 | The Fang practice ground: the white jade platform, the arena, the seats; Fang Rulong in white at the third level; Qin Nan's face changes at a gaze from the platform | retained | novel Ch.20 | read | C109 |
 | Qin Yan at home: no more bowing; the jar's two left in the jar; the choice not to name Qin Nan | altered | Chapter 06 U2 (design, message 45) | read | O049; S-09; W-FATHER-BOW |
 | The strap changes the draw; Elder Ying grades it middle grade, the name blank | altered | Chapter 06 U5 (design) | read | D29; O048; PB-12 |
-| The roster: the thirtieth kept in hand; Changkong's palm on the rib; written in | altered | Chapter 06 U6 (design) | read | D30; O050, O049 |
+| The roster: the thirtieth kept in hand; Changkong's palm on the rib, returned; written in | altered | Chapter 06 U6 (design) | read | D30; O050, O049 |
 | The Fang mark Qin Yan; he crosses to stand behind the head at dawn; Fang Li names him at the gate | altered | Chapter 06 U3, U8 (design) | read | D31, D32; O051 |
 | The same span on screen and in the manhua | altered | donghua zbnNw5pRAn8 50:15–67:15; manhua ch.25–32 | viewed | D33; C110; C111; V-034, V-035, V-037, V-038, V-039, V-044 |
 

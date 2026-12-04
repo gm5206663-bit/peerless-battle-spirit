@@ -45,6 +45,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "Eight! A Yellow eighth rank martial soul!" · foundation/MARTIAL_SOUL.md (the eighth rank at Body Tempering level five, O042)
+
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
 
 - "ring of grey stones" · manhua ch10 p33–40; V-026
@@ -96,6 +98,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Green vines of light twined round his hands as he spoke" · V-030 (manhua ch15 p2)
 - "Its mouth opened high in a cliff of red-brown rock beside a waterfall, hung with grass and vines" · V-031 (manhua ch17 p2)
 - "The print blazed blue, and a vast palm of blue light came down out of the rock" · V-031 (manhua ch18 p2)
+
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "I ate rice. A lot of rice. You should try it, young master. It might do something for the third level."
+- playful · "I'll buy two and feed one to you."
+- bold · "I'm flattered," Qin Yan said. "Every day? I haven't thought of you once."
+- bold · "Then I'll stand in front of it until he comes out."
+- loyal · "I'd rather walk him up the stream bed than have him walk into the hall with my name."
+- loyal · "Let him say it. I'll say mine louder."
+- ruthless · push=Qin Hong pins him with the Iron Spear through the shoulder on a guess, meaning to kill · "Point a spear at me again, and I'll bury you next to them."
+- ruthless · push=same · "Don't leave out the spear."
+- adaptive · "He had been under it for twenty breaths, and it was taking less of him with every one."
 
 ## Design notes (why each new thing happens)
 

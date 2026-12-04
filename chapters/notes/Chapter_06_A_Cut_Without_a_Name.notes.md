@@ -52,6 +52,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "Changkong had straightened up, his face purple." · reaction
+
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
 
 - "The runner caught his breath, his face red." · reaction
@@ -95,6 +97,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform" · V-039 (manhua ch31 p20)
 - "Banners hung from poles round the arena, and pink blossom trees stood among them" · V-044 (donghua zbnNw5pRAn8 63:45–64:45)
 
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "Mine's whole too," Qin Yan said pleasantly. "Yours, I'm not sure. You should have it looked at."
+- playful · "Afterwards they'll call me what I tell them."
+- bold · "Write me in, steward."
+- bold · "Come to the arena, head Fang, and count the lights yourself."
+- loyal · "No more bowing. Not to Qin Lu, not to anyone in that quarter. If they want something from this house, they can come and ask me."
+- loyal · "He walked across the practice ground."
+- ruthless · push=Changkong strikes his broken rib with everything past the third level, to keep him off the list · "Then he hit Changkong."
+- ruthless · push=same · "Because if you draw me, young master, I won't stop at three steps."
+- adaptive · "The strap had made it. Without the left hand to steady a scabbard at his hip, the draw had nowhere to start but from above."
+
 ## Design notes (why each new thing happens)
 
 - **Whose chapter (message 39, M-31, STORY_LAWS L1, L10).** The span is Qin Nan's quiet climb before the selection: the eighth rank, the fifth level, saber intent. Each of those stays his, whole and short (U4, U7). Qin Yan drives everything around them. He wants one thing the whole way: the Xuanling place, the one door out of the Great Elder's reach for his house (OC outer want, C012). People act on him (his father wants to bow again; Qin Lu keeps him off the roster; Changkong tests the rib; the Fang mark him). He chooses (no more bowing; the jar stays shut; the strap makes the cut; he takes the palm; he crosses the practice ground). His deeds change things: the pavilion book has his skill in it, the roster has his name, and at dawn the family head is not alone for the first time.
@@ -121,7 +137,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - Wounds: Qin Yan's shoulder closed to new skin (day 17) and the rib knit, struck by Changkong on day 18 and holding, still aching; Qin Hong's right arm burned
 ### Butterflies shown
 - B29 the strap on the left arm and PB-12 (the draw must change before it lands on those who know it) -> the cut comes from above, down first, rising last; Elder Ying grades it middle grade and leaves the name blank [D29]
-- B30 the refusal in the hall and the Great Elder's real power over the family -> Qin Lu keeps the thirtieth place in hand; Qin Yan takes Changkong's palm on the rib and is written in [D30]
+- B30 the refusal in the hall and the Great Elder's real power over the family -> Qin Lu keeps the thirtieth place in hand; Qin Yan takes Changkong's palm on the rib, returns it, and is written in [D30]
 - B31 the Yellow eighth rank martial soul and the hide sold to the Fang pill house -> Fang Li knows his name and means him not to leave the arena; at the gate he names him [D31]
 - B32 the refusal in the hall and the head's "I won't forget it" -> at dawn Qin Yan crosses the practice ground and stands behind the family head before Qin Nan comes; his father nods to Qin Lu instead of bowing [D32]
 ### Wires

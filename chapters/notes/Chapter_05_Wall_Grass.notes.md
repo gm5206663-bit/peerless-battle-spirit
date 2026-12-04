@@ -51,6 +51,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "The steward's face went red." · reaction
+
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source.
 
 - "A man in black stood in the middle of the yard beside rows of jade bottles." · novel ch.12 text (Tie San in black; the pills set out in jade bottles)
@@ -80,6 +82,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "His black hair was tied back, streaked with grey, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9)
 - "Behind it stood a screen of white stone carved with clouds, and a great round seal of gold hung above it" · V-032 (manhua ch20 p3); V-042 (donghua zbnNw5pRAn8 40:15–46:45)
 - "Over the white he wore a dark open over-robe with a high collar" · V-033 (manhua ch20 p4)
+
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "Today you live across from it? Your house moves fast."
+- playful · "And you kicked the doors in. I wanted to do that. You stole it."
+- bold · "My martial soul isn't yours to call out, Great Elder," he said. "I'm not your son's tiger."
+- bold · "Great Elder, you shouted the loudest. How many of yours did you give up?"
+- bold · "Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
+- loyal · "He paid for them out of his own fifteen."
+- loyal · "I won't be the reason this hall throws out its family head."
+- ruthless · push=Qin Lu's threat against his father's accounts, carried into the hall by the Great Elder · "And if anyone opens my father's books to get at me, I'll come to his house and open him."
+- adaptive · "This was more, far more, and it was not aimed at him. He found he could breathe under it."
 
 ## Design notes (why each new thing happens)
 

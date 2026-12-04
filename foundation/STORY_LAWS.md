@@ -43,7 +43,7 @@ This table grows with each arc map (`ARC_01.md`). The `chapters/` card names the
 Source: SL3 LAW oo; his message 6: "Completely not watcher not even once".
 
 In every chapter Qin Yan:
-- speaks in his own voice (playful, bold, ruthless when pushed, adaptive, extremely loyal);
+- speaks in his own voice (playful, bold, ruthless when pushed, adaptive, extremely loyal), on the page and never pacified into peace or balance (rule 64, M-37; gate 43);
 - does physical things;
 - wants something small and immediate as well as the large things;
 - is treated by the cast as a fact of life. They call him by name, give him errands, argue with him and tease him.

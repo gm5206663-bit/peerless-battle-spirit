@@ -21,7 +21,7 @@ Chapter 03 is drafted (2026-12-03, message 37) and rebuilt with Qin Yan driving 
 | The black iron saber and five days of rations | retained | novel Ch.7 | read | C095 |
 | Prairie Fire at entry on the practice ground before the main line; at the north gate Qin Nan says "Alone"; both names in the guard's book | altered | Chapter 03 U2, U6 (design, rebuilt message 39) | read | D14; PB-15 |
 | Qin Yan's own Longhu journey: Lin Bai's arithmetic, three demon wolves past the second ridge, two pills in the jar | altered | Chapter 03 U6, U8, U11 (design, message 39) | read | D19; O025; C077 |
-| The brothers cross Qin Yan in a stream bed the day before the pool and go on unhurt | altered | Chapter 03 U9 (design, message 39) | read | D20; PB-15 |
+| The brothers cross Qin Yan in a stream bed the day before the pool; Qin Yu's nose is broken for his arrow and they go on | altered | Chapter 03 U9 (design, message 39) | read | D20; PB-15 |
 | The north gate on day 11: the guard's book and Qin Hong | altered | Chapter 03 U11 (design, message 39) | read | D21; PB-15 |
 | Two double-hours to the range; three li in half a double-hour; the waterfall and the lake | retained | novel Ch.7 | read | C095; the rock below the falls from manhua ch.8 (V-026) |
 | Two days cutting water; "not enough"; the God of War Soul comes out by itself; the flash; three double-hours; the cut stays open three or four breaths | retained | novel Ch.7 | read | C095 |

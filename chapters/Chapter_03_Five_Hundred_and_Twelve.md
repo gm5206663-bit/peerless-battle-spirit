@@ -18,7 +18,7 @@ The faces of all three elders changed at once. Qin Tiebao was so shocked that he
 
 "Since the Great Elder doesn't agree, then make it five hundred," Qin Tian said. "I have already stepped back once. Shouldn't you step back too?"
 
-What kind of step back was that? From a thousand down to five hundred?
+What kind of step back was that? From a thousand down to five hundred? Five hundred pills for a Yellow first rank martial soul!
 
 "I will never agree to this!" Qin Tiebao roared. "Even my own son gets only ten pills a month! Qin Yan has a Yellow seventh rank martial soul, and you gave him twenty in a single day on your own word. I swallowed that. Now you want to give your waste son five hundred? That's wishful thinking!"
 
@@ -48,7 +48,13 @@ Main-line youths came to the edge of the ground to watch the new first genius an
 
 "Half-Cut Yan," one of them said loudly on the third morning. "Still half."
 
-Qin Yan set his feet and began again. He did not look round.
+"Seven yellow lights, and he can't hold three sweeps!"
+
+"A steward's son is a steward's son."
+
+Qin Yan set his feet and pointed his practice saber at the loudest one without turning round. "Come and stand in front of it, then, and count the half for me. Up close."
+
+Nobody came. He began again.
 
 Qin Shi came every morning after the forge, sat on the edge of the ground with his hands between his knees and said almost nothing. Qin Wan came with a brush behind her ear and kept count on a scrap of paper, the way she had kept the Tally for seven years.
 
@@ -70,7 +76,9 @@ At dusk his father came home from the ledger room with a tired face.
 
 "Five hundred," Qin Yan said slowly. "For Qin Nan."
 
-Five hundred pills for a Yellow first rank martial soul. A father did not do that out of love alone, and Qin Tian did not do foolish things. Qin Yan thought of a youth who had reached the first level of Body Tempering in one night with a Yellow first rank martial soul. He said nothing more.
+Five hundred pills for a Yellow first rank martial soul. A father did not do that out of love alone, and Qin Tian did not do foolish things. Qin Yan thought of a youth who had reached the first level of Body Tempering in one night with a Yellow first rank martial soul.
+
+Then he laughed out loud. "Good. The Great Elder shouted. And the young master is hiding something. Thirty-eight is going to be worth the wait."
 
 ## The Great Elder's Door
 
@@ -92,9 +100,17 @@ Qin Shou said nothing. He looked at his son.
 
 "Then I already remember." Qin Yan gave him a crooked grin. "The head fed me twenty. You sat in the storeroom and watched your clerk lose one. Thank the Great Elder for me. Three years ago my father bowed to you in this yard, and you gave him nothing for it. The Shou house doesn't bow twice."
 
-Qin Lu's smile did not change at all.
+What a tongue! Qin Shou's face went white.
 
-"The meeting will remember too, young man," he said. "So will the accounts. Your father knows how easily accounts come up short." He nodded to Qin Shou and left, and his two men went after him.
+Qin Lu's smile did not change at all. A steward's whelp who had held a good soul for four days, and already he thought he could bite? Let the meeting teach him.
+
+"The meeting will remember too, young man," he said. "So will the accounts. Your father knows how easily accounts come up short."
+
+Qin Yan stepped between him and his father.
+
+"Steward Qin. If my father's accounts come up short by one copper," he said pleasantly, "I'll know whose clerk counted them. And I'll come and count you."
+
+Qin Lu's eyes narrowed for an instant. He nodded to Qin Shou and left, and his two men went after him.
 
 Qin Shou stood in the yard for a long time after the gate had closed.
 
@@ -129,6 +145,8 @@ Dull, drum-like bursts sounded deep inside him, one after another.
 The fourth level of Body Tempering.
 
 It settled at once, firm and whole. His father had stopped short of this wall for seventeen years. His son had gone through it five days after his awakening.
+
+The fourth level, five days after his awakening! If the Great Elder heard of it, what face would he make?
 
 Outside the door he found a pot of rice and a jug of water that his mother had left there in the night. He ate all of it, cold, sitting on the step, with the empty jar beside him.
 
@@ -165,6 +183,10 @@ Qin Yan, tall and broad in the shoulder, his black hair tied up high with a plai
 "It rolled," he said to no one.
 
 Prairie Fire Saber had reached entry.
+
+Four sweeps! The main line had bet on three before the meeting, and he had done four with days to spare.
+
+"Pay up!" Qin Yan shouted at the edge of the ground. "Whoever bet against me, pay my cousin double. She bet wrong too, but she's family."
 
 Qin Wan wrote something on her scrap and put it away without showing him. Qin Shi stood up and clapped once, slowly, and the sound went across the whole ground.
 
@@ -232,6 +254,8 @@ On the near slopes he could tell every herb by its smell. Here the air smelled o
 
 On the second day he found what he had come for.
 
+"Good," Qin Yan said, and grinned. "Dinner, and a hide for the Fang pill house."
+
 Three demon wolves came out of the trees at dusk, spread out the way wolves did, one ahead and two wide. Two were third-tier. The one in front was larger, with a ridge of stiff fur along its back, and when it lowered its head he felt its pressure: fourth tier.
 
 He had fought one demon wolf in his life. It had come at him alone, at fifteen, and he had had his arm up before he saw it jump. Three was different. Three thought together.
@@ -258,6 +282,8 @@ The sixth went through the wolf's neck. Both edges of the wound were scorched bl
 
 The wolf went down and did not get up. Behind him the seven yellow lights went out, and the figure with them.
 
+Six sweeps, at the fourth level, against a fourth-tier beast! If the main-line youths had seen it, who would dare say Half-Cut Yan again?
+
 He sat down where he was. His breath came in rags. Six sweeps with the soul out had cost him more than a whole morning of Prairie Fire. His arm was torn from wrist to elbow.
 
 On the practice ground the chain had held at four. With a wolf on his arm it had held at six, and it had not broken; his strength had run out first. Prairie Fire Saber had reached small success.
@@ -282,7 +308,7 @@ Two figures came round the bend with packs on their backs: Qin Yu, and Qin Xiao 
 
 "I told you I'd pick the place," Qin Yu said. "Here it is."
 
-Qin Xiao stood a step behind his brother. He rubbed his right wrist. He looked at the blood on Qin Yan's sleeve, and then at the pelts, and his face changed.
+Qin Xiao stood a step behind his brother, his nose still swollen crooked from the lane. He looked at the blood on Qin Yan's sleeve, and then at the pelts, and his face changed.
 
 Four yellow lights rose behind Qin Yu, and inside them a long bow floated up, giving off a freezing cold. He seized it and drew it to a full moon. With a twang, an arrow of ice shot from the bow straight at Qin Yan's chest.
 
@@ -294,21 +320,29 @@ He walked forward. Qin Yu drew again, and his hand was not steady.
 
 "That's impossible. Five days…"
 
-"I didn't come for you," Qin Yan said. "I came for wolves. Go wherever you're going."
+"Five days," Qin Yan agreed cheerfully. "While you were drawing a map."
 
-Qin Yu's face twisted. For a moment he held the bow drawn. Then Qin Xiao caught his sleeve and pulled. "The pool. Brother, the pool first. After it we'll both be stronger."
+Qin Yu loosed the second arrow. It was a hand's width wide. Before the third could form, Qin Yan was inside the bow's reach. He turned the flat of Old Notch and smashed it across Qin Yu's face.
 
-Qin Yu let the arrow fade. "Another day, steward's whelp. In the family, in front of everyone."
+There was a crack. Qin Yu went down on the stones with both hands over his nose, and the bow soul broke apart into cold mist.
 
-They went past him up the stream bed, wide of him, and did not look back.
+Qin Xiao did not move at all.
 
-Qin Yan stood with the saber in his hand and watched their backs. The same pull was in his arm again. Qin Xiao had joked about his father in front of the lane. Qin Yu had just tried to put an arrow through his chest. Nobody was here to see.
+Qin Yan put his foot on Qin Yu's chest and the edge of the saber against his throat.
 
-He picked up the pelts instead.
+"That's an arrow at my chest," he said. "Out here, nobody would ask where you went. You picked the place. You said so yourself."
 
-If he went after them now, it would not end with a nose.
+Qin Yu's eyes were wide above his bloody hands.
 
-What he wanted was twelve pills in a jar, a place in the Xuanling Sect, and his father's head up in the lanes. None of that was up the stream bed. He turned south, toward the near slopes and the city.
+"Big brother!" Qin Xiao's voice cracked. "The pool, we only came for the pool… Qin Yan, he's a fool, our father is a steward of the council…"
+
+Qin Yan looked at him for a breath. Then he laughed.
+
+"Now you match," he said to Qin Yu. "The two crooked noses of the Qin family. Go and show your father." He took his foot off the man's chest. "Next time you draw on me, I take the arm that draws. Then the throat. Run to your pool."
+
+They went up the stream bed, Qin Xiao half dragging his brother, and neither of them looked back.
+
+Qin Yan wiped Old Notch on his trouser leg. Killing them here would have been easy. But what he wanted was twelve pills in a jar, a place in the Xuanling Sect, and his father's head up in the lanes, and two dead main-line sons in his own stream bed would cost his father all three. Two broken noses cost his father nothing. He turned south, toward the near slopes and the city.
 
 ## The Spirit Pool
 
@@ -374,14 +408,18 @@ The guard turned back a page in his book and ran his finger down it. "Qin Yan, o
 
 Qin Hong turned his head. "You saw my sons?"
 
-"Yesterday, below the second ridge," Qin Yan said. "Going up a stream bed. Qin Yu drew on me. Then they went on."
+"Yesterday, below the second ridge," Qin Yan said. "Going up a stream bed. Qin Yu drew on me. I broke his nose for it. Then they went on."
 
-Qin Hong looked at the bound arm, and the dried blood on the sleeve, and the pelts. He said nothing. He was still looking when Qin Yan went in through the gate.
+Qin Hong's face went dark. "You…"
+
+"He put an arrow at my chest, steward," Qin Yan said. "I gave him back a nose. Ask him which of us was cheaper."
+
+Qin Hong looked at the bound arm, and the dried blood on the sleeve, and the pelts. He was still looking when Qin Yan went in through the gate.
 
 Lin Bai took the large hide to the Fang pill house himself and came back with two Body Tempering Pills in a twist of paper and twelve silver for the others. He looked at the arm and said nothing at all, which from Lin Bai was a great deal.
 
 At home, Qin Yan went into the ledger room while his father was out and found the loose floorboard. He put the two pills into the empty herb jar and set it back under the floor.
 
-"Ten to go," he told it.
+"Ten to go," he told it, and grinned. "And a wolf paid for two. Next time I'll find a meaner wolf."
 
 His mother found the arm at supper. Then the shouting started, and he let her shout, because he had earned it.

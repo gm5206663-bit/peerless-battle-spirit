@@ -37,6 +37,12 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "Qin Yan cracked his knuckles." · foundation/OC.md (his hands, saber calluses)
+- "Seven yellow lights!" · foundation/MARTIAL_SOUL.md (seven yellow lights at the awakening, O009)
+- "Seven yellow lights, so what?" · foundation/MARTIAL_SOUL.md (O009)
+- "The bald youth's face went red to the ears." · reaction
+- "Changkong's face went from white to purple." · reaction
+
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source: `novel ch.N` with the novel's words, `manhua chN pM` (a page in `canon/MANHUA_COVERAGE_CH1-5.md`), a `V-###` row, a design file (`foundation/<FILE>.md §`), or `reaction` (a face or eyes changing colour with feeling). `visual_desk.py` TRACE fails any sentence with a colour or size word that no line here covers, and any line whose words are not in the chapter.
 
 - "tall hall of several storeys, red and gold, with a dark green tiled roof" · manhua ch1 p2 (multi-tier red-and-gold hall, dark green tiled roof, Qin Manor)
@@ -143,6 +149,20 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "At the edge of the square stood two tall black pillars carved with runes, and on the day of the ceremony the runes glowed blue" · V-040 (donghua zbnNw5pRAn8 3:00–6:45)
 - "Pink blossom hung over the back wall" · V-041 (donghua zbnNw5pRAn8 12:45–20:30)
 - "His black hair was tied back, with a streak of white at one temple, and dark cloth was wound round both his forearms" · V-028 (manhua ch19 p9; ch27 p14)
+
+## Voice
+
+His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
+
+- playful · "Five," he said quietly. "He'll want that written over his door."
+- playful · "Three masters in one morning. Your tongue must be tired. Rest it."
+- playful · "Count them again if you like, young master. Slowly. It'll feel like more."
+- bold · "Thirty-seven to nothing, young master!"
+- bold · "Or better, I'll take it back myself, and tell Qin Lu to his face that the Shou house doesn't sell."
+- loyal · "For thirty-seven fights he never once stayed away from me,"
+- loyal · "Let the Great Elder's line mark me. I'll mark them back."
+- ruthless · no push · nobody tries to hurt him or his own in this chapter; Qin Lu's bow is answered by sending the pills back
+- adaptive · "By his third breath he was standing straight under it"
 
 ## Footer
 ### State

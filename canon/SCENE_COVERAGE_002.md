@@ -18,7 +18,7 @@ Chapter 02 is drafted (rebuilt with Qin Yan driving, message 39, M-31; Qin Nan's
 | The jar of tea found and drunk | altered | Chapter 02 U5 (design) | read | D07; O025; Xiao Qin carries it in with the tray (PB-02) |
 | The gate smashed; Qin Xiao's demand for the pills | retained | novel Ch.3–4 | read | C030; staged as the novel (Qin Xiao alone; the donghua trio is a contest, C046) |
 | Qin Xiao's reason names the steward's son | altered | Chapter 02 U5 (design) | read | D06; PB-05; one line, the fight unchanged |
-| The lane: Qin Xiao jokes about the bow, is pinned and let go, and goes for "one lower"; Qin Yan turns back and reaches the broken gate after the fight | altered | Chapter 02 U4, U6 (design, message 39) | read | D16; PB-05 |
+| The lane: Qin Xiao jokes about the bow, is pinned and has his nose broken again, and goes for "one lower"; Qin Yan turns back and reaches the broken gate after the fight | altered | Chapter 02 U4, U6 (design, message 39) | read | D16; PB-05 |
 | The storeroom: Qin Lu sits in; nineteen, counted again, twenty | altered | Chapter 02 U6 (design, message 39) | read | D17; O036 |
 | Qin Yu on the pavilion steps names the Longhu: "I'll pick the place" | altered | Chapter 02 U8 (design, message 39) | read | D18; PB-05 |
 | Collapsing Fist; the sword knocked away; "who is the waste"; Qin Xiao flees | retained | novel Ch.4 | read | C030, C047 |
