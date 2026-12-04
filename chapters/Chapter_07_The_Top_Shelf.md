@@ -20,7 +20,7 @@ Xiao Qingxue let her eyes pass over the crowd once, without much interest.
 
 One of them met her gaze and did not look away.
 
-"Hm?" She looked again, a little more carefully. A young man in black among the Qin, sixteen or seventeen, at the fifth level of Body Tempering. He had felt her look, which was strange enough, and he had borne it, which was stranger. He bit down on something, held still, and then his eyes moved off her and went over Bai Heng beside her, measuring.
+"Hm?" She looked again, a little more carefully. A young man in black among the Qin, sixteen or seventeen, at the fifth level of Body Tempering. He had felt her look, which was strange enough, and he had borne it, which was stranger. He held still under it, and then his eyes moved off her and went over Bai Heng beside her, measuring.
 
 A fifth level of Body Tempering, measuring an elder of the Xuanling Sect?
 
@@ -86,7 +86,7 @@ There was only one reason to bring that jar to a contest where life and death we
 
 The corner of Qin Yan's mouth curled up.
 
-So the Fang wanted him dead that badly. They had even emptied their pill house for him. He ought to feel honoured.
+So the Fang wanted him dead that badly. He thought it through quickly. If he called it out now, before the bout, it would be a Qin disciple's word against the Fang, in front of an elder who had eaten at Fang Li's table every night. The bag would go into some steward's pocket, and he would be the boy who slandered the Fang. But once the powder had been thrown in the arena, in front of the Xuanling elders, it would be proof that nobody could explain away.
 
 He leaned back a little, without turning round, and spoke just loud enough for the man behind him.
 
@@ -112,7 +112,7 @@ Qin Nan's eyes went to him and away. "Fang Dahai. The Fang's oldest disciple. A 
 
 "What?"
 
-"I drew him." Qin Yan stretched his legs out and grinned. "He's brought me a gift in his sleeve. It would be rude not to accept it."
+"I drew him." Qin Yan stretched his legs out and grinned. "He's brought cold-bone root in his sleeve. If I say so now, it's my word against the Fang's. If he throws it in the arena, the whole of Linshui sees it."
 
 Qin Nan looked at him properly then. Qin Yan was still grinning, but his eyes were not.
 
@@ -216,7 +216,7 @@ Fang Rulong walked past them on his way off the arena. Qin Yan did not get up.
 
 Fang Rulong stopped and looked down at him. "And?"
 
-"I'm good with numbers. I'll remember the count."
+"He conceded on four, and you struck on five. If you meet me in the arena, I'll count for you the same way."
 
 For a moment Fang Rulong only stared. Then he laughed out loud. "A steward's son, counting with me? Then count carefully, so you know how many breaths you have left." He walked on.
 
@@ -242,7 +242,7 @@ The stewards were bowing behind the Great Elder now, all of them in a row. Qin L
 
 Qin Yan looked up at them from the stone and almost laughed. A Qin disciple lay crippled at his knees, and his elders were praising the man who had done it. What a family. What a fine, loyal family.
 
-At the far end of the row Qin Shou did not bow. He came down the steps.
+At the far end of the row Qin Shou did not bow. For three winters he had bowed to Qin Lu in every lane of the compound. He would not bow over a Qin boy with his chest broken. He came down the steps.
 
 The whole arena watched him come. A steward with ink on his fingers, in his grey robe, walking out alone in front of the Great Elder, the Fang and two elders of the Xuanling Sect. Qin Lu's smile froze on his face. Qin Shou knelt down on Qin Li's other side and did not look up at the platform once.
 
@@ -278,7 +278,7 @@ Qin Nan stood up. He bowed to the platform, deeply. "Elder Bai Heng, I have no t
 
 The whole arena breathed again. The Fang disciples were red-faced and laughing. The once-great genius of Linshui, the young master of the Qin, bowing to them! The Qin elders looked at Qin Nan with warm approval.
 
-Qin Yan did not. He had fought Qin Nan thirty-seven times on the practice ground. He had seen him bow before a cut. This bow had been very deep, and his eyes had not bowed with it.
+Qin Yan did not. He had fought Qin Nan thirty-seven times on the practice ground, and he knew that bow. Against an elder at the peak of the Innate realm, a bow was the only thing that kept the Qin family alive, and Qin Nan had paid it for all of them. It did not mean he had forgiven anything.
 
 "Lift," his father said.
 
@@ -314,7 +314,7 @@ Fang Dahai came in fast for a big man. His left fist drove at Qin Yan's ribs, at
 
 "Shut up!"
 
-The fourth level against the fifth. Qin Yan was faster and stronger, and he could have finished it in three moves. Instead he kept upwind and kept his face turned a little away, and every time Fang Dahai's sleeve twitched, Qin Yan's eyes went to it and laughed at it.
+The fourth level against the fifth. Qin Yan was faster and stronger, and he could have finished it in three moves. But if he won in three moves, the bag would go back to the Fang seats unopened, and nobody would believe a Qin who said what was in it. So he kept upwind and kept his face turned a little away, and every time Fang Dahai's sleeve twitched, Qin Yan's eyes went to it and laughed at it.
 
 Fang Dahai's face went dark red. Being toyed with like this in front of the whole of Linshui!
 
@@ -424,7 +424,9 @@ How bold! How ruthless!
 
 Only then did the eight yellow lights go out behind him, and the figure with them. His legs shook once. He did not let them fold.
 
-Qin Yan bent, slit the dead man's left sleeve open from cuff to elbow with the saber point, and lifted out what was in it: a small cloth bag tied at the neck, grey dust on its outside. He caught it on the flat of the blade and held it up, high, toward the white jade platform, so that the whole arena could see it.
+Qin Yan knew what he had just done. He had killed the Fang's oldest disciple in front of an elder who sat at Fang Li's table, and Bai Heng would remember it at the second test. But if he had let Fang Dahai walk off conceding, the Fang would have tried again with something worse. Now the proof had to be shown, before anyone could call the kill murder.
+
+He bent, slit the dead man's left sleeve open from cuff to elbow with the saber point, and lifted out what was in it: a small cloth bag tied at the neck, grey dust on its outside. He caught it on the flat of the blade and held it up, high, toward the white jade platform, so that the whole arena could see it.
 
 "Cold-bone root," he said. His voice carried to the last row. "Ground fine. Bone-setters use it a pinch at a time to numb a limb. A spoonful in the face stops the breath. Your family's pill house sells it, family head Fang. Anyone in the south market can tell you the price."
 
@@ -454,23 +456,23 @@ Bai Heng's eyes narrowed. So Fang Li's whisper at the gate had not been gossip a
 
 "Next," he said.
 
-On the platform Xiao Qingxue was looking at Qin Yan. She had not looked at him before. Now she looked at the grey dust on the stone, and at the grey sweat drying on the left side of his neck, and at the sixth level he had not had when he walked out. Something moved in her beautiful eyes, and nobody saw it.
+On the platform Xiao Qingxue was looking at Qin Yan. She had not looked at him before. Now she looked at the grey dust on the stone, and at the grey sweat drying on the left side of his neck, and at the sixth level he had not had when he walked out. He had known about the poison before the bout. He had let it be thrown, broken through under it, and turned it into proof in front of the sect. He had worked that out alone, at sixteen. She marked his name.
 
 Qin Yan walked back to the Qin seats with his left hand still shaking. The Qin disciples parted for him, and this time nobody was laughing at the steward's son. Qin Nan moved over without being asked.
 
 "Sixth level," Qin Nan said very low.
 
-"Just now. The Fang paid for it." Qin Yan dropped onto the bench. "Very generous family."
+"Just now. The poison pushed me through it." Qin Yan dropped onto the bench. "The Fang meant it to kill me. It broke my wall instead."
 
 "You killed him."
 
 "He threw first." Qin Yan wiped his saber on his torn hem. "And he was aiming at my heart, so I thought it only polite to aim back."
 
-Qin Nan looked at him for a long moment. Something in his eyes eased, very slightly. Then he looked back at the Fang seats, and his eyes were as cold as they had been all morning.
+Qin Nan looked at him for a long moment. He had killed Qin Xiao and Qin Yu for the same reason, and he had not expected anyone in the Qin family to understand it. Then he looked back at the Fang seats, and his eyes were as cold as they had been all morning.
 
 "Thirty-eight is still owed."
 
-"After the selection." Qin Yan grinned at him. "Don't die before then. I'd hate to win by default."
+"After the selection." Qin Yan grinned at him. "Don't die before then. I want to win it from you, not from your grave."
 
 Behind them, on the bench, Qin Li had turned his head to watch. His eyes were red. At the end of the Qin seats Qin Shou stood with his hands folded again, and when Qin Yan looked at him, his father nodded once.
 
@@ -550,7 +552,7 @@ He took the youth's right arm, the same arm Qin Li had lost, and broke it across
 
 The crack went right round the arena. The thin youth screamed and curled up on the steps.
 
-"There. You're alive. That's more than Qin Li's breath was worth to Fang Rulong." Qin Yan straightened up and looked across at the Fang seats, at Fang Rulong, and his voice carried. "Take the arm back to your young master. Tell them there are two of us."
+"There. You're alive, because you threw nothing. You lost the arm because your young master made the rule." Qin Yan straightened up and looked across at the Fang seats, at Fang Rulong, and his voice carried. "Take the arm back to your young master. Tell them there are two of us."
 
 The youth crawled away down the steps, sobbing.
 

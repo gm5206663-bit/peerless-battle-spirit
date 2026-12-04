@@ -36,7 +36,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U4 · fact=C113 · "said Fang Rulong, and struck."
 - U4 · fact=C113 · "First, life and death are not counted in this contest."
 - U4 · fact=C113 · "A little Qin family is an ant to me."
-- U4 · fact=O053 · "At the far end of the row Qin Shou did not bow. He came down the steps."
+- U4 · fact=O053 · "At the far end of the row Qin Shou did not bow."
 - U4 · fact=O053 · "You conceded as Qin. You're still Qin."
 - U4 · fact=C114 · "For the trouble I've caused young master Fang Rulong, I apologise."
 - U4 · fact=O042 · "A hairline in a wall that had been whole that morning."
@@ -183,11 +183,11 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - bold · "That's why I didn't let him concede."
 - bold · "Will you bow before you hit my rib, or after?"
 - loyal · "And the Fang owe you an arm. I'll collect it for you."
-- loyal · "I'm good with numbers. I'll remember the count."
+- loyal · "And the Fang owe you an arm. I'll collect it for you."
 - ruthless · push=Fang Dahai threw cold-bone root on a false concession and drove a knife at his heart · "One flick, across the throat."
 - ruthless · push=Fang Rulong crippled Qin Li after he conceded; the Fang disciple concedes on the same rule · "He took the youth's right arm, the same arm Qin Li had lost, and broke it across his knee."
 - adaptive · "He took one from the bottom and opened it."
-- adaptive · "Instead he kept upwind and kept his face turned a little away"
+- adaptive · "So he kept upwind and kept his face turned a little away"
 
 ## Design notes (why each new thing happens)
 
@@ -203,6 +203,19 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - **What Qin Yan does not get.** No soul shown, no saber intent, no name for the cut, no word from the Xuanling elders, no knowledge of Fang Rulong's hidden sixth rank or Qin Nan's eighth. The Fang still mean him dead.
 - **Length.** About 7,300 words, over the 6,000 of WRITING §1: six novel chapters (ch.21–26) carried whole, with the canon narrator's crowd and enemy lines added in the message 49 rewrite. Not padded; the next cut, if he wants one, is in the Qin Nan panels' speeches.
 - **Looks.** Xiao Qingxue's dress and Bai Heng's robe are the novel's (ch.21). Qin Li, Fang Yu, Fang Huo, the purple hand and the water-light are the manhua's (V-045). The gong is the donghua's (V-046). The manhua's fire fist at the dare and the donghua's melee are not followed.
+
+## Engine
+
+Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
+
+- The White Jade Platform · cause: "Elder, he will not trouble the second test." · stakes: "Two elders of the Xuanling Sect! In little Linshui City, when had anyone ever seen such people?" · answer: "He had felt her look, which was strange enough, and he had borne it, which was stranger." · inference: "A fifth level of Body Tempering, measuring an elder of the Xuanling Sect?" · account: "Whoever draws thirty is out at once."
+- Forty-Four · cause: "There was only one reason to bring that jar to a contest where life and death were not counted." · stakes: "It would numb the chest, until the breath stopped." · answer: "If he throws it in the arena, the whole of Linshui sees it." · inference: "But once the powder had been thrown in the arena, in front of the Xuanling elders, it would be proof that nobody could explain away." · account: "He had seen the Fang disciple's face."
+- One Against Sixty · cause: "Give me the chance, and I'll repay you a hundredfold." · stakes: "Qin Hai had a Yellow fourth rank martial soul and stood at the second level of Body Tempering." · answer: "I concede!" · inference: "Luck in the Longhu! That made sense." · account: "That's what makes it fair."
+- Five Breaths · cause: "With me, trash has no right to concede," · stakes: "If Qin Nan angered this man now, the whole Qin family would be buried with him!" · answer: "He would not bow over a Qin boy with his chest broken." · inference: "Against an elder at the peak of the Innate realm, a bow was the only thing that kept the Qin family alive" · account: "And the Fang owe you an arm. I'll collect it for you."
+- Bout Seventeen · cause: "But if he won in three moves, the bag would go back to the Fang seats unopened" · stakes: "Death was one breath away." · answer: "That's why I didn't let him concede." · inference: "Now the proof had to be shown, before anyone could call the kill murder." · account: "The Fang meant it to kill me. It broke my wall instead."
+- Kill Without Mercy · cause: "Hit me once and I hit back twice." · stakes: "Defy it and you die today, and your whole Qin family will be buried with you." · answer: "From now on you sit here and watch, and you don't say another word." · inference: "The other man's cultivation fell short, that's all." · account: "Inside him the God of War Soul held him upright, and he did not let his face show any of it."
+- Two of Us · cause: "Trash has no right to concede." · stakes: "Four Fang geniuses had drawn Qin Nan, one after another" · answer: "You lost the arm because your young master made the rule." · inference: "The cut across Qin Yu's back." · account: "Tell them there are two of us."
+- Five Names · cause: "Brother Yan, go easy on me." · stakes: "The second test would weigh it in front of everyone soon enough" · answer: "Qin Dalong took it with a rueful laugh." · inference: "Four of five were Qin!" · account: "The sixth level sat in him whole."
 
 ## Footer
 ### State
