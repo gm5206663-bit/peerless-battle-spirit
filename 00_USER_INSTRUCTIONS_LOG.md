@@ -987,3 +987,12 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** the message 67–68 rebuild broke corrections he had already made (his earlier messages and M-01 to M-47). Every line changed in messages 67–68 is audited against the whole correction record, and every breach is repaired at the root.
 
 **Done:** M-48, rule 73, gate 47. The message 67–68 rebuild diffed line by line against the message 66 text; his voice lines that rule 71 had replaced with explanation were put back in all eight chapters, beside the reasons; three "three winters" lines that contradicted OC_HISTORY (one bow, in the Shou yard) corrected; see HISTORY (message 69).
+
+
+## Message 70 (2026-12-04)
+
+> Next chapter
+
+**Read as:** the message 69 repair is complete (Chapters 01–08 audited against every correction, gate 47 in place), so write Chapter 10 on everything: canon first (novel ch.34 on, manhua and donghua for looks), butterflies before canon (rule 70), recomputed outcomes (M-43), the canon engine (rule 71) added to his own voice, never in place of it (rule 73), every scene titled, a natural canon opening.
+
+**Done:** see HISTORY (message 70).

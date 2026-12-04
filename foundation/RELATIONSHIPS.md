@@ -2,7 +2,9 @@
 
 **Owns: every relationship that matters on the page: who, to whom, its state now, how it can change, and its source.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**Chapter 10 moves.** Bai Heng: loses one Innate Pill to Qin Yan in the grove (O065); presses his aura on him for eight days and then the whole of it in anger; bows and takes back "demon art" ("Junior brother Qin Yan's martial soul is no demon art", O067). Xiao Qingxue: allows the pressure bet for her own doubt; "if anyone in the sect says those words about your martial soul, send him to me". Qin Nan: "Your rib." "Whole enough." "Thirty-eight, then."; "If the lots put us there" (O069).
 
 **Chapter 09 moves (rebuilt message 66).** Qin Li: his arm paid for before the arena ("Today I took his. The account is even."; "Your arm has been paid for."); his left fist on his heart; "Learn the saber with your left hand." Fang Rulong: right arm opened, cultivation crippled by his own hand, exiled. Bai Heng: fawns on both Qin from his own reckoning; Qin Yan "wrote Elder Bai down in his heart". Xiao Qingxue: asks him which was true, staking her word ("Both … Both were true on their own day"); she will watch him. Qin Nan: the thirty-eighth bout declared before the arena, "Good. I'll wait for you in the sect."; Qin Nan respects him for the tea (D03, D07); Qin Yan keeps the young master's secret for life. Qin Shou: the storeroom keys for the Ledger Winter, named by the head; "In the sect, don't bow to any man who doesn't deserve it." Lin Su: the salve and the thirty pills; "Don't make an enemy you can't answer yet." Qin Tian: thirty pills to the second Qin in the sect (O064).
 

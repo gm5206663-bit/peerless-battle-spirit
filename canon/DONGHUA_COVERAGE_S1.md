@@ -96,3 +96,11 @@
 - 95:20–96:00 grassland; Xiao Qingxue meditating: "You haven't learned martial arts yet" (novel ch.34).
 - Used in Chapter 09: Xiao Qin's farewell at the departure (C127). The clash, the Fang head's pleading and the antidote are not followed.
 
+
+## 97:00–115:00 (message 70; frames one per 15 s; C131)
+
+- 97:00: Qin Nan on the grass with the scroll, inside a golden circle of light.
+- 97:15–99:00: night camp under a tree by a fire; Xiao Qingxue; Bai Heng (dark hair, moustache in this medium); "to gain a basic understanding"; "Damn it".
+- 99:30–100:45: "Senior Brother Baiheng"; "reach Xuanling Sect"; "Junior Brother Qin is still too young"; "Senior Brother Bai is truly generous"; "today senior sister witnesses".
+- 101:00–104:30: moonlit night; the golden soul; at sunset by a great stone gate: "that poor kid has nothing to his name"; "means integrating hundreds of footwork techniques"; "He really succeeded"; "can actually help you comprehend martial techniques"; "just give me 50 and we're even"; "I can't offend him". Chapter 10.
+- 104:45–115:00: the sect (four major sects of Luohe; inner disciples past Martial King; halls; private fights forbidden); the plaza; "Beauty Xiao, why are you not with young master Ouyang"; Mo Li (purple hair, pink-purple energy); a white-haired disciple; the martial-skill hall and its old keeper. Chapter 11.

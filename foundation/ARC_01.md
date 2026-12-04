@@ -4,7 +4,9 @@
 
 **Message 39 (M-31, rule 59):** Arc 1 is Qin Yan's rise; every chapter below is planned from his line first (want, against, choice, deed) and his panels carry at least 60% of it. Qin Nan's canon beats are fitted in as short panels or reach Qin Yan as news. Chapters 02 and 03 were rebuilt this way; Chapter 04 is planned this way (his own line: the jar, ten to go; **his growth (message 40, O037, O038): the first rise of his martial soul, Yellow eighth rank, in the span of Chapters 04–05 when his body's next wall and a fight at the edge come together, seen by the family when it comes out; Wood-Cleaving Saber with the draw cut toward his own middle-grade saber martial skill, landing in a real fight, Elder Ying's promise and the pavilion's grading due (PB-12); **everything else of his changes too (message 41, O039–O041): people in the family notice the face his mother saw after level four, and read it as pills or a secret elixir; at the rise his soul's figure is his changed face; a gift steps up where a fight calls for it (saber sense reaching an edge it does not know), each with its cause on the page; **every real fight grows him inside it and after it (message 42, O042): the first rise comes in a fight at the edge**; Qin Hong's suspicion when the brothers are missed, D21; the family meeting and his share, D12, D17).
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**Chapter 10 (message 70 sync).** Ch10 "A Hundred Steps" carried novel ch.34–36 (the road, the two bets, the born martial fanatic, eight steps, the tournament named) with manhua ch.45–48 (C130): D46–D50. Arc 1 now stands at the sect gate; novel ch.37 (the sect, Mo Li) opens Chapter 11.
 
 **Chapters 08–09 (message 61 sync).** Ch08 "True Self" carried novel ch.27–30: the second test, the rout with a new cause, Qin Yan admitted by Xiao Qingxue (D37–D39). Ch09 "Turning the Tide" carried novel ch.31–33: the verdict (both Qin taken), the sentence, the council hall, the doubt and the wall (D40–D45). Arc 1's canon span (C004 → C013) is now on the page to Qin Nan leaving Linshui; the arc closes on the road and the sect gate (novel ch.34 on).
 

@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
 
 ## Position
 
@@ -10,6 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_10_A_Hundred_Steps.md — draft (message 70, "Next chapter"; built on `foundation/CANON_ENGINE.md` from the first draft, gate 46 green): seven titled scenes, Qin Yan home in all seven; novel ch.34–36 whole; manhua ch.45–48 looks; the grove bet (D46), the pressure bet (D47), a hundred steps under the whole aura and Drifting Step at perfection (D48), level seven (D49), the tournament as the place of bout thirty-eight (D50); donghua 97:00–104:30 (C131)
 - Chapter_09_Turning_the_Tide.md — draft (message 61, "Next chapter"; rebuilt message 66 on `foundation/CANON_ENGINE.md`, gate 46 green): seven titled scenes, Qin Yan home in all seven, with Qin Nan's canon beats through his eyes; novel ch.31–33 whole; manhua ch.42–44 and donghua 84:00–97:00 looks; the lights and the verdict, Qin Yan and Qin Nan both taken (D40, rebuilt message 62), the sentence (D41), Qin Li's arm (D42), the keys (D43), the doubt (D44), the wall (D45)
 - Chapter_08_True_Self.md — draft (message 58, "Next chapter"): seven titled scenes, Qin Yan home in six; novel ch.27–30 whole except ch.29's slaughter request; manhua ch.38–41 looks; the second test to the God of War Soul's release; Qin Yan's True Self Martial Spirit judged by grade, type and leaning (O057)
 - Chapter_07_The_Top_Shelf.md — draft (message 48, "Okay next chapter"): eight titled scenes, Qin Yan home in five; novel ch.21–26 whole with the manhua ch.33–38 and donghua 67:00–83:15 looks: the lots, Qin Hai crushed, Qin Li crippled and carried off by Qin Yan and his father (D35), Qin Nan's bow and kills, Bai Heng's palm and Xiao Qingxue, the thunder cut; bout seventeen: cold-bone root on a false concession, the sixth level at the edge of death, his own cut lands, he kills Fang Dahai on the Fang's own rule and shows the bag (D34); he breaks a conceding Fang disciple's arm for Qin Li's and stands in the five (D36). Rewritten in message 49 in the canon style with his real voice. Unaccepted until his word.
@@ -22,12 +23,13 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Current state
 
-- Location: the Qin family and the wall of Linshui City; the road out of Linshui
-- Time: afternoon of day 19 (the God of War Soul's lights, the verdict and the sentence; the council hall; the pavilion) to the morning of day 20 (the wall)
-- Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul, released and read before the whole city; taken by the Xuanling assessment with Qin Yan, outer disciple)
-- Qin Yan realm: 6 (since day 19, bout seventeen); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), used on Fang Rulong with the Scarlet Flame Saber in his hand; Drifting Step under a hammer
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released a second time on day 19 against Fang Rulong's golden hammer: the pressure, the Scarlet Flame Saber in his hand, the empty-handed figure moving with him, two strokes on one line; Xuanling outer disciple, named first in the verdict beside Qin Nan
-- Wounds: Qin Yan's rib aching (salve in Lin Su's bundle); Fang Rulong's right arm opened wrist to elbow and his cultivation crippled by his own hand; the Fang, Qin Tiebao's line, Changkong and Qin Lu crippled and exiled; Qin Li's right arm crippled
+- Location: the road north from Linshui to the Xuanling Sect: the plain, the grove, the ridge; Tianfeng Mountain in sight at dawn
+- Time: day 21 (a day out of Linshui; the gift and the grove bet) to the evening of day 28 (eight steps; a hundred steps) and the dawn of day 29
+- Qin Nan realm: 5 (since day 18; Hundred Mystic Eight Steps at its highest state on day 28; fifty Innate Pills from Bai Heng, a hundred more to Xiao Qingxue's bottle)
+- Qin Yan realm: 7 (since the night of day 28, on the Innate Pill and ten Body Tempering Pills; twenty pills left); Drifting Step at perfection (low grade); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048)
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released under a peak Innate aura on day 25 with clean edges; Bai Heng has taken back "demon art" before Xiao Qingxue
+- Wounds: Qin Yan's rib whole enough (stopped flaring on day 24); bruised knees and back from eight days of falls
+- message 70 answered ("Next chapter"): Chapter 10 "A Hundred Steps" drafted from novel ch.34–36 with manhua ch.45–48 (D46–D50; O065–O069; C128–C130)
 - message 69 answered ("You start forget many things we corrected"): M-48; rule 73; gate 47 (`voice_check.py` KEEP, `canon/kept_lines.json`); Chapters 01–08 diffed against `c86fcf9`, his dropped voice lines restored beside the engine reasons, the bow lines put back to OC_HISTORY (one bow, the Shou yard)
 - message 68 answered ("Continue"): Chapters 04, 05, 06, 07 and 08 rebuilt on the canon engine, in order; all of Chapters 01–09 green under gate 46 (`engine_done` 1–8, `engine_from` 9); the four design files open with Engine cards (CANON_ENGINE §4)
 - message 67 answered ("Serious mistake Sara, you should Frist correct others chapter's"): M-47; rule 72; Chapters 01, 02 and 03 rebuilt on the canon engine (gate 46 green); Chapters 04–08 next, in order

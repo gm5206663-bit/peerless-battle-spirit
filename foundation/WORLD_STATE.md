@@ -2,7 +2,9 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**After Chapter 10 (dawn of day 29).** On the road at the foot of Tianfeng Mountain: Xiao Qingxue, Bai Heng, Qin Nan (Body Tempering five, Hundred Mystic Eight Steps at its highest state, fifty Innate Pills) and Qin Yan (Body Tempering seven, Drifting Step at perfection, twenty pills). The Myriad Phenomena Tournament ahead (C128).
 
 **After Chapter 09 (day 20).** Linshui City: the Fang family destroyed and exiled; the Qin the city's only power. The Qin family: the Great Elder's line gone, its seats bare; Qin Shou keeps the storeroom; Qin Tian and Tie San hold the house. The Xuanling Sect takes two Qin: Qin Yan and Qin Nan, outer disciples, the same grade, no first between them. On the road: Xiao Qingxue, Bai Heng, Qin Nan, Qin Yan.
 

@@ -2,7 +2,9 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**Chapter 10 (message 70).** D46 the grove bet; D47 the pressure bet; D48 the hundred steps; D49 level seven; D50 the place of bout thirty-eight (rows below).
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -74,6 +76,11 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The keys | Ch09 / D43 | bend | open | Ch09 | Qin Shou keeps the Qin storeroom; the Shou house is the head's now in the open; W-FATHER-BOW answered in a bow to the head |
 | Both | Ch09 / D44 | current | open | Ch09 | Xiao Qingxue has heard from Qin Yan himself that the soul rose a rank under a spear at the drained pool; she suspects both youths of hiding more; Qin Yan holds S-09 alone and has told Qin Nan he will keep the thunderbolt story |
 | In the sect | Ch09 / D45 | current | open | Ch09 | bout thirty-eight is owed in the Xuanling Sect; Qin Yan carries Lin Su's bundle and a promise to test Qin Li's left hand |
+| The grove bet | Ch10 / D46 | bend | open | Ch10 | Qin Yan's thirty pills on Qin Nan against one Bai Heng Innate Pill, reasoned from their own words; won; Bai Heng's grudge now has a second loss in it |
+| Pressure, chosen | Ch10 / D47 | storm | open | Ch10 | Qin Yan takes Qin Nan's "to give myself pressure" as a bet of his own under a peak Innate aura; Xiao Qingxue allows it for her own doubt |
+| A hundred steps | Ch10 / D48 | storm | open | Ch10 | Drifting Step at perfection under the whole aura of an Innate peak; Bai Heng bows and takes back "demon art"; Xiao Qingxue: "send him to me"; what perfection grows into (O038) is open |
+| Level seven | Ch10 / D49 | bend | open | Ch10 | Qin Yan enters the sect at Body Tempering seven, two levels above Qin Nan, with twenty pills; the sect's new disciples run from four to ten (C129) |
+| The place of thirty-eight | Ch10 / D50 | current | open | Ch10 | bout thirty-eight named for the Myriad Phenomena Tournament; Qin Nan: "If the lots put us there" |
 
 ## §C · Absorbed
 

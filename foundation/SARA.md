@@ -551,3 +551,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** M-48; rule 73; gate 47. Every chapter from 01 to 08 diffed against the message 66 text; his voice put back beside the reasons; the invented "every lane" bow corrected.
 - **Owed to him:** the design-file bodies; his reading.
 
+### 2026-12-04 (Chapter 10)
+
+- **Read:** his message 70, "Next chapter". The novel, the manhua and the donghua for ch.34–36, all three, before a word was written.
+- **Done:** Chapter 10 "A Hundred Steps" (D46–D50): two bets of his own beside Qin Nan's, eight days under an Innate peak's aura, Drifting Step at perfection, "demon art" taken back, level seven; his voice kept beside every reason (rule 73).
+- **Owed to him:** his reading.

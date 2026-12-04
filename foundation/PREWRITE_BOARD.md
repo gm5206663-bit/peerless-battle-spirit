@@ -2,7 +2,9 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**After Chapter 10.** W-TALLY-38 alive: the Myriad Phenomena Tournament named as its place (D50); W-SEVEN-RAYS and W-EIGHTH alive. Next canon: ch.37 the sect and its rules, ch.38 Mo Li.
 
 Learned from the Soul Land manifest: a chapter goes wrong when its writer starts from the last chapter instead of from the whole board. The board is short on purpose; everything on it points to the file that owns it.
 

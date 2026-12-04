@@ -2,7 +2,9 @@
 
 **Owns: every secret in play, who knows it, who suspects it, who does not know, how it can be discovered, and the probes that catch a leak.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**Chapter 10 (days 21–29).** Known to Xiao Qingxue, Bai Heng and Qin Nan: the grove bet (O065), the hundred steps and Bai Heng's retraction (O067). Known to Qin Yan, Xiao Qingxue and Bai Heng: Qin Nan's soul helps him comprehend martial skills (C128). Known to Qin Yan alone: level seven (O068). The Talent stays unnamed and unknown (O005); S-09 kept.
 
 **Chapters 08–09 (day 19–20).** Public now: Qin Yan's Yellow eighth rank martial soul, released twice before the arena, judged by Xiao Qingxue (O057); Qin Nan's God of War Soul read as a Yellow eighth rank martial soul before the whole city (S-01 public in its grade; the thunderbolt and the secret art as the cover story, believed by the hall). Xiao Qingxue suspects both youths of hiding more (O062). S-09: Qin Yan KNOWN (the God of War Soul stood behind the cut across Qin Yu's back); he keeps it for life and has told Qin Nan only "I'd tell it the same way". Qin Hong, who suspected Qin Yan, is crippled and exiled with the Great Elder's line.
 

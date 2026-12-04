@@ -2,7 +2,9 @@
 
 **Owns: the OC's one-screen status panel (station, soul, realm, body, techniques, wounds, resources, knowledge), refreshed every sync from the last chapter footer and `foundation/OC.md`. It never holds a fact that its home file doesn't.**
 
-<!-- SYNC: Chapter 09 -->
+<!-- SYNC: Chapter 10 -->
+
+**After Chapter 10.** Qin Yan: Body Tempering level seven (night of day 28); Drifting Step at perfection; True Self Martial Spirit, Yellow eighth rank, pressed eight days by a peak Innate aura with clean edges; twenty pills; at the foot of Tianfeng Mountain at dawn of day 29.
 
 **After Chapter 09.** Qin Yan: Body Tempering level six; True Self Martial Spirit, Yellow eighth rank; Xuanling outer disciple (named first in the verdict, O058); on the road out of Linshui on day 20 with Qin Nan; rib aching (Lin Su's salve). Debts paid: Qin Li's arm. Owed: bout thirty-eight, in the sect.
 

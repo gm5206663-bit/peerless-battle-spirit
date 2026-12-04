@@ -125,3 +125,6 @@
 | Chapter_09_Turning_the_Tide.md | The tie in his black hair had come loose again | V-017 | met |
 | Chapter_09_Turning_the_Tide.md | the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands | V-018 | met |
 | Chapter_09_Turning_the_Tide.md | sat on the stone seat at the top of the red carpet | V-022 | met |
+| Chapter_10_A_Hundred_Steps.md | The red ribbon in his high ponytail snapped out behind him | V-007 | met |
+| Chapter_10_A_Hundred_Steps.md | The plain cloth tie in his black hair had come loose, and strands hung in his eyes | V-017 | met |
+| Chapter_10_A_Hundred_Steps.md | The figure moved with him step for step, the Scarlet Flame Saber in its grip, its face his face | V-018 | met |

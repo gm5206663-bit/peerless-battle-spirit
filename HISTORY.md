@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — Chapter 10 "A Hundred Steps" (Sara; message 70)
+
+- **Read:** his message 70, "Next chapter". Novel ch.34–38 in full (fun8.us; C128, C129); manhua ch.45–48 as contact sheets (C130; `canon/MANHUA_COVERAGE_CH45-48.md`); donghua zbnNw5pRAn8 97:00–115:00 as frames (C131). All images deleted after reading.
+- **Butterflies first (rule 70, M-43):** Qin Yan already has footwork at great success, so Xiao Qingxue's gift to Qin Nan is reasoned aloud; Bai Heng's grudge now holds the demon-art defeat; Qin Nan's "to give myself pressure" meets a boy whose body has always answered pressure.
+- **Done:** Chapter 10, seven titled scenes, about 5888 words, opening on the plain with Bai Heng's canon line. D46 the grove bet (thirty pills against one Innate Pill, reasoned from their own words; won). D47 the pressure bet under Bai Heng's aura. D48 eight days, one step to eighty-eight, then a hundred under the whole aura; Drifting Step at perfection (low grade still); Bai Heng bows and takes back "demon art". D49 level seven on the Innate Pill. D50 the Myriad Phenomena Tournament named as the place of bout thirty-eight. Rows O065–O069 and C128–C131; ADAPTATION_LOG D46–D50; registry, sync documents and the three Engine cards brought to day 29.
+- **Voice (rule 73):** his lines stand beside the reasons: "Elder Bai is a man of his word", "One step. Ninety-nine to go.", "Twice now.", "We'll see which hundred is worth more."
+- **Owed:** his reading; the Drive mirrors listed in STATUS; the design-file bodies.
+
 ## 2026-12-04 — The rebuild audited against every earlier correction (Sara; message 69, M-48)
 
 - **Read:** his message 69, "You start forget many things we corrected": the message 67–68 rebuild broke corrections he had already made.
