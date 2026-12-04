@@ -298,7 +298,7 @@ The hall was emptier than anyone could remember. The Great Elder's seats were ba
 
 Qin Nan had his answer ready. A thunderbolt had struck him on the night of the ceremony, he told them. When he woke he had a secret art in his head that hid a soul's grade. He had used it, and kept quiet, because the Fang had been watching the Qin for a long time.
 
-"Hide a soul's grade?" Xiao Qin's eyes went round.
+"Hide a soul's grade?" One of the disciples at the side tables stared.
 
 "So that's how it was!"
 
