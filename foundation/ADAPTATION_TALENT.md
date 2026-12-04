@@ -75,7 +75,7 @@ The house words "evolve" and "upgrade" never appear in a chapter (rule 53).
 | World | Canglan Continent, Luohe Kingdom, Linshui City, the Qin family | CANON | C002, C004 |
 | Where the story leaves canon | the Linshui ceremony, after Qin Nan's reading | USER | O016 |
 | What he started with | the Talent; the Qin branch line; no special bloodline; his voice; his name; his family | USER | O007–O010, O014, O017 |
-| Now (after Chapter 10, day 29) | Body Tempering level seven (since the night of day 28); True Self Martial Spirit, Yellow eighth rank (since day 13); Drifting Step and Wood-Cleaving Saber at perfection, Prairie Fire Saber at small success, his own middle-grade saber skill (O048); his face remade at level four (O041); twenty pills; at the gate of the Xuanling Sect | USER + WORKING | O043, O048, O067, O068 |
+| Now (after Chapter 10, day 29) | Body Tempering level seven (since the night of day 28); True Self Martial Spirit, Yellow eighth rank (since day 13); Drifting Step and Wood-Cleaving Saber at perfection, Prairie Fire Saber at small success, his own middle-grade saber skill (O048); his face remade at level four (O041); twenty pills; at the gate of the Xuanling Sect; his speed at least canon Qin Nan's at every step, faster wherever pills are in his hands (O034) | USER + WORKING | O034, O043, O048, O067, O068 |
 
 ## 2. This world, and what the Talent does in it
 
