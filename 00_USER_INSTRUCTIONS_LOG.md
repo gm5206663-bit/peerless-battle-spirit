@@ -996,3 +996,17 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** the message 69 repair is complete (Chapters 01–08 audited against every correction, gate 47 in place), so write Chapter 10 on everything: canon first (novel ch.34 on, manhua and donghua for looks), butterflies before canon (rule 70), recomputed outcomes (M-43), the canon engine (rule 71) added to his own voice, never in place of it (rule 73), every scene titled, a natural canon opening.
 
 **Done:** see HISTORY (message 70).
+
+## Message 71 (2026-12-04)
+
+> The chapter notes files and the logs aren't on Drive yet; the Drive copies are out of date.
+>
+> The full rewrite of the four design files under their new summaries.
+>
+> Summaries for the natural-talents file and the master design.
+>
+> Do
+
+**Read as:** three owed items, all now: (1) every stale chapter notes file and every log, plus the other files owed, to Drive, replacing the old copies; (2) MARTIAL_SOUL, ADAPTATION_TALENT, TECHNIQUES and RELATIONSHIPS rewritten in full under their Engine cards, current through Chapter 10, with nothing from an earlier correction lost (rule 73); (3) Engine cards (the summaries) for NATURAL_TALENTS and QIN_YAN_MASTER_DESIGN.
+
+**Done:** see HISTORY (message 71).

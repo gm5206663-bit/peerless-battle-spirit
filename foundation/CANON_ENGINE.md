@@ -98,7 +98,7 @@ His words stand (message 6): **playful, bold, ruthless when angered and pushed, 
 
 ## 4 · Designs in the engine
 
-Every design this project makes — the soul, the Talent, a technique, a relationship, an event — is written the way the canon writes the God of War Soul: **what it is; its rules; its numbers; what it costs; what triggers it; how it grows (and at what rate); how it combines with his other gifts (synergy); how the world reads it.** Clean headings, one place for each fact, no scattered guards. **Done message 68:** each design file (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `TECHNIQUES.md`, `RELATIONSHIPS.md`) opens with a `## E · Engine card` in exactly this order, as the one authoritative summary; the older sections below are its sources.
+Every design this project makes — the soul, the Talent, a technique, a relationship, an event — is written the way the canon writes the God of War Soul: **what it is; its rules; its numbers; what it costs; what triggers it; how it grows (and at what rate); how it combines with his other gifts (synergy); how the world reads it.** Clean headings, one place for each fact, no scattered guards. **Done message 68:** each design file (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `TECHNIQUES.md`, `RELATIONSHIPS.md`) opens with a `## E · Engine card` in exactly this order, as the one authoritative summary; the older sections below are its sources. **Done message 71:** the four files rewritten in full under their cards, current through Chapter 10, every earlier correction kept (rule 73); `NATURAL_TALENTS.md` and `QIN_YAN_MASTER_DESIGN.md` given cards in the same order. Each card is the summary; the sections below it are its detail, with their section numbers kept because other files cite them.
 
 ---
 

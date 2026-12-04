@@ -78,3 +78,4 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 3. Owed and not blocking: the Drive read (P-008); manhua ch.6 pages 1–27. Chapter 07 reads novel ch.21 on, manhua ch.33 on and the donghua from 67:15 on before drafting (gate 42).
 
 - Drive (message 70): Chapter 10 `1J3IqjORamlab7soMnG7EFFb0EwgkbjR9` (chapters), its notes `1II0nPqfJneQHgd2YIDlyzHGk-O3O9NNz` (notes). Still owed to Drive: notes for Ch01–04, 06, 08; the logs, RULES, CANON.md, kept_lines, facts.json, the tools and STYLE_CANON.
+- Message 71: `MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `TECHNIQUES.md`, `RELATIONSHIPS.md` rewritten in full under their Engine cards (state after Chapter 10); Engine cards added to `NATURAL_TALENTS.md` and `QIN_YAN_MASTER_DESIGN.md`. Drive mirror refresh follows (IDs below).

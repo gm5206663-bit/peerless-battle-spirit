@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — The design files rewritten under their cards; the Drive brought up to date (Sara; message 71)
+
+- **Read:** his message 71: the chapter notes and the logs were not on Drive and the Drive copies were stale; the four design files to be rewritten in full under their new summaries; summaries for the natural-talents file and the master design.
+- **Done:** `MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `TECHNIQUES.md` and `RELATIONSHIPS.md` rewritten in full, each led by its Engine card and current through Chapter 10 (day 29); section numbers kept because other files cite them. Engine cards added to `NATURAL_TALENTS.md` (now synced to Chapter 10) and `QIN_YAN_MASTER_DESIGN.md` (2.1, 2.2, Part 5, 6.1–6.3, 7.1–7.3 and Part 8 brought to level seven, twenty pills, Drifting Step at perfection).
+- **Checked against the chapters (every claim re-read in the text):** Ch01 "Count them again if you like, young master. Slowly. It'll feel like more." (the old "Count slower" was never on the page); Ch01 "A stone on an altar doesn't settle my account with you!" and Ch02 "I'm not letting a rock settle it." (the shared-past table had merged them); the Second Elder's house-law warning was to the branch rows; Lin Su's tea line; Ch06 "When it lands on someone who has watched it start, I'll give it a name."; Ch09 the head's thirty pills, carried in Lin Su's bundle; Ch10 step counts 1, 10, 22, 40, 30 (the fifth day "harder than the arena", not "doubled"), 70, 88, 100.
+- **Reconciled:** his own skill's name. The master design said Reckoning Saber would be spoken at the pavilion's grading; Ch06 left it blank until it lands on a man who has watched it start. The chapter is the record: the name stays Sara's design, spoken on that day. The blood levels are eight to ten everywhere (level seven was "all of it again", as `MARTIAL_SOUL.md` §5.5 records). Old Notch's line no longer says the saber in his hand is still to come (A5, from day one).
+- **Owed:** his reading; the cold read; the claims list (Ch01 pill rate, Tie San, three pills; Ch03 prices; Ch05 saber-sense timing; Ch07 Qin Nan on Qin Xiao).
+
 ## 2026-12-04 — Chapter 10 "A Hundred Steps" (Sara; message 70)
 
 - **Read:** his message 70, "Next chapter". Novel ch.34–38 in full (fun8.us; C128, C129); manhua ch.45–48 as contact sheets (C130; `canon/MANHUA_COVERAGE_CH45-48.md`); donghua zbnNw5pRAn8 97:00–115:00 as frames (C131). All images deleted after reading.

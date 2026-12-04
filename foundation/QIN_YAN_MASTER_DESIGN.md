@@ -2,7 +2,7 @@
 
 **Owns: the one complete, readable design of Qin Yan. It covers who he is; how he looks; his martial soul (True Self Martial Spirit and the Scarlet Flame Saber); his Adaptation Talent; his seven natural gifts; his martial skills; his body and realm; what he carries; and where each of these is going. The soul's codes A1–A8 (Part 3.7) are the ones used in every chapter's `## Soul` notes; `MARTIAL_SOUL.md` §10 follows them. The older files (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `OC.md`, `TECHNIQUES.md`, `QIN_YAN_COMPLETE_DESIGN.md`) keep their detail, sources and history. Where they and this file differ, this file wins.**
 
-<!-- SYNC: Chapter 08 -->
+<!-- SYNC: Chapter 10 -->
 
 > **The author, message 55:** "Please degine martial soul and adaption telent and his others All things properly"
 >
@@ -15,6 +15,22 @@
 **Authority.** The author's words (USER) are fixed: male; sixteen, the same age as Qin Nan; a Qin branch line; the Adaptation Talent; a martial soul that is himself, armed with the Scarlet Flame Saber; Yellow seventh rank at the ceremony, awakening after Qin Nan; playful, bold, ruthless when angered and pushed, adaptive, extremely loyal, and never a watcher; everything of his grows, rises and evolves, and he grows strongest under pressure and at the edge of death. Everything else is Sara's design (WORKING) under his order to design it herself. He can overturn any of it.
 
 **How this file is built.** Every power is tied to something the canon shows a martial soul, a body or a martial skill doing (novel ch.1, 2, 6, 8, 15, 24, 158, 161, 180), so the power reads as Peerless Battle Spirit and not another book. Every rise needs its cause on the page. Nothing here has a ceiling.
+
+
+## E · Engine card: Qin Yan
+
+> Added message 71, in the order of `CANON_ENGINE.md` §4: what it is · its rules · its numbers · what it costs · what triggers it · how it grows, and at what rate · how it joins the rest of him · how the world reads it. **This card is the one authoritative summary of all of him;** Parts 1–9 are its detail, and each part's own Engine card lives in its home file (`MARTIAL_SOUL.md`, `ADAPTATION_TALENT.md`, `NATURAL_TALENTS.md`, `TECHNIQUES.md`, `RELATIONSHIPS.md`). State: after Chapter 10 (day 29).
+
+| | |
+|---|---|
+| **What he is** | Qin Yan, sixteen, male, of the Qin branch Shou house: son of the under-steward Qin Shou and the herbalist's daughter Lin Su (Part 1). Playful, bold, ruthless when angered and pushed, adaptive, extremely loyal; never a watcher (O010). He carries the Adaptation Talent (Part 4) and the True Self Martial Spirit, a martial soul that is himself armed with the Scarlet Flame Saber (Part 3), and seven natural gifts (Part 5). |
+| **His rules** | 1. Canon first, then design (rule 69): every power is tied to what the canon shows a soul, a body or a skill doing. 2. Everything of his grows, rises, changes and is joined, and new things come, each by a cause on the page (O037–O042). 3. No ceiling is written anywhere (rule 60). 4. Pressure, fighting and the edge of death are where he grows hardest (O042). 5. The Talent is never named on the page and never speaks. 6. Qin Nan keeps every canon cause of his strength; who stands ahead is decided by causes in the scene (O011). 7. Nothing from canon goes on the page if his butterflies make it false (rule 70). |
+| **His numbers (now)** | Body Tempering level seven since the night of day 28 (Qin Nan: level five). Soul Yellow eighth rank since day 13 (Yellow seventh rank at the ceremony). Drifting Step low grade at perfection; Wood-Cleaving Saber low grade at perfection; Prairie Fire Saber middle grade at small success; his own saber skill middle grade, unnamed. Twenty Body Tempering Pills. The Tally 0–37; the thirty-eighth set for the Myriad Phenomena Tournament. Full table: 7.3. |
+| **What it costs him** | Every level needs its spiritual energy, pills and time; every great change brings hunger, aches and hard sleep (4.4). The soul's cuts spend his breath (3.2). A blow to the soul is a blow to him (3.3). His loyalty and his pride make enemies: the Great Elder's line, the Fang, Bai Heng's open account. |
+| **What triggers his growth** | Cultivation and pills, always; walls of the body; fights; pressure (a soul, an aura, a spear); the edge of death; his people in danger (4.2). The deepest changes came where a wall and the edge of death met: level five and the eighth rank under Qin Hong's spear (Ch04), level six under cold-bone root (Ch07). |
+| **How he grows, and at what rate** | With his realm: every breakthrough carries all of him up, body and face and bearing included (2.2). The soul's grade rises rank by rank when he outgrows it (3.6). Skills climb the canon's mastery, and at the peak become his own and rise a grade (Part 6). Gifts grow by the same law (Part 5). The rate is set by causes, never a schedule: seven levels and a grade in his first month came from a seventh's draw, every pill fused, and four fights at the edge (7.1). |
+| **How the parts join** | The soul is himself, so all the Talent does to him it does to the soul (Part 8). The Talent fills each level; physique and bone root hold it; comprehension and the saber gifts turn fights into skill; fire affinity puts the flame on the saber; combat instinct gives owner and soul as one its moment. Prairie Fire feeds the flame's climb (A2); his own skill is cut with the saber of fire in his hand (A5). |
+| **How the world reads him** | Linshui: "the first genius of my Qin family" (the Second Elder, Ch01), then the steward's son with two readings, seven and eight, and a soul that rose (Ch08–09). The Xuanling Sect: Xiao Qingxue judged his soul and staked her word on it ("Martial Sovereign is not out of his reach"; "send him to me"); Bai Heng called it a demon art and took it back after eight days (Ch10). Nobody knows the Talent exists (O005). |
 
 ---
 
@@ -52,14 +68,14 @@ Qin Nan is his measuring stick, not his master and not his shadow. Over eight ye
 
 ## Part 2. How he looks
 
-### 2.1 Now (day 19, Body Tempering level six)
+### 2.1 Now (day 29, Body Tempering level seven)
 
 - **Build:** tall for sixteen, broad-shouldered and dense, his weight carried forward, always ready to move.
 - **Face:** strikingly handsome. He has his mother's strong cheekbones and straight brows, a small bump on his nose from a wooden saber at nine, and a quick crooked grin. Since the organ wall at level four the face is leaner and sharper and looks older than sixteen. His eyes are dark, clear and steady. When he stops joking, the whole face goes still and flat, and people who know him step back.
 - **Hair:** black, tied back high and roughly with a plain cloth tie, with strands escaping.
 - **Hands and skin:** saber calluses on the right palm and a lighter set on the left. His skin is sun-browned, with old cuts healed to thin pale lines.
 - **Dress:** a plain grey-blue cloth robe with a crossed collar, its sleeves tied back for practice, and a brown leather belt. No crown piece, no silver, no gold.
-- **Presence:** loud in a yard, cold in a fight.
+- **Presence:** loud in a yard, cold in a fight. After eight days under a peak Innate aura he stands straight under weight that puts other men on their knees (Ch10).
 
 ### 2.2 How it changes (the Talent; USER, message 41)
 
@@ -67,8 +83,8 @@ Qin Nan is his measuring stick, not his master and not his shadow. Over eight ye
 |---|---|
 | every level | the body a little denser and stronger; the skin cleaner; wounds close clean |
 | level four (the organ wall) | **already on the page:** the face leaner and sharper, the eyes clear, older than sixteen; his mother looked twice |
-| levels seven to nine (the blood) | his colour deepens and his breath lengthens; he stops tiring in long fights; old scars fade except the ones that are his story (the nose, the left forearm from the draw cut) |
-| level ten | the bearing of a grown cultivator; people of his own age stop meeting his eyes |
+| levels eight to ten (the blood) | his colour deepens and his breath lengthens; he stops tiring in long fights; old scars fade except the ones that are his story (the nose, the left forearm from the draw cut) |
+| the peak of level ten | the bearing of a grown cultivator; people of his own age stop meeting his eyes |
 | Innate realm | remade again: taller, and still his own face, but people who knew him at fifteen look twice before they know him |
 
 His martial soul has his face, so every change shows on it too.
@@ -117,10 +133,10 @@ It is part of the soul, and like every weapon soul in canon it can be **taken in
 
 ### 3.3 What every canon soul does, done by his (A3, A4, A6, A7)
 
-| Canon function | What his does | Canon | Where he is (day 19) |
+| Canon function | What his does | Canon | Where he is (day 29) |
 |---|---|---|---|
 | **Draws spiritual energy** | sits behind him as he sits, and the white mist gathers; a Yellow eighth rank's speed, all of it taken in whole by the Talent | ch.2, 6, 161 | every night |
-| **Pressure (A6)** | its pressure falls on all near when it rises; weaker men's knees want to bend | ch.8, 15 | shown Ch01, Ch07; at the Yellow tenth rank he can turn it on one man |
+| **Pressure (A6)** | its pressure falls on all near when it rises; weaker men's knees want to bend | ch.8, 15 | shown Ch01, Ch07; held clean under a peak Innate aura for eight days (Ch10); at the Yellow tenth rank he can turn it on one man |
 | **Guard (A4)** | it shields his body and mind under a pressure or a will, and when his life is in danger it **comes out by itself**, as the God of War Soul did at the palm print (ch.11) | ch.11, 25 | Ch04 (Qin Hong's momentum), Ch07 (it burst out unbidden at the edge of death); at the Yellow ninth rank its light can wrap him at will |
 | **Owner and soul as one (A3)** | for one blow man and soul are not two: the figure's whole strength goes into his cut, not beside it. For him it is closer than for anyone, but it is still the strongest blow and costs the most | ch.66 | touched once, at the edge of death (Ch04); not yet at will. At will, it becomes his soul martial skill, True Self, One Saber (Part 6) |
 | **One body with him** | a blow to the soul is a blow to him; if it is broken he is broken, worse than Qin Nan when the Red Flame Blade shattered, because it is all of him | ch.2, 429 | his greatest weakness, and an enemy who learns it will strike the figure |
@@ -240,11 +256,11 @@ Never as a glow, a voice or a word. Always as a deed and as other people's faces
 
 ## Part 5. His seven natural gifts
 
-| Gift | Where it started (sixteen) | Where it is now (day 19) | Where it goes next |
+| Gift | Where it started (sixteen) | Where it is now (day 29) | Where it goes next |
 |---|---|---|---|
-| **Physique** | strong for his age, not a wonder | carries what other boys cannot; stands when others fall | remade at the blood levels (seven to nine): long fights stop costing him |
-| **Talent for the saber** | good with the saber only, far below Qin Nan's born martial fanatic | two middle-grade saber skills and one of his own | reaches every edged weapon; never Qin Nan's every-skill gift |
-| **Comprehension** | good, below Qin Nan's | raised at the awakening and at the organ wall; turned a wound into a new draw in two days | raised again at the blood wall; then saber intent (ch.158) |
+| **Physique** | strong for his age, not a wonder | carries what other boys cannot; stood eight days under a peak Innate aura on a healing rib (Ch10) | remade at the blood levels (eight to ten): long fights stop costing him |
+| **Talent for the saber** | good with the saber only, far below Qin Nan's born martial fanatic | Wood-Cleaving Saber at perfection, Prairie Fire Saber at small success, and a middle-grade saber skill of his own (O048) | reaches every edged weapon; never Qin Nan's every-skill gift |
+| **Comprehension** | good, below Qin Nan's | raised at the awakening and at the organ wall; turned a wound into a new draw in two days; found the steps that come out of the weight (Ch10) | raised again at the blood wall; then saber intent (ch.158) |
 | **Fire affinity** | clear, not a wonder | the soul's saber flame climbs with every chain, scorches wounds and burns poison | the flame onto Old Notch's edge in his own hand; then a fire-natured martial skill of his own |
 | **Bone root** | sound | every level settles firm; a blow that should break him bruises him | a frame that takes heavier tempering each time |
 | **Saber sense** | a feel for where an edge is | reads the Scarlet Flame Saber and other men's blades; knew Qin Nan's cut by its line | the line of a blade before it moves; later any edge |
@@ -261,22 +277,24 @@ A new gift comes forth only from causes he really lived, and is recorded here be
 | Skill | Kind | Grade | Mastery | What it does |
 |---|---|---|---|---|
 | **Wood-Cleaving Saber** | saber | low grade | perfection, and joined into his own skill | heavy downward cuts that break a guard; he chains two |
-| **Drifting Step** | footwork | low grade | great success | sidesteps and turns that keep the saber arm free |
+| **Drifting Step** | footwork | low grade | **perfection since day 28** (O067) | sidesteps and turns that keep the saber arm free; a hundred steps under the whole aura of an Innate peak (Ch10) |
 | **Prairie Fire Saber** | saber | middle grade (second floor) | small success | sweep after sweep, each rolling out of the last and heavier than the one before, like fire spreading across dry grass; with the soul out the flame climbs every sweep |
-| **His own saber skill** | saber, his own making | middle grade | entry, landed in a real fight (Fang Dahai) | a draw from above that comes down and returns up the same line: the first cut takes the weapon, the return opens the arm |
+| **His own saber skill** | saber, his own making | middle grade (day 17, O048) | entry; landed on Fang Dahai (Ch07) and Fang Rulong (Ch09); unnamed on the page | a draw from above that comes down and returns up the same line: the first cut takes the weapon, the return opens the arm |
 
-### 6.2 The name of his own skill (WORKING, designed now)
+### 6.2 The name of his own skill (WORKING; reconciled with Chapter 06, message 71)
 
-His own skill will be named **Reckoning Saber**. He grew up beside his father's ledgers, and this cut comes down and goes back up the same line, the way a debt is paid back on the line where it was written. When the pavilion grades it and Elder Ying asks its name, he names it then, aloud, in front of the people who called him "Half-Cut Yan." The joke dies in public. The earlier rule that the name was "never given in advance" is withdrawn: the name is designed here and spoken on the page.
+His own skill will be named **Reckoning Saber**. He grew up beside his father's ledgers, and this cut comes down and goes back up the same line, the way a debt is paid back on the line where it was written.
+
+**When it is spoken (the chapter is the record).** At the grading on day 17 Elder Ying asked its name, and Qin Yan said, "When it lands on someone who has watched it start, I'll give it a name." The space in the pavilion book was left blank (Ch06). Two men of the family had watched it start at his hip eight times; Fang Dahai and Fang Rulong had not. So the name is spoken, aloud, the first time it lands on a man who has watched it start, and "Half-Cut Yan" dies that day in public. The thirty-eighth bout with Qin Nan is the natural place; nothing is fixed in advance. The older line here ("he names it at the pavilion's grading") is withdrawn: Ch06 overtook it.
 
 ### 6.3 Where each one goes
 
 | Skill | Next | After |
 |---|---|---|
 | Wood-Cleaving Saber | lives on inside Reckoning Saber | — |
-| Drifting Step | perfection; then the Talent makes it his own, middle grade: steps that put him on the opponent's dead side | joined with Prairie Fire, so the steps carry the sweeps |
-| Prairie Fire Saber | great success in a fight against many (the Xuanling selection or the Longhu) | at its peak, high grade in his hands, with the flame of the soul in every sweep |
-| Reckoning Saber | small success; graded by the pavilion | joined with the Saber in His Hand: the return cut made with a saber of fire |
+| Drifting Step | at perfection now: the Talent makes it his own, middle grade: steps that put him on the opponent's dead side (O038) | joined with Prairie Fire, so the steps carry the sweeps |
+| Prairie Fire Saber | great success in a fight against many (in the sect; the Myriad Phenomena Tournament) | at its peak, high grade in his hands, with the flame of the soul in every sweep |
+| Reckoning Saber | the name spoken when it lands on a man who watched it start; then small success | the return cut made with the saber of fire in his own hand, every time (already used so on Fang Rulong, Ch09) |
 | **Soul skill: True Self, One Saber** (to come) | his first martial skill built on the soul itself: Owner and Soul as One at will, the figure and he cutting one cut | high grade; canon's measure is Changkong's high-grade White Tiger Pounces (ch.15) |
 | **A fire-natured skill** (to come) | found in the Xuanling Sect or made from the soul's flame | — |
 
@@ -295,9 +313,9 @@ The grades climb as the canon names them: low → middle → high, then the high
 | 3 | sinew and bone | day 1, the head's twenty pills |
 | 4 | the organs (the wall that killed his grandfather) | day 5, his father's twelve saved pills |
 | 5 | all of it again | day 13, at the edge of death under Qin Hong's spear; the soul rose to the Yellow eighth rank |
-| **6** | **all of it again** | **day 19, bout seventeen, at the edge of death under cold-bone root; his soul burst out by itself** |
-| 7–9 | the blood | the next great wall. A Yellow eighth rank's draw, pills won at the selection or from the sect, and fights at the edge; never on a schedule |
-| 10 | all of it, the peak | before or at the Xuanling Sect |
+| 6 | all of it again | day 19, bout seventeen, at the edge of death under cold-bone root; his soul burst out by itself |
+| **7** | **all of it again** | **night of day 28, on the plain: one Innate Pill and ten Body Tempering Pills after eight days under a peak Innate aura; settled at once (Ch10, O068)** |
+| 8–10 | the blood, to the peak | the next great wall. A Yellow eighth rank's draw, the twenty pills left, the sect's pills, and fights at the edge; never on a schedule |
 | Innate realm | spiritual energy made true energy | in the sect; where his soul's next great change waits |
 
 He stops only for a cause the page shows: no pills, no time, a wound, a wall.
@@ -306,16 +324,18 @@ He stops only for a cause the page shows: no pills, no time, a wound, a wall.
 
 | Thing | What it is |
 |---|---|
-| **Old Notch** | the notched practice saber he has used for eight years; plain iron; it broke Qin Yu's nose, met Qin Hong's spear at the drained pool, and was in his hand in bout seventeen. When he can take the Scarlet Flame Saber into his hand, Old Notch hangs on his belt anyway: he does not throw away what has served him |
+| **Old Notch** | the notched practice saber he has used for eight years; plain iron; it broke Qin Yu's nose, met Qin Hong's spear at the drained pool, and was in his hand in bout seventeen. The Scarlet Flame Saber has been his to take into his hand since day one (A5), and Old Notch hangs on his belt anyway: he does not throw away what has served him |
 | Herb lore | his mother's: he knows herbs and poisons by smell. It is how he knew the cold-bone root at the lot box |
 | Ledgers | his father's: he can read a family's accounts and see where the pills went |
-| Pills and money | whatever he has won and been given; never more than the page shows |
+| Pills and money | twenty Body Tempering Pills after level seven: the head's thirty, carried in his mother's bundle, less ten; the Innate Pill won from Bai Heng spent (Ch09–10). Never more than the page shows |
 
-### 7.3 Where he stands now (day 19)
+### 7.3 Where he stands now (day 29)
 
-- **Body Tempering level six.** Qin Nan is at level five.
-- **True Self Martial Spirit, Yellow eighth rank**, seen by the whole arena, Bai Heng and Xiao Qingxue at bout seventeen.
-- One of the five for the Xuanling Sect's second test. Feared by the Fang, hated by the Great Elder's line, and cheered by the branch lines and the Qin youths.
+- **Body Tempering level seven** since the night of day 28. Qin Nan is at level five, with the Hundred Mystic Eight Steps at its highest state and fifty Innate Pills.
+- **True Self Martial Spirit, Yellow eighth rank** since day 13; judged before Linshui by Xiao Qingxue (Ch08); pressed eight days by Bai Heng, who took back "demon art" (Ch10).
+- **Drifting Step at perfection**; Prairie Fire Saber at small success; his own middle-grade saber skill, unnamed.
+- **Twenty pills**; a rib whole enough.
+- At the gate of the Xuanling Sect, the second Qin to enter it. The thirty-eighth bout with Qin Nan has a place: the Myriad Phenomena Tournament. Xiao Qingxue: "send him to me".
 
 ---
 
@@ -324,7 +344,7 @@ He stops only for a cause the page shows: no pills, no time, a wound, a wall.
 - **The soul is himself**, so all the Talent does to him it does to the soul, and every change of his body and face shows on the soul.
 - **The Talent remakes the soul**: when he outgrows its rank, its grade rises (3.6); the soul's own ability never does the Talent's work.
 - **His gifts feed the soul's powers**: fire affinity gives the flame, saber sense was widened by its eighth rank, combat instinct gives Owner and Soul as One its moment, and physique pays the cost.
-- **His skills feed the soul**: Prairie Fire feeds the scarlet flame's climb (A2); Reckoning Saber will become the cut made with the saber in his hand; True Self, One Saber is the soul and the skill made one.
+- **His skills feed the soul**: Prairie Fire feeds the scarlet flame's climb (A2); Reckoning Saber is already cut with the saber in his hand (Ch09) and grows with the flame on it; True Self, One Saber is the soul and the skill made one.
 - **Pressure feeds everything**: the hardest days make the biggest changes, in body, soul, skill and gift together.
 - **His character steers it all**: the Talent leans where his deepest want points, so what grows fastest in him is whatever lets him stand between his people and the people who would bend them.
 

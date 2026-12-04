@@ -556,3 +556,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 70, "Next chapter". The novel, the manhua and the donghua for ch.34–36, all three, before a word was written.
 - **Done:** Chapter 10 "A Hundred Steps" (D46–D50): two bets of his own beside Qin Nan's, eight days under an Innate peak's aura, Drifting Step at perfection, "demon art" taken back, level seven; his voice kept beside every reason (rule 73).
 - **Owed to him:** his reading.
+
+### 2026-12-04 (the design files, whole)
+
+- **Read:** his message 71. He is right twice: the Drive copies of the notes and logs were behind, and the design files only had cards on top of old bodies.
+- **Done:** the four design files rewritten in full under their cards, current through Chapter 10; cards for the gifts and the master design; every chapter claim in them re-read in the chapter text; the Drive mirror brought up to date.
+- **Owed to him:** his reading.
