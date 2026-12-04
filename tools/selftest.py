@@ -109,6 +109,12 @@ CLAIMS = """
 - The Frozen Post · kept · a training dawn with no canon beat behind it
 - Before the Elders · canon: the elders set the bout at noon · now: "Dawn, then,"
 - On the Roof · kept · his own night, no canon premise to carry
+
+## Engine
+
+- The Frozen Post · cause: "I came to ask for the dawn bout," · stakes: "At noon the sun sits in our eyes." · answer: "The challenger will eat him alive!" · inference: "Who in the clan had ever asked the elders for the time of a bout?" · account: "Frost Palm answered"
+- Before the Elders · cause: "Dawn favours no one." · stakes: "Noon favours the challenger, and the clan loses face if the bout looks bought." · answer: "The third elder frowned." · inference: "Dawn, then," · account: "I accept,"
+- On the Roof · cause: "Make him cut first." · stakes: "a borrowed blade" · answer: "called up a question about the challenger" · inference: "He drops the shoulder before he cuts," · account: "Make him cut first."
 """
 
 CARD = """# Chapter 01 — Test · notes
@@ -167,6 +173,7 @@ CONFIG = {
     "skills": [{"name": "Frost Palm", "probes": ["Frost Palm"], "window": 3}],
     "sentient_subjects_forbidden": ["God of War Soul"],
     "butterfly_pass_from": 1,
+    "engine_from": 1,
     "locks": [{"pattern": "everything was about to change", "reason": "banned cliff"}],
     "confession_patterns": ["nobody noticed (him|her)"],
     "style": {"words_band": [10, 5000], "figurative_markers": r"\b(like a|like an|like the|as if|as though|seemed to)\b", "figurative_per_1000_fail": 3.0, "opening_oc_free_words": 15, "look_words": ["white", "grey", "old"]},
@@ -379,6 +386,9 @@ MUTATIONS = [
     ("butterfly: no Butterfly pass section (gate 45)", "voice_check", sub(NOTES, "## Butterfly pass\n", "## Ripples\n"), "no '## Butterfly pass' section", True),
     ("butterfly: a scene with no line (gate 45)", "voice_check", sub(NOTES, "- On the Roof · kept · his own night, no canon premise to carry\n", ""), "has no butterfly line", True),
     ("butterfly: quote outside its scene (gate 45)", "voice_check", sub(NOTES, 'now: "Dawn, then,"', 'now: "Make him cut first."'), "not verbatim in that scene", True),
+    ("engine: no Engine section (gate 46)", "voice_check", sub(NOTES, "## Engine\n", "## Mechanics\n"), "no '## Engine' section", True),
+    ("engine: a step missing (gate 46)", "voice_check", sub(NOTES, ' · inference: "Dawn, then,"', ''), "has no inference quote", True),
+    ("engine: quote outside its scene (gate 46)", "voice_check", sub(NOTES, 'stakes: "Noon favours the challenger', 'stakes: "Night came down wet'), "not verbatim in that scene", True),
     ("style: no crowd stack (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", '"Is he mad?"\n\n', ""), "no crowd stack", True),
     ("revision record incomplete", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\n"), "RECORD", True),
     ("revision authorised unquoted", "check_revision", write("REVISION_2026-01-02.md", "# R\n\n**Owns: x.**\n\nChapter: Chapter_01_Test.md\nDate: 2026-01-02\nAuthorised: fix it\nBefore: abc\nReason: r\n"), "QUOTE", True),

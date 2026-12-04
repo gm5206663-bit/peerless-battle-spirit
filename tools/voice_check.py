@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE, gate 44 SOUL and gate 45 BUTTERFLY (enforced).
+"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE, gate 44 SOUL, gate 45 BUTTERFLY and gate 46 ENGINE (enforced).
 
 For each drafted chapter: words, median sentence length, dialogue share, and, once the
 OC is configured, the spectator proxy: OC sentences with active verbs vs watcher verbs.
@@ -200,6 +200,49 @@ def butterfly_gate(rep, ch, start):
             rep.bad(f"{ch.name}: BUTTERFLY scene '{title}' has no butterfly line (gate 45: what did the butterflies change here?)")
 
 
+# ENGINE  gate 46 (rule 71, M-46, foundation/CANON_ENGINE.md). From config 'engine_from' on, the
+#        notes carry '## Engine': for every titled scene one line
+#        '- <Scene> · cause: "q" · stakes: "q" · answer: "q" · inference: "q" · account: "q"'
+#        with every quote verbatim inside that scene: the stated cause (L1), the stakes through
+#        the ladder or in numbers (L2/L8), a party's answer with its reason (L3), the expectation
+#        broken or the conclusion drawn (L4), the hero's accounting or declaration (L5/L6).
+#        His words, message 66: "it's completely not canon style of writing, it's not how things work"
+ENGINE_KEYS = ("cause", "stakes", "answer", "inference", "account")
+
+
+def engine_gate(rep, ch, start):
+    if not start or ch.num < start:
+        return
+    sec = re.search(r"(?ms)^## Engine\s*\n(.*?)(?=^## |\Z)", ch.meta)
+    if not sec:
+        rep.bad(f"{ch.name}: ENGINE no '## Engine' section in the notes (gate 46, M-46: how does it work?)")
+        return
+    sc = scenes(ch.prose)
+    done = set()
+    for line in sec.group(1).splitlines():
+        line = line.strip()
+        if not line.startswith("- ") or " · cause:" not in line:
+            continue
+        title = line[2:].split(" · cause:")[0].strip()
+        if title not in sc:
+            rep.bad(f"{ch.name}: ENGINE line names no scene of the chapter: {title[:60]}")
+            continue
+        ok = True
+        for k in ENGINE_KEYS:
+            m = re.search(r"·\s*" + k + r':\s*"([^"]+)"', line)
+            if not m:
+                rep.bad(f"{ch.name}: ENGINE '{title}' has no {k} quote (L-law missing on the page?)")
+                ok = False
+            elif m.group(1) not in sc[title]:
+                rep.bad(f"{ch.name}: ENGINE '{title}' {k} quote not verbatim in that scene: {m.group(1)[:60]}")
+                ok = False
+        if ok:
+            done.add(title)
+    for title in sc:
+        if title not in done:
+            rep.bad(f"{ch.name}: ENGINE scene '{title}' has no complete engine line (gate 46)")
+
+
 def run():
     rep = C.Report("voice_check (layer 5 · voice, reported)")
     cfg = C.config()
@@ -218,6 +261,7 @@ def run():
         style_gate(rep, ch, owed)
         soul_gate(rep, ch)
         butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
+        engine_gate(rep, ch, cfg.get("engine_from"))
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")
     return rep

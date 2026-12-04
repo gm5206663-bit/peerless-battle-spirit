@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-04 — The canon engine; Chapter 09 rebuilt on it (Sara; message 66, M-46)
+
+- **Read:** his message 66: everything I created myself is not written the canon's way, in fights, dialogue, relationships, events and all else.
+- **Found:** novel ch.14, 18, 24, 25 set beside Chapter 09. The canon states every cause, explains stakes through rank, makes every party answer with its reason, states the expectation and why it broke, and opens the hero's head to count gains and plans. My originals ran on subtext, gesture, riddles and quip endings.
+- **Built:** `foundation/CANON_ENGINE.md` (nine laws, seven templates, a before/after table); STYLE_CANON §9 corrected; rule 71; gate 46 (`voice_check.py` ENGINE) with three selftest mutations (124, 0 problems); `engine_from` 9.
+- **Rebuilt:** Chapter 09, every original beat on the templates; O058–O063 rewritten, O064 (the thirty pills) added; KNOWLEDGE S-04; notes with `## Engine`.
+- **Owed:** Chapters 01–08 on the engine, from Chapter 01 forward; then the design files on CANON_ENGINE §4.
+
 ## 2026-12-04 — Workshop cleaned; backups archived (Sara; message 64)
 
 **Asked:** "Clean up, delete all back up from your workshop if they are in drive and GitHub,if you are not in drive and GitHub then upload there and delete them".

@@ -24,7 +24,7 @@ Qin Nan only laughed. "Heh."
 
 Qin Nan stood under the figure and looked across at the Fang side, and at the men who had crossed to it.
 
-He had known of Fang Rulong's Yellow sixth rank for days. Fang Xue had told him, deep in the Longhu Mountains. He had held his soul back through all of it. He had wanted to see how many would betray.
+He had known of Fang Rulong's Yellow sixth rank martial soul for days. Fang Xue had told him, deep in the Longhu Mountains. He had held his soul back through all of it. He had wanted to see how many would betray.
 
 Now he had seen. Every elder of the Great Elder's line. Every one of their stewards, and half the stewards besides. It chilled him.
 
@@ -44,15 +44,21 @@ On the Fang side, Fang Li's face had gone pale. Qin Tiebao's had gone paler. Cha
 
 On the Qin side, Qin Tian and Tie San stood as if they were dreaming.
 
-And the Qin youths looked at one another, and then, all of them at once, they looked at Qin Yan.
+And the Qin youths looked at one another, and then, all of them at once, they looked at Qin Yan. Not two incense sticks ago it was Qin Yan who had stood up under Elder Bai's pressure, with a Yellow eighth rank martial soul at his back. If anyone on the Qin side understood what was happening now, it would be him.
 
-Qin Yan did not look back at them. He was looking at the figure. His hand was still on Old Notch's hilt, and in his saber sense the blade at Qin Nan's hip had woken all the way. It was the blade he had felt beside the drained pool. It was the line across Qin Yu's back.
+Qin Yan was looking at the figure. His hand was still on Old Notch's hilt, and in his saber sense the blade at Qin Nan's hip had woken all the way. He knew that blade. He had felt it beside the drained pool in the Longhu Mountains. He had seen its line across Qin Yu's back.
 
 So that was what had stood behind that cut.
 
-He said nothing about it. He would never say anything about it, to anyone. He only let out a breath through his nose.
+In one breath he understood why the young master had hidden it. A Yellow first rank waste was a man nobody watched. The Fang had watched the Qin for years; a son of the family head with a Yellow sixth rank martial soul would have had a knife in his back before the selection ever came. And he understood one more thing. A soul like this was the young master's life. A man who spoke of another man's life to anyone was no better than the elders who had crossed the stone today.
 
-"Fang Rulong," he said. "You were counting. Don't stop at six."
+So he decided it there. What he had felt today, nobody would ever hear from him.
+
+Then he grinned, and raised his voice so the whole arena could hear it.
+
+"Young master Fang Rulong! This morning you counted five breaths over Qin Li's arm. This afternoon you counted my lights and asked the arena whether it was seven or eight. You like counting so much. Why stop now? Keep counting. You're at six."
+
+The Qin youths burst out laughing. The words were Fang Rulong's own, and every one of them had heard him say them.
 
 "I refuse!" Fang Rulong shouted. His eyes were red. "It's a trick! He used some trick! It's a demon art, the same as—"
 
@@ -96,9 +102,11 @@ On the platform, Xiao Qingxue stood up.
 
 Eight yellow lights.
 
-Qin Yan looked at them, and counted them again, slowly, to be sure. Eight. The same as his.
+Qin Yan counted them again, slowly, to be sure. Eight. The same as his.
 
-Thirty-seven times, that boy had put him on the ground. And every time, Qin Yan had stood up thinking the gap was a little smaller.
+Thirty-seven times, that boy had put him on the ground. Every time, Qin Yan had stood up believing the gap was a little smaller. Now he could weigh it for the first time. The same grade of martial soul. Body Tempering level six against level five. Man and saber as one at great success against his saber sense and a saber skill of his own making. On paper, for the first time in his life, he stood level with Qin Nan.
+
+The thirty-eighth bout could be won.
 
 The crooked grin started at one corner of his mouth and kept going.
 
@@ -116,11 +124,13 @@ Xiao Qingxue did not answer him at once. She turned her head and looked at Bai H
 
 The whole arena listened.
 
-"The grade of the martial soul decides it. Two Yellow eighth rank martial souls stand above a Yellow sixth rank. As an elder of the outer sect, I declare that this Xuanling assessment takes Qin Yan and Qin Nan. Outer disciples!"
+"The grade of the martial soul decides it. Two Yellow eighth rank martial souls stand above a Yellow sixth rank martial soul. As an elder of the outer sect, I declare that this Xuanling assessment takes Qin Yan and Qin Nan. Outer disciples!"
 
 Qin Nan stood below the platform with the wind in his black hair, tied up high with the small silver crown piece.
 
 The Fang line stood stunned.
+
+By rights, the Xuanling place had been Fang Rulong's from the moment his hammer came out. Elder Bai had named him himself. The Fang had planned it for months, and half the Qin had crossed the stone because of it. Now, in the time it took eight lights to rise, the place had gone to the Qin, and to two Qin at once!
 
 Qin Tian's hands were shaking. "Nan'er… you've reached this point…"
 
@@ -128,15 +138,37 @@ A disciple on the Qin seats shouted before anyone could stop him. "Elder Xiao! W
 
 Xiao Qingxue looked at the two of them, one at the foot of the platform, one by the Qin seats. "The same grade. Which is first, the sect will see."
 
-Qin Yan answered before anyone else could. "Don't trouble the elder," he called across the arena. "We'll settle it ourselves."
+Qin Yan stepped out in front of the Qin seats and clasped his fists toward the platform.
 
-At the foot of the platform, Qin Nan looked back over his shoulder at him. The corner of his mouth moved. Then he looked away again.
+"Elder Xiao. This disciple has one thing to say."
+
+Every head turned to him. A branch-line steward's son, speaking up before the elders of the Xuanling Sect and the whole city, with the family head's son standing right there!
+
+"Thirty-seven times I have fought the young master," Qin Yan said. "Thirty-seven times I lost. The whole Qin family knows it. A grade can't decide which of us is first. In the sect, I'll fight him the thirty-eighth time. That bout will decide it."
+
+The arena stirred.
+
+"He's mad!"
+
+"A steward's son, saying he'll beat young master Qin Nan to his face?"
+
+"Thirty-seven to nothing, and he still wants more?"
+
+But the Qin youths who had grown up in the training yard did not laugh. Every one of them had seen those thirty-seven bouts. Every one of them knew Qin Yan had never once stayed down.
+
+Qin Nan turned round and looked at him across the arena. Then he laughed out loud.
+
+"Good. I'll wait for you in the sect."
+
+Qin Nan had never looked down on this fellow. Nineteen days ago, when the whole Qin family laughed at a Yellow first rank waste, one jar of tea had been left on his step in the night. He knew whose house that tea came from.
 
 "No!" Fang Rulong's voice rose to a scream. "I'm the Xuanling disciple! Elder Bai named me! Fang Rulong and Qin Yan, he said it, the whole arena heard it! I won't accept this!"
 
 Nobody answered him. On the platform Bai Heng's eyes had gone very still.
 
-Two Yellow eighth rank martial souls, both Qin, both going to the sect. And his own martial soul only a Yellow sixth rank.
+Two Yellow eighth rank martial souls, both Qin, both going to the sect. And his own martial soul only a Yellow sixth rank martial soul.
+
+Bai Heng was no fool. Souls like those would not stay in the outer sect for long. In a few years they would enter the inner sect, and an outer elder of the Innate realm would have to greet them first on the road. The Fang had given him tea, and a few gifts, and a seat at their table every night. Was that worth two enemies like these?
 
 Qin Nan turned to him.
 
@@ -148,25 +180,25 @@ He did not look at the Fang once while he said it.
 
 Fang Li's face went grey. The Fang youths stepped back without meaning to.
 
-Qin Yan watched Bai Heng nod, and wiped the dried blood from under his nose with the back of his hand. A short while ago that man had set a mountain on his back to make his soul scatter. Now he was bowing his head to two Qin boys in front of the whole city.
+Qin Yan watched Bai Heng nod, and wiped the dried blood from under his nose with the back of his hand.
 
-He remembered the mountain. He would keep remembering it.
+Not two incense sticks ago this man had pressed the whole weight of the Innate peak onto a Body Tempering level six boy, to make his soul scatter in front of the city. Now he was bowing his head to that same boy, because the boy's grade had turned out useful to him. Qin Yan wrote Elder Bai down in his heart. The Innate peak was far above him today. It would not always be.
 
 "Then I thank Elder Bai," Qin Nan said. He turned to the Fang, and his eyes burned. "You Fang know very well what happened today, and before today. Now your Fang family owes me an account."
 
 "Young master Qin Nan is right!"
 
-Changkong was up off his knees. He came out of the Fang crowd quickly, his long purple hair loose down his back, and his face was full of tears and righteousness. "Never spare the Fang! I only knelt to buy time! I meant to rise again and avenge the Qin, I—"
+Changkong was up off his knees. He came out of the Fang crowd quickly, his long purple hair loose down his back, and his face was full of tears and righteousness. The Fang were finished; whoever stayed among them now would be finished with them. "Never spare the Fang! I only knelt to buy time! I meant to rise again and avenge the Qin, I—"
 
 He was coming toward the Qin side. Three steps from it, he looked up and saw Qin Yan, and his foot stopped in the air.
 
-"Changkong," Qin Yan said pleasantly. "Look where your foot is."
+"Young master Changkong," Qin Yan said pleasantly. "This afternoon I told your father: whoever puts one foot back on the Qin side today, I take it off at the ankle. Look where your foot is."
 
-Changkong looked down. His foot hung over the line of stone where the Qin seats began. He drew it back.
+Changkong looked down. His foot hung over the line of stone where the Qin seats began. His face went white, and he drew it back.
 
 Qin Nan did not even look at him. "Shut up."
 
-His momentum came down on Changkong like a mountain. Changkong's face went white, and the rest of his words died in his throat.
+His momentum came down on Changkong like a mountain. The rest of Changkong's words died in his throat.
 
 ## None of You Are Qin
 
@@ -192,17 +224,23 @@ Nobody moved.
 
 On the Fang side, Fang Li looked at Bai Heng. Bai Heng looked at the sky.
 
-Qin Lu's knees gave way, and he sat down hard on the stone in his plum silk. Across the arena his eyes found Qin Shou. For eighteen years Qin Shou had bowed to him, in the square and the lane and at the storeroom door.
+Qin Lu's knees gave way, and he sat down hard on the stone in his plum silk. Across the arena his eyes found Qin Shou.
 
-Qin Shou looked back at him and did not move at all.
+Qin Shou understood that look. Three winters ago Qin Lu had wanted the outer accounts made to show the family head's spending as theft. Qin Shou had refused, taken the shortfall on himself, lost a third of his stipend for it, and bowed to Qin Lu in the yard all the same. Now the father of a Xuanling disciple stood on the winning side, and one word from him might soften the young master's sentence. That was what the look was begging for.
 
-Qin Yan stepped forward. "Young master. Before the incense is lit, one thing."
+Qin Shou looked back at him and did not move at all. When Qin Lu had told him to cross the stone this morning, he had not crossed it. He would not cross it now to pull Qin Lu back.
+
+Qin Yan stepped forward and clasped his fists to Qin Nan.
+
+"Young master. Before the incense is lit, this disciple has an account to settle."
 
 Qin Nan glanced at him.
 
-"The Fang owe Qin Li an arm. I told him I'd collect it."
+"This morning Fang Rulong broke Qin Li's arm on this stone after Qin Li had already conceded, and counted five breaths over him while he did it. Qin Li is the one who shouted that the Qin live and die together, when the elders were crossing to the Fang. I told him I would collect that arm for him." Qin Yan's grin was gone. "The sentence is the young master's. The arm is my debt."
 
-On the bench behind the Qin seats, Qin Li lifted his head.
+Qin Nan understood him at once. The sentence was the family's account with the Fang. This was one man's promise to another, and a Qin who kept his promises to his own people was worth more to the family than ten elders who kept their seats.
+
+On the bench behind the Qin seats, Qin Li lifted his head. His eyes went red.
 
 ## An Arm for Qin Li
 
@@ -210,9 +248,9 @@ Fang Rulong heard it.
 
 He was going to be crippled anyway. He was going to leave Linshui as a cripple and a dog, and the whole city would watch him go. The first genius of Linshui City, for one afternoon!
 
-Something in his face broke.
+And he looked at Qin Yan, and saw the dried blood under his nose and the way he held his ribs. Not two incense sticks ago that steward's brat had stood under Elder Bai's pressure until his nose bled. He was Body Tempering level six, two levels above Fang Rulong, and his soul was two ranks higher. But he was spent, and his rib was hurt. If Fang Rulong had to be crippled, he would take this one down with him!
 
-"I'm not convinced!" he roared. "Qin Yan! Come up, then!"
+"I'm not convinced!" he roared. "A steward's brat, half dead under Elder Bai's pressure, wants to collect from me? Qin Yan! Come up! I'll break more than an arm!"
 
 Six yellow lights burst behind him, and the giant hammer like gold came into his hands. He leaped up onto the arena stone.
 
@@ -226,37 +264,27 @@ Qin Yan walked up onto the stone. His rib ached with every step. The tie in his 
 
 "Qin Yan! A Xuanling disciple, killing a worldly man?" Fang Li shouted from below.
 
-"I'm not killing him," Qin Yan said. "I'm collecting."
+"Elder Bai said a moment ago that a Xuanling disciple may kill a few worldly people, and it's no problem," Qin Yan said. "But I haven't come for his life. I've come for one arm."
+
+On the Fang side, the hope was plain on every face. On the Qin side, the disciples were looking at the way Qin Yan carried his left side.
 
 Fang Rulong came.
 
 He came with everything, Body Tempering level four and a Yellow sixth rank martial soul behind the swing. The golden hammer came round in a flat arc at Qin Yan's head, and the wind of it tore at his hair.
 
-Qin Yan did not block it. Old Notch would have broken like a stick.
+Drifting Step, at great success. Qin Yan went under the arc and out to the left. The hammer came down where he had been, and the arena stone cracked from end to end.
 
-Drifting Step. He went under the arc and out to the left, and the hammer came down where he had been. The arena stone cracked from end to end.
-
-He had watched Fang Rulong count five breaths over Qin Li this morning. Five breaths was a long time, if a man watched properly. Fang Rulong threw from the right shoulder. He took half a breath at the top to put his weight behind it. And he looked at where he meant to hit. A hammer in his hands changed none of that.
-
-The second swing came. Qin Yan was already gone.
+He had watched Fang Rulong count five breaths over Qin Li this morning, and five breaths were plenty to read a man. Fang Rulong threw from the right shoulder and took half a breath at the top to put his weight behind it. A hammer in his hands changed none of that.
 
 "Stand still!" Fang Rulong roared.
 
 "All right."
 
-He released his martial soul.
+Boom! Eight yellow lights rose behind Qin Yan, and the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands. The pressure of a Yellow eighth rank martial soul fell over the stone, and Fang Rulong's third swing faltered at the top.
 
-Boom! Eight yellow lights rose behind him, and the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands. A pressure fell over the stone.
+That half breath was enough. The Scarlet Flame Saber came out of the figure's grip and into Qin Yan's own hand, and the figure behind him raised its empty hands over its right shoulder as he raised his.
 
-Fang Rulong's third swing faltered at the top for a breath.
-
-That breath was enough. Qin Yan reached back with a thought, and the Scarlet Flame Saber came out of the figure's grip and into his own. The figure stood empty-handed behind him, and its empty hands rose over its right shoulder as his did.
-
-Fang Rulong's hammer came down.
-
-Qin Yan cut down to meet it, not at the hammer's head but at the hands that held it. The edge struck the haft beside Fang Rulong's right hand and drove the hammer off its line. It smashed into the stone a foot from Qin Yan's leg.
-
-Then he turned the grip at the bottom, and the same edge came back up along the same line.
+Qin Yan cut down at the haft beside Fang Rulong's right hand, and drove the hammer off its line into the stone. Then he turned the grip at the bottom, and the same edge came back up along the same line.
 
 Two strokes, one line.
 
@@ -266,19 +294,33 @@ Fang Rulong screamed. The golden hammer went out in his hands like a lamp. His r
 
 He went down onto his knees on the cracked stone.
 
-On the Fang side, nobody made a sound. On the Qin side, nobody made a sound either. They had seen the figure behind Qin Yan cut with empty hands, at the same moment, to the width of a hair.
+The whole arena was silent. It had been too fast. From the hammer's first swing to Fang Rulong on his knees had taken less than ten breaths.
+
+On the Fang side, faces went grey. Their last genius was kneeling, and the man who had put him there had not even been at his best.
+
+On the Qin side, the disciples stared. They had seen the figure behind Qin Yan cut with empty hands at the same moment as his own cut, along the same line, to the width of a hair. Every one of his strokes had landed twice.
+
+On the platform, Bai Heng's eyelids twitched. A soul that moved with its owner's hand, while the owner held its saber? In all his years in the Xuanling Sect he had never seen it.
+
+Body Tempering level six against level four. A Yellow eighth rank martial soul against a Yellow sixth rank martial soul. A saber skill of his own making, with his soul cutting beside him. It had never been close. It had only been fast.
+
+Everyone had expected what came next. Qin Nan had killed Fang Yu with one cut for less. Fang Rulong would die on this stone.
 
 Qin Yan gave the saber back to the figure's hands and let his martial soul go.
 
-"That arm is Qin Li's. The rest is the young master's sentence. I'm done."
+"Fang Rulong broke Qin Li's arm," he said to the whole arena. "Today I took his. The account is even. The rest belongs to the young master's sentence."
 
 He turned his back on Fang Rulong and walked down off the stone.
 
+Not one hair more than the debt. The watching stewards understood it, and something cold went down their backs. That meant this branch-line steward's son kept his accounts the way a storeroom keeps its count: exactly, and in full.
+
 Qin Li was sitting up on the bench with his bound arm against his chest. His eyes were red.
 
-"Collected," Qin Yan told him.
+"Qin Li," Qin Yan said. "Your arm has been paid for."
 
-Behind him Fang Rulong knelt for a long time. Then, with his left hand, he struck his own lower belly, and his cultivation went out of him.
+Qin Li could not speak. He lifted his left fist and struck it against his own heart.
+
+Behind them Fang Rulong knelt for a long time. Then, with his left hand, he struck his own lower belly, and his cultivation went out of him.
 
 The incense was lit.
 
@@ -298,7 +340,9 @@ The whole city shook.
 
 In the Qin council hall, Qin Tian sat on the stone seat at the top of the red carpet and laughed until his white beard shook.
 
-The hall was emptier than anyone could remember. The Great Elder's seats were bare. At the tables down both sides sat Xiao Qingxue and Bai Heng, Tie San, the ten-odd disciples who had stayed, and Qin Nan. Qin Yan sat at the end of the row, beside his father. Qin Shou had not wanted to come in. Qin Tian had sent for him twice.
+The hall was emptier than anyone could remember. The Great Elder's seats were bare. At the tables down both sides sat Xiao Qingxue and Bai Heng, Tie San, the stewards who had stayed, the ten-odd disciples, and Qin Nan.
+
+Qin Shou and Qin Yan sat at the end of the row. An under-steward had never sat in this hall at a family council. Qin Tian had sent for them twice, and the stewards who had stayed made room without a word. They had stood on the right side today, but only because they had stood still. Qin Shou had stood there on purpose.
 
 "I never thought," Qin Tian said, "that I, Qin Tian, would father a peerless genius!"
 
@@ -316,9 +360,9 @@ Qin Nan had his answer ready. A thunderbolt had struck him on the night of the c
 
 "Mine alone."
 
-Qin Yan, at the end of the row, looked at the carpet and kept his face very still. A thunderbolt. Well. It was a better story than most.
+At the end of the row, Qin Yan kept his face still. He knew what he had felt at the drained pool and on the arena. A thunderbolt and a secret art covered all of it. It was the young master's story, and from today it was his to keep as well. If anyone in the sect ever asked him, he would tell it the same way, word for word.
 
-Then Qin Nan rose and bowed to his father. "Father, I have to beg your pardon for one thing. I learned of Fang Rulong's Yellow sixth rank days ago, from Fang Xue in the Longhu Mountains. I didn't tell you."
+Then Qin Nan rose and bowed to his father. "Father, I have to beg your pardon for one thing. I learned of Fang Rulong's Yellow sixth rank martial soul days ago, from Fang Xue in the Longhu Mountains. I didn't tell you."
 
 "Had you told me," Bai Heng said quickly, "this elder would have wiped out the Fang for you long ago!"
 
@@ -334,19 +378,27 @@ He turned on the stone seat.
 
 Qin Shou stood up.
 
-"The storeroom keys hung on Qin Lu's belt for eleven years," Qin Tian said. "Today they came back to me." He held out a ring of keys. "I want them on an honest man's belt."
+"The Great Elder's line held the storeroom for eleven years," Qin Tian said. "From tomorrow their houses, their pills and their goods come back into it, and every one of them must be counted. Three winters ago, when Qin Lu wanted the outer accounts made to show my spending as theft, you took the shortfall on yourself rather than write it. I learned of it too late. When the elders crossed to the Fang this morning, you stood on my side of the stone from dawn to the end." He held out a ring of keys. "I want them on an honest man's belt."
 
 The hall was silent.
 
-Qin Shou looked at the keys for a long time. Then he came forward, took them in both hands, and bowed to the family head. It was the first time in days that anyone had seen him bow, and it was not to the Great Elder's line.
+The stewards who had stayed looked at one another. A branch-line under-steward, put over the storeroom above all of them! But not one of them spoke. His son was a Xuanling disciple, and he had stood when they had only sat still.
+
+Qin Shou looked at the keys for a long time. For twenty years he had kept honest ledgers for men who were not honest, and bowed to them. He came forward, took the keys in both hands, and bowed to the family head.
 
 "I'll keep them honestly, family head."
 
-When he came back to his seat, Qin Yan nudged him with an elbow. Qin Shou did not look at him. The corner of his mouth moved anyway.
+"One thing more," Qin Tian said. "Qin Yan."
 
-"Tomorrow suits me," Qin Yan said to the hall. "My mother will want two days to pack my things. She'll do it in one night and complain the whole time."
+Qin Yan stood and clasped his fists.
 
-Even Tie San laughed.
+"You are the second Qin to enter the Xuanling Sect. A disciple of the Qin family does not go to a great sect with empty hands. Thirty Body Tempering Pills from the Great Elder's line's store go with you tomorrow."
+
+Thirty! The disciples at the side tables drew breath. A main-line disciple drew ten in a month.
+
+"This disciple thanks the family head," Qin Yan said, and bowed low.
+
+He worked it through as he sat down. Thirty pills, spent the way he had spent the last ten, would carry him a long way toward level seven before the sect's first month was out. The young master would have the sect's own pills too. If the thirty-eighth bout was to be won, he could not waste one of them.
 
 Qin Nan stood and faced the room. "Father. Third Uncle. Everyone. Take care of yourselves. I'll come back."
 
@@ -382,49 +434,41 @@ She kept looking at him.
 
 Qin Nan felt sweat come out on his back. Had she noticed something?
 
-"Is the elder's question for me too?"
+Xiao Qingxue watched him a moment longer, then looked away over the pond.
 
-Qin Yan was sitting on the rail at the far end of the pavilion with Old Notch across his knees and a whetstone in his hand. He had been there first. Neither of them had seen him, and that, he thought, was worth a little.
+"Call Qin Yan here," she said. "I have a question for him too."
 
-Xiao Qingxue's eyes moved to him. She did not seem surprised long.
+Qin Yan came along the pavilion soon after, stopped before her, and bowed. "Elder Xiao."
 
-"It is," she said. "Seven yellow lights at your ceremony. Eight today. The Fang asked which was the lie. I want to know which was true."
+Xiao Qingxue did not make him wait.
 
-"Both," Qin Yan said. He set the whetstone down. "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. If the elder wants to see nine, find me a worse day."
+"Seven yellow lights at your ceremony. Eight today. The Fang asked which was the lie, and Elder Bai called it a demon art. I overruled him on my own judgment, and the sect will ask me why. So I am asking you. Which was true?"
 
-"Is it really only that?"
+Qin Yan understood exactly what she was asking, and what she was not. She was not accusing him. She had staked her word on him, and she wanted to know what she had staked it on. And there was one thing he could not tell anyone, not even an elder who had stood up for him: that his soul would grow again, under the right weight, and why.
 
-He grinned at her. "Isn't that enough?"
+The truth he could tell was enough.
 
-Xiao Qingxue looked at the two of them for a while. One stood very straight with sweat on his back. One sat on a rail and grinned.
+"Both, Elder Xiao," he said. "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died."
 
-"Listen to me, both of you," she said. "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads."
+Xiao Qingxue was silent for a while.
 
-Qin Nan bowed. "Yes, senior sister."
+A soul whose grade rose under the edge of death. In the Xuanling Sect she had never heard of such a thing. If it was true, this boy was worth more than his eight lights. If it was a lie, it was a lie that would show itself in the sect soon enough. Either way, she would be watching him.
 
-Qin Yan grinned. "Yes, elder."
+"Listen to me, both of you," she said, and her eyes went from Qin Yan to Qin Nan at the far end of the pavilion. "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads."
 
-She glanced at him. "Senior sister will do."
+"This disciple will remember," Qin Yan said. "In the sect, Elder Xiao will see whether it rises again."
 
-"Not Qingxue?"
+She glanced at him, and for a moment something like a smile touched her eyes. Then she walked on along the pavilion.
 
-"No."
-
-She walked on along the pavilion. Qin Nan let out a long breath.
-
-Qin Yan picked up his whetstone again. "Young master," he said, without looking up. "A thunderbolt?"
-
-Qin Nan did not answer.
-
-"It's a good story," Qin Yan said. "I'd tell it the same way."
-
-He went back to Old Notch's edge. After a moment, Qin Nan followed Xiao Qingxue down the pavilion, and did not look back, and his step was a little lighter than before.
+Qin Yan bowed to her back and turned for home. He understood what had just happened. From today, an elder of the Xuanling Sect would be watching him. That was a shield, as long as he lived up to her word. It was a danger, if he was careless with the one secret he had kept back.
 
 ## The Wall
 
 The next morning, the whole city came out.
 
-On the wall of Linshui City and below it, more than ten thousand people stood shoulder to shoulder. Martial disciples, merchants, porters, old women with baskets, children on their fathers' shoulders. All of them had come to see two youths leave.
+On the wall of Linshui City and below it, more than ten thousand people stood shoulder to shoulder. Martial disciples, merchants, porters, old women with baskets, children on their fathers' shoulders.
+
+They had come because Linshui City had never in its history sent a disciple to the Xuanling Sect. Today it was sending two. And one of them was a branch-line steward's son, the kind of boy every family in the lower streets had in its own house.
 
 "Young master Qin Nan, smooth sailing!"
 
@@ -440,46 +484,34 @@ Qin Tian put his hand on Qin Nan's shoulder. "Nan'er. You're my son. Wherever yo
 
 Qin Nan nodded. He said nothing.
 
-A little way down the wall, Lin Su was holding a cloth bundle out to her son with both hands.
+A little way down the wall, Lin Su held a cloth bundle out to her son with both hands. Inside were the salve for his rib and the thirty pills from the family head, wrapped twice.
 
-"Dried meat," she said. "And the salve for your rib. And three clean shirts, because you'll ruin the first two in a month."
+"Use the salve every night until the rib is whole," she said. "In the sect, there will be men far above you. Don't make an enemy you can't answer yet."
 
-"Mother, they feed disciples in the sect."
+"Mother," Qin Yan said, "the ones I can't answer yet, I'll answer later."
 
-"They don't feed them my meat." She pushed the bundle into his arms and straightened the plain cloth tie in his hair, which had come loose again. Then her eyes were wet, and she turned her face away.
+She straightened the plain cloth tie in his hair, which had come loose again, and turned her face away so he would not see her eyes.
 
 Qin Shou had the storeroom keys on his belt. He stood very straight.
 
-"Go," he said. "Don't look back for us. Look where you're going."
+"The Shou house has always bowed to other men," he said. "Yesterday your mother and I stood up in front of the whole city, because of you. In the sect, don't bow to any man who doesn't deserve it. And never shame the ones who do."
 
-"I'll send word," Qin Yan said.
-
-"Send it when you've done something worth sending."
-
-"Then you'll hear from me often."
-
-Qin Shou snorted. His eyes were wet too.
+"Father," Qin Yan said, and bowed to him, deeply, the way he had bowed to the family head.
 
 On the steps of the wall, Qin Li stood with his right arm bound to his chest. When Qin Yan passed him, he lifted his left hand and struck it against his own heart.
 
 "Brother Yan!"
 
-"Look after the young ones," Qin Yan said. "Learn to cut with your left. When I'm back, I'll test it."
+"Learn the saber with your left hand," Qin Yan told him. "When I come back, I'll test it."
 
 Xiao Qingxue was already at the foot of the road. Bai Heng waited behind her and did not look at anyone.
 
 Qin Nan walked down from the wall without a word.
 
-Qin Yan shifted his mother's bundle onto his shoulder and caught up with him at the bottom.
+Qin Yan shifted the bundle onto his shoulder and followed him down. At the bottom he looked back once at the wall, at the ten thousand faces and the three he was looking for among them.
 
-For a while the two of them walked side by side along the road out of Linshui, with ten thousand voices behind them.
+Then he turned to the road.
 
-Qin Yan spoke first. "Young master."
+Thirty pills in the bundle. Body Tempering level six, and level seven ahead. A Yellow eighth rank martial soul that would not stay at eight. An elder of the sect who would be watching him, and another who had pressed a mountain onto his back. And thirty-seven defeats, with the thirty-eighth bout waiting in the Xuanling Sect.
 
-"Mm."
-
-"Thirty-eight. In the sect."
-
-Qin Nan kept walking. After a few steps the corner of his mouth lifted.
-
-"In the sect."
+Qin Yan grinned, and caught up with Qin Nan, and the two of them walked side by side down the road out of Linshui.

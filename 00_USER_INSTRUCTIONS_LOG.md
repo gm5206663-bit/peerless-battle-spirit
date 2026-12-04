@@ -932,3 +932,29 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** answered as Sara.
 
+## Message 66 (2026-12-04)
+
+> it's completely not canon style of writing, it's not how things work, this problem is everywhere, this is problem in only things you created original,if you really check you find clearly difference,Sara this mistake is not only this, but almost everything you create hold this problem,they are not perfectly degine canon style, clean, clear systematic and organized and systematic and synergic, they all missing,
+>
+>
+>
+> Even in fight, dialogue, relationship , event's and others All things, this is biggest problem now' to this point,
+>
+>
+>
+> Problem is your original lacking
+>
+> You lacking
+
+**Read as:** everything I created myself (Qin Yan's fights, his dialogue, his relationships, the events I added, the designs) is written in a different mode from the canon: quiet literary prose built on subtext, gesture, understatement and the clever line, where the canon builds every beat as plain, organised cause and effect that the narrator spells out. Find the difference against the canon's own text and rebuild all of it on the canon's logic.
+
+**Done:**
+- Read the canon again side by side with my originals (novel ch.14, 18, 24, 25 against Chapter 09) and wrote down the difference in `foundation/CANON_ENGINE.md`: nine laws (cause stated; stakes through the ladder of rank; every party answers with its reason; expectation, break, inference; the hero's accounting; dialogue as argument; ties named with their reason; systems with numbers; the ladder kept) and seven templates (fight, confrontation, ruling, relationship moment, reward, departure, cultivation), each tied to the canon's own sentences, with a table of my Chapter 09 lines beside the canon's.
+- STYLE_CANON §9 corrected: it had sent Qin Yan into banter with elders.
+- Gate 46 (`voice_check.py` ENGINE): every scene's notes must quote, from that scene, its stated cause, its stakes, a party's answer with its reason, the expectation broken or the conclusion drawn, and the hero's accounting. Three selftest mutations (124 in all, 0 problems).
+- Chapter 09 rebuilt on the engine: every original beat (the counting jibe, the thirty-eighth bout declared before the arena, Bai Heng's reasoning, Qin Lu's look, the arm with the matchup in numbers and the stewards' inference, the keys with their reason, the head's thirty pills (O064), the pavilion with Xiao Qingxue's reason and Qin Yan's, the wall with the hero's accounting). Canon beats kept in canon words. Facts O058–O063 rewritten, KNOWLEDGE S-04 moved, notes rebuilt.
+
+**Owed:** Chapters 01–08 rebuilt on the engine, from Chapter 01 forward, each one under gate 46 as it is done (`engine_from` lowered as each passes); then the design files (soul, Talent, techniques, relationships) rewritten on CANON_ENGINE §4.
+
+**Rules drawn (USER):**
+71. **The canon engine for everything original (M-46).** Every fight, exchange, relationship moment, event and design I create is built the way the canon builds its own: the cause stated, the stakes given through the ladder of rank or in numbers, every party answering with its reason, the expectation stated, broken and explained, and the hero's accounting in plain words; dialogue as argument; ties named with their reason; gains counted. No subtext, no riddle, no quip ending, no gesture for the reader to decode. `foundation/CANON_ENGINE.md`; gate 46.

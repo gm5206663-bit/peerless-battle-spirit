@@ -67,6 +67,8 @@ Plain English, short paragraphs, common words. The canon uses plain, stock compa
 
 ## 9 · Qin Yan in this style (rule 64)
 
+> **Corrected by `foundation/CANON_ENGINE.md` §3 (message 66, M-46).** "Jokes in front of elders" and "teases" below are read through the canon engine: his playfulness is the enemy's own words turned back in public and ironic courtesy before the cut; his boldness is a declaration with its reason; he keeps the ladder of rank with elders and the family head (L9). The logic underneath every scene is in that file.
+
 His own words (message 6, O010): **playful, bold, ruthless (when angered and pushed), adaptive, extremely loyal.** Not calm, not enduring, not wise, not balanced.
 
 | Trait | What he does on the page | What he never does |

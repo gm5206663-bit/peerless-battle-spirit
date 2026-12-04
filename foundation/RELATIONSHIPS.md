@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 09 -->
 
-**Chapter 09 moves.** Qin Li: his arm collected ("Collected"; "Learn to cut with your left"). Fang Rulong: right arm opened and cultivation crippled, exiled; the threat "in the sect" is void. Bai Heng: fawns on both Qin; Qin Yan remembers the mountain. Xiao Qingxue: asked him which was true, the seven or the eight ("Both"); "Senior sister will do". Qin Nan: "A thunderbolt? ... I'd tell it the same way"; "Thirty-eight. In the sect." Qin Shou: the storeroom keys; "Send it when you've done something worth sending". Lin Su: the bundle and the tied hair. Changkong, Qin Tiebao, Qin Lu, Qin Hong: crippled and exiled.
+**Chapter 09 moves (rebuilt message 66).** Qin Li: his arm paid for before the arena ("Today I took his. The account is even."; "Your arm has been paid for."); his left fist on his heart; "Learn the saber with your left hand." Fang Rulong: right arm opened, cultivation crippled by his own hand, exiled. Bai Heng: fawns on both Qin from his own reckoning; Qin Yan "wrote Elder Bai down in his heart". Xiao Qingxue: asks him which was true, staking her word ("Both … Both were true on their own day"); she will watch him. Qin Nan: the thirty-eighth bout declared before the arena, "Good. I'll wait for you in the sect."; Qin Nan respects him for the tea (D03, D07); Qin Yan keeps the young master's secret for life. Qin Shou: the storeroom keys for the Ledger Winter, named by the head; "In the sect, don't bow to any man who doesn't deserve it." Lin Su: the salve and the thirty pills; "Don't make an enemy you can't answer yet." Qin Tian: thirty pills to the second Qin in the sect (O064).
 
 ## Ledger
 

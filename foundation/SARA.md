@@ -526,3 +526,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 64: clean the workshop of backups, making sure each is on Drive and GitHub first.
 - **Done:** five tarballs, two project copies, scratch scripts and the downloaded novel, manhua and donghua material had piled up in work_tmp against his message 4 rule. All archived to Drive and a private GitHub repo, checksums verified on both, then deleted. The workshop is the project alone.
 - **Owed to him:** his reading and acceptance of Chapters 01–09.
+
+### 2026-12-04 (the canon engine)
+
+- **Read:** his message 66: my originals are not built the canon's way. He is right, and it was the deepest fault yet: I wrote what I invented as quiet literary prose, and the canon writes everything as stated cause and effect.
+- **Done:** `foundation/CANON_ENGINE.md`; gate 46; Chapter 09 rebuilt on it.
+- **Owed to him:** Chapters 01–08 rebuilt on the engine, Chapter 01 first; then the design files; his reading and acceptance.
+
