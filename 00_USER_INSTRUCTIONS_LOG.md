@@ -904,3 +904,10 @@ One more thing his every level is best' foundation it could be not normal becaus
 
 **Done:** M-43; the verdict rebuilt from the grade (both taken, Qin Yan named first, "Which is first, the sect will see"); O058, D40 and every synced file corrected.
 
+## Message 63 (2026-12-04)
+
+> How can she even said She said my name first." Qin Nan:
+
+**Read as:** the exchange "She said my name first." / Qin Nan: "Heh." cannot happen: the two boys stand across the arena from each other, the line claims a first that Xiao Qingxue had just refused to give, and Qin Nan's "Heh" is a reused canon reply.
+
+**Done:** M-44; the exchange replaced: Qin Yan calls across the arena, "Don't trouble the elder. We'll settle it ourselves."; Qin Nan looks back over his shoulder.

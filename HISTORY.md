@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-04 — "She said my name first" removed (Sara; message 63, M-44)
+
+**Asked:** "How can she even said She said my name first." Qin Nan:"
+
+**Done:** the exchange replaced: Qin Yan calls across the arena, "Don't trouble the elder. We'll settle it ourselves."; Qin Nan looks back over his shoulder, the corner of his mouth moving.
+
+**Why:** the boys stood across the arena; the quip took a first Xiao Qingxue had just refused; Qin Nan's "Heh" was a reused canon reply.
+
+---
+
 ## 2026-12-04 — Chapter 09's verdict rebuilt (Sara; message 62, M-43)
 
 **Asked:** "I declare that this Xuanling assessment's champion is Qin Nan. / Why?"

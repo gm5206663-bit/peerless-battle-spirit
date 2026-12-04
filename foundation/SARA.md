@@ -515,3 +515,8 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** there was no why. I had kept canon's champion and built a reason to hold it up. Rebuilt the verdict by the grade: both taken, Qin Yan named first, no first between equals; M-43.
 - **Owed to him:** his reading and acceptance of Chapters 01–09.
 
+### 2026-12-04 (the line that could not be said)
+
+- **Read:** his message 63: "How can she even said She said my name first." Qin Nan:"
+- **Done:** removed the quip I wrote in the message 62 fix without reading it in its scene; Qin Yan now answers the arena's question himself, out loud, across the stone; M-44.
+- **Owed to him:** his reading and acceptance of Chapters 01–09.

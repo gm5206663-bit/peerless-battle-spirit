@@ -128,9 +128,9 @@ A disciple on the Qin seats shouted before anyone could stop him. "Elder Xiao! W
 
 Xiao Qingxue looked at the two of them, one at the foot of the platform, one by the Qin seats. "The same grade. Which is first, the sect will see."
 
-Qin Yan grinned at Qin Nan's back. "She said my name first."
+Qin Yan answered before anyone else could. "Don't trouble the elder," he called across the arena. "We'll settle it ourselves."
 
-Qin Nan did not turn round. "Heh."
+At the foot of the platform, Qin Nan looked back over his shoulder at him. The corner of his mouth moved. Then he looked away again.
 
 "No!" Fang Rulong's voice rose to a scream. "I'm the Xuanling disciple! Elder Bai named me! Fang Rulong and Qin Yan, he said it, the whole arena heard it! I won't accept this!"
 
