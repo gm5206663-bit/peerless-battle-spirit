@@ -1159,3 +1159,13 @@ He quoted the close of my message-78 reply:
 6. Future plan: the golden body becomes part of him more than a technique; golden patterns appear on the martial soul and the body; every part refined into golden energy.
 
 **Done (message 82):** canon read for it (novel ch.1, ch.6, ch.41–48; the far-canon body technique), C135–C136, O082–O086, `foundation/GOLDEN_BODY.md` (new, Engine card), TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, master design, PREWRITE_BOARD wire, CANON.md index; checked, sealed, pushed and mirrored. Chapter 13 (the Technique Hall) carries it onto the page.
+
+**Correction (message 83 turn):** the NATURAL_TALENTS line claimed above was missing at the message 82 report; added in the next turn (pushed with message 83).
+
+## Message 83 (2026-12-05)
+
+> You can give suggestions and ask,we can discuss more about it
+
+**Read as:** the golden body (message 82) is open for discussion. Sara gives her suggestions and may ask him questions on it (his explicit invitation, which lifts the message 7/39 "never ask design questions" rule for this topic). Nothing is changed in the design until he answers.
+
+**Done (message 83):** suggestions and questions given in the reply; NATURAL_TALENTS golden-body line added; logged, checked, sealed, pushed, mirrored.
