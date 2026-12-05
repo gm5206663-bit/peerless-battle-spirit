@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-04 — Message 72 carried through every chapter and file (Sara; message 73)
+
+- **Read:** his message 73, "There is many corrections needed you check and do". My message 72 work stopped at Chapter 10.
+- **Done:** M-51. Ch04, Ch07, Ch09 and Ch10 corrected (causes for every level, day counts matched to the Time lines, Qin Hong's level, the Canglan Continent, growth from every cause); ADVANTAGE_LEDGER rewritten to the after-Ch10 checkpoint; CULTIVATION_PACE rows Ch04–Ch10; the bet records (O065, D46, BUTTERFLY_REGISTRY, RELATIONSHIPS, STORY) match the rebuilt chapter; QIN_YAN_COMPLETE_DESIGN, OC, OC_PANEL, ADAPTATION_TALENT, MARTIAL_SOUL, QIN_YAN_MASTER_DESIGN, STATUS, O064, CANON.md; technique_ledger growth gate widened.
+- **Checked and kept:** Ch01–03 power path (levels one to three on days 0–1; the head's twenty used); Ch05–06 (the rib and shoulder take the drawing first; the jar's two left as his father's, his debt); Ch07 Qin Nan on Qin Xiao and Qin Yu (canon ch.8 pool deaths stand after the butterflies); Drifting Step held at great success until day 28 with its cause on the page (the saber-arm turn broke under the aura every day before).
+- **Kept:** every earlier correction (rule 73); retired lines recorded with reasons.
+
 ## 2026-12-04 — His full strength: pills used, skills raised, growth from every cause (Sara; message 72)
 
 - **Read:** his message 72. Five faults: skills never raised to middle grade; pills left unused though there was time; growth written as if pressure were the only cause; a Yellow eighth rank written as a normal eighth, with the Talent and his gifts not counted; his own skill given a mastery stage although he made it.

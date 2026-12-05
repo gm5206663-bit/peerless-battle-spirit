@@ -33,7 +33,8 @@ GRADE_RX = re.compile(r"no canon grade stated|AU-defined:\s*O\d{3}|\b(Heaven|Ear
 GROWTH_FILES = ("foundation/ADAPTATION_TALENT.md", "foundation/MARTIAL_SOUL.md", "foundation/OC.md",
                 "foundation/QIN_YAN_COMPLETE_DESIGN.md", "foundation/TECHNIQUES.md",
                 "foundation/NATURAL_TALENTS.md", "foundation/OC_STATUS_PANEL.md",
-                "foundation/OC_FOUNDATIONS.md", "foundation/OC_PANEL.md", "foundation/ADVANTAGE_LEDGER.md")
+                "foundation/OC_FOUNDATIONS.md", "foundation/OC_PANEL.md", "foundation/ADVANTAGE_LEDGER.md",
+                "foundation/QIN_YAN_MASTER_DESIGN.md", "canon/CULTIVATION_PACE.md")
 GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
                r"(cannot|never|not|does not) raises? (the|his|its) (martial )?soul'?s? grade",
                r"never raises his martial soul", r"\braise the soul's grade",
@@ -47,7 +48,11 @@ GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
                r"face (never|does not) change", r"appearance (never|does not) change",
                # message 42 (M-35): pressure and fights written as danger only
                r"a little better (each|next) time", r"bears it a little better", r"only takes note",
-               r"holds? a little longer", r"never a power-up", r"\bnever immune\b")
+               r"holds? a little longer", r"never a power-up", r"\bnever immune\b",
+               # message 72-73 (M-50, M-51): growth written as pressure only, or stalls allowed without a cause
+               r"where it works hardest", r"grows where he grows hardest", r"pressure feeds everything",
+               r"under the right weight", r"slow stretch is allowed", r"is not a failure",
+               r"deepest changes need", r"only under pressure", r"pressure is (the|his) (only|whole) ")
 
 
 def growth(rep):

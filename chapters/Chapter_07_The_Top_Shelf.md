@@ -56,7 +56,7 @@ The lot box sat on a table at the edge of the arena, a plain wooden box with the
 
 Qin Yan joined the line behind Qin Changkong, whistling under his breath.
 
-His rib still ached where Changkong's palm had landed two days ago. The fifth level sat in him full to the brim, with nowhere to go. He had lain awake half the night in the Fang guest room, feeling it press against the wall to the sixth level, and by dawn he had decided that the wall was the selection's problem, not his.
+His rib still ached where Changkong's palm had landed yesterday. The fifth level sat in him full to the brim, with nowhere to go. He had lain awake half the night in his own room, feeling it press against the wall to the sixth level, and by dawn he had decided that the wall was the selection's problem, not his.
 
 Changkong's long purple hair hung loose down his back, and his shoulders were stiff. He did not turn round. "Your rib."
 
@@ -64,7 +64,7 @@ Changkong's long purple hair hung loose down his back, and his shoulders were st
 
 "In the arena I'll hit it again."
 
-"You said that two days ago, young master," Qin Yan said cheerfully. "Then you went home. Did you lose your nerve, or your aim?"
+"You said that yesterday, young master," Qin Yan said cheerfully. "Then you went home. Did you lose your nerve, or your aim?"
 
 The back of Changkong's neck went red. Two Qin disciples behind them choked on their laughter and quickly looked at the sky.
 
@@ -264,7 +264,7 @@ The aura of the peak of the Innate realm fell on the whole arena at once, a weig
 
 And inside Qin Yan, under the weight, the fifth level groaned.
 
-It had been full to the brim for two days with nowhere to go. Now it was pressed from outside harder than anything had ever pressed it, and the wall to the sixth level creaked. He felt it. A hairline. A hairline in a wall that had been whole that morning.
+It had been full to the brim since last night with nowhere to go. Now it was pressed from outside harder than anything had ever pressed it, and the wall to the sixth level creaked. He felt it. A hairline. A hairline in a wall that had been whole that morning.
 
 Qin Yan's eyes lit up. Well, well. The elder of the Xuanling Sect was doing him a favour.
 
@@ -308,7 +308,7 @@ Below, the Qin disciples looked at each other. What was this brat grinning about
 
 "Begin," Bai Heng said, bored.
 
-Fang Dahai came in fast for a big man. His left fist drove at Qin Yan's ribs, at the bad rib, exactly. So the Fang had heard everything the Qin practice ground had heard two days ago. Qin Yan turned the blow on the scabbard and stepped off the line. The second fist came, and the third. Fang Dahai fought with his left hand only, short heavy blows meant to break bone, and he kept his body between his right sleeve and Qin Yan.
+Fang Dahai came in fast for a big man. His left fist drove at Qin Yan's ribs, at the bad rib, exactly. So the Fang had heard everything the Qin practice ground had heard yesterday. Qin Yan turned the blow on the scabbard and stepped off the line. The second fist came, and the third. Fang Dahai fought with his left hand only, short heavy blows meant to break bone, and he kept his body between his right sleeve and Qin Yan.
 
 "Left, left, left," Qin Yan said, stepping round him. "Is the right hand shy? Or does it only come out for the medicine?"
 
@@ -374,7 +374,7 @@ In the Fang seats Fang Li's face changed completely. A Yellow eighth rank martia
 
 And at that moment, the full fifth level broke.
 
-It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held for two days poured outward at once. Behind him the flame on the figure's saber climbed higher and higher, and the same heat went through him from the belly up, through his chest, through the dead side. His soul was himself. Its fire was his fire, and it burned through him the way it burned along the blade. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
+It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held since last night poured outward at once. Behind him the flame on the figure's saber climbed higher and higher, and the same heat went through him from the belly up, through his chest, through the dead side. His soul was himself. Its fire was his fire, and it burned through him the way it burned along the blade. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
 
 The wall to the sixth level split from top to bottom, and he went through it on one knee on the grey stone with a knife at his chest.
 
@@ -462,7 +462,7 @@ Qin Yan walked back to the Qin seats with his left hand still shaking. The Qin d
 
 "Sixth level," Qin Nan said very low.
 
-"Just now. The poison pushed me through it." Qin Yan dropped onto the bench. "The Fang meant it to kill me. It broke my wall instead. Very generous family."
+"Just now. I've been full to the wall since last night, and the poison pushed me through it." Qin Yan dropped onto the bench. "The Fang meant it to kill me. It broke my wall instead. Very generous family."
 
 "You killed him."
 

@@ -348,7 +348,7 @@ He stops only for a cause the page shows: no pills, no time, a wound, a wall. Pi
 - **The Talent remakes the soul**: when he outgrows its rank, its grade rises (3.6); the soul's own ability never does the Talent's work.
 - **His gifts feed the soul's powers**: fire affinity gives the flame, saber sense was widened by its eighth rank, combat instinct gives Owner and Soul as One its moment, and physique pays the cost.
 - **His skills feed the soul**: Prairie Fire feeds the scarlet flame's climb (A2); Reckoning Saber is already cut with the saber in his hand (Ch09) and grows with the flame on it; True Self, One Saber is the soul and the skill made one.
-- **Pressure feeds everything**: the hardest days make the biggest changes, in body, soul, skill and gift together.
+- **Every cause feeds everything** (USER, message 72): a night of thirty pills, seven mornings of practice, eight nights of watching, a hard fight. Whatever the cause, the change reaches body, soul, skill and gift together, and the causes add up (the eighth level: an Innate Pill, a week of drawing and eight days pressed).
 - **His character steers it all**: the Talent leans where his deepest want points, so what grows fastest in him is whatever lets him stand between his people and the people who would bend them.
 
 ---

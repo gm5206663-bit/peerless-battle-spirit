@@ -188,15 +188,11 @@ He turned back to Bai Heng. "Elder Bai, right now I don't have a hundred Innate 
 
 "Of course, of course."
 
-Qin Yan sat on his root and turned the word over.
+Qin Yan sat on his root and thought about what Qin Nan had chosen. Nine days without rest, with a hundred Innate Pills on top, put on himself on purpose.
 
-Pressure.
+Qin Yan counted what had made him since the awakening. The fifth level had broken under Qin Hong's spear, and the sixth on the arena with poison at his heart. But the fourth level had come in a shut room with his father's twelve pills. The seventh had come last night from thirty pills and a quiet road. Wood-Cleaving Saber had reached perfection on an empty practice ground. His own saber had come out of two days in a yard with a strap on his arm. Pills, nights of drawing, practice, his own work, a wound, a fight: whatever came into him, his body kept it whole, and gave it back as more than it had been.
 
-Qin Nan had chosen it on purpose, as a thing to put on himself, nine days of it with a hundred Innate Pills on top.
-
-Qin Yan counted what had made him since the awakening, and pressure was only one line of it. The fourth level had come in a shut room with his father's twelve pills. The seventh had come last night from thirty pills and a quiet road. Wood-Cleaving Saber had reached perfection on an empty practice ground. His own saber had come out of two days in a yard with a strap on his arm. Pills, nights of drawing, practice, a wound, a spear at the drained pool, a poison at his heart: whatever came into him, his body kept it whole, and gave it back as more than it had been.
-
-Pressure was the one line the next nine days could give him most of. A peak Innate aura was a weight no disciple of the sect could buy at any price, and Bai Heng would put it on him for nothing.
+On this road, pills he had none of, and practice he could do every morning. What the road had that Linshui never had was weight. A peak Innate aura was a weight no disciple of the sect could buy at any price, and Bai Heng would put it on him for nothing.
 
 He stood up.
 
@@ -292,7 +288,7 @@ Thirty-seven times he had fought that boy before the awakening. Thirty-seven tim
 
 Qin Yan untied the strip of cloth. He released his martial soul behind him, sitting as he sat, and put the Innate Pill on his tongue.
 
-It went down into him and opened. How dense it was! The spiritual energy in it was ten times what a Body Tempering Pill gave, and it did not spread slowly. It came down through his body in one flood. Where the aura had pressed hardest that day, in his back and his legs and the bones around the healing rib, it went in first, and those places took it as if they had been waiting. Nothing of it was lost.
+It went down into him and opened. How dense it was! There was more spiritual energy in it than in the head's thirty together, and it did not spread slowly. It came down through his body in one flood. Where the aura had pressed hardest that day, in his back and his legs and the bones around the healing rib, it went in first, and those places took it as if they had been waiting. Nothing of it was lost.
 
 By the time the sky began to lighten, the seventh level was full to the brim. The pill's force was not used up. A hundred Body Tempering Pills did not go into a body in one night, however whole it took them. What was left lay in his bones and his blood, waiting to be refined.
 
@@ -304,7 +300,7 @@ In those eight days, Qin Nan woke fully only once, and for less than one stick o
 
 In those same eight days, Bai Heng pressed his aura on Qin Yan's back every double-hour of daylight.
 
-Every morning, before the aura, Qin Yan cut Prairie Fire Saber on the grass with his martial soul out. It had been at small success since the wolf. Now he had a saber skill of his own in his hands, and his own skill had shown him where Prairie Fire's sweeps lost a turn of the wrist between one and the next. And the flame that climbed each sweep with the soul out was the Scarlet Flame Saber's own fire. The skill and the soul had never been strangers. On the third morning the chain ran to eight sweeps without a reset, and the flame climbed all eight: great success. On the seventh it ran to twelve, and the flame did not weaken on the last of them: perfection.
+Every morning, before the aura, Qin Yan cut Prairie Fire Saber on the grass with his martial soul out. It had been at small success since the wolf, because from the wolf to the arena he had hardly had two whole arms to sweep with. The bitten arm closed on the eleventh day, and on the thirteenth Qin Hong's spear went through the shoulder above it. Now both arms were whole, and he had a saber skill of his own in his hands, and his own skill had shown him where Prairie Fire's sweeps lost a turn of the wrist between one and the next. And the flame that climbed each sweep with the soul out was the Scarlet Flame Saber's own fire. The skill and the soul had never been strangers. On the third morning the chain ran to eight sweeps without a reset, and the flame climbed all eight: great success. On the seventh it ran to twelve, and the flame did not weaken on the last of them: perfection.
 
 "From small success to perfection in seven mornings," Xiao Qingxue said. "Your saber talent is rare."
 
@@ -428,7 +424,7 @@ Xiao Qingxue let out a breath. "Eight days under a peak Innate aura," she said. 
 
 Bai Heng's face twitched.
 
-Then he turned to Qin Nan. "In the thirty-eighth bout, you'll have your eight steps, and I'll have mine. We'll see which carries a saber better."
+Qin Yan turned to Qin Nan. "In the thirty-eighth bout, you'll have your eight steps, and I'll have mine. We'll see which carries a saber better."
 
 Qin Nan looked at him across the ridge.
 

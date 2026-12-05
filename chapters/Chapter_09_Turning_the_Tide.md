@@ -444,17 +444,17 @@ Xiao Qingxue did not make him wait.
 
 "Seven yellow lights at your ceremony. Eight today. The Fang asked which was the lie, and Elder Bai called it a demon art. I overruled him on my own judgment, and the sect will ask me why. So I am asking you. Which was true?"
 
-Qin Yan understood exactly what she was asking, and what she was not. She was not accusing him. She had staked her word on him, and she wanted to know what she had staked it on. And there was one thing he could not tell anyone, not even an elder who had stood up for him: that his soul would grow again, under the right weight, and why.
+Qin Yan understood exactly what she was asking, and what she was not. She was not accusing him. She had staked her word on him, and she wanted to know what she had staked it on. And there was one thing he could not tell anyone, not even an elder who had stood up for him: that his soul would grow again, and everything else of his with it, from everything he lived, and why.
 
 The truth he could tell was enough.
 
-"Both, Elder Xiao," he said. "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died."
+"Both, Elder Xiao," he said. "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, at Body Tempering level four, with a sixth-level steward's spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died."
 
 Xiao Qingxue was silent for a while.
 
 A soul whose grade rose under the edge of death. In the Xuanling Sect she had never heard of such a thing. If it was true, this boy was worth more than his eight lights. If it was a lie, it was a lie that would show itself in the sect soon enough. Either way, she would be watching him.
 
-"Listen to me, both of you," she said, and her eyes went from Qin Yan to Qin Nan at the far end of the pavilion. "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads."
+"Listen to me, both of you," she said, and her eyes went from Qin Yan to Qin Nan at the far end of the pavilion. "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole Canglan Continent. Don't let one afternoon go to your heads."
 
 "This disciple will remember," Qin Yan said. "In the sect, Elder Xiao will see whether it rises again."
 

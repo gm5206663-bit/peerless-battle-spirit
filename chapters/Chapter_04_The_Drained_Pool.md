@@ -76,7 +76,7 @@ Lin Su laughed once, without much humour in it. "He's your son," she told her hu
 
 That night Qin Yan sat on his bed and released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure sat clear inside them. Spiritual energy poured in. It went down through sinew and bone and into the organs he had tempered on the fifth day, and they took it and took it and were full.
 
-Somewhere past full there was a wall. He could feel it now, the way he had felt the organ wall before the fifth day: something that would not open for drawing alone.
+Somewhere past full there was a wall. He could feel it now, the way he had felt the organ wall before the fifth day. Two or three more nights of drawing would bring him up against it hard enough to open it. Ten pills would open it in one. He had neither the pills nor, it seemed, the nights, and the meeting was in three days.
 
 He let the lights go out and lay down to sleep a little.
 
@@ -126,7 +126,7 @@ Qin Hong came down the steps until he stood an arm's length away. Up close he sm
 
 "Because if they're hurt, it's two days to find them without me and one with me." Qin Yan did not look away. "And because I'd rather you see the place than hear about it from me in front of the elders."
 
-For a long moment the steward said nothing. He did not trust the boy. But his sons had been in the mountains for six days, and two days without a guide was two days more for whatever had found them. A father did not weigh pride against that. He jerked his chin at the gate. "Walk in front."
+For a long moment the steward said nothing. He did not trust the boy. But his sons had been in the mountains for four days, and two days without a guide was two days more for whatever had found them. A father did not weigh pride against that. He jerked his chin at the gate. "Walk in front."
 
 ## The Stream Bed
 
@@ -164,7 +164,7 @@ They made no fire. The guards ate in silence. Qin Hong did not eat. After a whil
 
 "And now you walk me up a mountain to find him."
 
-"I broke his nose when I was fourteen," Qin Yan said, "and his brother's four days ago. If I'd wanted them dead, steward, I wouldn't have stopped at noses."
+"I broke his nose when I was fourteen, and again the day after the ceremony," Qin Yan said, "and his brother's two days ago. If I'd wanted them dead, steward, I wouldn't have stopped at noses."
 
 Qin Hong turned his head then. In the last of the light his face was all bone.
 
@@ -252,7 +252,7 @@ After a long time, Qin Hong put out one hand and laid it on the back of Qin Yu's
 
 He looked at the dry pool. He looked at the cut down his son's back. Then he looked at the saber on Qin Yan's hip, and at Qin Yan's face.
 
-"One cut," he said. His voice was quite calm. "And a pool drunk dry. I've walked these mountains thirty years, boy. I know what a spirit pool is worth. Fifty pills, sixty." He took one step forward. "Twelve days ago you had only just broken through. Now you're at the fourth, and you've got a new face, and the whole compound wants to know where you got them."
+"One cut," he said. His voice was quite calm. "And a pool drunk dry. I've walked these mountains thirty years, boy. I know what a spirit pool is worth. Fifty pills, sixty." He took one step forward. "Thirteen days ago you had only just broken through. Now you're at the fourth, and you've got a new face, and the whole compound wants to know where you got them."
 
 "I came home with a wolf's teeth in my arm," Qin Yan answered, "and three pelts to sell for two pills. If I'd drunk this pool, I wouldn't be selling pelts."
 

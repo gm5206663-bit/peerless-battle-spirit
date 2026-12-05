@@ -53,7 +53,7 @@ Full design: `MARTIAL_SOUL.md`. In short:
 
 `ADAPTATION_TALENT.md` §2 and §5 are the law. Before page one, **results only**:
 - clean, quick healing (a bite that should take a month closed in nine days);
-- quick learning by doing (two low-grade martial skill to great success in a few years);
+- quick learning by doing: two low-grade martial skills to great success in a few years before the awakening; after it, a middle-grade saber skill of his own on day 17 (O048), Prairie Fire Saber from small success to perfection by day 27, and a footwork of his own made out of Drifting Step on day 28 (O071). A skill he makes is wholly his from its making (USER, message 72);
 - a body that takes the shape his training asks for.
 
 **Can.** Makes real training stick, makes real wounds close cleanly, and makes meeting the same thing again (pain, one opponent's style, a martial soul's pressure) teach him something. At the awakening it changed with him, and his martial soul drew spiritual energy at once (O028, `ADAPTATION_TALENT.md` §2.7).

@@ -180,12 +180,16 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46): the 
 - **Not followed.** The donghua's hammer-and-soul clash and the Fang head's pleading over an antidote (C127); the manhua giving "Silence!" to Fang Rulong (C126).
 - **Length.** About 5,300 words, inside the band.
 
+## Retired lines
+- "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died." · why: Qin Hong is at the sixth level, not the fourth; "a Body Tempering level four spear" misread as his. The line now puts the fourth level on Qin Yan and the spear in a sixth-level steward's hands, every other word kept (message 73 continuity check)
+- "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads." · why: the canon's warning is that the Xuanling Sect is only the start of the Canglan Continent (C015, novel ch.33); "Canglan Kingdom" was my slip (the kingdom is Luohe). Now "the whole Canglan Continent", every other word kept (message 73)
+
 ## Footer
 ### State
 - Location: the Qin family and the wall of Linshui City; the road out of Linshui
 - Time: afternoon of day 19 (the God of War Soul's lights, the verdict and the sentence; the council hall; the pavilion) to the morning of day 20 (the wall)
 - Qin Nan realm: 5 (since day 18; the God of War Soul a Yellow eighth rank martial soul, released and read before the whole city; taken by the Xuanling assessment with Qin Yan, outer disciple)
-- Qin Yan realm: 6 (since day 19, bout seventeen); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), used on Fang Rulong with the Scarlet Flame Saber in his hand; Drifting Step under a hammer
+- Qin Yan realm: 6 (since day 19, bout seventeen); Prairie Fire Saber at small success; his own saber martial skill, middle grade, unnamed (O048), used on Fang Rulong with the Scarlet Flame Saber in his hand; Drifting Step at great success under a hammer; the head's thirty pills in his bundle on the morning of day 20, to be refined on the first night of the road (level seven before dawn of day 21, Ch10, O070)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released a second time on day 19 against Fang Rulong's golden hammer: the pressure, the Scarlet Flame Saber in his hand, the empty-handed figure moving with him, two strokes on one line; Xuanling outer disciple, named first in the verdict beside Qin Nan
 - Wounds: Qin Yan's rib aching (salve in Lin Su's bundle); Fang Rulong's right arm opened wrist to elbow and his cultivation crippled by his own hand; the Fang, Qin Tiebao's line, Changkong and Qin Lu crippled and exiled; Qin Li's right arm crippled
 ### Butterflies shown
@@ -194,8 +198,8 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46): the 
 - B41 the debt to Qin Li (D35, Ch07) and Qin Nan's sentence -> Fang Rulong comes up; Qin Yan collects the arm; the city counts two Yellow eighth rank martial souls [D42]
 - B42 Qin Shou's ended bow (W-FATHER-BOW) and the Great Elder's line in exile -> the storeroom keys; a bow to the head [D43]
 - B43 the seven or the eight (D37) -> Xiao Qingxue's doubt reaches Qin Yan; S-09 kept for life [D44]
-- B45 Qin Hong's suspicion at the north gate (D21) and the burn at the drained pool (D24) -> Qin Hong, of the Great Elder's line, crippled and exiled with the rest; he looks back from the gate and goes; Qin Yan names the drained pool to Xiao Qingxue as the day of the eighth rank [D21, D24]
 - B44 two disciples from one family -> two youths leave from the wall; thirty-eight in the sect [D45]
+- B45 Qin Hong's suspicion at the north gate (D21) and the burn at the drained pool (D24) -> Qin Hong, of the Great Elder's line, crippled and exiled with the rest; he looks back from the gate and goes; Qin Yan names the drained pool to Xiao Qingxue as the day of the eighth rank [D21, D24]
 ### Wires
 SPENT: W-SECT-CLOCK, W-ELDER-LINE, W-FATHER-BOW, W-FORECAST, W-QN-JOY | ALIVE: W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED: none
 ### Panels

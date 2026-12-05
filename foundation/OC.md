@@ -38,7 +38,8 @@
 | Standing beside Qin Nan | no fixed rule: "things go naturally" | USER | O011 |
 | Pairing | none in Arc 1; grows from the page | USER (★) | O017 |
 | Sixteen years | born in the Shou branch yard, a few months after Qin Nan; the Tally with Qin Nan (0–37); the Ledger Winter; the red lightning seen from afar; a demon wolf at fifteen. Full life in `OC_HISTORY.md` (card green) | WORKING | O019–O023 |
-| Skills at entry | no realm until the altar, then Body Tempering level one (O028); Wood-Cleaving Saber and Drifting Step (low-grade, great success; his skills rise a grade at their peak, O038); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
+| Skills at entry (day 0) | no realm until the altar, then Body Tempering level one (O028); Wood-Cleaving Saber and Drifting Step (low-grade, great success; his skills rise a grade at their peak, O038); a draw cut of his own; herb lore; ledgers | WORKING | O024 |
+| Skills now (after Ch10, day 29) | Body Tempering level eight (O068); his own saber skill, middle grade, wholly his (O048); Prairie Fire Saber, middle grade, at perfection (O071); Mountain-Bearing Step, his own footwork from Drifting Step, middle grade, wholly his (O071); Wood-Cleaving Saber at perfection, living on in his own skill | WORKING | O048, O068, O071 |
 | Reputation at entry | loud branch brawler who keeps losing to Qin Nan and never stops; trouble to the Great Elder's line; nobody expected more than Yellow second rank or third | WORKING | O026 |
 
 ## Appearance (★ accepted, O017; each feature derived from a cause, E11)

@@ -164,6 +164,10 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - The Palm Print · cause: "Somebody of the Martial King realm had stood here once and struck this rock" · stakes: "No ordinary cultivator at the fifth level of Body Tempering could have stopped that cut." · answer: "The God of War Soul rose from his back by itself" · inference: "The will of a Martial King." · account: "He had only just stepped into it, but he had stepped in."
 - The Gate Book · cause: "Write that he found them." · stakes: "Who burned a steward at the sixth level?" · answer: "Somebody was already running to the Great Elder's front room." · inference: "it would be Qin Hong's name that stood beside the lie" · account: "It would be harder to argue with its own steward's hand."
 
+## Retired lines
+- "Twelve days ago you had only just broken through. Now you're at the fourth, and you've got a new face, and the whole compound wants to know where you got them." · why: the count was wrong; Qin Hong speaks at first light of day 13, so the line now reads "Thirteen days ago" with every other word kept (message 73 continuity check)
+- "and his brother's four days ago. If I'd wanted them dead, steward, I wouldn't have stopped at noses." · why: two counts were wrong. He broke Qin Xiao's nose twice (at fourteen, and in the lane on day 1, Ch02), and Qin Yu's on day 10 (Ch03: "Yesterday, below the second ridge"), two days before this night of day 12. The line keeps every word and adds the second nose and the right count (message 73 continuity check)
+
 ## Footer
 ### State
 - Location: the Qin compound, Linshui City (the Shou yard; the lane to the Great Elder's quarter; Qin Hong's courtyard); the north gate; the Longhu Mountains (the stream bed below the second ridge; the deer path; the overhang; the drained spirit pool; the Fang treasure cave)

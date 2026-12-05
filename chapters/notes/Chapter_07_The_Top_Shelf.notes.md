@@ -217,6 +217,10 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Two of Us · cause: "Trash has no right to concede." · stakes: "Four Fang geniuses had drawn Qin Nan, one after another" · answer: "You lost the arm because your young master made the rule." · inference: "The cut across Qin Yu's back." · account: "Tell them there are two of us."
 - Five Names · cause: "Brother Yan, go easy on me." · stakes: "The second test would weigh it in front of everyone soon enough" · answer: "Qin Dalong took it with a rueful laugh." · inference: "Four of five were Qin!" · account: "The sixth level sat in him whole."
 
+## Retired lines
+- "You said that two days ago, young master," · why: Changkong's palm and his words were on day 18, the day before the selection; the line now reads "You said that yesterday, young master," with the rest kept (message 73 continuity check)
+- "Just now. The poison pushed me through it." · why: the fifth level had been full to the wall since the night of day 18 (Ch06); the line now names both causes, "Just now. I've been full to the wall since last night, and the poison pushed me through it." The voice and the next line ("Very generous family.") stay (message 73; USER message 72, growth from more than pressure)
+
 ## Footer
 ### State
 - Location: the Fang family, Linshui City (the Fang arena below the white jade platform)

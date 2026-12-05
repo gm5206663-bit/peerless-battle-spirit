@@ -568,3 +568,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 72: I kept Qin Yan under what he has. Pills sat unused, skills at their peak were not raised, his own skill was given a learner's stage, and his growth leaned on pressure alone.
 - **Done:** M-50; rule 74; the technique_ledger gate. Chapter 10 rebuilt to level eight, Prairie Fire Saber at perfection and Mountain-Bearing Step, his own; Chapters 06 and 09 brought into line; the design files rewritten so every cause counts.
 - **What I carry forward:** before a chapter closes, count his pills and his peak skills. A pill unused, or a skill at its peak left unchanged, must have its cause on the page.
+
+### 2026-12-04 (message 72 carried through)
+
+- **Read:** his message 73. I had fixed the newest chapter and called the order done.
+- **Done:** M-51; Ch04, Ch07, Ch09, Ch10 and every design and record file brought to his full strength and to the true day counts.
+- **What I carry forward:** an order about Qin Yan is a sweep of every chapter and every file, by grep for the old words, before I say it is done; every spoken day count is checked against its Time line.
