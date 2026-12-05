@@ -2,7 +2,9 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**Chapter 14 (message 87).** D66 the door and the debt; D67 two hundred and seventy against two and Xiao Leng's second contempt; D68 room twenty and the golden body (rows below; O094–O098). D21, D24, D34, D40 and D42 echoed (Qin Hong's spear remembered at the door; the Linshui stories carried as sect news; Xiao Qingxue's "the sect will see").
 
 **Chapter 13 (message 85).** D62 the hall and the second insult; D63 the second purple and the red token (USER message 86); D64 the choice from floor one; D65 the hall days (rows below; O088–O093). D37 and D39 echoed (the crowd that laughed too early at Linshui; the pain met as Bai Heng's pressure was met).
 
@@ -106,6 +108,9 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | A second purple | Ch13 / D63 | current | open | Ch13 | the floor, Qin Nan and Old Shan saw Qin Yan light blue by hand and purple with his soul, two purples in one day; Lin Zixiao, already gone, will hear it; Old Shan alone saw that his levels sit firm; the red token opens floors one and two to him with no limit of time, and floor two's saber skills wait past the tournament |
 | One choice | Ch13 / D64 | bend | open | Ch13 | the ungraded book from floor one's last case; the line laughed; Old Shan's forty years; Huang Long's silence; Lin Zixiao's misreading is owed when he hears of it |
 | The hall days | Ch13 / D65 | current | open | Ch13 | Golden Skin completes on the night of day 37; level nine waits past the tournament; nobody but he has seen Prairie Fire Saber at high grade; the arena will be the first |
+| The door and the debt | Ch14 / D66 | current | open | Ch14 | Qin Yan walked nine steps through Mo Li's pressure before a dozen witnesses and put Mo Li's "garbage" on Lin Zixiao's debt; two teeth and the word are owed at the tournament; Gong Yang has seen the other purple |
+| Two hundred and seventy against two | Ch14 / D67 | current | open | Ch14 | Mo Li's net is priced for both youths, three times for Qin Yan, send word and hold, nobody alone; Xiao Leng's contempt for both is owed its answer |
+| Room twenty | Ch14 / D68 | current | open | Ch14 | Golden Skin complete (a white line under an iron saber, seen by nobody yet); Golden Bones lit; level eight at the tournament; Qin Nan knows the condition |
 
 ## §C · Absorbed
 

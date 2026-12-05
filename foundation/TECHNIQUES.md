@@ -4,7 +4,9 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind his skills; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**Chapter 14 (days 29–39, message 87).** Golden Skin completes on the night of day 37, one night later than counted (the palms and soles, thickened by Old Notch and Mountain-Bearing Step); an iron saber at full force leaves a white line; Golden Bones lit on the night of day 38 (O097, O098). Mountain-Bearing Step carries Martial King pressure through the heels on the Technique Hall's steps (O094). Qin Nan: Flying Sky Saber Technique (Hundred Steps Flying Sky) and man and saber as one at perfection (C138).
 
 **Chapter 13 (days 29–33, message 85).** Prairie Fire Saber reaches high grade on the morning of day 33 (O092): floor one's ultimate skills showed him the fault (the force falling to nothing when the saber reversed); now the return sweep climbs. The Pure Yang Golden Body chosen on day 30 from floor one's last case (C137, O082); Golden Skin lit on the night of day 30, four nights from complete on day 33 (O091). Old Shan's red token on day 30 (O093): floors one and two, any skill, no limit of time; floor two's saber skills read for how they carry force, none taken before the tournament. No fight on the page.
 

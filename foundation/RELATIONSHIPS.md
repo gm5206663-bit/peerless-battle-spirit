@@ -4,7 +4,9 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan. This file keeps every bond in detail; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**Chapter 14 (days 29–39).** Mo Li: presses Qin Yan to kneel at the door and fails; prices him three times Qin Nan in the net of two hundred and seventy (O094, O096). Lin Zixiao: learns the second purple second-hand; owes now for Mo Li's word as well as two teeth (O095). Gong Yang: Qin Nan's brother Yang; looks at Qin Yan properly once ("the other purple"). Xiao Qingxue: asks him why; "You had better be right." Xiao Leng: contempt for both. Qin Nan: hears the pure-yang condition and laughs; Qin Yan's "number two" answer ends it (O097).
 
 **Chapter 13 (days 29–33).** Lin Zixiao: calls Qin Yan the steward's son a second time and is promised two teeth; offers him the same stake and is refused; banned from the hall, he vows against both youths (O088). Old Shan: registers Qin Yan, sees him light purple with his soul and his levels sit firm, opens floor one to him, warns him of the book's forty years and gives him the red token (O089, O090, O093). Xiao Qingxue: five days for both, with opposite warnings (O088). Huang Long: does not laugh at the choice (O090). Qin Nan: Qin Yan's shoulder in front of him; "Yan. You hid that well." at the second purple; "Go, young master"; on floor three since the night of day 29.
 

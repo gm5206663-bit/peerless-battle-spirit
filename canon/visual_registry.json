@@ -529,6 +529,50 @@
    "not_established": "The pagoda's colour (manhua red, donghua green, novel none; no colour used); the keeper's beard and eyes (manhua grey beard and yellow eyes, donghua white hair, white beard and a silver half-mask; only the novel's black robe used); the token's colour in the manhua panel (the novel's purple with a red dragon head is used); the rune circle not used",
    "identity_corroborated": true,
    "era_corroborated": true
+  },
+  {
+   "id": "V-051",
+   "subject": "Gong Yang, inner disciple, manhua and donghua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/58.html",
+   "locator": "manhua ch58–60 (kanman 107271, message 87); donghua zbnNw5pRAn8 125:00–130:20",
+   "observed": "Manhua: brown hair with silver streaks, tied up with a gold crown piece; yellow eyes; a white robe with gold trim and epaulettes; an ordinary, good-humoured face, hand on chin when he thinks. Donghua: long brown hair tied up with a green-gold crown ornament; a teal-blue robe with a white collar and silver spiked shoulder trim. Both: the novel's 'ordinary-looking' inner disciple, at ease, Martial King strength felt rather than shown.",
+   "not_established": "The robe's colour (manhua white with gold, donghua teal-blue; none used); the silver streaks (manhua only; not used); the eye colour (not used)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-052",
+   "subject": "Xiao Leng, new disciple, manhua and donghua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/61.html",
+   "locator": "manhua ch61 (kanman 107271, message 87); donghua zbnNw5pRAn8 132:27–134:04",
+   "observed": "Manhua: blue hair falling over one eye; a grey-black robe; a cold, contemptuous face. Donghua: dark hair tied up; a blue robe with silver shoulder plates; arms crossed. Novel ch.50: black clothes, a cold air, level seven.",
+   "not_established": "The hair colour (manhua blue, donghua dark; not used); only the novel's black clothes and cold air used",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-053",
+   "subject": "Floor three, the new disciples' courtyard and Xiao Qingxue's bamboo house, manhua and donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 125:00–134:04; manhua ch58 and ch60–61 (kanman 107271)",
+   "observed": "Floor three (donghua): an upper storey of wooden shelves, the keeper (named in the subtitle as Steward Ma) with long white hair in a black robe. The courtyard at night (donghua 131:08): a paved yard with a purple-blossom tree. Xiao Qingxue's bamboo house (donghua 132:27): green bamboo walls, a round lattice window, a bamboo grove outside. The War God Pupil (manhua ch61; donghua 131:50): red flame in the eyes.",
+   "not_established": "The courtyard's rooms and arrays are novel ch.49 text only (about three li, 200+ numbered rooms, four Martial Kings); the keeper's name (Steward Ma, donghua only) is not known to Qin Yan and is not used; the bamboo house is not used",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-054",
+   "subject": "The tournament plaza and Myriad Phenomena Island, manhua and donghua (for Chapter 15)",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/62.html",
+   "locator": "manhua ch61 p9–27, ch62 p1–29 (kanman 107271); donghua zbnNw5pRAn8 134:12–140:00",
+   "observed": "Manhua: five elders in a ring of golden light above the plaza; the speaking elder with long white hair and beard, a gold crown ornament, a white-and-gold robe with a high purple collar; a bare-chested elder with long blue-grey hair beside him; green Azure Dragon tokens marked 'order'; the transport array a ring of blue light pillars; the island a forest of tall trees and mist; a brown striped demon tiger with green eyes; Li Changyun in a white jacket over dark trousers, a brown sash with a metal plate, long hair. Donghua: a round paved plaza with blue vortex gates and blue light pillars; five elders on a roof; more than sixty disciples above level seven; the island green forest and lakes.",
+   "not_established": "The number of tokens and the time (manhua thirty tokens and one month, donghua twenty and three days, novel to be read in full for Chapter 15); the rewards (manhua and donghua differ)",
+   "identity_corroborated": true,
+   "era_corroborated": true
   }
  ],
  "reviews": [
@@ -1034,6 +1078,42 @@
    "chapter": "Chapter_13_One_Choice.md",
    "quote": "Fang Rulong called Qin Changkong a clown",
    "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "the red ribbon in his high ponytail",
+   "ref": "V-007",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "tall and broad for sixteen, sun-browned",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "the figure in his own shape stood up inside them, the Scarlet Flame Saber in its hands",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "a youth with long brown hair, tied up on top of his head with a gold ornament",
+   "ref": "V-051",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "a youth in black, with a cold air about him",
+   "ref": "V-052",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_14_Two_Hundred_and_Seventy.md",
+   "quote": "the floor's keeper, the black-robed old man",
+   "ref": "V-053",
    "verdict": "met"
   }
  ]

@@ -566,6 +566,24 @@
       "refs": [
         "V-026"
       ]
+    },
+    {
+      "name": "Gong Yang",
+      "probes": [
+        "Gong Yang"
+      ],
+      "refs": [
+        "V-051"
+      ]
+    },
+    {
+      "name": "Xiao Leng",
+      "probes": [
+        "Xiao Leng"
+      ],
+      "refs": [
+        "V-052"
+      ]
     }
   ],
   "visual_subjects_note": "Rule 51 (message 26): every canon place, person and soul a chapter shows is described from its source look (donghua first, manhua where the donghua is unseen, the novel's own words for facts; an original design for authored things), and each is tied to a V-row by a review in canon/visual_registry.json. visual_desk.py SEEN fails a chapter that shows a listed subject without one.",
@@ -679,7 +697,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "integration_note": "Rule 75 (message 75, M-52): integration, not addition. Gate 48 in voice_check: the notes carry ## Integration (premise, logic, interplay, ripple) for every scene, and no two spoken lines in a scene share six words (ECHO). Earlier chapters join integration_done as each is rebuilt."
 }

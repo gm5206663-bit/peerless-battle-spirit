@@ -2,7 +2,9 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**After Chapter 14.** W-GOLDEN-BODY used again (the tease paid, O087; Golden Skin complete; Golden Bones lit); W-TALLY-38, W-SEVEN-RAYS and W-EIGHTH alive. New lines open: the net priced for two (D67) and the debt on Lin Zixiao (D66) owed at the tournament; the white line under a blade owed its first public showing; Xiao Leng's contempt owed its answer. Storms D21, D24, D34, D40 and D42 echoed (Qin Hong's spear remembered; the Linshui stories as sect news; Xiao's "the sect will see").
 
 **After Chapter 13.** W-GOLDEN-BODY used (the choice, the laughter, Old Shan's forty years, Golden Skin lit; the Qin Nan pure-yang scene still owed, O087); W-TALLY-38 (thirty-seven bouts named), W-SEVEN-RAYS and W-EIGHTH alive. New lines open: two teeth owed to Lin Zixiao, whose vow names both youths (D62); two purples in one day, the news Lin Zixiao and Mo Li will hear, and floor two's saber skills left for after the tournament (D63); the choice and Huang Long's silence (D64); level nine past the tournament (D65).
 

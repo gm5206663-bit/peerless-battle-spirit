@@ -5,7 +5,9 @@
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
 
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**Chapter 14 (days 29–39).** Qin Yan meets Mo Li and Lin Zixiao at the Technique Hall's door on day 31 and walks down nine steps through Martial King pressure without kneeling (Mountain-Bearing Step, settled levels, the soul as himself). He works out day 34 and waits for the young master from dawn; when Mo Li calls Qin Nan garbage he puts the word on Lin Zixiao's debt, to be collected at the tournament. He tells Gong Yang "the other purple" and Xiao Qingxue why the purple went to a body method. Room twenty; he tells Qin Nan the pure-yang condition and takes the teasing. Golden Skin completes on the night of day 37 (an iron saber leaves a white line); Golden Bones lit on night 38; level eight, Yellow eighth rank.
 
 **Chapter 13 (days 29–33).** In the Technique Hall Qin Yan reads Old Shan by three counted signs and bows lower than to anyone. Lin Zixiao calls him the steward's son a second time; he promises two teeth at the tournament, puts his shoulder in front of Qin Nan with empty hands when the fist comes, and declines Lin Zixiao's stake (his talent is for the saber only; his choice is unmade). He does not laugh at Qin Nan's red light. On the stone he lights blue by hand and purple with his soul, a true reading of the day (O089, USER message 86); "Nobody asked."; he trusts the crowd's turn no more than its laughter. He spends his one choice on the ungraded Pure Yang Golden Body from floor one's last case, for five reasons he counts himself; the floor laughs; Old Shan: forty years (O090); then the red token, because he chose it believing it his only choice (O093). Golden Skin lit on the night of day 30, half the draw to it, level nine past the tournament (O091). Prairie Fire Saber at high grade on day 33 (O092).
 

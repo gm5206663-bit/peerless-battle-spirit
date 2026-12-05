@@ -2,7 +2,9 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**After Chapter 14 (dawn of day 39).** The new disciples gather for the Myriad Phenomena Tournament; Mo Li's net of about two hundred and seventy priced for Qin Nan and, three times over, for Qin Yan (send word and hold; nobody alone); Lin Zixiao pushing for level nine; Gong Yang Qin Nan's sworn friend; floor three closed until about day 39; Qin Nan with the War God's Eyes and the Earth Escape Bead; Qin Yan at level eight with Golden Skin complete and Golden Bones one night lit.
 
 **After Chapter 13 (day 33).** Qin Nan on floor three of the Technique Hall with the Purple Dragon Red Fang Token; Xiao Qingxue to wait at the door on day 34; Lin Zixiao barred from the hall for life; the Blue Sea Crescent Stone shattered in Old Shan's pavilion; news of two purples in one day going round the new disciples; Qin Yan in outer-disciple lodgings with Old Shan's red token (floors one and two), level eight, Golden Skin four nights from complete, Prairie Fire Saber at high grade; Huang Long has made the first of his two choices; six days to the tournament.
 

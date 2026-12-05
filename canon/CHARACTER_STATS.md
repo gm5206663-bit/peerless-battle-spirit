@@ -2,7 +2,9 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 13 -->
+<!-- SYNC: Chapter 14 -->
+
+**Chapter 14 (days 29–39).** Qin Nan: Body Tempering level five, peak; Flying Sky Saber Technique; man and saber as one at perfection; the War God's Eyes (fifty Innate Pills); the Earth Escape Bead (C138). Qin Yan: Body Tempering level eight; Yellow eighth rank; Golden Skin complete, Golden Bones lit (O097, O098). Gong Yang: inner disciple, Martial King, top ten of the inner disciples, Yellow tenth rank. Xiao Leng: new disciple, level seven, top ten of the new disciples (donghua). Lin Zixiao: Yellow ninth rank, level eight, pushing for nine.
 
 **Chapter 13 (days 29–33).** Qin Nan: Body Tempering level five; purple on the Blue Sea Crescent Stone, then the stone shattered (C137); the Purple Dragon Red Fang Token. Qin Yan: Body Tempering level eight; blue by hand, purple with the soul on the Blue Sea Crescent Stone (O089); the red token (O093); Prairie Fire Saber at high grade (O092); Golden Skin lit (O091). Lin Zixiao: cyan born, blue with his soul; banned from the hall for life (C137).
 

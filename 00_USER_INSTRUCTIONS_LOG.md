@@ -1212,3 +1212,13 @@ He quoted the close of my message-78 reply:
 **Read as:** in Chapter 13, Qin Yan's test on the Blue Sea Crescent Stone shows purple, not green and cyan. It is a true reading of his talent as it is now (day 29), not a sign of what he will become later. Sara carries the change through every ripple: the crowd, Old Shan's logic (the red token), the choice, Lin Zixiao, the notes, the ledger and every linked file; rule 73 kept (no earlier correction undone).
 
 **Done (message 86):** "A Second Purple" in Chapter 13 (blue by hand, purple with the soul; Old Shan's red token on day 30, O093); O089 now USER; every linked file carried; checked, sealed, pushed.
+
+**Done (between messages 86 and 87):** the Research Workbench preview resumed on port 8765 (studio_server.py: HEAD support, a same-origin check that is safe behind the preview proxy); pushed `8eb8a37`.
+
+## Message 87 (2026-12-05)
+
+> Next chapter
+
+**Read as:** write Chapter 14 in canon style: novel ch.46 onward (floor three, Lin Zixiao and Mo Li, Xiao Qingxue at the door, the days to the tournament), carrying the Qin Nan pure-yang scene (O087), Golden Skin's completion (GOLDEN_BODY), the red token (O093) and the purple's ripples (O089); canon re-read first (rule 77; novel, manhua, donghua); notes, checks, seal, push, Drive mirror (including the 19 files still owed).
+
+**Done (message 87):** Chapter 14 "Two Hundred and Seventy" written (novel ch.46–50; manhua ch.58–62; donghua to 140:00): the door and the nine steps, the debt on Lin Zixiao, two hundred and seventy priced for two, room twenty and the pure-yang tease, Golden Skin complete, Xiao Leng, Golden Bones lit; C138, O094–O098, D66–D68; checked, sealed, pushed.

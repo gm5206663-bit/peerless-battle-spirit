@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-05 — Chapter 14, Two Hundred and Seventy (Sara; message 87)
+
+- **Read:** his message 87, "Next chapter".
+- **Canon first (rule 69, rule 77):** novel ch.46–50 read in full and ch.51 in part (C138); manhua ch.58–62 viewed sheet by sheet (`canon/MANHUA_COVERAGE_CH58-62.md`); donghua 125:00–140:00 watched densely with subtitles (`canon/DONGHUA_COVERAGE_S1.md`). V-051 Gong Yang, V-052 Xiao Leng, V-053 floor three and the courtyard, V-054 the plaza and island for Chapter 15.
+- **Written:** `chapters/Chapter_14_Two_Hundred_and_Seventy.md`, eleven titled scenes, about 5,800 words, day 29 night to the dawn of day 39. Qin Nan's floor three in canon words (Qin Yan's red token stops at floor two). The sect's news of two purples (and the Linshui stories) brings Mo Li and Lin Zixiao to the door for Qin Yan as well: nine steps through Mo Li's pressure, for named reasons (O094). Day 34: Gong Yang's canon rescue; Qin Yan puts Mo Li's "garbage" on Lin Zixiao's debt; "the other purple"; Xiao Qingxue asks why (O095). Mo Li's two hundred and seventy priced for two (O096). Room twenty and the O087 tease; Golden Skin complete on the night of day 37, one night later than counted, for a named reason; Golden Bones lit on night 38 (O097, O098). Xiao Leng's contempt for both.
+- **Carried through:** C138, O094–O098, D66–D68 (ledger and §B), storms D21, D24, D34, D40 and D42 echoed and their last column updated; `divergence_engine.py` reads the latest chapter in a storm's last column; visual subjects Gong Yang and Xiao Leng; every sync doc; SCENE_COVERAGE_014; STATUS current state equals the footer.
+- **Not changed:** every earlier correction stands (rule 73): the purple (O089), the red token (O093), no pills (O068), no romance in Arc 1, nothing golden shown.
+
+---
+
 ## 2026-12-05 — Qin Yan's purple (Sara; message 86)
 
 - **Read:** his message 86: Qin Yan also tests on the Blue Sea Crescent Stone, and it shows purple, a true reading at this point, not a future one.

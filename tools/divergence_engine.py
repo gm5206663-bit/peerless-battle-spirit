@@ -28,6 +28,11 @@ def ledger():
     return C.table(C.read("foundation/ADAPTATION_LOG.md"), "Ledger")
 
 
+def num_max(s):
+    """The latest chapter a row names (a storm's 'last' column may list several: 'Ch09, Ch14')."""
+    return max([int(x) for x in re.findall(r"(\d+)", s or "")] or [0])
+
+
 def num(s):
     m = re.search(r"(\d+)", s or "")
     return int(m.group(1)) if m else 0
@@ -75,7 +80,7 @@ def run():
                     if ch.num > num(r[4]) and probe.strip().lower() in ch.prose.lower():
                         rep.bad(f"{r[0]} is DEAD but '{probe.strip()}' happens in {ch.name} (D8)")
         if len(r) >= 8 and r[1].lower() == "storm" and r[2].upper() == "ACTIVE":
-            if last - max(num(r[4]), num(r[7])) > C.config().get("thresholds", {}).get("storm_clock_warn", 4):
+            if last - max(num(r[4]), num_max(r[7])) > C.config().get("thresholds", {}).get("storm_clock_warn", 4):
                 rep.warn(f"{r[0]} storm unpaid for too long (D4)")
     return rep
 
