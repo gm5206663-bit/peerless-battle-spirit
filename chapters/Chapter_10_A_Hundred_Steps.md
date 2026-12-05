@@ -16,7 +16,13 @@ Bai Heng's eyes narrowed behind his round spectacles. Such dense spiritual energ
 
 "So that's it." Qin Nan put his soul away. "I was wondering why it did nothing."
 
-Qin Yan, walking on his other side, did not release his. He had worked that out on the first night, sitting beside the road with the bundle open on his knees. Thirty pills, wrapped twice. A pill had to be sat with and refined, and a man could not sit and walk at the same time. So the pills stayed wrapped until the road gave him a night still enough for them.
+Qin Yan, walking on his other side, did not release his. He had worked that out on the first night, sitting beside the road with the bundle open on his knees. A pill had to be sat with and refined, and a man could not sit and walk at the same time. So he had sat.
+
+Thirty pills, wrapped twice. He had taken them one after another with his martial soul sitting behind him, and refined each one before the next. Every pill's force had gone into his body whole, as the twenty and the twelve had gone before them. A little after midnight the sixth level was full. Before dawn the wall to the seventh gave.
+
+Body Tempering level seven, on the first night out of Linshui. The bundle held only his mother's salve now.
+
+Bai Heng had felt it at dawn, when the boy stood up from beside the road with a new breath on him. Thirty pills in one night, and not a ripple of unsteadiness after it. He had said nothing, and he had not looked at the boy since. Xiao Qingxue had looked, and said it plainly. "Thirty pills in one sitting, and it settled at once. Your foundation is steadier than most Innate disciples' foundations."
 
 "I watched your fights at the selection," Xiao Qingxue said to Qin Nan. "You don't seem to have cultivated any footwork martial skill. I happen to have an ultimate martial skill with me. It's called Hundred Mystic Eight Steps. Take it and cultivate it."
 
@@ -80,23 +86,23 @@ Xiao Qingxue smiled faintly. "Then I bet eleven double-hours."
 
 Bai Heng turned his head slowly.
 
-"You?" He looked at the bundle beside Qin Yan's foot. "What will you bet with? Your thirty Body Tempering Pills? Thirty Body Tempering Pills aren't worth a third of one Innate Pill."
+"You?" He looked at the bundle beside Qin Yan's foot. "What will you bet with? You ate your thirty Body Tempering Pills on the first night. And thirty weren't worth a third of one Innate Pill anyway."
 
-"Then my thirty against one Innate Pill. I say he'll be done in less than Elder Xiao's eleven."
+"Then I'll owe it, the same way Qin Nan will owe you if he loses. One Innate Pill against one Innate Pill, with Elder Xiao as witness. I say he'll be done in less than Elder Xiao's eleven."
 
 The grove went quiet.
 
 Xiao Qingxue looked at him. Bai Heng looked at him longer.
 
-"Less than eleven? Do you know what you're saying? Those thirty pills are all you have. Lose them, and you'll walk into the sect with empty hands."
+"Less than eleven? Do you know what you're saying? One Innate Pill is a hundred Body Tempering Pills. Lose, and you'll walk into the sect owing an elder more than a new outer disciple earns in a year."
 
 "I know." Qin Yan pointed at the tree. "Elder Bai saw a Yellow eighth rank genius take a day. Did that genius go into the state in one breath? Elder Xiao says even she can't. You said yourself the state cuts the time. Then the faster he goes into it, the more it cuts. A man who goes in faster than an elder of the sect won't need what a Yellow ninth rank needs."
 
 Bai Heng's face changed twice.
 
-He did not believe it. Who alive comprehended an ultimate martial skill in less than eleven double-hours at the Body Tempering realm? And it was this brat's martial soul he had called a demon art before the whole arena, and this brat's soul over which Xiao Qingxue had overruled him in front of the whole city. Every one of these thirty pills was a level this brat would not climb before the sect.
+He did not believe it. Who alive comprehended an ultimate martial skill in less than eleven double-hours at the Body Tempering realm? And it was this brat's martial soul he had called a demon art before the whole arena, and this brat's soul over which Xiao Qingxue had overruled him in front of the whole city. A boy who owed him an Innate Pill would walk into the sect with his head down, and would stay that way for a year, where Bai Heng's elder brother sat as an outer elder.
 
-"Senior sister Xiao heard it. Thirty Body Tempering Pills against one Innate Pill. Afterwards, don't say I bullied a junior."
+"Senior sister Xiao heard it. One Innate Pill against one Innate Pill. Afterwards, don't say I bullied a junior."
 
 Xiao Qingxue nodded. "I heard it."
 
@@ -124,7 +130,7 @@ Then he saw their faces.
 
 "Elder Bai and I made a bet just now," Xiao Qingxue said, and the corners of her mouth curved. "I bet you'd need eleven double-hours, and he bet you'd need twelve. Whoever was closer won, and the stake was a hundred Innate Pills. Now it looks as if I've won."
 
-"And Elder Bai and I bet as well," Qin Yan said. "My thirty Body Tempering Pills against one Innate Pill, that you'd be done in less than eleven."
+"And Elder Bai and I bet as well," Qin Yan said. "One Innate Pill against one Innate Pill, that you'd be done in less than eleven."
 
 Qin Nan looked from one face to the other. He scratched his head.
 
@@ -136,7 +142,7 @@ Qin Yan took it in two fingers.
 
 It was five times smaller than a Body Tempering Pill, and clear as crystal. The spiritual energy inside it was at least ten times denser, and there was something in it besides the energy that he could not name. One pill. A hundred Body Tempering Pills.
 
-He wrapped it in a strip of cloth and put it in the bundle with the thirty.
+He wrapped it in a strip of cloth and put it in the bundle beside the salve.
 
 "Elder Bai is a man of his word," he said pleasantly. "This disciple will remember it."
 
@@ -186,9 +192,11 @@ Qin Yan sat on his root and turned the word over.
 
 Pressure.
 
-Qin Nan had chosen it on purpose, as a thing to put on himself, nine days of it with a hundred Innate Pills on top. Qin Yan had never once had to choose it. A spear at the drained pool, a poison at his heart, a hammer on the arena: each time it had come to him, and each time he had walked out of it with more than he had walked in with. His fifth level under a spear. His eighth yellow light. His own saber, born from a strap that took his left hand away. He did not know why his body answered pressure that way. He only knew that it always had.
+Qin Nan had chosen it on purpose, as a thing to put on himself, nine days of it with a hundred Innate Pills on top.
 
-And in nine days, the only thing on him would be thirty-one pills in a bundle that he could not even open on the road.
+Qin Yan counted what had made him since the awakening, and pressure was only one line of it. The fourth level had come in a shut room with his father's twelve pills. The seventh had come last night from thirty pills and a quiet road. Wood-Cleaving Saber had reached perfection on an empty practice ground. His own saber had come out of two days in a yard with a strap on his arm. Pills, nights of drawing, practice, a wound, a spear at the drained pool, a poison at his heart: whatever came into him, his body kept it whole, and gave it back as more than it had been.
+
+Pressure was the one line the next nine days could give him most of. A peak Innate aura was a weight no disciple of the sect could buy at any price, and Bai Heng would put it on him for nothing.
 
 He stood up.
 
@@ -202,11 +210,11 @@ The grove went quiet a second time.
 
 "And the stake?"
 
-"If I fall short of a hundred, the Innate Pill goes back to you, and my thirty pills with it. Until then I won't open the bundle. If I walk the hundred, Elder Bai takes back 'demon art', here, in front of Elder Xiao."
+"If I fall short of a hundred, I owe you two Innate Pills, paid in the sect. If I walk the hundred, Elder Bai takes back 'demon art', here, in front of Elder Xiao."
 
 Bai Heng looked at him for a long moment.
 
-A peak Innate aura, on a Body Tempering level six. On the arena the brat had gone down on one knee under it, with his rib already hurt. Nine days of it would break him, or break the martial soul behind him. If it was a demon art, it would show its seams long before the ninth day, with Xiao Qingxue standing right there to see them. And if he could not walk, thirty-one pills came back to the man they had been won from.
+A peak Innate aura, on a Body Tempering level seven. On the arena the brat had gone down on one knee under it, with his rib already hurt. Nine days of it would break him, or break the martial soul behind him. If it was a demon art, it would show its seams long before the ninth day, with Xiao Qingxue standing right there to see them. And if he could not walk, the Innate Pill came back twice over, from a boy who would owe it in the sect.
 
 "Senior sister Xiao," Bai Heng said, "you heard it. He asked for it himself."
 
@@ -216,7 +224,7 @@ Xiao Qingxue did not answer him. She was looking at Qin Yan.
 
 "In the sect, every elder's aura will be on me sooner or later," Qin Yan said. "And in the thirty-eighth bout, Qin Nan will have an ultimate martial skill under his feet. Mine is a low-grade skill from the first floor of a Linshui family. If it can't move under pressure, it won't move at all against him. I'd rather learn it on the road, with Elder Xiao watching, than in the sect with nobody."
 
-He did not say the rest. That his body had answered pressure every time it came, and that he meant to give it nine days of it.
+He did not say the rest. Whatever weight he had carried, his body had kept what it learned under it. Nine days of the heaviest weight he would meet before the Innate realm were worth more to him than the Innate Pill.
 
 Xiao Qingxue was silent a while.
 
@@ -254,7 +262,7 @@ That night they camped on the open plain. Qin Nan sat with his eyes shut, his fe
 
 "It's fine. I'm not tired." Qin Nan opened his eyes. "One day, and I'm at ninety steps. This Hundred Mystic Eight Steps truly is an ultimate martial skill. The highest state is still very far away."
 
-Qin Yan sat on the other side of the fire with his back to his bundle. Every part of him hurt. The rib hurt the most, and the salve could only do so much for it. Thirty-one pills lay wrapped behind him, and he had promised not to open them.
+Qin Yan sat on the other side of the fire with his back to his bundle. Every part of him hurt. The rib hurt the most, and the salve could only do so much for it. The Innate Pill lay in its strip of cloth behind him.
 
 "Ninety, after one day," Qin Yan said. "Then in nine days you'll be under ten."
 
@@ -276,11 +284,17 @@ Xiao Qingxue rose slowly to her feet.
 
 "Legend says there's a kind of person born for martial skills. When they cultivate a martial skill, they forget food and tea and sleep. Even if the heavens fell and the earth split, it wouldn't move them. People like that are called born martial fanatics. I once heard that a strong predecessor of the Xuanling Sect was one, but it was only a story. I never thought I'd see it today."
 
-Bai Heng stared at the sleeping boy, then at the one by the fire. "So what if he's a martial fanatic? To cultivate the Hundred Mystic Eight Steps to its highest state in nine days? He's dreaming. He's still only Body Tempering level five. And that one's level six."
+Bai Heng stared at the sleeping boy, then at the one by the fire. "So what if he's a martial fanatic? To cultivate the Hundred Mystic Eight Steps to its highest state in nine days? He's dreaming. He's still only Body Tempering level five. And that one's level seven."
 
 Qin Yan heard it. He was looking at Qin Nan's feet.
 
-Thirty-seven times he had fought that boy before the awakening. Thirty-seven times he had lost to the one who could not stop. Now that boy could not stop even in his sleep. Qin Yan sat with his back straight against the bundle and did the only cultivation he could do without a pill: he released his martial soul behind him, sitting as he sat, and drew in the plain's spiritual energy until the sky began to lighten.
+Thirty-seven times he had fought that boy before the awakening. Thirty-seven times he had lost to the one who could not stop. Now that boy could not stop even in his sleep.
+
+Qin Yan untied the strip of cloth. He released his martial soul behind him, sitting as he sat, and put the Innate Pill on his tongue.
+
+It went down into him and opened. How dense it was! The spiritual energy in it was ten times what a Body Tempering Pill gave, and it did not spread slowly. It came down through his body in one flood. Where the aura had pressed hardest that day, in his back and his legs and the bones around the healing rib, it went in first, and those places took it as if they had been waiting. Nothing of it was lost.
+
+By the time the sky began to lighten, the seventh level was full to the brim. The pill's force was not used up. A hundred Body Tempering Pills did not go into a body in one night, however whole it took them. What was left lay in his bones and his blood, waiting to be refined.
 
 ## Eight Days
 
@@ -289,6 +303,14 @@ Eight days passed this way.
 In those eight days, Qin Nan woke fully only once, and for less than one stick of incense. The rest of the time he ate walking, slept walking, and walked the Hundred Mystic Eight Steps in both. On the first day he was at ninety steps. On the fourth he was at sixty. On the eighth he was at thirty.
 
 In those same eight days, Bai Heng pressed his aura on Qin Yan's back every double-hour of daylight.
+
+Every morning, before the aura, Qin Yan cut Prairie Fire Saber on the grass with his martial soul out. It had been at small success since the wolf. Now he had a saber skill of his own in his hands, and his own skill had shown him where Prairie Fire's sweeps lost a turn of the wrist between one and the next. And the flame that climbed each sweep with the soul out was the Scarlet Flame Saber's own fire. The skill and the soul had never been strangers. On the third morning the chain ran to eight sweeps without a reset, and the flame climbed all eight: great success. On the seventh it ran to twelve, and the flame did not weaken on the last of them: perfection.
+
+"From small success to perfection in seven mornings," Xiao Qingxue said. "Your saber talent is rare."
+
+Every night, after the aura, he sat with his martial soul behind him and refined what the Innate Pill had left in him. Bai Heng watched the white mist gather round the boy on the second night and frowned. It was as thick as the mist round Qin Nan on the plain, the day Xiao Qingxue gave him the scroll, when Qin Nan's drawing had made him think a Yellow eighth rank really was something else. Two Yellow eighth rank martial souls, and the one in the boy's own likeness drew no less than the God of War Soul.
+
+And on the nights Qin Nan walked in his sleep, Qin Yan watched his feet. A hundred steps became ninety, then sixty, then thirty, because the steps were learning which of them were needed. Qin Yan's own hundred steps under the aura were learning the same thing, from the other side.
 
 On the second day Qin Yan walked ten steps under it before he fell. On the third, twenty-two. On the fourth day the rib stopped flaring each time the aura came down, and he walked forty, and Bai Heng's smile went away. On the fifth day Bai Heng pressed harder than the arena, and Qin Yan fell at the first step. By evening he was walking thirty under the new weight.
 
@@ -380,11 +402,13 @@ On the hundredth step he stopped, and turned round to face Bai Heng, and stood s
 
 Drifting Step, at perfection.
 
+And past it. The steps he had just walked were not the manual's any more. For eight nights he had watched Qin Nan's hundred steps fold toward eight, and seen what a footwork was for. For eight days his body had learned under the aura where a step had to go. Tonight the two met in him. The turn that kept the saber arm free now also carried him to the side of a man where the man's weight was slowest to follow. It was a skill of his own, made out of Drifting Step, and it fit him the way his saber fit his hand. There was no stage left in it to climb. He had made it, and all of it was his.
+
 No one spoke on the ridge.
 
 Bai Heng let the aura go. He found that his own hand was shaking.
 
-A Body Tempering level six had walked a hundred steps under his whole aura! He had pressed that martial soul for eight days with every bit of his attention, looking for one blurred edge, and there had never been one. Nine days ago he had called it a demon art in front of an arena. Now, in front of senior sister Xiao, what word was left for him to call it?
+A Body Tempering level seven had walked a hundred steps under his whole aura! He had pressed that martial soul for eight days with every bit of his attention, looking for one blurred edge, and there had never been one. Nine days ago he had called it a demon art in front of an arena. Now, in front of senior sister Xiao, what word was left for him to call it?
 
 "Elder Bai," Qin Yan said. "The stake."
 
@@ -398,9 +422,13 @@ Xiao Qingxue let out a breath. "Eight days under a peak Innate aura," she said. 
 
 "Thank you, Elder Xiao."
 
-"And your footwork." She looked at the flattened grass. "Drifting Step is a low-grade skill. What you just walked doesn't move like a low-grade skill anymore."
+"And your footwork." She looked at the flattened grass. "Drifting Step is a low-grade skill. What you just walked isn't Drifting Step anymore. Every step put you where a man's weight couldn't follow. That's a footwork with a road in it. Middle grade."
 
-"It's still Drifting Step. Low grade, first floor. In the thirty-eighth bout, he'll have eight steps, and I'll have a hundred. We'll see which hundred is worth more."
+"Drifting Step was the first floor's. This one is mine. It walked out from under Elder Bai's aura, so I'll call it Mountain-Bearing Step."
+
+Bai Heng's face twitched.
+
+Then he turned to Qin Nan. "In the thirty-eighth bout, you'll have your eight steps, and I'll have mine. We'll see which carries a saber better."
 
 Qin Nan looked at him across the ridge.
 
@@ -422,7 +450,7 @@ The fire had burned low when Xiao Qingxue spoke again.
 
 Qin Yan walked a step behind them and turned it over.
 
-Every two years. Every new outer disciple since the last. So the disciples recruited a year ago, and two years ago, would stand in the same tournament as the two of them, with a year or two more cultivation behind them. Body Tempering level six would not be the top of that field. Level five would not be either.
+Every two years. Every new outer disciple since the last. So the disciples recruited a year ago, and two years ago, would stand in the same tournament as the two of them, with a year or two more cultivation behind them. Some of them would be in the Innate realm already. Body Tempering level seven would not be the top of that field. Level five would not be either.
 
 And the Myriad Phenomena Tournament would be fought before the whole sect.
 
@@ -440,21 +468,17 @@ Xiao Qingxue looked from one of them to the other, and shook her head, and did n
 
 Later that night, Qin Nan slept for the first time in eight days, flat on his back, and did not walk.
 
-Qin Yan sat apart on the ridge with the bundle open on his knees for the first time since the grove.
+Qin Yan sat apart on the ridge and released his martial soul behind him, sitting as he sat.
 
-Thirty Body Tempering Pills, wrapped twice. One Innate Pill, in a strip of cloth. The thirty were his mother's bundle and the family head's gift. The Innate Pill he had won with his eyes and his mouth. His body had stood eight days under a peak Innate aura, and every bone in it had been pressed and pressed again. If there was ever a night for a level, it was tonight.
+The seventh level had been full since the night of the grove. For seven nights since, he had refined what the Innate Pill left in him, and the eighth rank behind him had drawn the plain's spiritual energy on top of it. For eight days a peak Innate aura had pressed every bone in him, and tonight it had pressed all of it at once. Skin and flesh, sinew and bone, the organs: all of it had been tempered, and all of it held. The next thing to temper was the blood.
 
-He released his martial soul behind him, sitting as he sat, and put the Innate Pill on his tongue.
+Toward midnight the last of the pill's force came up out of his bones and went into it. A dull burst went off deep inside him, and then another, and his blood ran hot through his whole body, as if the Scarlet Flame Saber's fire had got into it.
 
-It went down into him and opened. How dense it was! The spiritual energy in it was ten times what a Body Tempering Pill gave, and it did not spread slowly. It came down through his body in one flood. Where the aura had pressed hardest for eight days, in his back and his legs and the bones around the healing rib, it went in first, and those places took it as if they had been waiting. Nothing of it was lost. He took ten of the thirty after it, one at a time, and each one went the same way.
+Body Tempering level eight.
 
-Before dawn, he broke through.
+He sat a while longer and let it settle. It settled at once, and held.
 
-Body Tempering level seven.
-
-He sat a while longer and let it settle. It settled at once, and held. He wrapped the twenty pills that were left and tied the bundle.
-
-Twenty pills, for the sect. Level seven, two levels above Qin Nan. Drifting Step at perfection, which no aura on the road had broken. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
+Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. A saber skill of his own and a footwork of his own, both middle grade, both whole. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
 
 At dawn, Xiao Qingxue stood up and pointed north.
 

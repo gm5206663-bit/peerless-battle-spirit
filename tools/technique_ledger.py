@@ -96,6 +96,9 @@ def run():
             rep.bad(f"{r[0]}: grade '{r[4]}' is not a canon grade, 'no canon grade stated' or 'AU-defined: O###' (K9)")
         if not r[5] or not any(r[5].lower().startswith(m) for m in MASTERY):
             rep.bad(f"{r[0]}: mastery '{r[5]}' is not one of {sorted(MASTERY)}")
+        # gate (rule 74, M-50): a skill he made, or upgraded into his own, is wholly his from its making; no mastery stages
+        if "of his own making" in r[1] and not r[5].strip().lower().startswith("n/a"):
+            rep.bad(f"{r[0]}: a skill of his own making climbs no mastery stage; Mastery must be 'n/a: wholly his from its making' (rule 74, M-50)")
         for rid in C.FACT_ID.findall(r[9]):
             if rid not in facts:
                 rep.bad(f"{r[0]}: Row cites {rid}, which has no fact row")

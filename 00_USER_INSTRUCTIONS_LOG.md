@@ -1010,3 +1010,34 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** three owed items, all now: (1) every stale chapter notes file and every log, plus the other files owed, to Drive, replacing the old copies; (2) MARTIAL_SOUL, ADAPTATION_TALENT, TECHNIQUES and RELATIONSHIPS rewritten in full under their Engine cards, current through Chapter 10, with nothing from an earlier correction lost (rule 73); (3) Engine cards (the summaries) for NATURAL_TALENTS and QIN_YAN_MASTER_DESIGN.
 
 **Done:** see HISTORY (message 71).
+
+## Message 72 (2026-12-04)
+
+> What the hell is this, Frist how can even this possible that' after everything yan don't upgrade his skills to middle level, it's not possible this is your very serious mistake,
+>
+> Second how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough check properly everything accordingly completely,
+>
+> What the hell Pressure?, you just made me like grow in Pressure, this is just one of thing not everything, seriously how can you even,
+>
+> You even don't giveing me fully accordingly to his 8th grade martial soul (that' is far stronger than normal 8th grade)let alone counting on others All things like adaption telent, natural telents and Many others like things 
+>
+> What the hell great success ,he create that' technique not mastering it, it's too completely different thing, create your own or upgrade your own is perfectly compatible for user it,he made it, upgrade it's also like this because it's done for person it self, it's not mastery, it's fully create ,
+>
+> How can you don't understand this,
+>
+> How can you such fool,
+>
+> You just made him Pressure, it's completely unbelievable for me ..
+>
+> Seriously I'm  disappointed
+
+**Read as:** five faults, all mine, to be fixed through every chapter and design file from Chapter 01 forward (rule 72), without undoing any earlier correction (rule 73):
+1. His skills were left at low grade after everything he lived. A skill at perfection must become his own at the next grade (O038), and the Talent, his saber gift and his comprehension must show in every skill's climb.
+2. Pills sat unused. He had the head's thirty pills from day 20 and time every night; he refines what he holds, and breaks through again when the energy is there. Recompute every level from his real draw and real pills.
+3. Growth came almost only from pressure. Pressure is one cause among many: daily drawing, pills, practice, comprehension, fights, the body's tempering, insight, life. Every growth gets its real cause.
+4. His Yellow eighth is not a normal eighth: it is himself, fed whole by the Talent and his seven gifts. Its draw and its strength are designed above a normal eighth rank, and everything joins (synergy).
+5. A skill he created, or a skill he upgrades into his own, is not climbed by mastery stages. He made it; it fits him completely; he holds it whole from the hour it is made.
+
+74. **He is as strong as everything he has (M-50).** Qin Yan's power is always computed from all of it: a Yellow eighth rank that draws above a normal eighth (O072), the Adaptation Talent, his seven gifts, every pill and every night. (a) Pills he holds are refined the first night he can sit; he never carries them unused without a cause a reader would accept. (b) Growth comes from every cause he lives (pills, drawing, practice, comprehension, watching, teachers, his own work, his people, fights, pressure, the edge of death); pressure is one cause, never the only one, and no design file or page says otherwise. (c) Skills learned from others climb the canon's mastery words, fast; at their peak they become his own and rise a grade (O038). (d) A skill he makes himself, or upgrades into his own, is wholly his from the moment it is made: no entry, small success or great success; its ledger row says n/a (gate in `technique_ledger.py`).
+
+**Done (message 72):** M-50; rule 74; a gate in `technique_ledger.py` (a skill of his own making must read n/a for mastery; mutation-tested red, then green). Chapter 10 rebuilt: the head's thirty pills refined on the first night of the road, level seven before dawn of day 21, felt by Bai Heng and Xiao Qingxue (O070); the grove bet staked on an owed Innate Pill, as canon Qin Nan stakes a debt; the Innate Pill refined the night it was won; Prairie Fire Saber small success to perfection in seven mornings by practice, his own skill and the soul's fire (O071); his soul seen to draw no less than the God of War Soul at the eighth (O072); Drifting Step at perfection made his own, Mountain-Bearing Step, middle grade by Xiao Qingxue's grading (O071); level eight on the ridge from the pill's last force, a week of drawing and eight days pressed (O068 revised). His "pressure" accounting rewritten as an accounting of every cause. Chapter 09 (his plan for the thirty pills) and Chapter 06 (the night before the arena) brought into line. Design files rewritten to match: MARTIAL_SOUL, ADAPTATION_TALENT (rule 3, triggers, point 4b, §5.3 his own skills, §8), TECHNIQUES (card, record, §3, Ledger, a Mountain-Bearing Step row), the master design, NATURAL_TALENTS, OC_PANEL, OC, ADVANTAGE_LEDGER (A9), WORLD_STATE, TIMELINE, KNOWLEDGE, CHARACTER_STATS, SCENE_COVERAGE_010, ADAPTATION_LOG (D49, D51), BUTTERFLY_REGISTRY, ADAPTATION_TALENT_LOG. Nine retired lines recorded with reasons; every earlier correction kept (rule 73).

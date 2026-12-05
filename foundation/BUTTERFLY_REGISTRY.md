@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 10 -->
 
-**Chapter 10 (message 70).** D46 the grove bet; D47 the pressure bet; D48 the hundred steps; D49 level seven; D50 the place of bout thirty-eight (rows below).
+**Chapter 10 (message 70).** D46 the grove bet; D47 the pressure bet; D48 the hundred steps; D49 levels seven and eight (rebuilt message 72); D50 the place of bout thirty-eight; D51 his own footwork and Prairie Fire at perfection (message 72) (rows below).
 
 Learned from the Soul Land registry: a ledger records that something changed; a registry records what the change now **requires**. Debts that only live in a ledger get forgotten. So this file names, for every line, the open obligation, and a chapter footer's "Butterflies shown" pays it down.
 
@@ -79,7 +79,8 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The grove bet | Ch10 / D46 | bend | open | Ch10 | Qin Yan's thirty pills on Qin Nan against one Bai Heng Innate Pill, reasoned from their own words; won; Bai Heng's grudge now has a second loss in it |
 | Pressure, chosen | Ch10 / D47 | storm | open | Ch10 | Qin Yan takes Qin Nan's "to give myself pressure" as a bet of his own under a peak Innate aura; Xiao Qingxue allows it for her own doubt |
 | A hundred steps | Ch10 / D48 | storm | open | Ch10 | Drifting Step at perfection under the whole aura of an Innate peak; Bai Heng bows and takes back "demon art"; Xiao Qingxue: "send him to me"; what perfection grows into (O038) is open |
-| Level seven | Ch10 / D49 | bend | open | Ch10 | Qin Yan enters the sect at Body Tempering seven, two levels above Qin Nan, with twenty pills; the sect's new disciples run from four to ten (C129) |
+| Levels seven and eight | Ch10 / D49 | bend | open | Ch10 | Qin Yan enters the sect at Body Tempering eight, three levels above Qin Nan, every pill he held refined (seven on the first night, the Innate Pill the night it was won, eight on the ridge; message 72); the sect's new disciples run from four to ten (C129) |
+| His own footwork; Prairie Fire at perfection | Ch10 / D51 | bend | open | Ch10 | Mountain-Bearing Step, made from Drifting Step, middle grade, wholly his; Prairie Fire Saber at perfection; Qin Nan has an ultimate footwork at its highest state, so bout thirty-eight weighs a middle-grade skill of his own against an ultimate one |
 | The place of thirty-eight | Ch10 / D50 | current | open | Ch10 | bout thirty-eight named for the Myriad Phenomena Tournament; Qin Nan: "If the lots put us there" |
 
 ## §C · Absorbed

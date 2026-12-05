@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-04 — His full strength: pills used, skills raised, growth from every cause (Sara; message 72)
+
+- **Read:** his message 72. Five faults: skills never raised to middle grade; pills left unused though there was time; growth written as if pressure were the only cause; a Yellow eighth rank written as a normal eighth, with the Talent and his gifts not counted; his own skill given a mastery stage although he made it.
+- **Done:** M-50; rule 74; a technique_ledger gate. Chapter 10 rebuilt (level seven on the first night from the head's thirty pills; the grove bet on an owed Innate Pill; the Innate Pill refined the night it was won; Prairie Fire Saber to perfection in seven mornings; his soul drawing no less than the God of War Soul at the eighth; Drifting Step made his own as Mountain-Bearing Step, middle grade; level eight on the ridge). Chapter 09 and Chapter 06 lines brought into line. O068 revised; O070, O071, O072 new; O038 widened; D49 revised, D51 new. Every design file that carried his state, or wrote pressure as the only road, rewritten to match.
+- **His numbers now (dawn of day 29):** Body Tempering level eight (Qin Nan five); Yellow eighth rank, drawing above a normal eighth; his saber skill and Mountain-Bearing Step, both middle grade, wholly his; Prairie Fire Saber middle grade at perfection, next to become his own at high grade; Wood-Cleaving Saber at perfection inside his own skill; no pills unused.
+- **Kept:** every earlier correction (rule 73); nine retired Chapter 10 lines recorded with reasons; his voice lines kept beside the new causes.
+
 ## 2026-12-04 — The design files rewritten under their cards; the Drive brought up to date (Sara; message 71)
 
 - **Read:** his message 71: the chapter notes and the logs were not on Drive and the Drive copies were stale; the four design files to be rewritten in full under their new summaries; summaries for the natural-talents file and the master design.

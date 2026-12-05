@@ -1397,14 +1397,14 @@
     },
     {
       "id": "O038",
-      "claim": "Qin Yan's martial skills grow in grade in his hands, and so does everything else of his (gifts, body, the Scarlet Flame Saber). He climbs a skill's mastery the canon's way (entry to subtle mastery, ch.158); at its peak the Talent adapts it to his body, soul and gifts, it becomes his own, with the power of the next grade: low-grade to middle-grade to high-grade to ultimate, and the grades above as the canon shows them. The pavilion grades it (C029, C031); canon precedent: Qin Nan's own middle-grade skill at sixteen (C007).",
+      "claim": "Qin Yan's martial skills grow in grade in his hands, and so does everything else of his (gifts, body, the Scarlet Flame Saber). He climbs a skill's mastery the canon's way (entry to subtle mastery, ch.158); at its peak the Talent adapts it to his body, soul and gifts, it becomes his own, with the power of the next grade: low-grade to middle-grade to high-grade to ultimate, and the grades above as the canon shows them. The pavilion grades it (C029, C031); canon precedent: Qin Nan's own middle-grade skill at sixteen (C007). A skill he makes himself, or one he upgrades into his own, is wholly his from the moment it is made: perfectly fitted to him, with no mastery stage to climb (USER, message 72). Canon skills he learns from others climb the canon's mastery words.",
       "class": "A",
       "witness": "W-08",
       "grade": "verified",
       "owner": "foundation/ADAPTATION_TALENT.md",
       "status": "authored",
       "authority": "USER",
-      "ruling": "USER-CONFIRMED 2026-12-03 message 40: \"he also can his techniques low to mid to high to more like And others All things\". WORKING within it: growth at the peak, the pavilion's grading, Wood-Cleaving Saber with the draw cut first."
+      "ruling": "USER-CONFIRMED 2026-12-03 message 40: \"he also can his techniques low to mid to high to more like And others All things\". WORKING within it: growth at the peak, the pavilion's grading, Wood-Cleaving Saber with the draw cut first. USER-CONFIRMED 2026-12-04 message 72: \"after everything yan don't upgrade his skills to middle level ... how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough ... Pressure?, ... this is just one of thing not everything ... his 8th grade martial soul (that' is far stronger than normal 8th grade) ... he create that' technique not mastering it\""
     },
     {
       "id": "C094",
@@ -2109,14 +2109,14 @@
     },
     {
       "id": "O068",
-      "claim": "Level seven, night of day 28: the Innate Pill and ten of the thirty Body Tempering Pills, after eight days of pressure; Body Tempering level seven before grey sky, settled at once; twenty pills left for the sect.",
+      "claim": "Level eight, night of day 28 on the ridge: the last of the Innate Pill's force (refined over seven nights), a week of the eighth rank's drawing, and the whole body pressed for eight days; the tempering reaches the blood (C-row: skin and flesh, sinew and bone, organs, blood); Body Tempering level eight before midnight, settled at once; no pills left. Revised in message 72 (M-50): the first draft held him at seven on twenty unused pills.",
       "class": "A",
       "witness": "W-08",
       "grade": "provisional",
       "owner": "foundation/BUTTERFLY_REGISTRY.md",
       "status": "authored",
-      "authority": "WORKING",
-      "ruling": "OPEN-01; O034 (MARTIAL_SOUL 5.5); C128 (Innate Pill qi ten times denser)."
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-04 message 72: \"after everything yan don't upgrade his skills to middle level ... how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough ... Pressure?, ... this is just one of thing not everything ... his 8th grade martial soul (that' is far stronger than normal 8th grade) ... he create that' technique not mastering it\" WORKING within it: the night and the causes. O034; C090; C128."
     },
     {
       "id": "O069",
@@ -2128,6 +2128,39 @@
       "status": "authored",
       "authority": "WORKING",
       "ruling": "OPEN-01; W-TALLY-38; C128."
+    },
+    {
+      "id": "O070",
+      "claim": "Level seven on the first night of the road (night of day 20, before dawn of day 21): the family head's thirty Body Tempering Pills refined in one sitting, all fused (O032), on a sixth level settled since day 19. The Innate Pill won on day 21 is refined the night it is won; it fills level seven to the brim, and its remaining force is refined over the next seven nights. Bai Heng and Xiao Qingxue feel level seven at dawn; Xiao: steadier than most Innate disciples' foundations.",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/MARTIAL_SOUL.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-04 message 72: \"after everything yan don't upgrade his skills to middle level ... how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough ... Pressure?, ... this is just one of thing not everything ... his 8th grade martial soul (that' is far stronger than normal 8th grade) ... he create that' technique not mastering it\" O034; C090 (pills need time to refine); C128 (an Innate Pill is a hundred Body Tempering Pills)."
+    },
+    {
+      "id": "O071",
+      "claim": "Skills on the road (Ch10): Prairie Fire Saber from small success to great success (third morning) and perfection (seventh morning, day 27) by dawn practice with the soul out, his own saber skill showing where its sweeps lost a turn of the wrist, and the Scarlet Flame Saber's fire answering its flame (no pressure in it). Drifting Step at perfection on the ridge (day 28) becomes his own footwork, Mountain-Bearing Step, middle grade by Xiao Qingxue's grading (a road in it, Elder Ying's rule, Ch06): comprehension from eight nights watching Qin Nan's steps fold toward eight, met with what the aura taught. It is wholly his from the moment it is made (O038).",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/TECHNIQUES.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-04 message 72: \"after everything yan don't upgrade his skills to middle level ... how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough ... Pressure?, ... this is just one of thing not everything ... his 8th grade martial soul (that' is far stronger than normal 8th grade) ... he create that' technique not mastering it\" O038; O024; C128."
+    },
+    {
+      "id": "O072",
+      "claim": "Qin Yan's Yellow eighth rank is above a normal Yellow eighth: the soul is himself, so nothing it draws is lost (O032); the Adaptation Talent and his gifts feed it whole. On the page: Bai Heng, who marvelled at the God of War Soul's drawing at the eighth on the road (canon ch.34), sees the boy's soul draw no less (Ch10). Its strength in a fight and its draw are written above a normal eighth, never at it.",
+      "class": "A",
+      "witness": "W-08",
+      "grade": "provisional",
+      "owner": "foundation/MARTIAL_SOUL.md",
+      "status": "authored",
+      "authority": "USER",
+      "ruling": "USER-CONFIRMED 2026-12-04 message 72: \"after everything yan don't upgrade his skills to middle level ... how can have pills he already absorb (there is time)he can and breakthrough in that he can even another breakthrough ... Pressure?, ... this is just one of thing not everything ... his 8th grade martial soul (that' is far stronger than normal 8th grade) ... he create that' technique not mastering it\""
     }
   ]
 }

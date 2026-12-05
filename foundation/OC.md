@@ -7,7 +7,7 @@
 
 <!-- SYNC: Chapter 10 -->
 
-**Chapter 10 (days 21–29).** Qin Yan reaches Body Tempering level seven on the night of day 28 (O068), two levels above Qin Nan; Drifting Step at perfection under a peak Innate aura (O067); Bai Heng has taken back "demon art" before Xiao Qingxue; twenty pills left; bout thirty-eight has a place, the Myriad Phenomena Tournament (O069).
+**Chapter 10 (days 21–29).** Qin Yan reaches Body Tempering level seven on the first night of the road on the head's thirty pills (O070) and level eight on the night of day 28 (O068), three levels above Qin Nan; Prairie Fire Saber to perfection by dawn practice, and Drifting Step, at perfection under a peak Innate aura (O067), made his own as Mountain-Bearing Step, middle grade, wholly his (O071); his soul draws no less than the God of War Soul at the eighth (O072); Bai Heng has taken back "demon art" before Xiao Qingxue; bout thirty-eight has a place, the Myriad Phenomena Tournament (O069).
 
 **Chapters 08–09 (day 19–20).** Qin Yan is a Xuanling outer disciple, admitted by Xiao Qingxue and named first in the verdict (O057, O058): a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter. He barred the defectors ("I'll take it off at the ankle"), collected Qin Li's arm from Fang Rulong with two strokes on one line and the Scarlet Flame Saber in his hand (O060), told Xiao Qingxue the eighth rank came at the drained pool (O062), and left Linshui beside Qin Nan on the morning of day 20 with Lin Su's bundle. Body Tempering level six; rib aching.
 

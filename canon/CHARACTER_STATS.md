@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 10 -->
 
-**Chapter 10 (days 21–29).** Qin Nan: Body Tempering level five; Hundred Mystic Eight Steps at its highest state (C128); fifty Innate Pills. Qin Yan: Body Tempering level seven (O068); Drifting Step at perfection (O067); twenty Body Tempering Pills. Bai Heng: peak Innate; a hundred and fifty-one Innate Pills paid out on the road.
+**Chapter 10 (days 21–29).** Qin Nan: Body Tempering level five; Hundred Mystic Eight Steps at its highest state (C128); fifty Innate Pills. Qin Yan: Body Tempering level eight (O068; seven on the first night, O070); Prairie Fire Saber at perfection; Mountain-Bearing Step, his own, middle grade (O071); no pills left. Bai Heng: peak Innate; a hundred and fifty-one Innate Pills paid out on the road.
 
 **Chapters 08–09 (day 19–20).** Qin Nan: Body Tempering level five; God of War Soul read as a Yellow eighth rank martial soul before the city (C123); outer disciple with Qin Yan (O058). Qin Yan: Body Tempering level six; Yellow eighth rank martial soul (O057). Fang Rulong: Body Tempering level four, Yellow sixth rank weapon soul, crippled (O060). Xiao Qingxue: her own soul a Yellow eighth rank martial soul (C124). Bai Heng: peak of the Innate realm, a Yellow sixth rank martial soul (C124).
 

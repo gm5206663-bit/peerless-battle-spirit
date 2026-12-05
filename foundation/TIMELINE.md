@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 10 -->
 
-**Days 21–29 (Ch10):** day 21 the plain, the Hundred Mystic Eight Steps, the grove bet (five double-hours), the second bet and the pressure bet; days 21–28 the road under Bai Heng's aura; evening of day 28 Qin Nan's eight steps and Qin Yan's hundred; night of day 28 level seven; dawn of day 29 Tianfeng Mountain in sight.
+**Days 21–29 (Ch10):** day 21 the plain, the Hundred Mystic Eight Steps, the grove bet (five double-hours), the second bet and the pressure bet; days 21–28 the road under Bai Heng's aura; evening of day 28 Qin Nan's eight steps and Qin Yan's hundred; first night of the road (before dawn of day 21) level seven on the head's thirty pills; night of day 21 the Innate Pill; night of day 28 level eight; dawn of day 29 Tianfeng Mountain in sight.
 
 **Day 19, afternoon (Ch08–09):** the second test; Qin Yan admitted; the God of War Soul's six, seven, eight lights; Qin Yan and Qin Nan taken by the assessment; the sentence; Fang Rulong's arm; the Fang and the Great Elder's line crippled and gone within three sticks of incense; the council hall; the pavilion. **Day 20, morning (Ch09):** the wall; Qin Nan, Qin Yan, Xiao Qingxue and Bai Heng leave Linshui.
 

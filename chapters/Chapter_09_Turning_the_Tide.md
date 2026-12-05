@@ -398,7 +398,7 @@ Thirty! The disciples at the side tables drew breath. A main-line disciple drew 
 
 "This disciple thanks the family head," Qin Yan said, and bowed low.
 
-He worked it through as he sat down. Thirty pills, spent the way he had spent the last ten, would carry him a long way toward level seven before the sect's first month was out. The young master would have the sect's own pills too. If the thirty-eighth bout was to be won, he could not waste one of them.
+He worked it through as he sat down. Thirty pills, refined in one sitting the way he had refined his father's twelve, with the sixth level already settled in him: the seventh would come on the first quiet night of the road. The young master would have the sect's own pills too. If the thirty-eighth bout was to be won, he could not let one of them sit wrapped.
 
 Qin Nan stood and faced the room. "Father. Third Uncle. Everyone. Take care of yourselves. I'll come back."
 
@@ -512,6 +512,6 @@ Qin Yan shifted the bundle onto his shoulder and followed him down. At the botto
 
 Then he turned to the road.
 
-Thirty pills in the bundle. Body Tempering level six, and level seven ahead. A Yellow eighth rank martial soul that would not stay at eight. An elder of the sect who would be watching him, and another who had pressed a mountain onto his back. And thirty-seven defeats, with the thirty-eighth bout waiting in the Xuanling Sect.
+Thirty pills in the bundle. Body Tempering level six, and level seven one night away. A Yellow eighth rank martial soul that would not stay at eight. An elder of the sect who would be watching him, and another who had pressed a mountain onto his back. And thirty-seven defeats, with the thirty-eighth bout waiting in the Xuanling Sect.
 
 Qin Yan grinned, and caught up with Qin Nan, and the two of them walked side by side down the road out of Linshui.

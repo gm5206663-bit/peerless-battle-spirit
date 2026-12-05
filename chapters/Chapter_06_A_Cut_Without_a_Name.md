@@ -316,7 +316,7 @@ Changkong had put everything into that palm. The bone had held.
 
 That night he sat again. The rib took its share first, as it had every night, but there was less for it to take now. What was left went where it had been going in a slow stream since the drained pool, and toward the middle of the night he felt the fifth level fill to its brim and stop, with nowhere left to go but up. He did not push it. Four nights of drawing had gone into bone and skin, and the sixth level would take more than the one night that was left.
 
-It did not trouble him. The fourth level had broken in a shut room with twelve pills in him, but the fifth had broken under Qin Hong's spear, at the edge of death. Tomorrow there would be an arena.
+It did not trouble him. The fourth level had broken in a shut room with twelve pills in him, and the fifth under Qin Hong's spear. A level came from pills, from nights of drawing, or from a fight, and he had two of those left. He would sit again tomorrow night, and before that there would be an arena.
 
 ## Ten Cun of Rain
 

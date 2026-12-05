@@ -562,3 +562,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 71. He is right twice: the Drive copies of the notes and logs were behind, and the design files only had cards on top of old bodies.
 - **Done:** the four design files rewritten in full under their cards, current through Chapter 10; cards for the gifts and the master design; every chapter claim in them re-read in the chapter text; the Drive mirror brought up to date.
 - **Owed to him:** his reading.
+
+### 2026-12-04 (his full strength)
+
+- **Read:** his message 72: I kept Qin Yan under what he has. Pills sat unused, skills at their peak were not raised, his own skill was given a learner's stage, and his growth leaned on pressure alone.
+- **Done:** M-50; rule 74; the technique_ledger gate. Chapter 10 rebuilt to level eight, Prairie Fire Saber at perfection and Mountain-Bearing Step, his own; Chapters 06 and 09 brought into line; the design files rewritten so every cause counts.
+- **What I carry forward:** before a chapter closes, count his pills and his peak skills. A pill unused, or a skill at its peak left unchanged, must have its cause on the page.
