@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-05 — The golden body, discussed (Sara; messages 83–84)
+
+- **Message 83:** he invited suggestions and questions. Sara gave seven (the pure-yang condition's end, who completes the method, golden patterns, a weakness, its grade, the soul's ninth rank, a Qin Nan scene). The NATURAL_TALENTS line claimed at message 82 but missing was added (`cf8da85`).
+- **Message 84, his answers, now the rule:** pure yang only until completion; golden energy refines every part, then the full body, and that completes it; he completes it himself and it becomes his constitution, merged with the innate body he gains by perfecting the first realm; golden patterns are later, after he upgrades it himself; no weakness; ungraded and laughed at; the soul grows with him, the Yellow ninth rank at the level-nine breakthrough; the Qin Nan teasing scene.
+- **Done:** `GOLDEN_BODY.md` rewritten in full (a sixth step, the Full Body, which the volume lacks; no golden sign on body or soul in these parts; the breaking now stops the method, it does not burn back). O082, O084, O085, O086 updated; O087 new. TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, master design, PREWRITE_BOARD, FOUNDATION, CANON.md follow.
+
 ## 2026-12-05 — The Pure Yang Golden Body (Sara; message 82)
 
 - **Read:** his message 82: Prairie Fire Saber at perfection, his natural focus high grade; what he needs more is a body method, a golden body; his Body Tempering foundation special (every channel opened, every impurity out, the body as near perfect as it goes, the Talent in every part); research canon; his soul to the Yellow tenth rank inside Body Tempering; the golden body needs a wholly virgin body, pure yang and tempering; the soul takes it too; in the future it becomes part of him, golden patterns on soul and body, every part refined to golden energy. He called it discussion.

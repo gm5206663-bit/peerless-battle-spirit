@@ -1169,3 +1169,30 @@ He quoted the close of my message-78 reply:
 **Read as:** the golden body (message 82) is open for discussion. Sara gives her suggestions and may ask him questions on it (his explicit invitation, which lifts the message 7/39 "never ask design questions" rule for this topic). Nothing is changed in the design until he answers.
 
 **Done (message 83):** suggestions and questions given in the reply; NATURAL_TALENTS golden-body line added; logged, checked, sealed, pushed, mirrored.
+
+## Message 84 (2026-12-05)
+
+> 1: it's only to completion,so it's work like that' golden energy (yang and others like that) to refine every part of body and then do full body, it's how it's complete
+>
+> 2:yes,as he complet it, it's become part become like constitution of his(like Marge with his innate body that' he gain after perfecting the Frist realm to perfect)
+>
+> 4: weakness ?,hm well it's method like it's not really need one, 
+>
+> 3: it's future for not yet, it's after he upgrade golden body more by himself 
+>
+> 5: okay 
+>
+> 6: well you can when naturally accordingly, it's part so it's grow stronger with him,so it does when does, well you can when he breakthrough at 9th level 
+>
+> 7: okay,
+
+**Read as (his answers to Sara's seven questions on the golden body, message 83):**
+1. The pure-yang condition lasts only until completion. How it works: golden energy (made of yang and the like) refines every part of the body one by one, and then the full body as one; that whole-body refining is what completes it.
+2. Yes, he completes it himself. As he completes it, it becomes part of him, a constitution: it merges with the innate body he gains by perfecting the first realm (Body Tempering) to perfection.
+3. Golden patterns are future, not yet: they come after he upgrades the golden body further by himself.
+4. No weakness: the method doesn't need one.
+5. Ungraded by the sect (because incomplete), so others laugh at the choice: okay.
+6. The soul's grade rises naturally, as part of him, growing stronger with him; the Yellow ninth rank comes when he breaks through to level nine.
+7. The Qin Nan scene (Yan tells him the pure-yang condition, Qin Nan teases him): okay.
+
+**Done (message 84):** GOLDEN_BODY.md rewritten in full; O082, O084, O085, O086 updated, O087 added; TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, master design, PREWRITE_BOARD wire updated; HISTORY; checked, sealed, pushed, mirrored.
