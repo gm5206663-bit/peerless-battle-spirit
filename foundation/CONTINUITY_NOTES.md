@@ -87,10 +87,10 @@ CANON BEATS (novel ch.9–11, in order): the pool, a third to the wounds, the re
 LEAVING (for Chapter 05): dusk of day 13. Qin Nan on his way home, Body Tempering level four, man and saber first stepped into, twenty-odd pills of Fang Xue's. Qin Yan at the north gate: Body Tempering level five, a Yellow eighth rank martial soul since the drained pool (seen by Qin Hong and two guards of the roster), a rib broken and the left shoulder pierced; Qin Hong will tell the family meeting all of it; A5 owed by Ch05
 ```
 
-## Chapter 11 (draft, `Chapter_11_The_Life_and_Death_Hall.md`)
+## Chapter 11 (rebuilt message 75 for integration, `Chapter_11_The_Life_and_Death_Hall.md`)
 
 ```
-CANON ANCHOR: novel ch.37–38 (W-01, read in full message 70, re-read message 74; C129); manhua ch.49–50 (C132); donghua zbnNw5pRAn8 104:45 on (C131)
+CANON ANCHOR: novel ch.37–38 (W-01, read in full message 70, re-read message 74; C129); manhua ch.49–50 (C132); donghua zbnNw5pRAn8 104:30–116:30 watched densely with subtitles (C133); novel ch.39 read ahead
 TIMELINE: day 29, morning: the foot of Tianfeng Mountain to the white jade plaza, before the elder opens the Myriad Phenomena Tournament
 LOCATION: Tianfeng Mountain (the arch, the green stone path); the white jade plaza of the Xuanling Sect
 ACTIVE CHARACTER STATE (entering):
@@ -101,6 +101,7 @@ ACTIVE CHARACTER STATE (entering):
 - Mo Li (enters): son of the Third Elder, Martial King, Yellow seventh rank, vicious
 CARRIED FROM LAST FOOTER: wires alive W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH
 CANON BEATS (novel ch.37–38, in order): the sect and the arch · ranks of disciples · the six halls and the Life-and-Death Hall · the ten rules · the plaza, several hundred at Body Tempering 4–10 · Bai leaves · Xiao: start no quarrels · the gossip · forty-three dangerous · the heckle · Mo Li · "never seen a man so shameless" · "do you know who I am" and the outer-disciple trick · the threat · Xiao's pressure · the genius who will greet him · black mist · the Third Elder's son · "Life-and-Death Hall" · "knowing you is a good thing" · the killing flute
+INTEGRATION (rule 75, M-52): Bai Heng warm from fear and the envoy's face (O073); his warning aimed at Qin Yan (O076); the plaza calls the level eight her guard, the Tally answers "Who did I offend?" (O074); Qin Nan grips Qin Yan's wrist, the straight face sells the trick once, Mo Li recounts and names a newcomer one rank higher (O075); the bet on first place, two pieces (O077)
 BUTTERFLIES TO RECOMPUTE (rule 70, M-43): "Body Tempering 5 trash" can only fall on Qin Nan; Qin Yan stands above most of the forty-three; Mo Li's genius greets whom; bout thirty-eight; Qin Yan drives at Mo Li, never watches
-LEAVING (for Chapter 12): day 29, the flute and the killing intent over the plaza; Mo Li's grudge on both; fourteen faces fixed
+LEAVING (for Chapter 12): day 29, the flute and the killing intent over the plaza; Mo Li's grudge on both; fourteen faces fixed; Mo Li's newcomer (a Yellow ninth rank at level eight) has heard of a level eight "guard"; the bet on first place; the plaza calls Qin Yan Xiao's guard
 ```

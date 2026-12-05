@@ -1057,3 +1057,13 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** go on without pausing (messages 68, 74): finish the Drive mirror owed from message 73, then the next chapter, Chapter 11, from novel ch.37–38, through the whole pipeline. No questions.
 
 **Done (message 74):** Drive batch 2 (twelve design files to the new foundation folder, old copies trashed). Novel ch.37–38 re-read; manhua ch.49–50 viewed as contact sheets and recorded (`canon/MANHUA_COVERAGE_CH49-50.md`, C132), study images deleted (M-45). Chapter 11 "The Life-and-Death Hall" drafted: five titled scenes, Qin Yan home in all five; butterflies recomputed (rule 70, M-43): the crowd's "trash" falls on Qin Nan alone, Qin Yan counts fourteen at level eight or above, Mo Li made a fool of by both and his genius asked to greet Qin Yan first, the Life-and-Death Hall read from bout seventeen (D52–D55; O073–O076). Every sync file moved; run_all green; pushed; mirrored to Drive.
+
+## Message 75 (2026-12-05)
+
+> Adding and true' integration have big difference, natural, butterfly effects and many things difference, what you doing is adding what you lacking is true' integration and other 
+>
+> I know you can watch donghua episode (don't say without trying because i 100% know you can there is ways) manhua chapters and others All things
+
+**Read as:** (1) I add Qin Yan onto canon scenes: the canon scene runs as written and he stands beside it with an extra line or an echo of Qin Nan's move. True integration means the scene is born from a world that has had Qin Yan in it all along: every canon character's knowledge, target and choice is recomputed from his existence, the order and shape of the scene change naturally, he and Qin Nan play off each other (thirty-seven bouts of knowing each other), and the butterflies spread into the people around them. (2) Use every source fully: watch the donghua span itself (the frames and the burned-in subtitles, densely, not a sample), the manhua pages, the novel, and the chapters ahead, before writing.
+
+75. **Integration, not addition (M-52).** No canon scene is copied with Qin Yan pasted in. Before a scene is written: (a) the premise is re-derived from a world that contains him (who knows of him, who fears him, who wants what from him); (b) every canon character acts by his own canon logic on that changed premise, so their lines and choices change where the logic says they must; (c) Qin Yan never echoes a canon move of Qin Nan's; the two of them interact as two people who know each other; (d) the ripples carry into the next scene and the next chapter. The donghua span is watched in full (dense frames with its subtitles) for every chapter.

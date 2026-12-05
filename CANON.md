@@ -26,7 +26,7 @@
 | W-01 | Peerless Battle Spirit novel by Jipin Yaonie (Qidian, Shuqi) | P | Ch.1 opening read on the page, 2026-12-03 (partial) | everything on the page |
 | W-02 | Baidu Baike entry | E | read 2026-12-03 | publication data; provisional character data |
 | W-03 | QQ Reading encyclopaedia | S | read 2026-12-03 | world tiers, realm list, factions, beat order |
-| W-04 | the donghua (iQIYI; Sanjie Donghua, Zhonghui Donghua) | M | **not yet viewed** | staging, faces, costume, movement; donghua-span events once viewed |
+| W-04 | the donghua (iQIYI; Sanjie Donghua, Zhonghui Donghua) | M | **viewed** (Season One, YouTube zbnNw5pRAn8: 0:00–67:15 as frames, C110; 67:15–104:30 as frames, C131; 104:30–116:30 frame by frame at one a second with every burned-in subtitle read, message 75, C133) | staging, faces, costume, movement; donghua-span events (the Mo Li–Xiao bet, C133) |
 | W-05 | official series synopsis (mirrored) | S | read 2026-12-03 | arc beat order |
 | W-06 | episode listings (mirrors) | P-R | read 2026-12-03 | release dates, numbering (provisional) |
 | W-07 | manhua | M | not yet located | staging |

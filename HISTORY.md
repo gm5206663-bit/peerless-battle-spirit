@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-05 — Chapter 11 rebuilt for integration; the donghua watched (Sara; message 75)
+
+- **Read:** his message 75: "Adding and true' integration have big difference … what you doing is adding what you lacking is true' integration" and "I know you can watch donghua episode … manhua chapters and others All things". Novel ch.39 read (fun8.us 30600039: Lin Zixiao, Yellow ninth rank at level eight; Huang Long, Yellow ninth rank at level ten). Donghua zbnNw5pRAn8 104:30–116:30 downloaded as one section and read at one frame a second, every burned-in subtitle (C133; `canon/DONGHUA_COVERAGE_S1.md`); manhua ch.49–50 notes re-checked.
+- **Done:** M-52, M-53; rule 75; gate 48 INTEGRATE (premise, logic, interplay, ripple; ECHO). Chapter 11 rebuilt from each scene's premise: Xiao Qingxue's tournament talk and the envoy's face; Bai Heng warm from fear and interest (O073); his "don't be impulsive" aimed at the throat-cutter and his answer on refusal protecting the man called (O076); the plaza sorting the level eight as her guard, "Who did I offend?" answered with the Tally (O074); Qin Yan's hand on the hilt, Qin Nan's grip on his wrist, the straight face that sells the trick once, "the man Beauty Xiao calls a lingering ghost", Mo Li's recount and his newcomer one rank higher (O075); the bet on the first place with two Qin pieces (O077, D56). C133; V-047; kept_lines re-snapshotted with 26 retired lines recorded.
+- **Not followed:** the donghua's dropping of the outer-disciple trick and its purple-haired Mo Li; the manhua's fire blast.
+- **Kept:** every earlier correction (rule 73); Qin Nan's canon lines whole; the honest road.
+
 ## 2026-12-05 — Chapter 11 "The Life-and-Death Hall" (Sara; message 74)
 
 - **Read:** his message 74, "Continue". Novel ch.37–38 re-read on fun8.us; manhua ch.49–50 viewed as contact sheets (each kanman file repeats the chapter before after its own pages; own pages recorded only, C132); donghua 104:45 on (C131).

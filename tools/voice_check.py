@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE, gate 44 SOUL, gate 45 BUTTERFLY and gate 46 ENGINE (enforced).
+"""tools/voice_check.py — Layer 5: VOICE PROFILE (reported), gate 43 VOICE / SOFT / STYLE, gate 44 SOUL, gate 45 BUTTERFLY, gate 46 ENGINE and gate 48 INTEGRATE (enforced).
 
 For each drafted chapter: words, median sentence length, dialogue share, and, once the
 OC is configured, the spectator proxy: OC sentences with active verbs vs watcher verbs.
@@ -245,6 +245,65 @@ def engine_gate(rep, ch, start, done=()):
             rep.bad(f"{ch.name}: ENGINE scene '{title}' has no complete engine line (gate 46)")
 
 
+# INTEGRATE gate 48 (rule 75, M-52). His words, message 75: "Adding and true' integration have big
+#        difference ... what you doing is adding what you lacking is true' integration". From config
+#        'integration_from' on (and for chapters in 'integration_done'), the notes carry '## Integration':
+#        for every titled scene one line
+#        '- <Scene> · premise: "q" · logic: "q" · interplay: "q" · ripple: "q"'
+#        each quote verbatim in that scene: the premise as a world with Qin Yan in it makes it, a canon
+#        character acting by his own logic on that changed premise, Qin Yan and another person playing off
+#        each other (not side by side), and what carries on out of the scene.
+#        ECHO: no two spoken lines in one scene share a run of six words (a move copied, not lived),
+#        unless the notes list it: '- echo kept · "six words" · why: <the canon's own repetition>'.
+INTEGRATION_KEYS = ("premise", "logic", "interplay", "ripple")
+
+
+def integration_gate(rep, ch, start, done=()):
+    if ch.num not in done and (not start or ch.num < start):
+        return
+    sc = scenes(ch.prose)
+    secx = re.search(r"(?ms)^## Integration\s*\n(.*?)(?=^## |\Z)", ch.meta)
+    kept = set(m.lower() for m in re.findall(r'^- echo kept · "([^"]+)" · why: \S', secx.group(1), re.M)) if secx else set()
+    for title, body in sc.items():
+        quotes = [q for q in re.findall(r'"([^"]+)"', body)]
+        seen = {}
+        for i, q in enumerate(quotes):
+            w = re.findall(r"[a-z']+", q.lower())
+            for j in range(len(w) - 5):
+                sh = " ".join(w[j:j + 6])
+                if sh in seen and seen[sh] != i and sh not in kept:
+                    rep.bad(f"{ch.name}: ECHO '{title}': two spoken lines share \"{sh}\" (a move copied, not lived; rule 75)")
+                    break
+                seen.setdefault(sh, i)
+    sec = re.search(r"(?ms)^## Integration\s*\n(.*?)(?=^## |\Z)", ch.meta)
+    if not sec:
+        rep.bad(f"{ch.name}: INTEGRATE no '## Integration' section in the notes (gate 48, M-52: added or integrated?)")
+        return
+    ok_titles = set()
+    for line in sec.group(1).splitlines():
+        line = line.strip()
+        if not line.startswith("- ") or " · premise:" not in line:
+            continue
+        title = line[2:].split(" · premise:")[0].strip()
+        if title not in sc:
+            rep.bad(f"{ch.name}: INTEGRATE line names no scene of the chapter: {title[:60]}")
+            continue
+        ok = True
+        for k in INTEGRATION_KEYS:
+            m = re.search(r"·\s*" + k + r':\s*"([^"]+)"', line)
+            if not m:
+                rep.bad(f"{ch.name}: INTEGRATE '{title}' has no {k} quote")
+                ok = False
+            elif m.group(1) not in sc[title]:
+                rep.bad(f"{ch.name}: INTEGRATE '{title}' {k} quote not verbatim in that scene: {m.group(1)[:60]}")
+                ok = False
+        if ok:
+            ok_titles.add(title)
+    for title in sc:
+        if title not in ok_titles:
+            rep.bad(f"{ch.name}: INTEGRATE scene '{title}' has no complete integration line (gate 48)")
+
+
 KEEP_FILE = "canon/kept_lines.json"
 
 
@@ -291,6 +350,7 @@ def run():
         soul_gate(rep, ch)
         butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
         engine_gate(rep, ch, cfg.get("engine_from"), set(cfg.get("engine_done", [])))
+        integration_gate(rep, ch, cfg.get("integration_from"), set(cfg.get("integration_done", [])))
         keep_gate(rep, ch)
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")

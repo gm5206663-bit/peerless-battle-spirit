@@ -580,3 +580,10 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 74, "Continue": the Drive mirror first, then the next chapter without stopping.
 - **Done:** Drive batch 2; manhua ch.49–50 recorded (C132); Chapter 11 "The Life-and-Death Hall" with every canon outcome recomputed for a level eight standing beside Qin Nan (D52–D55).
 - **What I carry forward:** a kanman chapter file repeats the chapter before after its own pages; find the next credits page before recording. When Qin Nan holds a canon scene, Qin Yan's turn must come from a cause in that scene (here Mo Li's own carefulness), not from my wish to give him lines.
+
+### 2026-12-05 (Chapter 11 rebuilt: integration)
+
+- **Read:** his message 75. I had pasted Qin Yan beside canon scenes and given him Qin Nan's own move; I had sampled the donghua too sparsely to hear it.
+- **Done:** M-52, M-53; rule 75 and gate 48; the donghua span watched frame by frame with its subtitles; Chapter 11 rebuilt from each scene's premise, every canon character on his own reason.
+- **What I carry forward:** a scene starts from the world as it is with Qin Yan in it. I ask what each person there wants, given him, before I ask what Qin Yan says. Qin Nan and Qin Yan answer each other; they never take turns at the same trick. Every medium is watched densely before I draft, and scratch is deleted only when every sheet is ticked.
+

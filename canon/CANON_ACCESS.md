@@ -46,6 +46,8 @@ Read: ch.1–5 page by page, 164 pages, and ch.7–10 (`canon/MANHUA_COVERAGE_CH
 | novel, elsewhere | nothing | — |
 | manhua ch.1–5, ch.7–32; ch.6 pages 28–38 | staging and looks, through the Fang arena (novel ch.20) | page by page (kanman) |
 | donghua Season One 0:00–67:15 (episodes 1–8) | staging and looks through the selection arena | viewed as frames (YouTube zbnNw5pRAn8; C110) |
+| donghua Season One 67:15–104:30 | the selection to the road | viewed as frames (C131) |
+| donghua Season One 104:30–116:30 | Tianfeng Mountain, the plaza, Mo Li, Lin Zixiao, Huang Long, the tournament opened, the technique hall | **watched densely** (message 75): one section downloaded with yt-dlp (format 243, `--download-sections`, `--ffmpeg-location`), one frame a second, every burned-in subtitle read through subtitle strip sheets (C133; `canon/DONGHUA_COVERAGE_S1.md`) |
 
 ## 5 · NEXT
 

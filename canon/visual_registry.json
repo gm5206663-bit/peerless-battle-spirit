@@ -485,6 +485,17 @@
       "not_established": "the melee, the order of fights, the hooded elders turning in the first test, the woman in white and the man in blue as the elders",
       "identity_corroborated": true,
       "era_corroborated": true
+    },
+    {
+      "id": "V-047",
+      "subject": "The Xuanling Sect, the plaza and the newcomers, donghua",
+      "kind": "donghua_sequence",
+      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+      "locator": "donghua zbnNw5pRAn8 104:30–116:30",
+      "observed": "A long carved stone stair between two cloud peaks to a glowing blue gate; tiered halls with blue-green roofs; a lotus pool before a tiered tower (the technique hall). The plaza: pale stone with a great carved circle, chains and stone posts, a glowing blue gate; new disciples in many colours, some sitting cross-legged in yellow light (106:50). Bai Heng on the climb in a pale blue robe with an orange sash; his subtitled line 'the hall master is an old monster. Don't be impulsive' (106:16). Mo Li: long purple-brown hair, dark purple robe with gold fastenings, pink-purple energy. Lin Zixiao: long silver-white hair with a braid, white robe with a purple overrobe, a fire-red flute, a ring of flame. Huang Long: short brown hair, red energy and a great red sword; an open black jacket over a bare chest, a red sash, a round metal belt plate. The deputy master of the Punishment Hall: dark robe, red scarf. The technique hall's keeper: bald, white-bearded, white robe over green, a golden sun-ring fan. Burned-in subtitles in C133.",
+      "not_established": "Mo Li's look (the manhua's red-brown hair stands, C132); the elder's arrival before the technique hall is the donghua's order, to be checked against novel ch.39 on",
+      "identity_corroborated": true,
+      "era_corroborated": true
     }
   ],
   "reviews": [
@@ -922,19 +933,19 @@
     },
     {
       "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "the red ribbon in his high ponytail hanging still",
+      "quote": "The red ribbon in Qin Nan's high ponytail hung still",
       "ref": "V-007",
       "verdict": "met"
     },
     {
       "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "The plain cloth tie in his black hair had come loose on the climb",
+      "quote": "a youth tall and broad for sixteen, sun-browned, with his black hair tied high with a plain cloth tie",
       "ref": "V-017",
       "verdict": "met"
     },
     {
       "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "the figure in his own shape that stood behind him with the Scarlet Flame Saber in its hands",
+      "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
       "ref": "V-018",
       "verdict": "met"
     }
