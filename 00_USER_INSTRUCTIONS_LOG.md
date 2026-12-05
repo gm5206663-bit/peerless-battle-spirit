@@ -1137,3 +1137,25 @@ He quoted the close of my message-78 reply:
 **Read as:** add to Chapter 12 a line in which Qin Yan teases Qin Nan with a count: number one, the young master attracts trouble like a magnet; number two is beauty. Placed where both are true on the page: after Lin Zixiao and Huang Long have both been turned on Qin Nan within the hour, with Xiao Qingxue, for whom Lin Zixiao came onto the plaza, standing beside them. Said low, between the two of them, as people who have known each other eight years (rule 75). The user's own words ("like a magnet") kept in Qin Yan's mouth; the narration around it stays in the canon hand (rule 77): the reason for each count stated, Qin Nan's reaction on his own logic. The "Qingxue" beat later in the chapter picks it up. Checked, sealed, pushed and mirrored (message 71).
 
 **Done (message 81):** added to Chapter 12, end of "Twenty-Nine Days"; checked (0 FAIL), sealed, pushed and mirrored.
+
+## Message 82 (2026-12-05)
+
+> He have Prairie Fire Saber was at perfection,he naturally foucs on upgrade it to High level
+>
+> He more of needed to a body tempering method like golden body,
+>
+> Because sars listen, you know at body tempering realm foundation, well he do make innate body like completely unlocking meridians, pathways and others All things and put out all impurities from body,
+>
+> Reach body to perfect,do how much possible, with adaption telent, you know it's effect every part, his foundation should be special you know Sara, well i advice you to research canon, well at body tempering his martial soul also reach 10th grade in future so it's effect golden body if take that technique,
+>
+> Well you can degine like golden body for needed to complete verigin (like not even masterbate or anything) and pure Yang and tempering,his martial soul also got golden body like more solid and others All things, well as in future golden body can become his part more than technique upgrade part in future golden patterns appears on martial soul and body like future plan you know, I'm discussing, refining every part to golden energy of it
+
+**Read as (a design order, discussed, for Sara to design in full; rules 69, 74, 76):**
+1. Prairie Fire Saber is at perfection; his natural focus is raising it to high grade.
+2. What he needs more is a body tempering method, a golden body.
+3. His Body Tempering foundation is special: every channel opened through, every pathway, all impurities driven out; the body brought as near to perfect as it can go, the Adaptation Talent reaching every part. Research canon first.
+4. Within the Body Tempering realm his martial soul reaches the Yellow tenth rank (future), and that works on the golden body.
+5. The golden body's conditions: a body of pure yang, wholly virgin (not even by his own hand), and tempering. The martial soul takes the golden body too: more solid, and the rest.
+6. Future plan: the golden body becomes part of him more than a technique; golden patterns appear on the martial soul and the body; every part refined into golden energy.
+
+**Done (message 82):** canon read for it (novel ch.1, ch.6, ch.41–48; the far-canon body technique), C135–C136, O082–O086, `foundation/GOLDEN_BODY.md` (new, Engine card), TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, master design, PREWRITE_BOARD wire, CANON.md index; checked, sealed, pushed and mirrored. Chapter 13 (the Technique Hall) carries it onto the page.

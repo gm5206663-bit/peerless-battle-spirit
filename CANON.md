@@ -128,6 +128,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/SOURCE_DOSSIER.md` | the per-episode source hunt and coverage matrix |
 | `canon/EP001_BEATS.md` | episode 1's beat ledger (empty shell until viewed). One per episode as each is viewed |
 | `canon/excerpts/` | short canon passages kept only for the copy check (`lint_prose.py` CANON COPY); never published prose |
+| `foundation/GOLDEN_BODY.md` | Qin Yan's body method, the Pure Yang Golden Body (USER, message 82): canon basis (C135, C136), the three conditions, five stages, the soul's golden patterns, his flawless foundation, the Yellow tenth rank plan, Prairie Fire Saber to high grade; Engine card |
 | `foundation/CANON_ENGINE.md` | the canon engine (rule 71, M-46): how the canon builds a fight, an exchange, an event and a design; §4 is the template every original beat and every design file's Engine card follows; gate 46 checks each scene's cause, stakes, answer and inference |
 | `canon/kept_lines.json` | every spoken line of the corrected Chapters 01–09 (message 69 snapshot); gate 47 fails a rebuild that drops one without a `## Retired lines` reason (rule 73, M-48) |
 

@@ -18,6 +18,7 @@
 | `ADAPTATION_TALENT.md` | the OC's Adaptation Talent in its PBS-world version: translation law, mechanics, limits, personality tie, growth, page rules, God of War Soul locks | every OC scene; `TECHNIQUES.md`; `KNOWLEDGE.md` S-02 |
 | `ADAPTATION_TALENT_LOG.md` | the Talent's milestone ledger (house §70 eight-part entries) and per-chapter Status Deltas | `OC_STATUS_PANEL.md` |
 | `NATURAL_TALENTS.md` | the OC's innate gifts, separate from the Talent: the gifts the novel names and his three (physique, talent for the saber, comprehension), delegated to Sara (O029) | `OC_FOUNDATIONS.md` |
+| `GOLDEN_BODY.md` | the OC's body method, the Pure Yang Golden Body (USER, message 82): conditions, five stages, the soul's golden patterns, the flawless foundation, the Yellow tenth rank plan; Prairie Fire Saber to high grade | `QIN_YAN_MASTER_DESIGN.md` |
 | `MARTIAL_SOUL.md` | the OC's martial soul: True Self Martial Spirit with the Scarlet Flame Saber; the resonance law; grade; synergy map; ceremony butterflies | `OC_FOUNDATIONS.md` |
 | `OC_FOUNDATIONS.md` | the nine-way separation of the OC's foundations, how they influence one another, and which canon powers stay canon's | `OC.md`, `OC_STATUS_PANEL.md` |
 | `OC_STATUS_PANEL.md` | the full 34-row status panel (house §69) at each major checkpoint | `OC_PANEL.md` (the one-screen view) |

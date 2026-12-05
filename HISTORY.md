@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-05 — The Pure Yang Golden Body (Sara; message 82)
+
+- **Read:** his message 82: Prairie Fire Saber at perfection, his natural focus high grade; what he needs more is a body method, a golden body; his Body Tempering foundation special (every channel opened, every impurity out, the body as near perfect as it goes, the Talent in every part); research canon; his soul to the Yellow tenth rank inside Body Tempering; the golden body needs a wholly virgin body, pure yang and tempering; the soul takes it too; in the future it becomes part of him, golden patterns on soul and body, every part refined to golden energy. He called it discussion.
+- **Canon read first:** novel ch.1 (the realm is washing the marrow and opening the channels), ch.6 (the order of tempering), ch.9, ch.41–48 (the Technique Hall: eight floors, Old Shan, ten thousand ultimate skills and no saber skill on floor one, one choice for a new disciple, the talent stone, the tokens, floor three, Flying Sky Saber, Gong Yang a Yellow tenth rank); far canon, Qin Nan's own Blazing Sun Golden Armor Body Technique (so Qin Yan's is built never to echo it). C135, C136. Scratch text deleted after reading (message 64).
+- **Designed:** `foundation/GOLDEN_BODY.md` (Engine card): the Pure Yang Golden Body, an incomplete old volume on floor two, his one choice; three conditions (pure yang until complete; a fire inside the body; begun inside Body Tempering on a flawless foundation, which his full absorption gives him and pill-climbers lack); five stages in the canon's order, Golden Skin to Golden Marrow; costs (pain, half the night's draw); the soul's share (more solid, golden patterns, a gold core to the flame); the world's misreadings; the future (Yellow ninth, then tenth inside Body Tempering; part of him at completion; golden energy after Innate; the lost second volume). Prairie Fire Saber to high grade in the hall by his own comprehension (O083). O082–O086 (USER-CONFIRMED). Woven into TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, the master design, PREWRITE_BOARD (W-GOLDEN-BODY), FOUNDATION, CANON.md, README. Run: 0 FAIL · 1 WARN (D34, owed).
+- **Next:** Chapter 13, the Technique Hall, carries it onto the page.
+
 ## 2026-12-05 — Two things about the young master (Sara; message 81)
 
 - **Read:** his message 81: add to Chapter 12 Qin Yan telling Qin Nan that number one, he attracts trouble like a magnet, and number two is beauty.
