@@ -67,6 +67,7 @@ Types: break · bend · current · storm · object · held. Status: ACTIVE · HE
 | D58 | current | ACTIVE | Huang Long asks the level eight's soul and turns on Lin Zixiao ('beat him yourself'); Lin Zixiao's 'one move' goes to both youths, his reading of the level eight as pills is wrong (O080) | Ch12 (message 80) | D57; C133, C134 | OPEN-01 (delegation; O018) | Ch12 |
 | D59 | current | ACTIVE | the errand boy and the father: Qin Yan turns Mo Li's retreat back on Lin Zixiao; Lin Zixiao calls Qin Shou a servant; Qin Yan's threat for the tournament (O081) | Ch12 (message 80) | D54; O010 | OPEN-01 (delegation; O018) | Ch12 |
 | D60 | current | ACTIVE | the bet answered: to Xiao Qingxue's offer of protection Qin Yan answers that the tournament is where her bet is; 'Then win.'; sixteen and forty-five; the ten-day rule cuts both ways (O081) | Ch12 (message 80) | D56; O077 | OPEN-01 (delegation; O018) | Ch12 |
+| D61 | current | ACTIVE | growth accounted from every cause: each rise of Qin Yan's is credited to the hidden gift (all its causes), his natural gifts, his martial soul (grade and draw, above a normal eighth) and his resources (pills, skills, teachers); pressure is one road among them and never the whole; a character may misread the cause, the narration and the accounting never do; comprehension is his own strong talent, developed to a good level by day 28 (USER, message 76; M-54; rule 76) | Ch10–Ch12 (message 76; recorded message 80) | O072; O078; O029; O028 | USER (message 76) | Ch10, Ch11, Ch12 |
 | D15 | current | ACTIVE | at the spirit pool Qin Yu's "once in fifty years" counts two Yellow seventh rank martial souls in the Qin family in one year, Qin Yan's first | Ch03 | the Yellow seventh rank martial soul read in public on ceremony day (D02), Qin Yu in the crowd; C090 kept verbatim | OPEN-01 (delegation; O018); O036 | Ch03 |
 
 Chapter 01 (draft) opened the first four divergences. No canon cause of Qin Nan's road is removed: he still reads Yellow first rank, still walks out alone, and the sacrifice stays private (C009, C023).
@@ -75,4 +76,4 @@ Chapter 01 (draft) opened the first four divergences. No canon cause of Qin Nan'
 
 | Date | What is held | Why |
 |---|---|---|
-| — | — | — |
+| day 29 (message 80) | Leng Feng off the page for twelve chapters (presence window 12) | canon: he first enters at novel ch.173 (`CAST.md`); nothing in Qin Yan's ripples reaches him before the sect's later arcs, so his silence is canon's, and the WARN stands until his entry |

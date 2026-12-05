@@ -8,6 +8,8 @@
 
 - **Read:** his message 80, "Do", on my message-79 plan: the Ch09 lines still short of the canon hand, the Ch01 leftovers, then Chapter 12 in the canon hand.
 - **Done:** Ch09 (four prose lines, three notes) and Ch01 (seven edits: long paragraphs split, the knock paragraph plain), pushed `a194beb`. Novel ch.39–40 read in full; manhua ch.51–52 viewed as contact sheets (`canon/MANHUA_COVERAGE_CH51-52.md`, C134, V-048), scratch deleted. Chapter 12 "Twenty-Nine Days" written in the canon hand on rules 75–77: Lin Zixiao's own words turned on him (D57, O079), Huang Long on his own logic (D58, O080), the errand boy and the father (D59), the bet answered (D60, O081); the count reconciled (forty-three plus two, fourteen plus two); canon's "twenty days" recomputed to twenty-nine (rule 62).
+- **Closed:** Chapter 12 sealed and pushed `7e3c2de`; `CANON_ACCESS.md` §3 now records the manhua ch.51–52 route (`953d4df`); Drive mirrored, 32 uploaded and checked by md5 against the workshop, 28 old copies trashed. The message-76 leftovers: D61 (growth from every cause; comprehension strong) in the ledger and §B; `OC_STATUS_PANEL.md` item 15 and the `CHARACTER_STATS.md` Qin Yan row (it stopped at level six) brought to day 29. Leng Feng's silence decided by canon (he enters at novel ch.173), held in the ledger and recorded in `tools/config.json` as `silence`, which `presence_audit.py` now honours only with a written reason. Run: 0 FAIL · 1 WARN (the D34 storm, owed).
+- **Next:** Chapter 13, novel ch.41, the Technique Hall (donghua 113:19–116:30).
 - **Kept:** every earlier correction (rule 73).
 
 ## 2026-12-05 — The canon hand; Chapter 01 integration (Sara; message 77)

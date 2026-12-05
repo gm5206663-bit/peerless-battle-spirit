@@ -71,7 +71,9 @@ def run():
             for it in items:
                 seen = [c.num for c in drafted if C.mentions(c.prose, it.get("probes", []))]
                 lastseen = max(seen) if seen else 0
-                if last - lastseen >= it.get("window", 4):
+                if last - lastseen >= it.get("window", 4) and it.get("silence"):
+                    rep.ok(f"NAMED {kind} '{it['name']}' silent for {last - lastseen} chapters by decision: {it['silence']} (E11)")
+                elif last - lastseen >= it.get("window", 4):
                     rep.warn(f"NAMED {kind} '{it['name']}' silent for {last - lastseen} chapters (window {it.get('window', 4)}) — use it or decide its silence (E11)")
     return rep
 

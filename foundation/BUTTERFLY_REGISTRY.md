@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 12 -->
 
+**Message 76 (recorded message 80).** D61 growth from every cause (row below; O072, O078).
+
 **Chapter 12 (message 80).** D57 Lin Zixiao's own words; D58 Huang Long on his own logic; D59 the errand boy and the father; D60 the bet answered (rows below; O079–O081).
 
 
@@ -97,6 +99,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | Huang Long's turn | Ch12 / D58 | current | open | Ch12 | Huang Long asked the level eight's soul and told Lin Zixiao to beat him himself; Lin Zixiao's "one move" covers both youths, and he reads the level eight as pills |
 | The errand boy and the father | Ch12 / D59 | current | open | Ch12 | Qin Yan called Lin Zixiao Mo Li's errand boy; Lin Zixiao called Qin Shou a servant; Qin Yan promised him his teeth at the tournament |
 | The bet answered | Ch12 / D60 | current | open | Ch12 | Qin Yan turned down Xiao Qingxue's protection for her bet's sake; "Then win"; sixteen and forty-five; the ten-day rule binds both sides |
+| Growth from every cause | Ch10–12 / D61 | current | open | Ch10, Ch11, Ch12 | every rise of Qin Yan's is credited to the hidden gift, his natural gifts, his soul's grade and draw and his resources; pressure is one road among them; comprehension his own strong talent by day 28 (USER, message 76; O078) |
 
 ## §C · Absorbed
 
