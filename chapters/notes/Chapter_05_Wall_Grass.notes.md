@@ -95,6 +95,21 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Wall-Grass · canon: the family head's thanks go to his son alone · now: "The meeting was to set your share."
 - The Steps · kept · no canon premise: Qin Yan and Qin Nan on the steps (D28)
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.12–14).
+
+- Five Hundred Jade Bottles · premise: "Five months of the whole family's pills, for him." · logic: "If your father loses the seat of family head, remember this: it was you who did it." · interplay: "Since the five hundred, he could not stand the sight of him." · ripple: "A Yellow first rank martial soul, at the fourth level? How was that possible?"
+- The Steward's Witness · premise: "He was there because Qin Hong had asked the family head for his witness at first light, and the family head had said yes." · logic: "In a branch house with no backing, it was also the first thing the Great Elder would try to buy or break." · interplay: "Today you want to be my neighbour only because of the eight lights." · ripple: "What about a Yellow eighth rank martial soul, standing at the back of this hall with a hole in his shoulder?"
+- Five Days · premise: "Yesterday his body had adapted to Qin Hong's momentum, and the hidden gift in it had kept what it learned." · logic: "A Yellow eighth rank martial soul was a rumour from a steward's mouth. A Xuanling disciple was a door to the whole kingdom." · interplay: "My martial soul isn't yours to call out, Great Elder," · ripple: "When this meeting was done, the Shou house would learn what that cost."
+- The Door · premise: "Only one man in the hall stood on the family head's side of it." · logic: "Talent mattered, but luck mattered too." · interplay: "Qin Nan's eyes rested on him for an instant, and moved on." · ripple: "Beat me, and we won't impeach Qin Tian today."
+- Startling Thunder · premise: "Changkong let out the full momentum of the third level of Body Tempering, and five yellow lights rose behind him." · logic: "Trash like you isn't worth my martial soul." · interplay: "It isn't true man and saber as one yet, but you've glimpsed the door!" · ripple: "Qin Tiebao won't let this go. Neither will Qin Changkong. Choose. Then don't regret it."
+- Wall-Grass · premise: "When the black iron saber began to hum, he had felt it." · logic: "He did not know what a saber felt like from the inside." · interplay: "When this whole hall stood against me, a branch-line disciple stood at my seat and faced it. I won't forget it." · ripple: "Twenty a month from the storeroom, the same as Changkong's at most, beginning next month, because this month the storeroom has nothing in it."
+- The Steps · premise: "He gave me twenty pills when nobody else would." · logic: "Qin Yan would not put that in front of a steward who had already put a spear through the wrong man." · interplay: "Each of them knew the other was holding something back." · ripple: "For the first time in eight years he could not be certain of the bout, and he did not let it show."
+- echo kept · "whose were those pills by right" · why: Qin Yan answers the Great Elder's own question in the Great Elder's words before the hall, so the hall hears the question turned; it is an answer, not a copied move
+- echo kept · "all want to impeach my father" · why: the same canon line
+- echo kept · "you all want to impeach my" · why: canon dialogue, novel ch.13: Qin Nan asks it twice, as canon has it
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -106,14 +121,14 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "A Yellow eighth rank martial soul hasn't changed where I live. It has only changed where you look."
+- playful · "A Yellow eighth rank martial soul hasn't changed where I live. Today you want to be my neighbour only because of the eight lights."
 - playful · "Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
 - bold · "My martial soul isn't yours to call out, Great Elder," he said. "I'm not your son's tiger."
 - bold · "Great Elder, you shouted the loudest. How many of yours did you give up?"
 - bold · "Cheap?" Qin Yan said. "Then why did you offer ten a month for it?"
 - loyal · "He paid for them out of his own fifteen."
 - loyal · "I won't be the reason this hall throws out its family head."
-- ruthless · push=Qin Lu's threat against his father's accounts, carried into the hall by the Great Elder · "And if anyone opens my father's books to get at me, I'll come to his house and open him."
+- ruthless · push=Qin Lu's threat against his father's accounts, carried into the hall by the Great Elder · "And if anyone opens my father's books to get at me, I'll go to his house and break his legs."
 - adaptive · "This was more, far more, and it was not aimed at him. He found he could breathe under it."
 
 ## Design notes (why each new thing happens)
@@ -135,12 +150,21 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
 
 - Five Hundred Jade Bottles · cause: "At this meeting the Great Elder means to use it to impeach your father." · stakes: "Five months of the whole family's pills, for him." · answer: "Since the five hundred, he could not stand the sight of him." · inference: "A Yellow first rank martial soul, at the fourth level? How was that possible?" · account: "What would the God of War Soul become after five hundred?"
-- The Steward's Witness · cause: "He did not kill my sons. I was wrong." · stakes: "Disciples were never let into the family meeting." · answer: "The steward's face went red." · inference: "He had known since last night." · account: "It has only changed where you look."
+- The Steward's Witness · cause: "He did not kill my sons. I was wrong." · stakes: "Disciples were never let into the family meeting." · answer: "The steward's face went red." · inference: "He had known since last night." · account: "Today you want to be my neighbour only because of the eight lights."
 - Five Days · cause: "I won't be the reason this hall throws out its family head." · stakes: "Between them was a difference in kind." · answer: "When this meeting was done, the Shou house would learn what that cost." · inference: "A Xuanling disciple was a door to the whole kingdom." · account: "Then Qin Yan would walk through the same door, and step on his heels going in."
 - The Door · cause: "You all want to impeach my father?" · stakes: "On the last word the full momentum of the tenth level of Body Tempering burst out of him and drove at Qin Nan." · answer: "The scorn came back into their eyes." · inference: "Talent mattered, but luck mattered too." · account: "Since you've come to my door,"
 - Startling Thunder · cause: "Trash like you isn't worth my martial soul." · stakes: "A man who could do that could kill anyone at the fourth level of Body Tempering in one move" · answer: "then a mouthful of blood burst from his lips." · inference: "A middle-grade martial skill, and the first glimpse of man and saber as one, had beaten a Yellow fifth rank martial soul and a high-grade martial skill." · account: "Choose. Then don't regret it."
 - Wall-Grass · cause: "When the black iron saber began to hum, he had felt it." · stakes: "Twenty a month from the storeroom, the same as Changkong's at most" · answer: "Not one of them met his eyes." · inference: "He did not know what a saber felt like from the inside." · account: "I won't forget it."
 - The Steps · cause: "I stand with the men who pay." · stakes: "one level above his own" · answer: "For the first time in eight years he could not be certain of the bout" · inference: "If the young master had killed them, he had done it for a reason" · account: "Two pills in a jar under the floor."
+
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "yesterday you didn't know which house was mine. A Yellow eighth rank martial soul hasn't changed where I live. It has only changed where you look. Your house moves fast." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "And if anyone opens my father's books to get at me, I'll come to his house and open him." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "Unless the uncles who say it's too few want to pay this month's out of their own shares. They love me so much." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "And you kicked the doors in. I wanted to do that. You stole it." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
 
 ## Footer
 ### State

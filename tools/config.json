@@ -667,7 +667,8 @@
     1,
     2,
     3,
-    4
+    4,
+    5
   ],
   "integration_note": "Rule 75 (message 75, M-52): integration, not addition. Gate 48 in voice_check: the notes carry ## Integration (premise, logic, interplay, ripple) for every scene, and no two spoken lines in a scene share six words (ECHO). Earlier chapters join integration_done as each is rebuilt."
 }
