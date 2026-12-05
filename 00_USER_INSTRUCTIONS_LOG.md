@@ -1099,3 +1099,17 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** (1) Do both: the integration pass on Chapters 01–10 from Chapter 01 (rule 75), and the Drive mirror brought fully up to date. (2) My original prose (the parts that are not canon) is far below canon: it must be written the way the novel writes, learned from the novel's own text, not my own manner.
 
 77. **Learn the canon's hand (M-55).** Before original prose is written or rebuilt, the novel's own chapters for that span are read again and the original is measured against them line by line: short plain sentences, the narrator stating what a man thinks and why, exclamations and rhetorical questions in narration, crowd reactions as quoted lines, numbers and ranks named, no literary images, no "the way a…" similes, no withheld meaning. Original lines are rewritten until they read like the novel's lines beside them.
+
+## Message 78 (2026-12-05)
+
+He quoted my message-77 report on Drive:
+
+> Uploaded: Chapters 01, 02 and 07, each with its notes, plus the instructions log, mistakes log, rules, the style file, the voice check and the kept-lines list. The old copies are in the trash.
+>
+> Still out of date: Chapters 03–06 and 08–11, and the Chapter 03 and 08–10 notes, which were edited this round. Also out of date are the history and status files, CANON.md, SARA, the manifest, config, and the files left over from messages 75 and 76
+
+Then:
+
+> Do.
+
+**Read as:** bring every out-of-date Drive copy up to date now: the chapters and notes named, the history and status files, CANON.md, SARA, the manifest, config, and the message-75 and message-76 leftovers. Each upload replaces the old copy (the old copy trashed by ID), per message 71 (Drive never left out of date).
