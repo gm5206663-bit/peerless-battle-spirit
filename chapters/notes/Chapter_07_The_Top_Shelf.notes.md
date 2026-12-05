@@ -77,7 +77,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Qin Shou stood at the far end in his grey robe" · foundation/OC.md; foundation/CAST.md §9.1
 - "His black hair was tied up high with the small silver crown piece" · V-016
 - "in his blue robe patterned all over with cloud scrolls, his wavy light-brown hair stirring in the wind" · V-034 (manhua ch24 p11; ch33 p14)
-- "his face had gone the colour of old paste" · reaction
+- "his face had gone as white as paper" · reaction
 - "Beside the arena a Fang servant struck the gold gong that hung from a red post" · V-046 (donghua zbnNw5pRAn8 67:30)
 - "He had spiky purple hair and red eyes, and wore a white robe with a red collar and a red-and-black sash." · V-035 (manhua ch25 p1; ch34 p13)
 - "square-faced and ordinary, with dark spiky hair, a white sleeveless robe with a dark green collar, and dark wrappings on both forearms" · V-045 (manhua ch34 p20); foundation/CAST.md §9.14
@@ -95,8 +95,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Bai Heng's spectacles flashed" · V-045 (manhua ch36 p14)
 - "dark-haired, in a maroon robe over white, and his face was grey with fear" · V-045 (manhua ch37 p9)
 - "a bald youth in white" · V-045 (manhua ch38 p7)
-- "She sat on the white jade platform above the Fang arena" · novel ch.21 text (she sits on the white jade high platform)
-- "Below her the two families of Linshui City were filing in" · novel ch.21 text (the Qin enter and sit facing the Fang)
+- "Below them the two families of Linshui City were filing in" · novel ch.21 text (the Qin enter and sit facing the Fang)
 - "A young man in black among the Qin" · V-016 (Qin Nan's long black robe)
 - "a thin, cold, bitter smell" · foundation/CAST.md §9.2 (Lin Su's house smells of medicine); O052
 - "The slips were folded small." · V-045 (manhua ch33 p5)
@@ -151,12 +150,30 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The White Jade Platform · canon: Bai Heng knows of no talent in Linshui but Changkong and Fang Rulong · now: "A Yellow eighth rank martial soul,"
 - Forty-Four · kept · no canon premise: the lot box and the smell of the root (D34)
 - One Against Sixty · canon: Bai Heng knows no talent in Linshui but Changkong and Fang Rulong · now: "and a steward's son Fang Li had whispered of over the morning tea"
-- One Against Sixty · canon: Qin Nan crushes Qin Hai and sits alone · now: ""His sleeve," Qin Nan said quietly. "What's in it?""
+- One Against Sixty · canon: Qin Nan crushes Qin Hai and sits alone · now: ""Cold-bone root," Qin Nan said quietly. "How much does it take?""
 - Five Breaths · canon: Qin Li lies crippled while the Qin elders flatter Bai Heng, and nobody goes to him · now: "He went down the steps and across the grey stone to where Qin Li lay, and knelt."
 - Bout Seventeen · kept · no canon premise: Qin Yan against Fang Dahai (D34)
 - Kill Without Mercy · canon: Bai Heng's fury is for Qin Nan alone · now: "Twice in one morning!"
 - Two of Us · canon: Fang Huo concedes and is killed, and the Fang conceders in other bouts walk away · now: "Tell them there are two of us."
 - Five Names · canon: the five are Qin Nan, Fang Rulong, Changkong and two Qin entrants with Yellow fourth rank souls · now: "Qin Yan of the Qin."
+
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.20–24).
+
+- The White Jade Platform · premise: "Among the Qin. A steward's son. Elder, he will not trouble the second test." · logic: "Linshui has not seen a Yellow eighth rank martial soul in a hundred years. Gossip." · interplay: "He had felt her look, which was strange enough, and he had borne it, which was stranger." · ripple: "Whoever draws thirty is out at once."
+- Forty-Four · premise: "There was only one reason to bring that jar to a contest where life and death were not counted." · logic: "But once the powder had been thrown in the arena, in front of the Xuanling elders, it would be proof that nobody could explain away." · interplay: "Fang Dahai. The Fang's oldest disciple. A Yellow second rank martial soul." · ripple: "He had seen the Fang disciple's face."
+- One Against Sixty · premise: "This was the Qin Hai who had smeared Qin Nan's name all over the Qin family" · logic: "A Yellow eighth rank in this town. He would believe it when the lights rose." · interplay: "A spoonful in the face stops the breath. That's why my mother keeps it on the top shelf." · ripple: "If he wants my life today, then I can take his too, and nobody can say a word."
+- Five Breaths · premise: "He had also been the first of them to stop laughing and come to the yard with a wooden saber." · logic: "Against an elder at the peak of the Innate realm, a bow was the only thing that kept the Qin family alive, and Qin Nan had paid it for all of them." · interplay: "He conceded on four, and you struck on five." · ripple: "And the Fang owe you an arm. I'll collect it for you."
+- Bout Seventeen · premise: "So the Fang had heard everything the Qin practice ground had heard yesterday." · logic: "But if he won in three moves, the bag would go back to the Fang seats unopened, and nobody would believe a Qin who said what was in it." · interplay: "He had killed Qin Xiao and Qin Yu for the same reason, and he had not expected anyone in the Qin family to understand it." · ripple: "She marked his name."
+- Kill Without Mercy · premise: "Once a Qin steward's son, now the Qin young master. Twice in one morning!" · logic: "Better to lose face than to offend Elder Bai Heng." · interplay: "From now on you sit here and watch, and you don't say another word." · ripple: "Every Fang disciple I meet from now on, I kill without mercy."
+- Two of Us · premise: "looked at the place where Fang Dahai had died, and went down on his knees on the steps." · logic: "You're alive, because you threw nothing." · interplay: "Take the arm back to your young master. Tell them there are two of us." · ripple: "On the platform Xiao Qingxue's eyes went from Qin Yan to Qin Nan and back again."
+- Five Names · premise: "a clan brother who bowed first did not deserve it." · logic: "The second test would weigh it in front of everyone soon enough" · interplay: "Remember that bow in the second test." · ripple: "Then they went on and stopped on Qin Yan, and stayed longer."
+- echo kept · "has no right to live in" · why: the same canon line
+- echo kept · "no right to live in this" · why: the same canon line
+- echo kept · "right to live in this world" · why: the same canon line
+- echo kept · "trash has no right to live" · why: canon dialogue, novel ch.21: Fang Rulong says it and Fang Li repeats his son's words over Qin Li, as canon has it
+- echo kept · "life and death are not counted" · why: the contest's rule in canon's words (novel ch.20–21); Fang Dahai shouts it with his knife and Qin Yan turns Fang Li's own saying of it back on him, so the hall hears whose rule it was
 
 ## Soul
 
@@ -175,13 +192,13 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9).
 
-- playful · "Did you lose your nerve, or your aim?"
-- playful · "Brother. Your sleeve smells of the bone-setter's top shelf. Careful you don't sneeze."
-- playful · "Thanks for the medicine,"
+- playful · "Then you went home holding your chest. If you draw me, try it."
+- playful · "Brother. Your sleeve smells of cold-bone root. Careful you don't sneeze."
+- playful · "Your medicine broke my wall,"
 - playful · "Breathe. One. Two…"
 - bold · "Are you going to draw that, or throw it?"
 - bold · "That's why I didn't let him concede."
-- bold · "Will you bow before you hit my rib, or after?"
+- bold · "You bowed very low to Elder Bai this morning. Remember that bow in the second test."
 - loyal · "And the Fang owe you an arm. I'll collect it for you."
 - loyal · "And the Fang owe you an arm. I'll collect it for you."
 - ruthless · push=Fang Dahai threw cold-bone root on a false concession and drove a knife at his heart · "One flick, across the throat."
@@ -214,7 +231,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Five Breaths · cause: "With me, trash has no right to concede," · stakes: "If Qin Nan angered this man now, the whole Qin family would be buried with him!" · answer: "He would not bow over a Qin boy with his chest broken." · inference: "Against an elder at the peak of the Innate realm, a bow was the only thing that kept the Qin family alive" · account: "And the Fang owe you an arm. I'll collect it for you."
 - Bout Seventeen · cause: "But if he won in three moves, the bag would go back to the Fang seats unopened" · stakes: "Death was one breath away." · answer: "That's why I didn't let him concede." · inference: "Now the proof had to be shown, before anyone could call the kill murder." · account: "The Fang meant it to kill me. It broke my wall instead."
 - Kill Without Mercy · cause: "Hit me once and I hit back twice." · stakes: "Defy it and you die today, and your whole Qin family will be buried with you." · answer: "From now on you sit here and watch, and you don't say another word." · inference: "The other man's cultivation fell short, that's all." · account: "Inside him the God of War Soul held him upright, and he did not let his face show any of it."
-- Two of Us · cause: "Trash has no right to concede." · stakes: "Four Fang geniuses had drawn Qin Nan, one after another" · answer: "You lost the arm because your young master made the rule." · inference: "The cut across Qin Yu's back." · account: "Tell them there are two of us."
+- Two of Us · cause: "Trash has no right to concede." · stakes: "Four Fang geniuses had drawn Qin Nan, one after another" · answer: "You lost the arm because of the Fang's own rule." · inference: "The cut across Qin Yu's back." · account: "Tell them there are two of us."
 - Five Names · cause: "Brother Yan, go easy on me." · stakes: "The second test would weigh it in front of everyone soon enough" · answer: "Qin Dalong took it with a rueful laugh." · inference: "Four of five were Qin!" · account: "The sixth level sat in him whole."
 
 ## Retired lines
@@ -225,6 +242,20 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - "Just now. The poison pushed me through it." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
 - "And he was aiming at my heart, so I thought it only polite to aim back." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
 - "Don't die before then. I'd hate to win by default." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "Still attached. I checked this morning." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "Then you went home. Did you lose your nerve, or your aim?" · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "Brother. Your sleeve smells of the bone-setter's top shelf. Careful you don't sneeze." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "He's brought me a gift in his sleeve. Cold-bone root. It would be rude not to accept it. If I say so now, it's my word against the Fang's. If he throws it in the arena, the whole of Linshui sees it." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "What's in it?" · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "My mother's top shelf." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "You're late, Father." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "Is the right hand shy? Or does it only come out for the medicine?" · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "Thanks for the medicine," · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "The Fang meant it to kill me. It broke my wall instead. Very generous family." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "There. You're alive, because you threw nothing. You lost the arm because your young master made the rule. That's more than Qin Li's breath was worth to Fang Rulong." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "Still attached. You said you'd hit it again." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "You bowed very nicely to Elder Bai this morning. Very low. Will you bow before you hit my rib, or after?" · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
+- "I'll be there. Try not to bow to me first." · why: message 79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated
 
 ## Footer
 ### State
