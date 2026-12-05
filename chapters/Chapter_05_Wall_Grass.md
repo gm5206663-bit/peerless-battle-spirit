@@ -294,7 +294,7 @@ He was still standing at the foot of the stone seat. He had not moved since he t
 
 When the black iron saber began to hum, he had felt it.
 
-Not heard it. Felt it, the way he felt Old Notch's edge in the dark or the Scarlet Flame Saber in his martial soul's hand. For one heartbeat another man's blade had been inside his saber sense as plainly as his own, and he had known the cut before it came: where it would start, the line it would run, the weight that came down behind it.
+Not heard it. Felt it, just as he felt Old Notch's edge in the dark, or the Scarlet Flame Saber in his martial soul's hand. For one heartbeat another man's blade had been inside his saber sense as plainly as his own, and he had known the cut before it came: where it would start, the line it would run, the weight that came down behind it.
 
 It had not reached so far before the drained pool. When the eighth light rose, the figure's hands on the hilt had come out as clear as his own, and since that morning his saber sense had gone past his own hand.
 

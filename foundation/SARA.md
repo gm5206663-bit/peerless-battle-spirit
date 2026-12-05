@@ -593,3 +593,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** M-54; rule 76; the SOLE gate over every chapter; the Chapter 10 and 11 accountings count the Talent, the talents, the soul and the resources; comprehension recorded as his own strong talent (O078).
 - **What I carry forward:** when a line says why he grew, I list every cause first and leave none out because the scene happens to be about one of them. A gate that only reads design files cannot guard the chapters; a check goes where the mistake was made.
 
+### 2026-12-05 (the canon hand)
+
+- **Read:** his message 77. My original prose is "tooo bad"; he wants the canon's style, learned from the canon.
+- **Done:** M-55; rule 77; `canon/CANON_HAND.md` from novel ch.1–2; gate 50; Chapter 01 rebuilt in the novel's idiom and integrated; the "the way" similes and quip endings cleared from Chapters 02–11.
+- **What I carry forward:** I measured my lines against my own and against the gates. The measure is the novel's page for that span, read before I write. If the novel would say it plainly, I say it plainly; if the novel would state the reason, I state it.
+

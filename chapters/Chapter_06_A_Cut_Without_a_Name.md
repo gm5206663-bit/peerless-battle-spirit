@@ -76,7 +76,7 @@ His father stared at him. His hands had stopped shaking. "And then what? To them
 
 "It'll be closed in five days."
 
-Lin Su looked at him the way she always had when he came home cut and pretended it was nothing. Long ago she had noticed how fast he healed, and she gave the credit to her teas. "Then drink all of it," she said, and went back into the kitchen.
+Lin Su looked at him. Every time he came home cut and pretended it was nothing, she had looked at him like this. Long ago she had noticed how fast he healed, and she gave the credit to her teas. "Then drink all of it," she said, and went back into the kitchen.
 
 After dark Qin Shou brought the jar up from under the floor. Two pills rolled in the bottom, the two Qin Yan had bought with wolf hides and put back where twelve had been. His father held the jar out to him.
 
@@ -96,11 +96,11 @@ He could go to Qin Hong tomorrow and tell him. The cut across Qin Yu's back had 
 
 A feeling was not a witness. And if it was the young master, what then? Qin Nan had stood for him in the square for thirty-seven fights. Qin Yu had put an arrow at his chest. Qin Yan knew which of those he owed.
 
-He would ask Qin Nan himself. Thirty-eight was still owed. When his shoulder was closed he would ask with a saber, and the answer would be in the way Qin Nan cut.
+He would ask Qin Nan himself. Thirty-eight was still owed. When his shoulder was closed he would ask with a saber, and he would know the answer from how Qin Nan cut.
 
 But Qin Nan had seen his draw eight times. So had Changkong. It started at his left hip, the left hand holding the scabbard steady while the right drew it rising, and anyone who had watched it eight times knew where it began. Tonight his left arm was strapped to his chest and could hold nothing.
 
-Then the cut would have to start somewhere else.
+Then the cut would have to start somewhere else. If his left hand could not hold the scabbard, he would draw with the right hand alone, from the right side, where nobody in the Qin family had ever seen him begin. A draw that eight watchings had not learned would be a new draw.
 
 He fell asleep sitting up, with the saber across his knees.
 
@@ -186,7 +186,7 @@ On the morning of the third day after the meeting, the scab on Qin Yan's shoulde
 
 For two days he had worked the cut in the yard with the scabbard tied across his back.
 
-The saber came out over his right shoulder. It came down first, the way Wood-Cleaving Saber came down, and at the bottom of that stroke his grip turned over and the same edge went up again along the line it had just cut. Two strokes and one line. The rising half was the cut he had built over eight years. Only now it came last, after a heavy downward stroke that anyone who had watched him eight times would take for the whole cut.
+The saber came out over his right shoulder. It came down first, just as Wood-Cleaving Saber came down, and at the bottom of that stroke his grip turned over and the same edge went up again along the line it had just cut. Two strokes and one line. The rising half was the cut he had built over eight years. Only now it came last, after a heavy downward stroke that anyone who had watched him eight times would take for the whole cut.
 
 The strap had made it. Without the left hand to steady a scabbard at his hip, the draw had nowhere to start but from above.
 
@@ -380,7 +380,7 @@ Qin Nan crossed the ground without looking at any of them and stopped beside Qin
 
 Qin Tian looked over the ground. "Good. Everyone knows the rules. Everyone is here. Let's go to the Fang family." He waved a hand and walked out first, with Qin Nan, Tie San and Qin Yan behind him, and only then did the Great Elder lead the rest of the Qin family after them.
 
-At the compound gate the under-stewards had come out to watch the party go. Qin Shou stood among them in his grey robe. When Qin Lu passed him, Qin Shou did not bow. He nodded, once, the way one steward nods to another, and Qin Lu's smooth face twitched.
+At the compound gate the under-stewards had come out to watch the party go. Qin Shou stood among them in his grey robe. When Qin Lu passed him, Qin Shou did not bow. He nodded once, as one steward nods to another. A branch steward, nodding to him as an equal! Qin Lu's smooth face twitched.
 
 Qin Yan understood what that nod was. Three winters ago his father had bowed to that man in the Shou yard. Today, in front of the under-stewards, he had nodded to him as an equal. Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight. Qin Yan grinned at Qin Lu's back all the way down the lane.
 

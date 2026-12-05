@@ -1083,3 +1083,19 @@ One more thing his every level is best' foundation it could be not normal becaus
 **Read as:** (1) The quoted Chapter 11 line (Bai Heng's fear) credits his level eight to Bai Heng's pressure alone: the M-50 mistake repeated (message 72). Pressure is one cause of the Adaptation Talent's working; the Talent works from every cause, and beside it stand his natural talents, his martial soul (the Yellow eighth rank that draws above a normal eighth, O072) and his resources (pills, the Innate Pill). Every such line, in every chapter and file, must count all of them. (2) A design fact: his comprehension is his own strong talent and has already developed to a good level; it is no longer "good, not extraordinary".
 
 76. **Every cause, every time (M-54).** No line, on the page or in a file, gives any single cause (least of all pressure) as the whole of his growth. A breakthrough or a feat is accounted to what truly made it: the Adaptation Talent (all its causes), his natural talents (comprehension strong and developed), his martial soul's grade and drawing, his resources. A character may misread the cause; the narration and the chapter's accounting never do. Swept by grep through every chapter and file before it is called done (M-51).
+
+## Message 77 (2026-12-05)
+
+> Chapters 1–10 have not had this integration pass yet. I'll go through them from Chapter 1, as your earlier order says, before writing Chapter 12.
+>
+> Google Drive is only partly updated. Twelve files are refreshed, including Chapter 11, its notes, both logs, STATUS and facts.json, and their old copies are in the trash. About ten files changed in this message are still old copies: the voice check tool and its config, CONTINUITY_NOTES, SARA, kept_lines.json, visual_registry.json and the canon index pages. They go up next, along with the remaining older batch
+>
+> Do.
+>
+> 
+>
+> Well needed canon style not your nonsense, your original is tooo bad seriously tooo bad, you should learn from canon
+
+**Read as:** (1) Do both: the integration pass on Chapters 01–10 from Chapter 01 (rule 75), and the Drive mirror brought fully up to date. (2) My original prose (the parts that are not canon) is far below canon: it must be written the way the novel writes, learned from the novel's own text, not my own manner.
+
+77. **Learn the canon's hand (M-55).** Before original prose is written or rebuilt, the novel's own chapters for that span are read again and the original is measured against them line by line: short plain sentences, the narrator stating what a man thinks and why, exclamations and rhetorical questions in narration, crowd reactions as quoted lines, numbers and ranks named, no literary images, no "the way a…" similes, no withheld meaning. Original lines are rewritten until they read like the novel's lines beside them.

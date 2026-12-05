@@ -119,6 +119,7 @@ Withdrawn rows stay in `canon/facts.json` with their note. `tools/lint_prose.py`
 | `canon/POWER_MODEL.md` | the canon ladders (soul grades, realms, world tiers) and the governing principle; Qin Yan's power law §6 |
 | `canon/REALM_READINGS.md` | every on-page measurement: instrument, subject, value, canon or AU, who reacts |
 | `canon/CANON_ACCESS.md` | which routes to the source work, when last tested, what is held, the next fetch |
+| `canon/CANON_HAND.md` | the novel's own hand, learned from its text (rule 77, gate 50): stated reasons, stacked crowds, one-clause looks, plain similes; my manner it never uses |
 | `canon/CANON_LEARNING_DOSSIER.md` | the mechanics learned from the source itself and what each changes; what is still unread |
 | `canon/SAGAS.md` | the arc map of donghua and novel, research scope, and the divergence question per arc |
 | `canon/FAR_CANON_DOSSIER.md` | the far reaches from summaries only, quarantined until a primary read |

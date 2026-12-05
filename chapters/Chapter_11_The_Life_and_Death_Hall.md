@@ -46,7 +46,7 @@ The second was the envoy's face. He had come to Linshui with Xiao Qingxue as an 
 
 Qin Nan nodded slowly. To become a mere inner disciple, a man had to reach the Martial King realm!
 
-Qin Yan counted it the way his father counted a ledger. Body Tempering level eight. Then nine, then ten. Then the whole of the Innate realm, where Bai Heng had stood at the peak for who knew how many years. Then the Martial King realm, which Bai Heng had not reached. And only there did a man become an inner disciple of this sect. In Linshui, a Martial King had been a name in stories. Here, it was where a disciple's second rung began.
+Qin Yan counted it as carefully as his father counted a ledger. Body Tempering level eight. Then nine, then ten. Then the whole of the Innate realm, where Bai Heng had stood at the peak for who knew how many years. Then the Martial King realm, which Bai Heng had not reached. And only there did a man become an inner disciple of this sect. In Linshui, a Martial King had been a name in stories. Here, it was where a disciple's second rung began.
 
 "Then Elder Xiao," Qin Yan said, "is an inner disciple."
 
@@ -76,7 +76,7 @@ On the Linshui arena, before Bai Heng's own eyes, he had cut Fang Dahai's throat
 
 Bai Heng's answer came a breath late.
 
-He knew the boy's grudge better than anyone. If this boy rose in the sect the way he had risen on the road, the day might come when he stood at the door of that hall and called a name. The answer that protected the man who was called was the one Bai Heng gave first.
+He knew the boy's grudge better than anyone. If this boy rose in the sect as fast as he had risen on the road, the day might come when he stood at the door of that hall and called a name. The answer that protected the man who was called was the one Bai Heng gave first.
 
 "He can. No one is dragged in. But a man who is challenged and refuses, in front of the whole sect, carries that for as long as he is in the sect."
 
@@ -110,7 +110,7 @@ It was paved entirely with white jade. Under it a great array was turning, becau
 
 Several hundred people already stood on the plaza. Some of them sat cross-legged on the jade with their eyes closed, drawing on it, and a faint yellow light rose round them as they breathed.
 
-They wore every kind of dress, rich and plain and strange, and every face was young. But it was the auras coming off them that made Qin Yan's eyes narrow. He let his senses spread over them the way he had read the Fang seats at the arena: which shoulders were loose, which feet were set, which men stood with their backs to no one.
+They wore every kind of dress, rich and plain and strange, and every face was young. But it was the auras coming off them that made Qin Yan's eyes narrow. He let his senses spread over them, just as he had read the Fang seats at the arena: which shoulders were loose, which feet were set, which men stood with their backs to no one.
 
 The weakest of them were at Body Tempering level four. The strongest were at level ten.
 
@@ -290,7 +290,7 @@ He paused, and gave the two of them a dark smile.
 
 "As it happens, I found a newcomer for young master Ouyang too. Level eight, the same as your guard. And his martial soul is one rank higher. When the Myriad Phenomena Tournament comes, I'll have him take good care of the two of you. Wait and see."
 
-One rank above an eighth rank was a ninth. A Yellow ninth rank martial soul at level eight. Qin Yan turned it over once, the way he weighed a strange saber before he swung it.
+One rank above an eighth rank was a ninth. A Yellow ninth rank martial soul at level eight. Qin Yan turned it over once, as he weighed a strange saber before he swung it.
 
 "One rank above mine, at my own level," he said. "Senior brother, that's the first good news anyone has given me since the gate."
 
@@ -330,7 +330,7 @@ Qin Yan let him have the moment. Then he asked the thing Mo Li had left lying on
 
 Qin Nan let out a breath. "No wonder senior sister has been troubled all the way here. It's that Ouyang."
 
-Qin Yan put the rest together, the way his father closed an account. Mo Li had said it in front of four hundred people: a level five meant to take first place, for her bet. So the bet was the first place in the Myriad Phenomena Tournament, made against Ouyang, with Mo Li to carry it for him. She had gone to Linshui for a piece to stake, and she had come back with two. And Mo Li had found a Yellow ninth rank at level eight, and he would put him on that plaza to break her.
+Qin Yan put the rest together, as carefully as his father closed an account. Mo Li had said it in front of four hundred people: a level five meant to take first place, for her bet. So the bet was the first place in the Myriad Phenomena Tournament, made against Ouyang, with Mo Li to carry it for him. She had gone to Linshui for a piece to stake, and she had come back with two. And Mo Li had found a Yellow ninth rank at level eight, and he would put him on that plaza to break her.
 
 "Then it's simple, senior sister," he said. "Whoever takes the first place has to go through Mo Li's genius first. And the first place is either mine or the young master's. Either way it stays in your hand. Which hand is between him and me, at the thirty-eighth bout."
 

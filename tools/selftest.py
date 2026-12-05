@@ -380,6 +380,7 @@ MUTATIONS = [
     ("full card (control)", "completeness_check", sub("foundation/CAST.md", "| Age | 40 |", "| Age | 41 |"), "CP", False),
     ("voice: no playful line (gate 43)", "voice_check", sub(NOTES, '- playful · "Make him cut first."\n', ""), "no 'playful' line", True),
     ("voice: ruthless with no push named (gate 43)", "voice_check", sub(NOTES, "- ruthless · no push · nobody pushes him in this chapter", '- ruthless · "Make him cut first."'), "must name its push", True),
+    ("hand: a 'the way' simile (gate 50)", "voice_check", sub("chapters/Chapter_01_Test.md", "and took the wooden token.", "and took the wooden token, the way a clerk takes a coin."), "HAND", True),
     ("soft: the OC spares an enemy (gate 43)", "voice_check", sub("chapters/Chapter_01_Test.md", "and took the wooden token.", "and spared him, and took the wooden token."), "SOFT", True),
     ("soul: no Soul section (gate 44)", "voice_check", sub(NOTES, "## Soul\n", "## Spirit\n"), "no '## Soul' section", True),
     ("soul: shown line names no ability (gate 44)", "voice_check", sub(NOTES, '- held · "Make him cut first." · a dawn bout with a clan brother does not need it', '- shown · "Make him cut first."'), "names no ability", True),

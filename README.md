@@ -85,9 +85,10 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 |---|---|
 | `_common.py` | the one reader every tool uses |
 | `run_all.py` | runs all layers; `--selftest` red-tests first |
-| `selftest.py` | mutation red-tests: 83 mutations and 4 warn probes across the 23 layers (from `python3 tools/selftest.py`) |
+| `selftest.py` | mutation red-tests: 126 mutations and 4 warn probes across the 23 layers (from `python3 tools/selftest.py`) |
 | `brief.py` | the next-chapter cockpit; `--write` saves it to `Sara/BRIEF_NEXT.md` |
 | `accept.py` | records the author's acceptance (his words and the body hash) |
+| `retire_lines.py` | after a rebuild, records each dropped kept line under '## Retired lines' with its reason and drops it from `canon/kept_lines.json` (gate 47) |
 | `seal.py` | writes or verifies `MANIFEST.sha256` |
 | `index_chapters.py` | lists chapters with status, words, scenes, canon base |
 | `status_gen.py` | prints the machine half of STATUS from the live tree |

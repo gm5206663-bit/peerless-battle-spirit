@@ -1,5 +1,5 @@
 {
-  "owner": "tools/config.json — the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
+  "owner": "tools/config.json \u2014 the single place the tools learn names, windows, locks and profiles. The OC block holds Qin Yan since the author named him (message 7, O014). Presence, voice and appearance layers are live.",
   "oc": {
     "names": [
       "Qin Yan"
@@ -12,12 +12,12 @@
       "Yan'",
       "Yan!",
       "Yan?",
-      "Yan’"
+      "Yan\u2019"
     ],
     "voice_min_turns": 4,
     "presence_min_markers": 5,
     "scene_presence_floor_pct": 0,
-    "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001–O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007–O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
+    "note": "Filled from the author's words. Message 5: male, Adaptation Talent, Qin Nan's age (O001\u2013O003). Message 6: Qin branch line, True Self Martial Spirit with the Scarlet Flame Saber, voice (O007\u2013O011). Message 7: named Qin Yan (O014); saber Scarlet Flame Saber (O015). Markers carry a trailing character so 'Yan' never matches 'Yang' (Gong Yang, Ouyang Jun): the ATG Yuan/Yuanba lesson.",
     "opening_probes": [
       "Qin Yan",
       "Yan"
@@ -218,7 +218,7 @@
     },
     {
       "pattern": "\\bAdaptation Talent\\b",
-      "reason": "reader-facing name only; no one in PBS names the Talent and it never appears in prose (O005; foundation/ADAPTATION_TALENT.md §9)"
+      "reason": "reader-facing name only; no one in PBS names the Talent and it never appears in prose (O005; foundation/ADAPTATION_TALENT.md \u00a79)"
     },
     {
       "pattern": "\\bYellow (first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth)\\b(?! rank)",
@@ -589,15 +589,15 @@
   "modern_note": "Rule 53 (message 28): no modern style anywhere. Canon style in narration, dialogue, units and time.",
   "house_words": [
     {
-      "pattern": "\\bOrders? (I|II|III|IV|V|VI|VII|VIII|IX|X)\\b|\\bAdaptive Orders?\\b|\\bOrders II–X\\b",
+      "pattern": "\\bOrders? (I|II|III|IV|V|VI|VII|VIII|IX|X)\\b|\\bAdaptive Orders?\\b|\\bOrders II\u2013X\\b",
       "reason": "house Order ladder: the Talent has no stages with names in this world"
     },
     {
       "pattern": "\\bmortal tier\\b|\\bsupernatural\\b|\\bcosmic tier\\b|\\bholder tier\\b|\\bLevel Framework\\b",
-      "reason": "house tier ladder: use the canon realms (Body Tempering, Innate …)"
+      "reason": "house tier ladder: use the canon realms (Body Tempering, Innate \u2026)"
     },
     {
-      "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[–-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
+      "pattern": "\\bstate [0-9]+\\b|\\bstates? 0[\u2013-]10\\b|\\bMaturity\\b|\\bsubstrate\\b|\\bwhole-existence\\b|\\bcounterfield\\b|\\bAdaptive Interface Domain\\b",
       "reason": "house measuring words: say what changed, in plain words"
     },
     {
@@ -647,13 +647,25 @@
         "family head will see Qin Yan",
         "did not go back to what it had been"
       ],
-      "reason": "a Yellow seventh in Linshui is two ranks above the once-in-three-years top genius (C005); it gets the reaction the canon gives Changkong's fifth, larger: the first-genius title, the heavier pressure, the flatterers moving, both lines courting him, no return to normal (foundation/MARTIAL_SOUL.md §7.2)"
+      "reason": "a Yellow seventh in Linshui is two ranks above the once-in-three-years top genius (C005); it gets the reaction the canon gives Changkong's fifth, larger: the first-genius title, the heavier pressure, the flatterers moving, both lines courting him, no return to normal (foundation/MARTIAL_SOUL.md \u00a77.2)"
     }
   ],
   "butterfly_pass_from": 1,
   "engine_from": 9,
-  "engine_done": [1, 2, 3, 4, 5, 6, 7, 8],
+  "engine_done": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
   "integration_from": 11,
-  "integration_done": [],
+  "integration_done": [
+    1,
+    2
+  ],
   "integration_note": "Rule 75 (message 75, M-52): integration, not addition. Gate 48 in voice_check: the notes carry ## Integration (premise, logic, interplay, ripple) for every scene, and no two spoken lines in a scene share six words (ECHO). Earlier chapters join integration_done as each is rebuilt."
 }

@@ -133,6 +133,21 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Father · canon: Qin Tian's visit and the pills concern his son alone · now: "This morning Qin Yan of the Shou yard asked me whether I had been to see you."
 - Twenty Pills · kept · no canon premise: the Shou house (D08)
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 77 pass, measured against novel ch.2).
+
+- Three Pills · premise: "people talked of only two things" · logic: "He had seen it. Even that cold face had changed." · interplay: "The family head is waiting." · ripple: "the Great Elder's servant had said their door stayed open."
+- The God of War Soul · premise: "Only one man in the whole family had shouted for him." · logic: "The first thing now is to see what this God of War Soul really is…" · interplay: "He remembered that one voice from the square." · ripple: "He had broken straight through to the first level of Body Tempering."
+- The Family Head · premise: "The bows in this lane were for a Yellow seventh rank martial soul." · logic: "A boy who would refuse pills that came out of the branch line's bowls, and send back the Great Elder's ten, was not a boy the Great Elder could buy." · interplay: "You count like your father." · ripple: "Now the twenty are the family head's order, and nobody can say they came out of the branch line's bowls."
+- The Nose · premise: "Today he took the short one." · logic: "Yesterday you were the young master's whetstone. Today you think you can walk down our lane?" · interplay: "Or do you want me to break your nose a second time?" · ripple: "And Qin Xiao was going there because Qin Yan had put him against a wall."
+- The Broken Gate · premise: "The whole family is crawling to the steward's brat today." · logic: "You're a waste now. The pills are no use to you at all." · interplay: "It's Aunt Lin's tea, from the Shou yard." · ripple: "dried blood under a nose swollen crooked"
+- Twenty Counted · premise: "He came from me," · logic: "I came to see the family's arithmetic for myself." · interplay: "Then count them again in front of me." · ripple: "From today, Qin Yan decided, he would count everything that came to the Shou house, in front of whoever handed it over."
+- The Martial Skill Pavilion · premise: "This morning the steward's brat broke his nose, and now you too?" · logic: "A waste like you holding Body Tempering Pills is wasting heaven's gifts!" · interplay: "Just now I used all of it to give your little brother a beating." · ripple: "Next time, you'd better not run into me."
+- Prairie Fire · premise: "Now the waste says he beat him too. In one morning." · logic: "The Longhu Mountains don't forbid anything." · interplay: "The tea was good," · ripple: "I'll pick the place. You won't know it until you're standing in it."
+- Father · premise: "This morning Qin Yan of the Shou yard asked me whether I had been to see you." · logic: "From now on, nobody dares to bully my son, Qin Tian's son!" · interplay: "Qin Nan thought of the jar of cold tea and said nothing." · ripple: "that very morning twenty had gone to Qin Yan on the head's order"
+- Twenty Pills · premise: "Tie San says you counted the head's pills in front of Qin Lu." · logic: "Qin Lu does nothing carelessly." · interplay: "Then neither will I," · ripple: "If he walked into that meeting at the fourth level, no argument they had would stand."
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -145,9 +160,9 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Move. Or does the nose want a matching side?"
-- playful · "Your gate needs a carpenter."
-- playful · "So can winters, steward Qin Lu. We had one."
+- playful · "Or do you want me to break your nose a second time?"
+- playful · "Two years ago, once. Today, twice."
+- playful · "If one pill is missing again, I'll count it in front of the family head."
 - bold · "Family head," Qin Yan said. "Where do the twenty come from?"
 - bold · "Then let it stay open. The Shou house won't walk through it."
 - loyal · "Bow to him, not me. He did the hard part. He raised me."
@@ -176,13 +191,36 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Three Pills · cause: "He meant to walk into that hall a level higher than he had come down from the altar." · stakes: "A Yellow seventh rank martial soul drew spiritual energy faster than any lower rank." · answer: "In all his years at the family head's side he had never seen such a thing." · inference: "If the family heard, who would believe it?" · account: "That was where his training would go."
 - The God of War Soul · cause: "The first thing now is to see what this God of War Soul really is…" · stakes: "This cultivation speed must be dozens of times faster than my old Yellow first rank Red Flame Blade!" · answer: "He joined his mind with it." · inference: "The God of War Soul had reached the Yellow sixth rank." · account: "With this God of War Soul, my dream of becoming strong is no longer empty talk."
 - The Family Head · cause: "Because a gift from that side of the family is a debt, family head." · stakes: "He was the only man in the Qin family who had reached the Innate realm." · answer: "Speaking like that to the family head, the only Innate cultivator in the Qin family?" · inference: "was not a boy the Great Elder could buy" · account: "Now the twenty are the family head's order, and nobody can say they came out of the branch line's bowls."
-- The Nose · cause: "Your father must have bowed very low for that." · stakes: "The second level of Body Tempering against no cultivation at all." · answer: "Neither of them did." · inference: "And Qin Xiao was going there because Qin Yan had put him against a wall." · account: "Now it's crooked from both sides. That's straight."
+- The Nose · cause: "Your father must have bowed very low for that." · stakes: "The second level of Body Tempering against no cultivation at all." · answer: "Neither of them did." · inference: "And Qin Xiao was going there because Qin Yan had put him against a wall." · account: "You couldn't remember it before. Now you will."
 - The Broken Gate · cause: "Your Body Tempering Pills." · stakes: "Today I'll show you the gap between a Yellow third rank martial soul and a Yellow first rank martial soul!" · answer: "His martial soul had taken a heavy blow, and his body was hurt along with it." · inference: "So… the God of War Soul can devour pills and raise its grade!" · account: "If he had enough pills, couldn't the God of War Soul rise to the Mystic grade"
 - Twenty Counted · cause: "He came from me," · stakes: "Ten pills could not carry a Yellow first rank martial soul through a level in one night." · answer: "The two men by the door had stopped grinning." · inference: "Everyone in the storeroom understood what had just happened." · account: "From today, Qin Yan decided, he would count everything that came to the Shou house"
 - The Martial Skill Pavilion · cause: "Anyone who wants to go up must have the first level of Body Tempering." · stakes: "Whoever broke the rule lost the right to enter it for life." · answer: "Qin Yu's anger drained away at once." · inference: "It seems the ten pills the family head forced through for you worked very well." · account: "This is the one!"
 - Prairie Fire · cause: "The pavilion gave books to whoever reached them first, and that was not him." · stakes: "a middle-grade saber skill of wide, sweeping cuts" · answer: "none of them could tell what they were seeing" · inference: "So that was why the jar had come." · account: "This skill did not stop at all."
 - Father · cause: "But the God of War Soul could devour pills and raise its grade" · stakes: "All the disciples of the Qin family together drew only about a hundred pills a month" · answer: "Shock showed on Qin Tian's face." · inference: "It was outrageous." · account: "If I could have two hundred, or even five hundred, that would be even better!"
-- Twenty Pills · cause: "Qin Lu does nothing carelessly." · stakes: "His grandfather had died trying to reach it." · answer: "Five tonight. Five tomorrow. Your grandfather went too fast." · inference: "If he walked into that meeting at the fourth level, no argument they had would stand." · account: "Level four before the meeting,"
+- Twenty Pills · cause: "Qin Lu does nothing carelessly." · stakes: "His grandfather had died trying to reach it." · answer: "Five tonight. Five tomorrow. Your grandfather went too fast." · inference: "If he walked into that meeting at the fourth level, no argument they had would stand." · account: "The fourth level before the family meeting,"
+
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "Her martial soul was Yellow first rank too. Don't tell her you drank it cold." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "Level four before the meeting," · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "Let Qin Lu count that." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "But it cuts." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "He can carry the pretty one." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "Because the count is mine. I'm not letting a rock settle it. Has the family head seen him since?" · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "I asked him in front of Tie San, father. A man who answers in front of a witness has to keep his word. Now the twenty are the family head's order, and nobody can say they came out of the branch line's bowls. And if I ever ask the wrong man, I'll ask louder." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "It's a lane," · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "Move. Or does the nose want a matching side?" · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "Now it's crooked from both sides. That's straight." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "Then the thirty-eighth bout will be worth something. Your gate needs a carpenter." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "So can winters, steward Qin Lu. We had one. Three winters ago my father stood it out in our yard, in front of you." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "Then let it stay open. The Shou house won't walk through it. The Great Elder can feel the draught." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "And next month, have the clerk count before I get here. It saves time." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "He walked into both." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "He took the thunder," · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "I took the fire." · why: message 77 (M-55, rule 77): a quip or a riddle in my own manner; rewritten as a direct line in the novel's idiom (a plain taunt, a stated reason, a number), the same beat and the same voice kept
+- "You beat my brother? What's wrong with my brother taking your pills? A waste like you holding Body Tempering Pills is wasting heaven's gifts!" · why: message 77 (rule 75, integration): Qin Yu now names the steward's son too, since Qin Yan broke his brother's nose that morning; canon's line kept whole after the added clause
 
 ## Footer
 ### State

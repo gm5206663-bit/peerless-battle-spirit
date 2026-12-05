@@ -312,7 +312,7 @@ Qin Yan gave the saber back to the figure's hands and let his martial soul go.
 
 He turned his back on Fang Rulong and walked down off the stone.
 
-Not one hair more than the debt. The watching stewards understood it, and something cold went down their backs. That meant this branch-line steward's son kept his accounts the way a storeroom keeps its count: exactly, and in full.
+Not one hair more than the debt. The watching stewards understood it, and something cold went down their backs. That meant this branch-line steward's son kept his accounts exactly, and in full.
 
 Qin Li was sitting up on the bench with his bound arm against his chest. His eyes were red.
 
@@ -398,7 +398,7 @@ Thirty! The disciples at the side tables drew breath. A main-line disciple drew 
 
 "This disciple thanks the family head," Qin Yan said, and bowed low.
 
-He worked it through as he sat down. Thirty pills, refined in one sitting the way he had refined his father's twelve, with the sixth level already settled in him: the seventh would come on the first quiet night of the road. The young master would have the sect's own pills too. If the thirty-eighth bout was to be won, he could not let one of them sit wrapped.
+He worked it through as he sat down. Thirty pills, refined in one sitting just as he had refined his father's twelve, with the sixth level already settled in him: the seventh would come on the first quiet night of the road. The young master would have the sect's own pills too. If the thirty-eighth bout was to be won, he could not let one of them sit wrapped.
 
 Qin Nan stood and faced the room. "Father. Third Uncle. Everyone. Take care of yourselves. I'll come back."
 
@@ -496,7 +496,7 @@ Qin Shou had the storeroom keys on his belt. He stood very straight.
 
 "The Shou house has always bowed to other men," he said. "Yesterday your mother and I stood up in front of the whole city, because of you. In the sect, don't bow to any man who doesn't deserve it. And never shame the ones who do."
 
-"Father," Qin Yan said, and bowed to him, deeply, the way he had bowed to the family head.
+"Father," Qin Yan said, and bowed to him deeply, just as he had bowed to the family head.
 
 On the steps of the wall, Qin Li stood with his right arm bound to his chest. When Qin Yan passed him, he lifted his left hand and struck it against his own heart.
 

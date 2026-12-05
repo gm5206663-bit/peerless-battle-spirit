@@ -39,7 +39,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 - "A Yellow seventh rank martial soul! In all of Linshui such a martial soul appears perhaps once in fifty years." · foundation/MARTIAL_SOUL.md (seven yellow lights at the awakening, O009)
 - "A Yellow seventh rank martial soul, so what?" · foundation/MARTIAL_SOUL.md (O009)
-- "The bald youth's face went red to the ears." · reaction
+- "The bald youth's face went red to the ears, and he could not say a word." · reaction
 - "Changkong's face went from white to purple." · reaction
 
 Every look in the chapter and where it comes from (rule 52, M-20: "describe what is"). Each line gives the exact words in the chapter and their source: `novel ch.N` with the novel's words, `manhua chN pM` (a page in `canon/MANHUA_COVERAGE_CH1-5.md`), a `V-###` row, a design file (`foundation/<FILE>.md §`), or `reaction` (a face or eyes changing colour with feeling). `visual_desk.py` TRACE fails any sentence with a colour or size word that no line here covers, and any line whose words are not in the chapter.
@@ -77,7 +77,6 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "middle of the black stone" · novel ch.1 the pitch-black altar
 - "Wisps of white light floated up from under the altar" · novel ch.1 wisps of white light at once drifted out from under the altar
 - "a knot of youths in pale blue robes" · manhua ch1 p20
-- "his ears are red" · reaction
 - "More and more white light floated out of the altar" · novel ch.1 more and more white light drifted up from the altar
 - "Qin Nan's face turned a little red, and rings of golden light burst out around him" · novel ch.1 his face flushed slightly; manhua ch1 p23 (a burst of golden light rings)
 - "from inside his thin body" · novel ch.1 inside his somewhat thin body
@@ -161,6 +160,20 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Father and Son · kept · no canon premise: the Shou house that night (D02, D04)
 - Tea at the Young Master's Gate · kept · no canon premise: Qin Yan's own night (D03)
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 77 pass).
+
+- The Awakening Ceremony · premise: "In the back rows, among the branch-family youths, a tall youth watched the tiger and grinned." · logic: "His eyes swept the crowd and stopped on a plain-looking disciple, full of challenge." · interplay: "Crying won't make it one rank higher." · ripple: "Either way, he meant to climb it."
+- The First Genius of Linshui · premise: "Today the whole family had turned its back on him in a single breath. Qin Yan would not be one of them." · logic: "For years he had watched the Tally from the edge of the practice ground, to measure Qin Nan." · interplay: "Thirty-seven to nothing, young master!" · ripple: "Changkong found him at once."
+- Qin Yan's Martial Soul · premise: "A branch steward's son was nothing special to him." · logic: "Such a soul could not be left lying where the head's line could pick it up." · interplay: "Now tell everyone here: which of us is the first genius of the Qin family?" · ripple: "The Great Elder's line would want something back for this one."
+- The Red Flame Blade · premise: "The rest left his heart a little cold." · logic: "That was why he had not been sad for a moment in the square." · interplay: "Only one voice had followed him to the gate." · ripple: "Now. I'll use this blade as the sacrifice."
+- Father and Son · premise: "Until that day, nobody important had ever come through its gate." · logic: "Qin Lu bowed in front of the whole family to tell everyone he means to pick it up." · interplay: "For thirty-seven fights he never once stayed away from me." · ripple: "The family head will see Qin Yan and his father tomorrow morning,"
+- Tea at the Young Master's Gate · premise: "Today the whole family turned its back on that boy," · logic: "A man who walked out alone wanted to be left alone." · interplay: "To knock now would be to make the young master answer the door to pity." · ripple: "Qin Yan meant to collect the thirty-eighth bout, whatever soul the young master carried into it."
+- echo kept · "a martial soul is decided by" · why: Changkong says it twice as canon does, and Qin Yan throws it back at him on purpose; the echo is the blow
+- echo kept · "martial soul is decided by heaven" · why: Qin Yan throws Changkong's own words back at him on purpose; the echo is the blow
+- echo kept · "from today i'm your man tell" · why: the same fawning crowd turns the same words from Changkong to Qin Yan, as canon's crowd does; the repeat is the point
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -175,7 +188,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters"); rebuilt on `foundation/CANON_ENGINE.md` in message 67 (M-46, M-47).
 
 - playful · "Heaven hasn't decided mine yet. Wait until I come down from that altar before you count me."
-- playful · "Three masters in one morning. Your tongue must be tired. Rest it."
+- playful · "Three masters in one morning. Is your face made of the city wall?"
 - playful · "Heaven counted to seven. Didn't you say you would wait for me to come down from the altar? I've come down."
 - bold · "Thirty-seven to nothing, young master!"
 - bold · "I'll take this back to Qin Lu myself tomorrow, and tell him to his face: the Shou house doesn't sell."
@@ -188,12 +201,40 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 67, M-47). Each quote stands verbatim in its scene.
 
-- The Awakening Ceremony · cause: "Today the martial soul would decide whether the gap between him and the young master was a step or a mountain." · stakes: "A branch disciple drew one Body Tempering Pill a month." · answer: "And whatever stands up behind me, I'll cut my own road with it." · inference: "A Yellow fifth rank martial soul appeared in Linshui City only once in three years" · account: "Either way, he meant to climb it."
+- The Awakening Ceremony · cause: "Today the martial soul would decide whether the gap between him and the young master was a step or a mountain." · stakes: "A branch disciple drew one Body Tempering Pill a month." · answer: "Whatever martial soul stands up behind me, I'll use it to cut my own road." · inference: "A Yellow fifth rank martial soul appeared in Linshui City only once in three years" · account: "Either way, he meant to climb it."
 - The First Genius of Linshui · cause: "Today the whole family had turned its back on him in a single breath." · stakes: "A branch-line disciple, who had not even awakened yet, shouting for the waste of the Qin family while the Great Elder's son stood in glory!" · answer: "He knew what the Great Elder's line did to a branch house that crossed them." · inference: "a crowd could leave in one breath" · account: "I won't be one of the ones who didn't."
 - Qin Yan's Martial Soul · cause: "Such a soul could not be left lying where the head's line could pick it up." · stakes: "In all of Linshui such a martial soul appears perhaps once in fifty years." · answer: "Every one of them had heard him say it." · inference: "Heaven had decided." · account: "He counted what the morning had given him."
 - The Red Flame Blade · cause: "That was why he had not been sad for a moment in the square." · stakes: "And the higher my own soul's grade, the smaller the chance it wakes." · answer: "Only one voice had followed him to the gate." · inference: "So the grade of a martial soul really does matter…" · account: "Now. I'll use this blade as the sacrifice."
 - Father and Son · cause: "Qin Lu bowed in front of the whole family to tell everyone he means to pick it up." · stakes: "Ten was what the Great Elder's own son drew in a whole month." · answer: "He would not now teach his son to turn his back on the one man who had always faced him." · inference: "The boy had understood it anyway, and kept it for three years." · account: "three pills tonight might carry him to the second level of Body Tempering before dawn."
 - Tea at the Young Master's Gate · cause: "Somebody in this family should not turn their back." · stakes: "no branch-line disciple went there without a reason" · answer: "To knock now would be to make the young master answer the door to pity." · inference: "That debt was not paid by a stone on an altar." · account: "Qin Yan meant to collect the thirty-eighth bout, whatever soul the young master carried into it."
+
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "He'll want that written over his door." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "If I get a hammer," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "my father will cry." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Happy crying or sad crying?" · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "With my father it's the same face." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "You talk too much when you're nervous," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "I'm not nervous." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "I'm hungry. Different thing. And whatever stands up behind me, I'll cut my own road with it." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "He's praying for the young master to fail," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Look at him. He's praying so hard his ears are red." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "That counts as a step," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "I'm writing it down." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "you said it yourself a moment ago. A martial soul is decided by heaven, and nothing else counts. Heaven hasn't decided mine yet. Wait until I come down from that altar before you count me. You're busy counting to five anyway." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Besides, did you see Changkong's face? Worth a beating." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "A brush is better than a hammer," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "You can write things about him." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Shut up, Yan," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Brother, you said that to Changkong a short while ago," · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "And before him, for years, to the young master. Three masters in one morning. Your tongue must be tired. Rest it." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "Heaven counted to seven. Didn't you say you would wait for me to come down from the altar? I've come down. Count them again if you like, young master. Slowly. It'll feel like more." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "You said it twice." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "The Great Elder's line is watching the head's house now. A branch-line disciple who shouts for Qin Nan in front of the whole family is easy to mark." · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
+- "And if he throws it at me?" · why: message 77 (M-55, rule 77): a quip in my own manner, not the novel's; rewritten in the novel's idiom (stated thought, a plain reason, the canon's stock phrases), the same beat and the same voice kept
 
 ## Footer
 ### State

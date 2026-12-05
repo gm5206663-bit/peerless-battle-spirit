@@ -256,7 +256,10 @@ def engine_gate(rep, ch, start, done=()):
 #        ECHO: no two spoken lines in one scene share a run of six words (a move copied, not lived),
 #        unless the notes list it: '- echo kept · "six words" · why: <the canon's own repetition>'.
 INTEGRATION_KEYS = ("premise", "logic", "interplay", "ripple")
-
+_RANKW = "first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|one|two|three|four|five|six|seven|eight|nine|ten"
+CANON_TERM = re.compile(r"(?:(?:a|the)\s+)?(?:yellow|mystic|earth|heaven)\s+(?:" + _RANKW + r")\s+rank(?:\s+(?:beast|weapon|human))?(?:\s+martial\s+soul)?"
+                        r"|(?:the\s+)?(?:" + _RANKW + r")\s+levels?\s+of\s+body\s+tempering"
+                        r"|body\s+tempering\s+level\s+(?:" + _RANKW + r")")
 
 def integration_gate(rep, ch, start, done=()):
     if ch.num not in done and (not start or ch.num < start):
@@ -268,13 +271,20 @@ def integration_gate(rep, ch, start, done=()):
         quotes = [q for q in re.findall(r'"([^"]+)"', body)]
         seen = {}
         for i, q in enumerate(quotes):
-            w = re.findall(r"[a-z']+", q.lower())
-            for j in range(len(w) - 5):
-                sh = " ".join(w[j:j + 6])
-                if sh in seen and seen[sh] != i and sh not in kept:
-                    rep.bad(f"{ch.name}: ECHO '{title}': two spoken lines share \"{sh}\" (a move copied, not lived; rule 75)")
+            # canon's own names for ranks and realms repeat in every crowd (message 77): they break a run, never make one
+            segs = CANON_TERM.split(q.lower())
+            hit = False
+            for seg in segs:
+                w = re.findall(r"[a-z']+", seg or "")
+                for j in range(len(w) - 5):
+                    sh = " ".join(w[j:j + 6])
+                    if sh in seen and seen[sh] != i and sh not in kept:
+                        rep.bad(f"{ch.name}: ECHO '{title}': two spoken lines share \"{sh}\" (a move copied, not lived; rule 75)")
+                        hit = True
+                        break
+                    seen.setdefault(sh, i)
+                if hit:
                     break
-                seen.setdefault(sh, i)
     sec = re.search(r"(?ms)^## Integration\s*\n(.*?)(?=^## |\Z)", ch.meta)
     if not sec:
         rep.bad(f"{ch.name}: INTEGRATE no '## Integration' section in the notes (gate 48, M-52: added or integrated?)")
@@ -331,6 +341,23 @@ def keep_gate(rep, ch):
         rep.bad(f"{ch.name}: KEEP corrected line dropped with no recorded reason (gate 47, M-48): \"{q[:70]}\"")
 
 
+
+# HAND gate 50 (rule 77, M-55). His words, message 77: "Well needed canon style not your nonsense, your
+#        original is tooo bad seriously tooo bad, you should learn from canon". The novel uses plain "like"
+#        similes; it never writes "the way a ... / , the way he ..." (canon/CANON_HAND.md). A "the way" simile
+#        in prose FAILS. Quips, withheld lines and literary images are measured by the sheet, not a pattern.
+HAND_SIMILE = re.compile(r"(?:,\s+the way (?!of\b|to\b|back\b|home\b|out\b|down\b|up\b|in\b|there\b|here\b)\w+"
+                         r"|\bthe way (?:a|an|any|one|men|people|someone)\s)", re.I)
+
+
+def hand_gate(rep, ch):
+    for para in ch.prose.split("\n"):
+        m = HAND_SIMILE.search(para)
+        if m:
+            i = m.start()
+            rep.bad(f"{ch.name}: HAND a \"the way\" simile, not the novel's hand (gate 50, M-55): ...{para[max(0, i - 50):i + 50]}...")
+
+
 def run():
     rep = C.Report("voice_check (layer 5 · voice, reported)")
     cfg = C.config()
@@ -352,6 +379,7 @@ def run():
         engine_gate(rep, ch, cfg.get("engine_from"), set(cfg.get("engine_done", [])))
         integration_gate(rep, ch, cfg.get("integration_from"), set(cfg.get("integration_done", [])))
         keep_gate(rep, ch)
+        hand_gate(rep, ch)
         if not lo <= w <= hi * 1.4:
             rep.warn(f"{ch.name}: {w} words, outside the natural band {lo}–{hi} (read it: was it cut short or padded?)")
     return rep

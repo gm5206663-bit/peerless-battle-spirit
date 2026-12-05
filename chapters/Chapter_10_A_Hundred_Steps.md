@@ -244,7 +244,7 @@ It fell on Qin Yan's back as it had fallen on the arena. The air grew thick, and
 
 Qin Yan put one hand on his knee and pushed.
 
-He came up the way he had come up on the arena: first one foot, then the other, the bones in his back grinding. He stood. He could not lift a foot. He stood anyway, while the others walked away from him up the road, until Xiao Qingxue looked back, and Bai Heng let the aura go with a sound of disgust.
+He came up just as he had come up on the arena: first one foot, then the other, the bones in his back grinding. He stood. He could not lift a foot. He stood anyway, while the others walked away from him up the road, until Xiao Qingxue looked back, and Bai Heng let the aura go with a sound of disgust.
 
 "Catch up. We'll do it again in a double-hour."
 
@@ -398,7 +398,7 @@ On the hundredth step he stopped, and turned round to face Bai Heng, and stood s
 
 Drifting Step, at perfection.
 
-And past it. The steps he had just walked were not the manual's any more. For eight nights he had watched Qin Nan's hundred steps fold toward eight, and seen what a footwork was for. For eight days his body had learned under the aura where a step had to go. Tonight the two met in him. The turn that kept the saber arm free now also carried him to the side of a man where the man's weight was slowest to follow. It was a skill of his own, made out of Drifting Step, and it fit him the way his saber fit his hand. There was no stage left in it to climb. He had made it, and all of it was his.
+And past it. The steps he had just walked were not the manual's any more. For eight nights he had watched Qin Nan's hundred steps fold toward eight, and seen what a footwork was for. For eight days his body had learned under the aura where a step had to go. Tonight the two met in him. The turn that kept the saber arm free now also carried him to the side of a man where the man's weight was slowest to follow. It was a skill of his own, made out of Drifting Step, and it fit him like his own saber fit his hand. There was no stage left in it to climb. He had made it, and all of it was his.
 
 No one spoke on the ridge.
 
@@ -432,7 +432,7 @@ Qin Nan looked at him across the ridge.
 
 "Whole enough."
 
-"Thirty-eight, then."
+"Then the thirty-eighth bout. Here, today."
 
 ## The Myriad Phenomena Tournament
 
@@ -474,7 +474,7 @@ Body Tempering level eight.
 
 He sat a while longer and let it settle. It settled at once, and held.
 
-And when he went back over the hundred steps in his mind, the way he went back over a bout, he saw three places where they could still be shorter. Before tonight he had not seen them. The tempering that had reached his blood had cleared his head with it, as the awakening once had.
+And when he went back over the hundred steps in his mind, as he went back over every bout, he saw three places where they could still be shorter. Before tonight he had not seen them. The tempering that had reached his blood had cleared his head with it, as the awakening once had.
 
 Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. A saber skill of his own and a footwork of his own, both middle grade, both whole. A comprehension that had grown at every wall he crossed. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
 

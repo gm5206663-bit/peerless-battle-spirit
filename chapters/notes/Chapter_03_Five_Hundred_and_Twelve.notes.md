@@ -189,6 +189,12 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - The Spirit Pool · cause: "If they killed him here, the Qin family would never find out." · stakes: "it was worth about fifty Body Tempering Pills" · answer: "He dropped to his knees and knocked his head on the ground again and again." · inference: "This year the Qin family had two." · account: "don't be arrogant, don't look down on people, and above all don't be shameless and faithless."
 - Two Pills · cause: "In the mountains that is a killing matter." · stakes: "His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul." · answer: "He looked at the arm and said nothing at all, which from Lin Bai was a great deal." · inference: "You're the first of the four back." · account: "Two pills back in the jar, ten still owed to his father."
 
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "And a wolf paid for two. Next time I'll find a meaner wolf." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+
 ## Footer
 ### State
 - Location: the Qin compound, Linshui City (the council hall; the practice ground; the Shou yard; Qin Nan's courtyard); the south market (Lin Bai's shop); the north gate; the Longhu Mountains (the waterfall; the forest; the spirit pool; past the second ridge; a stream bed below it)

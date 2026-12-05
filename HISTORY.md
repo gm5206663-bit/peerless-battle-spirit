@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-05 — The canon hand; Chapter 01 integration (Sara; message 77)
+
+- **Read:** his message 77, "Do." on the plan (integration pass from Ch01, the rest of Drive), and: "Well needed canon style not your nonsense, your original is tooo bad seriously tooo bad, you should learn from canon".
+- **Done:** novel ch.1–2 re-read in full; `canon/CANON_HAND.md`; rule 77, M-55, RULES row 50 and gate 50 (HAND, in `voice_check.py`, mutation-tested). Chapters 01 and 02 rebuilt line by line in the novel's idiom (Ch02 beside novel ch.2: twelve quips and riddles rewritten; Qin Nan remembers the one voice; Qin Yu names the steward's son), each with `## Integration`; `integration_done: [1, 2]`. Every "the way" simile in Chapters 02–11 rewritten; quip endings in Ch02, Ch03, Ch07, Ch08, Ch10 and a withheld line in Ch06 rewritten. ECHO no longer counts canon rank and realm names as a copied move. `tools/retire_lines.py` records dropped kept lines with their reason (Ch10's nine stale kept lines from message 72 cleared).
+- **Next:** the integration pass goes on from Chapter 03, each chapter re-read beside its novel span; then Chapter 12.
+
 ## 2026-12-05 — Every cause, every time; comprehension strong (Sara; message 76)
 
 - **Read:** his message 76, quoting Chapter 11's Bai Heng line "every bit of that weight had gone into his bones": pressure written as the whole of his growth again; his comprehension is his own strong talent, developed to a good level.

@@ -56,7 +56,7 @@ Qin Yan set his feet and pointed his practice saber at the loudest one without t
 
 Nobody came. He began again.
 
-Qin Shi came every morning after the forge, sat on the edge of the ground with his hands between his knees and said almost nothing. Qin Wan came with a brush behind her ear and kept count on a scrap of paper, the way she had kept the Tally for seven years.
+Qin Shi came every morning after the forge, sat on the edge of the ground with his hands between his knees and said almost nothing. Qin Wan came with a brush behind her ear and kept count on a scrap of paper. She had kept the Tally for seven years, and she did not miss a number.
 
 "Third morning, broken at two, eleven times," she said. "The main line has a bet on whether you hold three before the meeting."
 
@@ -168,7 +168,7 @@ When the sun came over the wall, his mother came out for the pot. She stopped at
 
 He looked. The shadows that five nights of cultivation had put under his eyes were gone. His skin was clean, his face leaner and sharper than he remembered it, and the eyes in the water were clear and steady. It was still his own face, his mother's face, the one the whole street knew. It only looked older than sixteen.
 
-Lin Su looked at him a while longer, the way she looked at a root she had not seen before. Her son had gone through the wall that killed his grandfather, in one night, and come out of it remade. She was proud, and she was frightened, and she showed neither. "Eat twice as much tonight," she said, and took the pot in.
+Lin Su looked at him a while longer. Her son, it seemed, was a root she had not seen before. Her son had gone through the wall that killed his grandfather, in one night, and come out of it remade. She was proud, and she was frightened, and she showed neither. "Eat twice as much tonight," she said, and took the pot in.
 
 ## Six Days
 
@@ -288,7 +288,7 @@ Then everything in him went quiet and cold. The pain was still there, but far aw
 
 He released his martial soul. Seven yellow lights rose behind him at once, faster than they ever had, and his own figure stood up inside them with the Scarlet Flame Saber in its hand. He went with the wolf's pull instead of against it, tore his arm free and swept.
 
-The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in. The wolf twisted away from the first sweep. The second rolled out of the first and opened its shoulder. The third and the fourth came the way they had come on the practice ground the morning before. Then a fifth rolled out of the fourth, which no morning had ever given him, and a sixth out of the fifth, each heavier than the last, and the flame climbed higher with every one.
+The figure swept with him in the same line at the same moment, and the flame on its saber roared up as his strength went in. The wolf twisted away from the first sweep. The second rolled out of the first and opened its shoulder. The third and the fourth came just as they had come on the practice ground the morning before. Then a fifth rolled out of the fourth, which no morning had ever given him, and a sixth out of the fifth, each heavier than the last, and the flame climbed higher with every one.
 
 The sixth went through the wolf's neck. Both edges of the wound were scorched black.
 
@@ -304,7 +304,7 @@ On the practice ground the chain had held at four. With a wolf on his arm it had
 
 He counted it through: forty at the Fang pill house, two pills toward his father's twelve. Prairie Fire Saber one stage higher. A torn arm that would cost him days. It had been worth it, and next time he would not let the beast reach his arm.
 
-He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed, the way his grandfather had taught him on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast.
+He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed. His grandfather had taught him this on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast.
 
 On the third day he could not lift the left arm, so he practised with the right. Wood-Cleaving Saber came out of his hand heavier than it ever had. On the tenth cut it did not stop where the manual ended. The downward cut ran on, his wrist turned over, and the saber came back up from a reversed grip along the rising line of his draw cut, the cut he had worked at for eight years and never landed.
 
@@ -436,6 +436,6 @@ At home, Qin Yan went into the ledger room while his father was out and found th
 
 He counted it through. Two pills back in the jar, ten still owed to his father. The fourth level. Prairie Fire Saber one stage higher. A cut that eight years had never landed, landing at last. And the young master and the two brothers were still out in the Longhu Mountains, and none of them had come back.
 
-"Ten to go," he told the jar, and grinned. "And a wolf paid for two. Next time I'll find a meaner wolf."
+"Ten to go," he told the jar, and grinned. "One wolf hide paid for two. Next time I'll hunt a fifth-tier beast, and its hide will pay for more."
 
 His mother found the arm at supper. Then the shouting started, and he let her shout, because he had earned it.

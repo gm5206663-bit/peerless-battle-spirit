@@ -163,6 +163,12 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - True Self · cause: "A martial soul made by a demon art is a cloud," · stakes: "If he stayed on his knees, the whole arena would remember a soul that broke under an elder" · answer: "He can enter the Xuanling Sect." · inference: "I know of no demon art that makes a soul like that." · account: "If you put one foot back on the Qin side today, I'll take it off at the ankle."
 - Wait · cause: "may he destroy other families as he pleases?" · stakes: "He had forgotten that the Qin had a Xuanling disciple of their own now" · answer: "Fine. Since you want fairness so much, you'll have it." · inference: "Was he saying the test was unfair?" · account: "Qin Yan would face it in the thirty-eighth bout."
 
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "You bowed to my father once. Don't forget to bow to your new master. Lower than that. The Fang like it low." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+
 ## Footer
 ### State
 - Location: the Fang family, Linshui City (the Fang arena below the white jade platform)

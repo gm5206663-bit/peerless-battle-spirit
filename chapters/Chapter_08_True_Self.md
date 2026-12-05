@@ -236,11 +236,11 @@ And the Great Elder's line rose behind him.
 
 "…"
 
-Steward Qin Lu rose with them, smoothing his plum silk, and stepped down toward the Fang side. As he passed the head's stewards, his eyes found Qin Shou, and he gave him a nod, the way he had bowed to him across the square on the day of the ceremony.
+Steward Qin Lu rose with them, smoothing his plum silk, and stepped down toward the Fang side. As he passed the head's stewards, his eyes found Qin Shou, and he gave him a nod, just as he had bowed to him across the square on the day of the ceremony.
 
 Qin Shou did not nod back.
 
-"Steward Lu," Qin Yan called after him. "You bowed to my father once. Don't forget to bow to your new master. Lower than that. The Fang like it low."
+"Steward Lu," Qin Yan called after him. "You bowed to my father once. Now that you have gone over to the Fang, remember to bow lower to your new master!"
 
 Qin Lu's back stiffened. He did not turn round.
 
@@ -358,7 +358,7 @@ Qin Yan drew a breath that went all the way down, and coughed, and grinned with 
 
 "Move," Xiao Qingxue said to him. "However you like."
 
-He thought about it for a heartbeat. Then he reached back with a thought, the way any disciple with a weapon soul takes it into his hand, and the Scarlet Flame Saber came out of the figure's grip and into his own. Behind him the figure stood empty-handed. He lifted the saber over his right shoulder with both hands, and the figure lifted its empty hands over its right shoulder. He cut down, and turned the grip at the bottom, and the same edge came back up along the same line. Two strokes and one line. The figure's empty hands made every part of it with him, at the same moment, to the width of a hair.
+He thought about it for a heartbeat. Then he reached back with a thought, as any disciple with a weapon soul does, and the Scarlet Flame Saber came out of the figure's grip and into his own. Behind him the figure stood empty-handed. He lifted the saber over his right shoulder with both hands, and the figure lifted its empty hands over its right shoulder. He cut down, and turned the grip at the bottom, and the same edge came back up along the same line. Two strokes and one line. The figure's empty hands made every part of it with him, at the same moment, to the width of a hair.
 
 Fire hissed along the edge, and the air where it had passed smelled of heat.
 

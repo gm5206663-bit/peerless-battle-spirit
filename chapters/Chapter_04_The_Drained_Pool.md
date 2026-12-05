@@ -40,7 +40,7 @@ Lin Su sat back on her heels with the strips of sleeve in her lap and looked at 
 
 "I've always healed fast."
 
-"Not like this." She turned his arm over, and then she looked up at his face for a long moment, the way she had on the morning of the fifth day over the water barrel. She did not ask what she wanted to ask. Her son had gone through the organ wall in one night and come out with a new face, and now a wolf's bite had closed in three days. She was a herbalist's daughter, and no herb did that. Whatever it was, it was his, and she would not make him say it aloud. She went and got Lin Bai's salve and rubbed it in anyway, hard, because her hands needed something to do.
+"Not like this." She turned his arm over, and then she looked up at his face for a long moment, just as she had on the morning of the fifth day over the water barrel. She did not ask what she wanted to ask. Her son had gone through the organ wall in one night and come out with a new face, and now a wolf's bite had closed in three days. She was a herbalist's daughter, and no herb did that. Whatever it was, it was his, and she would not make him say it aloud. She went and got Lin Bai's salve and rubbed it in anyway, hard, because her hands needed something to do.
 
 His father came home after dark. Qin Shou heard about the arm first and the north gate second, and it was the north gate that made him sit down.
 
@@ -76,7 +76,7 @@ Lin Su laughed once, without much humour in it. "He's your son," she told her hu
 
 That night Qin Yan sat on his bed and released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure sat clear inside them. Spiritual energy poured in. It went down through sinew and bone and into the organs he had tempered on the fifth day, and they took it and took it and were full.
 
-Somewhere past full there was a wall. He could feel it now, the way he had felt the organ wall before the fifth day. Two or three more nights of drawing would bring him up against it hard enough to open it. Ten pills would open it in one. He had neither the pills nor, it seemed, the nights, and the meeting was in three days.
+Somewhere past full there was a wall. He could feel it now, just as he had felt the organ wall before the fifth day. Two or three more nights of drawing would bring him up against it hard enough to open it. Ten pills would open it in one. He had neither the pills nor, it seemed, the nights, and the meeting was in three days.
 
 He let the lights go out and lay down to sleep a little.
 
@@ -290,7 +290,7 @@ For a moment he knew plainly that he was going to die in a dry pool beside two b
 
 Then everything in him went quiet and cold.
 
-The pain went far away. Qin Hong's face hung over him, and behind it the four yellow lights. He felt the steward's weight shift. He knew, the way he had known with the wolf, that Qin Hong would pull the spear back to strike again and that he always pulled it back the same length, with his weight on his back foot, as he had pulled it four times already.
+The pain went far away. Qin Hong's face hung over him, and behind it the four yellow lights. He felt the steward's weight shift. He knew, just as he had known with the wolf, that Qin Hong would pull the spear back to strike again and that he always pulled it back the same length, with his weight on his back foot, as he had pulled it four times already.
 
 The momentum on his chest was still there. It was not as heavy as it had been a moment ago. He had been under it for twenty breaths, and it was taking less of him with every one.
 
@@ -350,7 +350,7 @@ Only then did Qin Yan take the saber away.
 
 The eight yellow lights went out behind him, and the figure with them. His legs went, and he sat down hard on the dry stones.
 
-Qin Hong stood over him for a long time. Then he turned away and knelt by his sons again, and the two guards came down into the hollow and did not look at Qin Yan at all, the way men do not look straight at something they are afraid of.
+Qin Hong stood over him for a long time. Then he turned away and knelt by his sons again, and the two guards came down into the hollow and did not look at Qin Yan at all. They were afraid of him, and they did not dare to look straight at him.
 
 The guards were not afraid of the boy's saber. They were afraid of what they had seen behind it. A martial soul that changed its grade in the middle of a fight was something no one in Linshui had heard of.
 
@@ -376,7 +376,7 @@ He sat down before the print, cross-legged, and let the will press on him throug
 
 When he stood at last, he drew the black iron saber and cut at the wall beside the print. Startling Thunder Saber left a long, deep gash in the hard stone.
 
-The cut had answered him the way his own hand did. Man and saber as one. How many cultivators in Linshui had ever touched it? He had only just stepped into it, but he had stepped in. No ordinary cultivator at the fifth level of Body Tempering could have stopped that cut.
+The cut had answered him like his own hand. Man and saber as one. How many cultivators in Linshui had ever touched it? He had only just stepped into it, but he had stepped in. No ordinary cultivator at the fifth level of Body Tempering could have stopped that cut.
 
 He had been in the Longhu Mountains long enough. He slept a little at the mouth of the cave and started home before dawn. That morning, in Linshui City, the Qin family's monthly family meeting would open.
 

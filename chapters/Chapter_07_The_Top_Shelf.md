@@ -170,7 +170,7 @@ Qin Nan looked at the Fang seats, at Fang Dahai's right hand still inside his le
 
 "Life and death aren't counted today."
 
-"I know." Qin Yan's grin came back, thinner. "That's what makes it fair."
+"I know." Qin Yan's grin came back, thinner. "If he wants my life today, then I can take his too, and nobody can say a word."
 
 ## Five Breaths
 
@@ -374,11 +374,11 @@ In the Fang seats Fang Li's face changed completely. A Yellow eighth rank martia
 
 And at that moment, the full fifth level broke.
 
-It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held since last night poured outward at once. Behind him the flame on the figure's saber climbed higher and higher, and the same heat went through him from the belly up, through his chest, through the dead side. His soul was himself. Its fire was his fire, and it burned through him the way it burned along the blade. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
+It did not wait for him. Bai Heng's weight had cracked it a short while ago; now death was pressing it from inside, and everything it had held since last night poured outward at once. Behind him the flame on the figure's saber climbed higher and higher, and the same heat went through him from the belly up, through his chest, through the dead side. His soul was himself. Its fire was his fire. It burned along the blade, and it burned through him too. Sweat burst out of his skin on the left side, and the sweat was grey. The cold went out with it. His arm came back to him all at once, a thousand needles, his own.
 
 The wall to the sixth level split from top to bottom, and he went through it on one knee on the grey stone with a knife at his chest.
 
-The sixth level of Body Tempering. It settled in him at once, the way the others had, without a breath of unsteadiness.
+The sixth level of Body Tempering. It settled in him at once, just as the others had, without a breath of unsteadiness.
 
 Fang Dahai felt the change through the knife. His eyes went wide. "Impossible—"
 
@@ -466,13 +466,13 @@ Qin Yan walked back to the Qin seats with his left hand still shaking. The Qin d
 
 "You killed him."
 
-"He threw first." Qin Yan wiped his saber on his torn hem. "And he was aiming at my heart, so I thought it only polite to aim back."
+"He threw first." Qin Yan wiped his saber on his torn hem. "And he was aiming at my heart. A man who wants my life on the arena pays with his own."
 
 Qin Nan looked at him for a long moment. He had killed Qin Xiao and Qin Yu for the same reason, and he had not expected anyone in the Qin family to understand it. Then he looked back at the Fang seats, and his eyes were as cold as they had been all morning.
 
 "Thirty-eight is still owed."
 
-"After the selection." Qin Yan grinned at him. "Don't die before then. I'd hate to win by default."
+"After the selection." Qin Yan grinned at him. "Make sure you live until then, young master. I want to win it from you with my own saber."
 
 Behind them, on the bench, Qin Li had turned his head to watch. His eyes were red. At the end of the Qin seats Qin Shou stood with his hands folded again, and when Qin Yan looked at him, his father nodded once.
 
