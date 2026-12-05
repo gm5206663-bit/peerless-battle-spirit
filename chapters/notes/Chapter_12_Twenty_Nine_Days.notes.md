@@ -128,6 +128,7 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Twenty-Nine Days · canon: Huang Long takes his word back and sits down · now: "You want somebody beaten, beat him yourself. Don't push him at me."
 - Twenty-Nine Days · canon: Lin Zixiao's "one move" is for Qin Nan · now: "A level piled up out of pills is hollow. One move for you as well."
 - Twenty-Nine Days · kept · Xiao Qingxue's "trash too", her killing intent and "wait for me" stand in canon words, given to Lin Zixiao and Qin Nan; nothing Qin Yan did makes them false
+- Twenty-Nine Days · canon: after Lin Zixiao leaves, Qin Nan stands with Xiao Qingxue and no one remarks on either · now: "Number one: you attract trouble like a magnet."
 - Qingxue · canon: Xiao Qingxue's offer goes to Qin Nan alone · now: "Don't take Lin Zixiao's threat to heart," she said to the two of them in a low voice.
 - Qingxue · kept · Qin Nan's answer, "Qingxue", and her belief stand in canon words; nothing Qin Yan did makes them false
 - Qingxue · canon: no one answers her offer with the bet · now: "That's where your bet is, so that's where we settle it."
@@ -159,6 +160,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - playful · "Senior brother Lin, are you his friend, or the boy who carries his words?"
 - playful · "Yours went up by two as well, young master."
 - playful · "Senior sister's words. I only said them again, where he could hear."
+- playful · "is beauty."
 - bold · "The whole plaza will see which of us is hollow."
 - bold · "One," Qin Yan said. "The other one is at my level."
 - ruthless · push=Lin Zixiao calls Qin Shou a servant who counts other men's pills, in front of the plaza · "Senior brother Lin, put his name in your mouth one more time, and at the tournament I'll knock out your teeth before you can get your flute to your lips."
@@ -191,9 +193,10 @@ New chapter, message 80. Nothing retired yet.
 - **Huang Long (O080, D58).** On his own logic: he hates refined airs (C133) and he lowers his head when he is wrong (C134). Asking the level eight's soul and turning on Lin Zixiao is that same man.
 - **Qin Yan, no echo of Qin Nan (rule 75).** Qin Nan answers Huang Long with saber intent, as in canon. Qin Yan never shows his soul or his blade; his answers are words, aimed at Lin Zixiao, and his number is told by the crowd. The ruthless line has its push stated (his father insulted before the plaza).
 - **Every cause (rule 76, M-54).** The level eight in twenty-nine days is accounted to the soul's drawing (seventh, then eighth), the hidden gift (nothing lost), the pills (named), bone root, comprehension, and the eight days under the aura. Lin Zixiao misreads it as pills; the narration corrects him.
+- **Two things about the young master (USER, message 81).** Qin Yan's count, said low between the two of them: number one, Qin Nan attracts trouble like a magnet (the user's words, kept in his mouth); number two, beauty. Placed after Lin Zixiao and Huang Long have both been turned on Qin Nan, so the count is true on the page: Mo Li this morning, Lin Zixiao, Huang Long, after the Qin family and the Linshui arena. The narrator gives the reason for each count, and that the second brought the first (Lin Zixiao came for Xiao Qingxue). Qin Nan answers on his own logic: he will not discuss her on a crowded plaza with her three steps away. The "Qingxue" beat in the next scene picks it up: number two was closer to the truth than Qin Yan knew.
 - **The elder.** The two ninth ranks get his praise and two choices; Qin Yan, an eighth rank, is passed over, and the narration says why. The ten-day rule is weighed both ways.
 - **Not followed.** The manhua's green flute and bald Huang Long; the donghua's brown hair and the Punishment Hall deputy as the plaza's elder.
-- **Length.** About 5,300 words.
+- **Length.** About 5,530 words.
 
 ## Footer
 ### State

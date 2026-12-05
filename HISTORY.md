@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-05 — Two things about the young master (Sara; message 81)
+
+- **Read:** his message 81: add to Chapter 12 Qin Yan telling Qin Nan that number one, he attracts trouble like a magnet, and number two is beauty.
+- **Done:** a short low exchange at the close of "Twenty-Nine Days", after Huang Long sits down: the two counts in Qin Yan's mouth (his words kept), the narrator's reasons (Mo Li, Lin Zixiao and Huang Long in one morning; Lin Zixiao came for Xiao Qingxue, so the second brought the first), Qin Nan's "Watch your mouth" on his own logic, and the "Qingxue" beat now picks it up. Notes: Butterfly, Voice and Design lines. Run: 0 FAIL · 1 WARN (D34, owed).
+- **Kept:** every earlier correction (rule 73).
+
 ## 2026-12-05 — Ch09 second look, Ch01 leftovers, Chapter 12 (Sara; messages 79–80)
 
 - **Read:** his message 80, "Do", on my message-79 plan: the Ch09 lines still short of the canon hand, the Ch01 leftovers, then Chapter 12 in the canon hand.

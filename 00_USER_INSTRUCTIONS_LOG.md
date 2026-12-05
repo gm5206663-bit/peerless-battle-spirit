@@ -1129,3 +1129,11 @@ He quoted the close of my message-78 reply:
 > Do
 
 **Read as:** carry on with the next steps named at the close of my message-79 reply, in order, without questions: (1) the second look at the Chapter 09 lines still short of the canon hand; (2) the Chapter 01 leftovers (five long narration paragraphs cut down, the knock/no-knock withheld paragraph rewritten); (3) Chapter 12, novel chapter 39 "Making a Strong Entrance", written in the canon hand on rules 75–77. Each piece checked, pushed and mirrored to Drive (message 71).
+
+## Message 81 (2026-12-05)
+
+> You can add in chapter 12 that yan did said to Nan that that' number 1 on Nan who attract trouble like magnet and second is beauty
+
+**Read as:** add to Chapter 12 a line in which Qin Yan teases Qin Nan with a count: number one, the young master attracts trouble like a magnet; number two is beauty. Placed where both are true on the page: after Lin Zixiao and Huang Long have both been turned on Qin Nan within the hour, with Xiao Qingxue, for whom Lin Zixiao came onto the plaza, standing beside them. Said low, between the two of them, as people who have known each other eight years (rule 75). The user's own words ("like a magnet") kept in Qin Yan's mouth; the narration around it stays in the canon hand (rule 77): the reason for each count stated, Qin Nan's reaction on his own logic. The "Qingxue" beat later in the chapter picks it up. Checked, sealed, pushed and mirrored (message 71).
+
+**Done (message 81):** added to Chapter 12, end of "Twenty-Nine Days"; checked (0 FAIL), sealed, pushed and mirrored.

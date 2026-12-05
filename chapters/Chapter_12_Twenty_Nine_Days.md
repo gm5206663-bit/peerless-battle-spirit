@@ -258,6 +258,22 @@ Only then did Lin Zixiao turn and leave. He went into the crowd of new disciples
 
 Huang Long went off alone. He sat down cross-legged, and nobody came within ten paces of him. He began to cultivate where he sat, and nobody disturbed him.
 
+Qin Yan leaned a little toward Qin Nan and lowered his voice, so that only the two of them could hear.
+
+"Young master, I've worked out two things about you today. Number one: you attract trouble like a magnet. We haven't been in the sect one day. Mo Li came at you this morning, Lin Zixiao came at you just now, and Huang Long was pushed at you on top of it."
+
+Qin Nan said nothing.
+
+"Number two," Qin Yan said, and his eyes went once to Xiao Qingxue, "is beauty."
+
+He had counted honestly. Since the awakening ceremony a month ago, trouble had found Qin Nan one after another: in the Qin family, then on the Linshui arena against the Fang family, and now three in one morning in the Xuanling Sect. And the beauty was standing three steps away. Lin Zixiao had walked onto the plaza for Xiao Qingxue, and his killing intent had landed on the youth beside her. The second thing had brought the first.
+
+Qin Nan gave him a sideways look. He could not argue with number one, and the facts were all against him. Number two he did not mean to discuss on a plaza full of people, with the beauty in question three steps away.
+
+"Watch your mouth," he said quietly.
+
+Qin Yan's crooked grin came back. In eight years, he had heard that answer from the young master many times. It always meant he was right.
+
 ## Qingxue
 
 Xiao Qingxue let out a quiet breath, and the aura round her drew back in.
@@ -276,7 +292,7 @@ Xiao Qingxue's beautiful eyes went wide, and she looked at him in disbelief. Whe
 
 And yet, she did not know why, she believed him.
 
-Qin Yan had heard what the young master called her. Not "senior sister". Qingxue. In thirty-seven bouts and eight years, Qin Nan had never once let a thing like that show in front of him. Qin Yan kept it for later, to ask when they were alone.
+Qin Yan had heard what the young master called her. Not "senior sister". Qingxue. In thirty-seven bouts and eight years, Qin Nan had never once let a thing like that show in front of him. So number two had been closer to the truth than he had known when he said it. Qin Yan kept it for later, to ask when they were alone.
 
 Xiao Qingxue turned to him. "And you?"
 
