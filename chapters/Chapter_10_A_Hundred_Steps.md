@@ -466,7 +466,7 @@ Later that night, Qin Nan slept for the first time in eight days, flat on his ba
 
 Qin Yan sat apart on the ridge and released his martial soul behind him, sitting as he sat.
 
-The seventh level had been full since the night of the grove. For seven nights since, he had refined what the Innate Pill left in him, and the eighth rank behind him had drawn the plain's spiritual energy on top of it. For eight days a peak Innate aura had pressed every bone in him, and tonight it had pressed all of it at once. Skin and flesh, sinew and bone, the organs: all of it had been tempered, and all of it held. The next thing to temper was the blood.
+The seventh level had been full since the night of the grove. For seven nights since, he had refined what the Innate Pill left in him, and the eighth rank behind him had drawn the plain's spiritual energy on top of it. None of it had leaked away; whatever went into him stayed, as it had since the day of his awakening. For eight days a peak Innate aura had pressed every bone in him as well, and his bones, which had always taken tempering firmly, had held under it. Skin and flesh, sinew and bone, the organs: all of it had been tempered, and all of it held. The next thing to temper was the blood.
 
 Toward midnight the last of the pill's force came up out of his bones and went into it. A dull burst went off deep inside him, and then another, and his blood ran hot through his whole body, as if the Scarlet Flame Saber's fire had got into it.
 
@@ -474,7 +474,9 @@ Body Tempering level eight.
 
 He sat a while longer and let it settle. It settled at once, and held.
 
-Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. A saber skill of his own and a footwork of his own, both middle grade, both whole. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
+And when he went back over the hundred steps in his mind, the way he went back over a bout, he saw three places where they could still be shorter. Before tonight he had not seen them. The tempering that had reached his blood had cleared his head with it, as the awakening once had.
+
+Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. A saber skill of his own and a footwork of his own, both middle grade, both whole. A comprehension that had grown at every wall he crossed. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
 
 At dawn, Xiao Qingxue stood up and pointed north.
 

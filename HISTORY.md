@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-05 — Every cause, every time; comprehension strong (Sara; message 76)
+
+- **Read:** his message 76, quoting Chapter 11's Bai Heng line "every bit of that weight had gone into his bones": pressure written as the whole of his growth again; his comprehension is his own strong talent, developed to a good level.
+- **Done:** M-54; rule 76; technique_ledger SOLE (every chapter) and a GROWTH pattern for comprehension written low, mutation-tested. Chapter 11: Bai Heng's fear counts every cause he watched; the whetstone line, the line on Xiao Qingxue's pressure and the closing account rewritten (O072 kept: his eighth is no ordinary eighth). Chapter 10: the level-eight night counts every cause; the blood wall raises his comprehension on the page. O078 (USER); the design files brought to it; O029, O073, D52, SCENE_COVERAGE_011 revised.
+- **Kept:** every earlier correction (rule 73); no spoken line changed.
+
 ## 2026-12-05 — Chapter 11 rebuilt for integration; the donghua watched (Sara; message 75)
 
 - **Read:** his message 75: "Adding and true' integration have big difference … what you doing is adding what you lacking is true' integration" and "I know you can watch donghua episode … manhua chapters and others All things". Novel ch.39 read (fun8.us 30600039: Lin Zixiao, Yellow ninth rank at level eight; Huang Long, Yellow ninth rank at level ten). Donghua zbnNw5pRAn8 104:30–116:30 downloaded as one section and read at one frame a second, every burned-in subtitle (C133; `canon/DONGHUA_COVERAGE_S1.md`); manhua ch.49–50 notes re-checked.

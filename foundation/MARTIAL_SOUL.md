@@ -250,7 +250,7 @@ Each with its cause, each at least canon size (rule 56):
 | The Adaptation Talent (O001) | keeps, grows, raises and changes everything below, and brings forth new things by real causes (O039); reaches the soul through him (R3) |
 | Physique (natural gift) | the body the soul is shaped from; tempered by the Body Tempering realm; pays Union's cost |
 | Talent for the saber (natural gift) | the saber forms his hands know, which the Scarlet Flame Saber moves in (R2) |
-| Comprehension (natural gift) | how fast he grasps a martial skill; raised one step at the awakening (A8) |
+| Comprehension (natural gift) | how fast he grasps a martial skill; raised at the awakening (A8) and at each great wall; his own strong talent, developed to a good level by day 28 (USER, message 76; O078) |
 | Fire affinity (natural gift) | the flame on the saber, climbing with every chained cut (A2) |
 | Saber sense (natural gift) | reached the Scarlet Flame Saber at the awakening and other men's blades at the eighth rank (A8) |
 | Combat instinct (natural gift) | gives owner and soul as one its moment (A3, Ch04) |

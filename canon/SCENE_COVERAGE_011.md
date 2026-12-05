@@ -9,7 +9,7 @@ Chapter 11 was rebuilt for integration (message 75, rule 75): each scene starts 
 | Beat | Type | Source | Status | Notes |
 |---|---|---|---|---|
 | The sect on Tianfeng Mountain; the arch; the green stone path; the vermilion palace | retained | novel Ch.37 | read | C129; manhua ch.49 p4–7 (C132) |
-| Outer, inner and true disciples; inner needs Martial King | altered | novel Ch.37; donghua 105:03–105:34 | read | O073, D52: Bai Heng explains to both, warm from fear (level eight under his own aura) and the envoy's face (C133); Qin Yan counts the realms |
+| Outer, inner and true disciples; inner needs Martial King | altered | novel Ch.37; donghua 105:03–105:34 | read | O073, D52: Bai Heng explains to both, warm from fear (level eight, counted to every cause he watched: pills, the Innate Pill, the soul's drawing, comprehension, his aura among them; M-54) and the envoy's face (C133); Qin Yan counts the realms |
 | The six halls; the Life-and-Death Hall; infighting means expulsion | altered | novel Ch.37; donghua 106:16 | read | O076, D55: "don't be impulsive" aimed at Qin Yan for Fang Dahai; "If a man is called to that hall, can he refuse?"; Qin Nan: "You're asking what the other man is allowed to do." |
 | The ten rules | retained | novel Ch.37 | read | C129 |
 | The white jade plaza over an array; several hundred new disciples, Body Tempering 4 to 10 | retained | novel Ch.37 | read | C129; manhua ch.49 p15–17 |

@@ -52,7 +52,32 @@ GROWTH_CAPS = (r"never in Arc 1", r"not in Arc 1",
                # message 72-73 (M-50, M-51): growth written as pressure only, or stalls allowed without a cause
                r"where it works hardest", r"grows where he grows hardest", r"pressure feeds everything",
                r"under the right weight", r"slow stretch is allowed", r"is not a failure",
-               r"deepest changes need", r"only under pressure", r"pressure is (the|his) (only|whole) ")
+               r"deepest changes need", r"only under pressure", r"pressure is (the|his) (only|whole) ",
+               # message 76 (M-54): comprehension written low after he ruled it strong and developed
+               r"comprehension.{0,40}not extraordinary", r"comprehension.{0,40}below Qin Nan")
+
+# message 76 (M-54, rule 76): a chapter line giving pressure (the weight, the aura) as the whole of his growth,
+# or ranking his eighth below a ninth's drawing as if it were a normal eighth (O072)
+SOLE_CAUSE = (r"every bit of (that|the) weight", r"weight had gone into his (bones|body)",
+              r"made himself his whetstone", r"(pressure|aura|weight) had made him",
+              r"because of (the|that|his) (pressure|aura|weight)", r"spent eight days learning what to do",
+              r"drew (in )?(spiritual energy )?faster than an eighth\b",
+              r"(all|only) (because of|from) (the )?(pressure|weight|aura)")
+
+
+def sole_cause(rep):
+    pats = [re.compile(p, re.I) for p in C.config().get("sole_cause", SOLE_CAUSE)]
+    n = 0
+    for path in sorted((C.ROOT / "chapters").glob("Chapter_*.md")):
+        for ln, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            for rx in pats:
+                m = rx.search(line)
+                if m:
+                    rep.bad(f"SOLE {path.name}:{ln} gives one cause as the whole of his growth ('{m.group(0)}'); count the Adaptation Talent's every cause, his natural talents, his martial soul and his resources (rule 76, M-54, M-50)")
+                    n += 1
+                    break
+    if not n:
+        rep.ok("SOLE no chapter gives pressure (or any one cause) as the whole of his growth")
 
 
 def growth(rep):
@@ -111,6 +136,7 @@ def run():
             rep.bad(f"{r[0]}: growth path writes a ceiling no USER ruling locked (E6)")
         rep.ok(f"{r[0]}")
     growth(rep)
+    sole_cause(rep)
     for s in C.config().get("skills", []):
         if s["name"].lower() not in names:
             rep.bad(f"SKILLS config skill '{s['name']}' has no ledger row")

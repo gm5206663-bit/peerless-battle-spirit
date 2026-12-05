@@ -587,3 +587,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** M-52, M-53; rule 75 and gate 48; the donghua span watched frame by frame with its subtitles; Chapter 11 rebuilt from each scene's premise, every canon character on his own reason.
 - **What I carry forward:** a scene starts from the world as it is with Qin Yan in it. I ask what each person there wants, given him, before I ask what Qin Yan says. Qin Nan and Qin Yan answer each other; they never take turns at the same trick. Every medium is watched densely before I draft, and scratch is deleted only when every sheet is ticked.
 
+### 2026-12-05 (every cause)
+
+- **Read:** his message 76. I wrote Bai Heng's fear from his own aura alone, a mistake he had already corrected in message 72, and I had left his comprehension low.
+- **Done:** M-54; rule 76; the SOLE gate over every chapter; the Chapter 10 and 11 accountings count the Talent, the talents, the soul and the resources; comprehension recorded as his own strong talent (O078).
+- **What I carry forward:** when a line says why he grew, I list every cause first and leave none out because the scene happens to be about one of them. A gate that only reads design files cannot guard the chapters; a check goes where the mistake was made.
+

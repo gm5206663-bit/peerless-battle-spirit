@@ -34,7 +34,7 @@
 | Martial soul | **True Self Martial Spirit**: himself in martial form, human-shaped, armed with **the Scarlet Flame Saber**, which is part of the soul (`MARTIAL_SOUL.md`) | USER | O008, O009, O015 |
 | Soul grade | Yellow seventh rank; seven yellow rays; grows, rank by rank, as he outgrows it (the Talent) | USER | O009, O037 |
 | Element | none fixed; the saber carries the scarlet flame | USER + WORKING | O009, O013 |
-| Natural talents | physique · talent for the saber · comprehension (only gifts the novel names; comprehension raised one step at the awakening) | WORKING (delegated) | O029, O028 |
+| Natural talents | physique · talent for the saber · comprehension (only gifts the novel names; comprehension raised at the awakening and each great wall, now strong and developed to a good level: USER, message 76, O078) | WORKING (delegated) | O029, O028 |
 | Entry | native, no foreknowledge. The ceremony morning; he awakens **after Qin Nan** | USER + WORKING | O016, OPEN-04 |
 | Power law | house law: no ceiling, nothing absolute, both ways | WORKING (delegated) | OPEN-05 |
 | Standing beside Qin Nan | no fixed rule: "things go naturally" | USER | O011 |

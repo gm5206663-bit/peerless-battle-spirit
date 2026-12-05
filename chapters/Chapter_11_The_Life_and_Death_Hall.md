@@ -34,9 +34,9 @@ They went in through the arch and up the green stone path.
 
 Bai Heng walked a step behind Xiao Qingxue. He had walked behind her for nine days. This morning his face was warmer than it had been on any of them, and there were two reasons for it.
 
-The first was fear. At first light on the ridge, when the boy had stood up from where he sat, Bai Heng had felt it. The aura coming off Qin Yan was not the seventh level any more. Body Tempering level eight! For eight of the last nine days, Bai Heng had pressed a peak Innate aura on his back himself, every double-hour of daylight, hoping to see him crawl. Now the boy was at level eight, and every bit of that weight had gone into his bones.
+The first was fear. At first light on the ridge, when the boy had stood up from where he sat, Bai Heng had felt it. The aura coming off Qin Yan was not the seventh level any more. Body Tempering level eight! And Bai Heng had watched every step of how it came. On the first night of the road the boy had refined the family head's thirty pills in one sitting and stood up at level seven. On the second day he had won an Innate Pill out of Bai Heng's own hand, refined it that same night, and not a drop of its force had gone to waste in him. Every night after, his Yellow eighth rank martial soul had drawn spiritual energy no less than the God of War Soul beside it. In seven mornings he had taken Prairie Fire Saber from small success to perfection, and on the last day he had made a footwork of his own. Such comprehension! Bai Heng had pressed a peak Innate aura on his back as well, every double-hour of daylight for eight days, hoping to see him crawl. The boy had taken that in with all the rest. Pills, soul, talent, and the weight Bai Heng had meant to crush him with: none of it had been wasted on him.
 
-The second was the envoy's face. He had come to Linshui with Xiao Qingxue as an envoy of the sect. Whatever place these two took in the tournament, a little of it would be written beside his name too. He had made himself this brat's enemy on the arena, and on the road he had made himself his whetstone. Now the brat could earn him face. A man who held grudges could still count. He would not make that mistake a third time.
+The second was the envoy's face. He had come to Linshui with Xiao Qingxue as an envoy of the sect. Whatever place these two took in the tournament, a little of it would be written beside his name too. He had made himself this brat's enemy on the arena, and on the road he had lost an Innate Pill to him and pressed him for eight days for nothing. Now the brat could earn him face. A man who held grudges could still count. He would not make that mistake a third time.
 
 "Junior brother Qin Nan. Junior brother Qin Yan," he said, and his voice was very warm. "Since you are about to enter the sect, let this elder tell you how things are done in the Xuanling Sect."
 
@@ -278,7 +278,7 @@ Xiao Qingxue's face went completely cold, and killing intent poured off her. "Mo
 
 This time the pressure of the Martial King realm burst out of her in full and swept the plaza. The new disciples nearest her stepped back without meaning to. Under it, Qin Nan's knees went tight.
 
-Qin Yan stood in it and breathed. It was heavy. It was not as heavy as the whole peak of the Innate realm falling on his back on purpose, and his body had spent eight days learning what to do with that. The second breath came easier than the first.
+Qin Yan stood in it and breathed. It was heavy. But last night the tempering had reached his blood, and his body had always taken weight firmly and paid less for the same weight the second time. Nor was it as heavy as the whole peak of the Innate realm falling on his back on purpose. He had walked a hundred steps under that. The second breath came easier than the first.
 
 Mo Li saw it. A level eight standing straight in a Martial King's pressure, while the level five beside him locked his knees. He was a careful man, and a careful man counted again.
 
@@ -340,7 +340,7 @@ Qin Yan put the rest together, the way his father closed an account. Mo Li had s
 
 Xiao Qingxue shook her head. What a pair! She had brought two of them, and before the first morning was out, both had stood in front of her, and one had made a Martial King look a fool while the other held his face straight for it. And now they were dividing her bet between them as if it were already won.
 
-Qin Yan did not think it was won. His own soul, the figure in his own shape with the Scarlet Flame Saber in its hands, was a Yellow eighth rank. Mo Li's genius stood at his own level with a soul one rank higher, and a ninth rank drew in spiritual energy faster than an eighth, every day, on this same thick air. Today Qin Yan was at level eight. Yesterday he had been at seven. Between this morning and the tournament he would have to find what the next rung cost here, with no pills left in his bundle, and he would have to find it faster than a ninth rank did.
+Qin Yan did not think it was won. His own soul, the figure in his own shape with the Scarlet Flame Saber in its hands, was a Yellow eighth rank. Mo Li's genius stood at his own level with a Yellow ninth rank, and on this same thick air a ninth rank drew faster than any ordinary eighth. Today Qin Yan was at level eight. Yesterday he had been at seven. He had no pills left in his bundle. What he had was a soul that lost nothing it drew, a comprehension that had taken a middle-grade saber to perfection in seven mornings, a saber skill and a footwork of his own, and spiritual energy here thicker than anywhere on the road. Between this morning and the tournament he would find out what all of it was worth against a ninth rank.
 
 But at that moment, something happened.
 
