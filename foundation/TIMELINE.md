@@ -2,7 +2,11 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Day 29 (Ch12):** late morning on the white jade plaza: Lin Zixiao; Huang Long; Qin Nan's saber intent; Xiao Qingxue's killing intent; three incense sticks later the elder; the tournament set for dawn ten days on (day 39); the Technique Hall.
+
+
 
 **Day 29 (Ch11):** morning, the arch at the foot of Tianfeng Mountain; Bai Heng on the sect on the stone path; the white jade plaza; Bai Heng leaves; Mo Li; the killing flute before the elder opens the Myriad Phenomena Tournament.
 

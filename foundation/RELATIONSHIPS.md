@@ -4,7 +4,11 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan. This file keeps every bond in detail; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (day 29).** Lin Zixiao: Mo Li's newcomer, called Mo Li's errand boy by Qin Yan, called Qin Shou a servant, promised his teeth at the tournament; "one move" for both youths; "wait for me" (O079, O081). Huang Long: took back "trash" from Qin Nan, asked Qin Yan's soul, and told Lin Zixiao to beat him himself (O080). Xiao Qingxue: offered to handle Lin Zixiao; Qin Yan answered with her bet, and she said "Then win" (O081).
+
+
 
 **How this file is laid out (message 71 rewrite).** The Engine card is the summary, in the order of `CANON_ENGINE.md` §4. Below it: the moves by chapter, the Ledger (every bond on the page, canon and his, with its label and row), and the sixteen years of shared past he carried into Chapter 01. Each bond is written as the canon writes one: who, what each side owes and why, the numbers that measure it, what it has cost, what moves it, and how others read it (rule 71). His standing beside Qin Nan is never fixed in advance (O011). Every row moves only through causes on the page.
 
@@ -83,6 +87,9 @@
 | Bai Heng | Qin Yan (Ch11) | felt level eight at first light; resolved not to make him an enemy a third time; bowed to him as deeply as to Qin Nan at the plaza | WORKING (D52, O073) | the sect | O073 |
 | Xiao Qingxue | Qin Yan (Ch11) | he stood in front of her before Mo Li for her shield of him (Ch08, Ch10); "You were rash just now. Both of you"; believed his word on the Life-and-Death Hall | WORKING (D54, D55, O075, O076) | the sect; the tournament | O075, O076 |
 | Mo Li | Qin Yan (Ch11) | the Third Elder's son, a Martial King, Yellow seventh rank (C129); made a fool of by Qin Yan's "Also an outer disciple"; "Level eight is a little better"; his genius to greet Qin Yan first, by Qin Yan's asking; owed the rest of his answer in the Life-and-Death Hall | WORKING (D54, D55, O075, O076) | the tournament; the Life-and-Death Hall | O075, O076 |
+| Lin Zixiao | Qin Yan (Ch12) | Mo Li's newcomer for Ouyang, Yellow ninth rank, level eight within three months (C134); called the boy who carries Mo Li's words; called Qin Shou a servant and was promised his teeth at the tournament; "one move" for both; "At the Myriad Phenomena Tournament, wait for me" | WORKING (D57, D59, O079, O081) | the tournament | O079, O081 |
+| Huang Long | Qin Yan (Ch12) | Yellow ninth rank, level ten (C134); took back "trash" from Qin Nan; asked Qin Yan's soul and turned on Lin Zixiao ("beat him yourself"); no enemy | WORKING (D58, O080) | the tournament | O080 |
+| Xiao Qingxue | Qin Yan (Ch12) | offered to handle Lin Zixiao for both; he answered with her bet; "Then win" | WORKING (D60, O081) | the tournament; the bet | O081 |
 
 **Qin Nan's later bonds (canon, beyond Arc 1).** His dao partners include Princess Miaomiao, Jiang Bilan and Xue Mengyao; Empress Feiyue is listed by Baike's summary but not her own entry (C021). Not in play in Arc 1.
 

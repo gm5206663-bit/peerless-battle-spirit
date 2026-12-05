@@ -2,7 +2,11 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**After Chapter 12.** W-TALLY-38 alive, with Lin Zixiao now named before it (D57, D59); W-SEVEN-RAYS and W-EIGHTH alive. New lines open: Lin Zixiao's "wait for me" and Qin Yan's promise of his teeth (D59); Huang Long as no enemy (D58); the bet answered (D60); one Technique Hall choice each.
+
+
 
 **After Chapter 11.** W-TALLY-38 alive: Mo Li's genius now stands between Qin Yan and the bout by Qin Yan's asking (D54); W-SEVEN-RAYS and W-EIGHTH alive. New lines open: Mo Li's grudge on both (D54), the Life-and-Death Hall owed (D55), the fourteen (D53). Next canon: ch.39, the flute.
 

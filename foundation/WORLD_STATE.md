@@ -2,7 +2,11 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**After Chapter 12 (day 29, late morning).** On the white jade plaza: the new disciples, now including Lin Zixiao (Yellow ninth rank, level eight) and Huang Long (Yellow ninth rank, level ten); Xiao Qingxue; Qin Nan (level five) and Qin Yan (level eight), outer disciples, each with one Technique Hall choice. The Myriad Phenomena Tournament opens at dawn in ten days; private fights mean expulsion; outer disciples will arrange lodgings.
+
+
 
 **After Chapter 11 (day 29, morning).** On the white jade plaza of the Xuanling Sect: several hundred new disciples (Body Tempering four to ten); Xiao Qingxue; Qin Nan (Body Tempering five) and Qin Yan (Body Tempering eight), both outer disciples. Bai Heng has gone into the halls. Mo Li, son of the Third Elder, has gone as black mist with a grudge on both youths and a genius to set on them at the tournament. A killing flute has just sounded over the plaza.
 

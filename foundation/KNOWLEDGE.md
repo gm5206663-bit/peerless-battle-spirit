@@ -2,7 +2,11 @@
 
 **Owns: every secret in play, who knows it, who suspects it, who does not know, how it can be discovered, and the probes that catch a leak.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (day 29).** Known to the plaza, Lin Zixiao and Huang Long: both youths awakened at one ceremony a month ago, twenty-nine days (O079); Qin Yan's soul is a Yellow eighth rank (O080). Known to no one: the causes of his level eight (S-09 kept). Known to Qin Yan, Qin Nan and Xiao Qingxue: Lin Zixiao is Mo Li's newcomer (O081). Known to all new disciples: the tournament in ten days at dawn, one Technique Hall choice (two for Lin Zixiao and Huang Long), the rule against private fights (C134).
+
+
 
 **Chapter 11 (day 29).** Known to the plaza: Qin Yan's level eight; Mo Li's grudge on both youths (O075). Known to Bai Heng: level eight, felt at first light (O073). Known to Qin Yan and Qin Nan: their counts, forty-three and fourteen (O074). Known to Xiao Qingxue and Qin Nan: Qin Yan's word on the Life-and-Death Hall (O076). Known to all three from Bai Heng: the ranks of disciples, the halls, the Life-and-Death Hall and the ten rules (C129).
 

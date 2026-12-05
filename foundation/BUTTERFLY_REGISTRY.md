@@ -2,7 +2,11 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (message 80).** D57 Lin Zixiao's own words; D58 Huang Long on his own logic; D59 the errand boy and the father; D60 the bet answered (rows below; O079–O081).
+
+
 
 **Chapter 11 (message 74).** D52 Bai Heng's courtesy and bow; D53 the plaza count; D54 Mo Li made a fool of twice; D55 the Life-and-Death Hall as the honest road (rows below; O073–O076).
 
@@ -89,6 +93,10 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | Mo Li and the straight face | Ch11 / D54 | storm | open | Ch11 | the Third Elder's son was fooled once by Qin Nan's bluff, sold by Qin Yan's straight face, and called a lingering ghost by Qin Yan in the plaza's own words; he has seen the level eight reach for a blade and stand in a Martial King's pressure, and has named his newcomer, level eight and one rank higher, against both |
 | The honest road | Ch11 / D55 | current | open | Ch11 | the Life-and-Death Hall is the one place in the sect a man may kill; Bai Heng's warning was aimed at Qin Yan, and Bai Heng knows the grudge is on himself |
 | The bet for first | Ch11 / D56 | current | open | Ch11 | Xiao Qingxue's bet against Ouyang's side rides on the first place; two Qin, one first, the thirty-eighth bout; Mo Li's newcomer stands in the way |
+| Lin Zixiao's own words | Ch12 / D57 | bend | open | Ch12 | Mo Li's report through Lin Zixiao ("the same awakening ceremony, a month ago") made the plaza set the level eight's twenty-nine days beside Lin Zixiao's three months |
+| Huang Long's turn | Ch12 / D58 | current | open | Ch12 | Huang Long asked the level eight's soul and told Lin Zixiao to beat him himself; Lin Zixiao's "one move" covers both youths, and he reads the level eight as pills |
+| The errand boy and the father | Ch12 / D59 | current | open | Ch12 | Qin Yan called Lin Zixiao Mo Li's errand boy; Lin Zixiao called Qin Shou a servant; Qin Yan promised him his teeth at the tournament |
+| The bet answered | Ch12 / D60 | current | open | Ch12 | Qin Yan turned down Xiao Qingxue's protection for her bet's sake; "Then win"; sixteen and forty-five; the ten-day rule binds both sides |
 
 ## §C · Absorbed
 

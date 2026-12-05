@@ -2,7 +2,11 @@
 
 **Owns: the OC's one-screen status panel (station, soul, realm, body, techniques, wounds, resources, knowledge), refreshed every sync from the last chapter footer and `foundation/OC.md`. It never holds a fact that its home file doesn't.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**After Chapter 12.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul, both now known to the plaza with the twenty-nine days; Lin Zixiao (Mo Li's newcomer) named and promised his teeth at the tournament; Huang Long no enemy; one Technique Hall choice; the tournament at dawn in ten days.
+
+
 
 **After Chapter 11.** Qin Yan: an outer disciple of the Xuanling Sect at Body Tempering level eight; stood with Qin Nan before Mo Li, a Martial King, and stood under Xiao Qingxue's Martial King pressure easier at the second breath; Mo Li's genius asked to greet him first.
 

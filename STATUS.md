@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
 
 ## Position
 
@@ -10,6 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_12_Twenty_Nine_Days.md — draft (message 80, "Do"; built in the canon hand, rule 77, on rule 75 integration from the first draft): five titled scenes, Qin Yan home in all five; novel ch.39–40 whole; manhua ch.51–52 (C134); Lin Zixiao's own words (D57), Huang Long's turn (D58), the errand boy and the father (D59), the bet answered (D60)
 - Chapter_11_The_Life_and_Death_Hall.md — draft (message 74, "Continue"; built on `foundation/CANON_ENGINE.md` from the first draft, gate 46 green): five titled scenes, Qin Yan home in all five; novel ch.37–38 whole; manhua ch.49–50 looks (C132); Bai Heng's courtesy (D52), the plaza count (D53), Mo Li made a fool of twice and his genius asked to greet Qin Yan first (D54), the Life-and-Death Hall as the honest road (D55)
 - Chapter_10_A_Hundred_Steps.md — draft (message 70, "Next chapter"; built on `foundation/CANON_ENGINE.md` from the first draft, gate 46 green): seven titled scenes, Qin Yan home in all seven; novel ch.34–36 whole; manhua ch.45–48 looks; the grove bet (D46), the pressure bet (D47), a hundred steps under the whole aura and Drifting Step at perfection (D48), level seven on the first night of the road and level eight on the ridge (D49), Prairie Fire Saber at perfection and Mountain-Bearing Step, his own (D51), the tournament as the place of bout thirty-eight (D50); rebuilt for his full strength in messages 72–73; donghua 97:00–104:30 (C131)
 - Chapter_09_Turning_the_Tide.md — draft (message 61, "Next chapter"; rebuilt message 66 on `foundation/CANON_ENGINE.md`, gate 46 green): seven titled scenes, Qin Yan home in all seven, with Qin Nan's canon beats through his eyes; novel ch.31–33 whole; manhua ch.42–44 and donghua 84:00–97:00 looks; the lights and the verdict, Qin Yan and Qin Nan both taken (D40, rebuilt message 62), the sentence (D41), Qin Li's arm (D42), the keys (D43), the doubt (D44), the wall (D45)
@@ -24,15 +25,15 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Current state
 
-- Location: Tianfeng Mountain: the arch, the green stone path; the white jade plaza of the Xuanling Sect
-- Time: day 29, morning (arrival; Mo Li; the flute before the tournament opens)
-- Qin Nan realm: 5 (since day 18; Hundred Mystic Eight Steps at its highest state; an outer disciple of the Xuanling Sect)
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); an outer disciple of the Xuanling Sect
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); held on the plaza under the first rule; drawing at the plaza's array
-- Wounds: none fresh; Qin Yan's rib whole; Qin Nan unhurt
+- Location: the white jade plaza of the Xuanling Sect
+- Time: day 29, late morning (Lin Zixiao, Huang Long, the elder; the ten days begin)
+- Qin Nan realm: 5 (since day 18; saber intent shown on the plaza, man and saber as one at great success); an outer disciple of the Xuanling Sect; one Technique Hall choice
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); one Technique Hall choice
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); held on the plaza under the first rule; told aloud on the plaza
+- Wounds: none
 
 ## Next step
 
-1. He reads Chapters 01 to 11 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet. Chapter 11 was rebuilt for integration on his message 75.
-2. Next chapter: Chapter 12, novel ch.39 "Making a Strong Entrance" (day 29, the same morning): the flute is Lin Zixiao (a Yellow ninth rank at level eight, Mo Li's newcomer for Ouyang), then Huang Long (a Yellow ninth rank at level ten); donghua 109:22–112:53 watched (C133). Built on rule 75: Lin Zixiao already knows from Mo Li of a level eight beside her, not only "a trash".
+1. He reads Chapters 01 to 12 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet. Chapter 11 was rebuilt for integration on his message 75.
+2. Next chapter: Chapter 13, novel ch.41 (the Technique Hall, day 29): one choice each for Qin Nan and Qin Yan (two for Lin Zixiao and Huang Long); donghua 113:19–116:30 watched (C133); manhua ch.53 onward to be read. Built on rules 75–77.
 3. Rule 72, rule 75 and rule 77 together: Chapters 01–10 are re-read for integration and the canon hand from Ch01 forward, each beside its novel span (`canon/CANON_HAND.md`); each joins `integration_done` in `tools/config.json` when rebuilt. **Chapters 01 and 02 done (message 77); Chapters 03 to 10 done (message 79): quips and withheld lines rewritten in the novel's idiom with the narrator stating each reason, every growth accounted to all its causes (rule 76), `## Integration` in every note, `integration_done` = 1–10.** Next: Chapter 03. The "the way" similes and quip endings are already cleared from Ch02–11 (gate 50).

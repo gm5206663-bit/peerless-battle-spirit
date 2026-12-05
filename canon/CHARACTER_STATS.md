@@ -2,7 +2,11 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (day 29).** Qin Nan: Body Tempering level five; saber intent shown, man and saber as one at great success. Qin Yan: Body Tempering level eight; Yellow eighth rank soul told aloud; skills as after Ch10. Lin Zixiao (enters): Yellow ninth rank, Body Tempering level eight within three months of awakening, the fire flute (C134); silver-white hair with a braid (manhua, donghua). Huang Long (enters): Yellow ninth rank, Body Tempering level ten, a blood-red giant sword (C134). The elder (enters): white-haired, a long white beard (C134).
+
+
 
 **Chapter 11 (day 29).** Qin Nan: Body Tempering level five; outer disciple. Qin Yan: Body Tempering level eight; outer disciple; skills as after Ch10. Mo Li (enters): son of the Third Elder, Martial King, Yellow seventh rank (C129), long red-brown hair, purple mark on the brow, yellow eyes, black robe (manhua ch50 p2–3, C132). Xiao Qingxue: inner disciple, Martial King, Yellow eighth rank. New disciples on the plaza: Body Tempering four to ten (C129).
 

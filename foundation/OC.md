@@ -5,7 +5,11 @@
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
 
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (day 29).** On the white jade plaza Qin Yan meets Mo Li's newcomer, Lin Zixiao (Yellow ninth rank, level eight). He calls him Mo Li's errand boy, and when his father is called a servant he promises Lin Zixiao his teeth at the tournament. The plaza learns his level eight came in twenty-nine days and that his soul is a Yellow eighth rank; Lin Zixiao reads it as pills and is wrong. He turns down Xiao Qingxue's protection for the sake of her bet. One Technique Hall choice is his before the tournament in ten days. Skills and level unchanged.
+
+
 
 **Chapter 11 (day 29).** Qin Yan enters the Xuanling Sect an outer disciple at Body Tempering level eight, every pill refined. He stands with Qin Nan before Mo Li (Martial King, the Third Elder's son) for Xiao Qingxue, makes him a fool a second time, and asks that Mo Li's genius greet him first (O075); he counts fourteen new disciples at his level or above (O074); he names the Life-and-Death Hall as the place he will answer Mo Li in full (O076).
 

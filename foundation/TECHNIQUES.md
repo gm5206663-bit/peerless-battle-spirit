@@ -4,7 +4,11 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind his skills; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 11 -->
+<!-- SYNC: Chapter 12 -->
+
+**Chapter 12 (day 29, message 80).** No skill was used on the page: the sect's first rule and then the elder's ten-day rule forbid fighting. Every row stands as after Chapter 10. Qin Yan has one choice in the Technique Hall (C134), to be weighed against his three middle-grade skills.
+
+
 
 **Chapter 11 (day 29, message 74).** No skill was used in a fight on the page: the sect's first rule forbids fighting among disciples, and Mo Li's threat was answered in words. Every row stands as after Chapter 10. His body met Xiao Qingxue's Martial King pressure on the plaza easier at the second breath, from eight days under a peak Innate aura (Ch10).
 

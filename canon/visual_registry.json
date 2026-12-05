@@ -496,6 +496,17 @@
       "not_established": "Mo Li's look (the manhua's red-brown hair stands, C132); the elder's arrival before the technique hall is the donghua's order, to be checked against novel ch.39 on",
       "identity_corroborated": true,
       "era_corroborated": true
+    },
+    {
+      "id": "V-048",
+      "subject": "Lin Zixiao, Huang Long and the elder on the plaza, manhua",
+      "kind": "manhua_panel",
+      "url": "https://m.kanman.com/107271/51.html",
+      "locator": "manhua ch51 p2–27, ch52 p1–23 (kanman 107271)",
+      "observed": "Lin Zixiao: long silver-white hair tied loosely behind with a braid at the side, narrow eyes, a white robe under a red-lined outer robe, a red cord at the collar, yellow sash ties; flame all round him; a jade flute (green, red tassel) flies from the fire to his hand. Huang Long: bald, bare to the waist, heavily muscled, a dark belt with a metal plate; a great sword in purple flame behind him. The elder: comes down through the air in golden light; white hair in a topknot with a gold pin, a long white beard, a white robe trimmed with gold, a high dark collar. Qin Nan: high ponytail with a red ribbon, black vest trimmed in yellow; saber intent and flame round him.",
+      "not_established": "The flute's colour (novel fire-red, manhua green; no colour used); Huang Long's hair (manhua bald, donghua short brown; none used); the elder's robe colour (novel black, manhua white and gold, donghua dark; none used)",
+      "identity_corroborated": true,
+      "era_corroborated": true
     }
   ],
   "reviews": [
@@ -945,6 +956,24 @@
     },
     {
       "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
+      "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
+      "ref": "V-018",
+      "verdict": "met"
+    },
+    {
+      "chapter": "Chapter_12_Twenty_Nine_Days.md",
+      "quote": "The red ribbon in his high ponytail lifted in it",
+      "ref": "V-007",
+      "verdict": "met"
+    },
+    {
+      "chapter": "Chapter_12_Twenty_Nine_Days.md",
+      "quote": "a youth tall and broad for sixteen, sun-browned",
+      "ref": "V-017",
+      "verdict": "met"
+    },
+    {
+      "chapter": "Chapter_12_Twenty_Nine_Days.md",
       "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
       "ref": "V-018",
       "verdict": "met"

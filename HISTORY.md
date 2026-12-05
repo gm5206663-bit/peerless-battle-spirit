@@ -4,6 +4,12 @@
 
 ---
 
+## 2026-12-05 — Ch09 second look, Ch01 leftovers, Chapter 12 (Sara; messages 79–80)
+
+- **Read:** his message 80, "Do", on my message-79 plan: the Ch09 lines still short of the canon hand, the Ch01 leftovers, then Chapter 12 in the canon hand.
+- **Done:** Ch09 (four prose lines, three notes) and Ch01 (seven edits: long paragraphs split, the knock paragraph plain), pushed `a194beb`. Novel ch.39–40 read in full; manhua ch.51–52 viewed as contact sheets (`canon/MANHUA_COVERAGE_CH51-52.md`, C134, V-048), scratch deleted. Chapter 12 "Twenty-Nine Days" written in the canon hand on rules 75–77: Lin Zixiao's own words turned on him (D57, O079), Huang Long on his own logic (D58, O080), the errand boy and the father (D59), the bet answered (D60, O081); the count reconciled (forty-three plus two, fourteen plus two); canon's "twenty days" recomputed to twenty-nine (rule 62).
+- **Kept:** every earlier correction (rule 73).
+
 ## 2026-12-05 — The canon hand; Chapter 01 integration (Sara; message 77)
 
 - **Read:** his message 77, "Do." on the plan (integration pass from Ch01, the rest of Drive), and: "Well needed canon style not your nonsense, your original is tooo bad seriously tooo bad, you should learn from canon".
