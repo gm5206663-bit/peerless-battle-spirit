@@ -58,7 +58,9 @@ In the back rows, among the branch-family youths, a tall youth watched the tiger
 
 The tiger's pressure lay on the back rows as heavily as on the front, and the youths around him were still hunched under it. It had hit him the same as everyone. By his third breath he was standing straight under it, and his grin had only grown wider.
 
-This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the youths around him and broad in the shoulder. His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
+This was Qin Yan, the son of Qin Shou, steward of the family's outer accounts. He was sixteen, taller than the youths around him and broad in the shoulder.
+
+His face was sun-browned and strikingly handsome, with straight dark brows, a small bump on his nose and a wide mouth that went crooked when he grinned. His black hair was tied up high with a plain cloth tie, with strands loose. He wore a pale blue robe washed to grey-blue, with a darned patch below the left shoulder blade and a brown leather belt instead of a black sash.
 
 He had his reasons to grin. You must know, a Yellow fifth rank martial soul meant ten Body Tempering Pills a month, the Great Elder's backing, and a place at the next Xuanling selection. The branch youths around him looked at the tiger with envy. Qin Yan did not.
 
@@ -94,7 +96,9 @@ Every head turned at once. The hope in their eyes was even stronger than it had 
 
 Qin Nan was not only famous in the Qin family. In Linshui City he was a legend.
 
-He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts, and at ten he began to train his fists. At eleven he killed a tiger with his bare hands. At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill.
+He was the son of the family head. He began to study letters at six, and at eight his writing was praised across the city. At nine he gave up letters for martial arts, and at ten he began to train his fists. At eleven he killed a tiger with his bare hands.
+
+At twelve he took up the saber, and at thirteen he had mastered ten martial skills. At fourteen he was struck by lightning and walked away unhurt. At sixteen he created a saber technique of his own, and it was ranked a middle-grade martial skill.
 
 A powerful Martial King had once heard of him and said that the martial soul this child awakened would surely be Yellow fifth rank, or even above it. On that one word, Qin Nan was called the first genius of Linshui City before he had even awakened.
 
@@ -110,7 +114,9 @@ The first time they fought, Qin Yan was eight. Qin Xiao and two other main-line 
 
 He got up from the dirt and said, "That's one."
 
-From then on, whenever Qin Nan was on the practice ground, Qin Yan was there too, with a wooden saber, and later with a plain iron one. Thirty-seven fights in eight years. Thirty-seven losses. The main-line youths laughed and called him "the young master's whetstone". The last fight was a month ago. Qin Nan used his new saber technique for the first time, and Qin Yan still lost. But for the first time in eight years, he made Qin Nan take one step back.
+From then on, whenever Qin Nan was on the practice ground, Qin Yan was there too, with a wooden saber, and later with a plain iron one. Thirty-seven fights in eight years. Thirty-seven losses. The main-line youths laughed and called him "the young master's whetstone".
+
+The last fight was a month ago. Qin Nan used his new saber technique for the first time, and Qin Yan still lost. But for the first time in eight years, he made Qin Nan take one step back.
 
 Qin Yan had always believed that Qin Nan had everything: talent, fame, pills whenever he wanted them, a Martial King's forecast, and a father who never had to bow to anyone.
 
@@ -322,7 +328,11 @@ The square exploded, louder than it had for the tiger, louder than for anything 
 
 The Second Elder pointed at him with a shaking hand. "Qin Yan! Good! Good! From today, you are the first genius of my Qin family!" He turned to the crowd, his voice ringing. "When the Xuanling Sect comes to choose disciples again, my Qin family will finally have someone to send!"
 
-Changkong's face had gone white. A short while ago he had told the whole square that heaven decides a martial soul. Heaven had decided. A short while ago he had called himself the first genius of the Qin family. How long had that lasted? Less than the time to drink a cup of tea! He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
+Changkong's face had gone white. A short while ago he had told the whole square that heaven decides a martial soul. Heaven had decided.
+
+A short while ago he had called himself the first genius of the Qin family. How long had that lasted? Less than the time to drink a cup of tea!
+
+He had a Yellow fifth rank martial soul, and he had not broken through. For years he had watched the Tally from the edge of the practice ground to measure Qin Nan. Now the measuring stick stood two ranks above him in grade, and a level above him in realm.
 
 A steward's brat, above him? Changkong's nails dug into his palms. "A Yellow seventh rank martial soul, so what? A steward's son has no pills and no backing. Give him a month and see who is still standing."
 
@@ -474,7 +484,9 @@ The teahouse was in an uproar. A Yellow seventh rank martial soul! In little Lin
 
 The Shou yard was a narrow three-room courtyard on the east wall, by the outer storehouses. It shared a well with two other branch households. Herb racks lined the edge of the roof, and in one corner stood a wooden post scarred by eight years of saber cuts. Until that day, nobody important had ever come through its gate.
 
-Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. A Yellow seventh rank martial soul was the greatest thing to happen to the Qin family in his lifetime, and he meant the boy to remember who had come first. He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
+Before noon, the Second Elder came in person. He had never set foot in the Shou yard before. A Yellow seventh rank martial soul was the greatest thing to happen to the Qin family in his lifetime, and he meant the boy to remember who had come first.
+
+He held Qin Yan's hand in both of his, called him "my Qin family's treasure", left a bottle of three Body Tempering Pills "from my own share", and promised to speak for him at the family meeting.
 
 After him came stewards who had not nodded to Qin Shou in three years, and every branch household came to see the youth who had broken through on the altar. In the afternoon a servant of Qin Lu's brought a jade bottle with ten Body Tempering Pills in it.
 
@@ -540,7 +552,11 @@ Qin Yan looked at her. When his mother was sixteen, she had awakened a Yellow fi
 
 The main line's courtyards were only a short walk from the Shou yard, but no branch-line disciple went there without a reason. Qin Nan's gatehouse had a painted beam and red pillars. Tonight its light was out and the gate was shut. Nobody was there at all.
 
-Qin Yan raised his hand to knock, then stopped. A man who walked out alone wanted to be left alone. His own father had taught him that, three winters ago, without a word. To knock now would be to make the young master answer the door to pity.
+Qin Yan raised his hand to knock, then stopped.
+
+Three winters ago, after his father had bowed to Qin Lu in the yard, Qin Shou had come home and shut himself in the storeroom until dark. Qin Yan had knocked on that door. His father had opened it and smiled at him, and Qin Yan had seen that the smile cost him more than the bow. From that night he knew it: a man who walks away alone after being shamed does not want to be seen.
+
+If he knocked now, the young master would have to open the gate to a branch-line disciple and thank him for his pity. With Qin Nan's pride, that would hurt him more than the altar had. So Qin Yan did not knock.
 
 He put the jar down on the top step and listened.
 

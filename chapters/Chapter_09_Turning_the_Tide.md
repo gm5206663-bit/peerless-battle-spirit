@@ -192,7 +192,7 @@ Changkong was up off his knees. He came out of the Fang crowd quickly, his long 
 
 He was coming toward the Qin side. Three steps from it, he looked up and saw Qin Yan, and his foot stopped in the air.
 
-"Young master Changkong," Qin Yan said pleasantly. "This afternoon I told your father: whoever puts one foot back on the Qin side today, I take it off at the ankle. Look where your foot is."
+"Young master Changkong," Qin Yan said pleasantly. "This afternoon I told your father: whoever puts one foot back on the Qin side today, I take it off at the ankle. Your foot is over the Qin side right now. Shall I take it?"
 
 Changkong looked down. His foot hung over the line of stone where the Qin seats began. His face went white, and he drew it back.
 
@@ -278,9 +278,9 @@ He had watched Fang Rulong count five breaths over Qin Li this morning, and five
 
 "Stand still!" Fang Rulong roared.
 
-"All right."
+"All right. I'll stand still. Let's see whether you can hit me."
 
-Boom! Eight yellow lights rose behind Qin Yan, and the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands. The pressure of a Yellow eighth rank martial soul fell over the stone, and Fang Rulong's third swing faltered at the top.
+He planted his feet and did not move again. Boom! Eight yellow lights rose behind Qin Yan, and the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands. The pressure of a Yellow eighth rank martial soul fell over the stone, and Fang Rulong's third swing faltered at the top.
 
 That half breath was enough. The Scarlet Flame Saber came out of the figure's grip and into Qin Yan's own hand, and the figure behind him raised its empty hands over its right shoulder as he raised his.
 
@@ -290,7 +290,7 @@ Two strokes, one line.
 
 The scarlet flame went up the inside of Fang Rulong's right arm, from the wrist to above the elbow.
 
-Fang Rulong screamed. The golden hammer went out in his hands like a lamp. His right arm hung, and it did not move when he told it to.
+Fang Rulong screamed. The golden hammer broke apart in his hands and was gone. With his arm crippled, he could not even hold his martial soul out. His right arm hung, and it did not move when he told it to.
 
 He went down onto his knees on the cracked stone.
 
@@ -490,7 +490,7 @@ A little way down the wall, Lin Su held a cloth bundle out to her son with both 
 
 "Use the salve every night until the rib is whole," she said. "In the sect, there will be men far above you. Don't make an enemy you can't answer yet."
 
-"Mother," Qin Yan said, "the ones I can't answer yet, I'll answer later."
+"Mother," Qin Yan said, "I'll remember it. Whoever I can't answer yet, I'll put up with for now. On the day I can answer him, I'll answer him in full."
 
 She straightened the plain cloth tie in his hair, which had come loose again, and turned her face away so he would not see her eyes.
 

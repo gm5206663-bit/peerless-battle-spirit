@@ -34,7 +34,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U2 · fact=C124 · "Elder Xiao, with this grade, may I become a disciple of the Xuanling Sect?"
 - U2 · fact=C124 · "This elder's cultivation is low, but against worldly people it is more than enough."
 - U2 · fact=C124 · "Now your Fang family owes me an account."
-- U2 · fact=O059 · "Look where your foot is."
+- U2 · fact=O059 · "Your foot is over the Qin side right now. Shall I take it?"
 - U3 · fact=C124 · "From the moment you crossed, none of you are Qin."
 - U3 · fact=O059 · "Qin Yan told you where your feet go. He was being kind."
 - U3 · fact=C124 · "Whoever isn't convinced, come up. I'll grant him death."
@@ -89,7 +89,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "in one small city" · novel ch.28 text (little Linshui has talent)
 - "The golden hammer came round in a flat arc" · novel ch.27 text (a giant hammer like gold)
 - "the arena stone cracked from end to end." · manhua ch39 p2–4 (the hammer smashes the arena stones)
-- "The golden hammer went out in his hands" · novel ch.27 text (a giant hammer like gold)
+- "The golden hammer broke apart in his hands and was gone." · novel ch.27 text (a giant hammer like gold)
 - "on the cracked stone" · manhua ch39 p2–4 (the smashed arena stones)
 - "your soul showed one yellow light at the ceremony" · novel ch.33 text (Xiao Qingxue asks about the Yellow first rank)
 - "Seven yellow lights at your ceremony." · foundation/QIN_YAN_MASTER_DESIGN.md (seven at the awakening)
@@ -155,10 +155,10 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 - playful · "You like counting so much. Then count the young master's martial soul as well."
 - playful · "Young master Changkong," Qin Yan said pleasantly.
-- playful · "All right."
+- playful · "Let's see whether you can hit me."
 - bold · "In the sect, I'll fight him the thirty-eighth time. That bout will decide it."
 - bold · "Elder Xiao. This disciple has one thing to say."
-- bold · "the ones I can't answer yet, I'll answer later."
+- bold · "On the day I can answer him, I'll answer him in full."
 - loyal · "The sentence is the young master's. The arm is my debt."
 - loyal · "Your arm has been paid for."
 - loyal · "What he had felt today, nobody would ever hear from him."
@@ -197,6 +197,8 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46): the 
 - "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died." · why: Qin Hong is at the sixth level, not the fourth; "a Body Tempering level four spear" misread as his. The line now puts the fourth level on Qin Yan and the spear in a sixth-level steward's hands, every other word kept (message 73 continuity check)
 - "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads." · why: the canon's warning is that the Xuanling Sect is only the start of the Canglan Continent (C015, novel ch.33); "Canglan Kingdom" was my slip (the kingdom is Luohe). Now "the whole Canglan Continent", every other word kept (message 73)
 - "Young master Fang Rulong! This morning you counted five breaths over Qin Li's arm. This afternoon you counted my lights and asked the arena whether it was seven or eight. You like counting so much. Why stop now? Keep counting. You're at six." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "This afternoon I told your father: whoever puts one foot back on the Qin side today, I take it off at the ankle. Look where your foot is." · why: message 80 (M-55, rule 77): Ch09 second look — foot line, stand-still line, hammer simile, mother line made plain
+- "the ones I can't answer yet, I'll answer later." · why: message 80 (M-55, rule 77): Ch09 second look — foot line, stand-still line, hammer simile, mother line made plain
 
 ## Footer
 ### State

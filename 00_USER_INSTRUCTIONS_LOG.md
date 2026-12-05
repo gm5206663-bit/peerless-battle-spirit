@@ -1123,3 +1123,9 @@ He quoted the close of my message-78 reply:
 **Read as:** do it now: the canon-hand and integration pass (rules 75 and 77) on Chapters 03 through 10 in order, each chapter re-read against the novel's span, rewritten in the novel's hand, checked by the tools, pushed and mirrored to Drive as it lands (message 71). No questions.
 
 **Done (message 79):** Chapters 03 to 10 rebuilt in order, each against its novel span, each pushed as it landed (fb50a67, f20efa8, b7c1536, 20b1434, 54b7ca6, a226cd3, 44dac10, then Ch10 with this entry). Every chapter now carries `## Integration` and sits in `integration_done` (1–10). Drive mirrored after the pushes.
+
+## Message 80 (2026-12-05)
+
+> Do
+
+**Read as:** carry on with the next steps named at the close of my message-79 reply, in order, without questions: (1) the second look at the Chapter 09 lines still short of the canon hand; (2) the Chapter 01 leftovers (five long narration paragraphs cut down, the knock/no-knock withheld paragraph rewritten); (3) Chapter 12, novel chapter 39 "Making a Strong Entrance", written in the canon hand on rules 75–77. Each piece checked, pushed and mirrored to Drive (message 71).
