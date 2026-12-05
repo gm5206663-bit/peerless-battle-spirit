@@ -45,6 +45,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "Up close, his eyes were red." · reaction
+- "In the last of the light his face was grey and hollow." · reaction
 - "The yellow light took part of the weight before it reached him" · foundation/QIN_YAN_MASTER_DESIGN.md 3.3 A4 (the soul guards its owner under a pressure, novel ch.11, ch.25)
 - "scarlet fire ran along the plain iron edge" · foundation/QIN_YAN_MASTER_DESIGN.md 3.3 A3 (owner and soul as one, novel ch.66); Old Notch per OC.md
 
@@ -115,6 +117,21 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Palm Print · kept · Qin Nan alone in the cave; the canon beat stands whole
 - The Gate Book · kept · no canon premise: Qin Yan at the gate (D25)
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.9–11).
+
+- Three Double-Hours · premise: "The fourth-tier ape's blows had gone deep." · logic: "Qin Nan had the God of War Soul. He went slowly anyway." · interplay: "His father had won them for him in front of the elders, but five hundred pills did not come out of a storeroom in a day." · ripple: "Until they came, there was nowhere better than the Longhu Mountains to hone himself."
+- Ten to Go · premise: "Qin Hong was waiting there," · logic: "If those boys aren't home by the family meeting, whose name do you think he says first?" · interplay: "Father and son were the same." · ripple: "I'll take him to the stream bed where I saw them and show him which way they went."
+- The Steward's Door · premise: "Twelve days ago he had not broken through at all." · logic: "A martial soul is decided by heaven. A share is decided by the meeting." · interplay: "Twelve days of thinking, and you've only reached the third level. I've reached the fourth." · ripple: "Walk in front."
+- The Stream Bed · premise: "Qin Yu stood there. I stood here. He drew on me." · logic: "If we go up that slope tonight one of us breaks a leg." · interplay: "If I'd wanted them dead, steward, I wouldn't have stopped at noses." · ripple: "In front of the elders, it would have to have a name."
+- Fang Xue · premise: "The one whose place a steward's son took at his own ceremony?" · logic: "Never trust his cultivation so far that he stopped being careful." · interplay: "A Yellow seventh rank martial soul from a branch yard, and a Yellow first rank martial soul from the head's house." · ripple: "At her waist he found twenty-odd Body Tempering Pills and the old map."
+- Iron Spear · premise: "Now you're at the fourth, and you've got a new face, and the whole compound wants to know where you got them." · logic: "What he had become had outgrown a seventh, and so the martial soul rose to the eighth." · interplay: "Because your sons are lying there, you get to walk home." · ripple: "A martial soul that changed its grade in the middle of a fight was something no one in Linshui had heard of."
+- The Palm Print · premise: "The broken stone cave was where Fang Xue's map had said it would be." · logic: "The map really had been a cheat." · interplay: "The God of War Soul rose from his back by itself and stood between him and it." · ripple: "That morning, in Linshui City, the Qin family's monthly family meeting would open."
+- The Gate Book · premise: "Write that he found them." · logic: "If the Great Elder's line hung his sons' deaths on Qin Yan tomorrow and the truth came out after, it would be Qin Hong's name that stood beside the lie." · interplay: "Say all of it," · ripple: "It would be harder to argue with its own steward's hand."
+- echo kept · "father is the head of the" · why: same turn as below
+- echo kept · "my father is the head of" · why: canon dialogue, novel ch.10: Fang Xue names her father to save herself and Qin Nan answers with his own; the turn is canon's, kept as canon has it
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -156,7 +173,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebuilt message 68, M-47). Each quote stands verbatim in its scene.
 
 - Three Double-Hours · cause: "Until they came, there was nowhere better than the Longhu Mountains to hone himself." · stakes: "Tempering the organs was the most dangerous step in the Body Tempering realm." · answer: "He went slowly anyway." · inference: "A whole spirit pool, swallowed in three double-hours!" · account: "A low-grade skill with a middle grade's power."
-- Ten to Go · cause: "If those boys aren't home by the family meeting, whose name do you think he says first?" · stakes: "Ten pills was six more fourth-tier wolves" · answer: "She did not need to say the rest." · inference: "So that was the game. Not his share. His father's books." · account: "I'd rather walk him up the stream bed than have him walk into the hall with my name."
+- Ten to Go · cause: "If those boys aren't home by the family meeting, whose name do you think he says first?" · stakes: "Ten pills meant five more fourth-tier hides" · answer: "Father and son were the same." · inference: "they could open his father's books as well" · account: "I'd rather walk him up the stream bed than have him walk into the hall with my name."
 - The Steward's Door · cause: "Because if they're hurt, it's two days to find them without me and one with me." · stakes: "At the family meeting he'll ask the hall what a Yellow seventh rank martial soul is worth to the Qin family" · answer: "A father did not weigh pride against that." · inference: "Two missing boys, hung round his neck in front of the whole hall!" · account: "I'm going to go and find his sons."
 - The Stream Bed · cause: "If I'd wanted them dead, steward, I wouldn't have stopped at noses." · stakes: "In front of the elders, it would have to have a name." · answer: "The junior guard shut up." · inference: "Qin Yu walks long," · account: "It went in and settled, and the wall inside him pressed back, and did not open."
 - Fang Xue · cause: "Break his arms and legs." · stakes: "A Yellow sixth rank martial soul appeared in Linshui once in ten years." · answer: "Not one of the three even saw it!" · inference: "So the Fang family was hiding a genius!" · account: "And your brother is no match for me."
@@ -167,6 +184,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 ## Retired lines
 - "Twelve days ago you had only just broken through. Now you're at the fourth, and you've got a new face, and the whole compound wants to know where you got them." · why: the count was wrong; Qin Hong speaks at first light of day 13, so the line now reads "Thirteen days ago" with every other word kept (message 73 continuity check)
 - "and his brother's four days ago. If I'd wanted them dead, steward, I wouldn't have stopped at noses." · why: two counts were wrong. He broke Qin Xiao's nose twice (at fourteen, and in the lane on day 1, Ch02), and Qin Yu's on day 10 (Ch03: "Yesterday, below the second ridge"), two days before this night of day 12. The line keeps every word and adds the second nose and the right count (message 73 continuity check)
+- "Every day? I haven't thought of you once. Twelve days of thinking, and you've reached the third level. I've reached the fourth. Maybe think less." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
 
 ## Footer
 ### State

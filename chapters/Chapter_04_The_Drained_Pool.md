@@ -32,7 +32,7 @@ The next morning he went deeper. Before the day was out he had killed fourth-tie
 
 ## Ten to Go
 
-His mother stopped shouting when she had the binding off.
+When his mother had the binding off, she stopped scolding.
 
 Lin Su sat back on her heels with the strips of sleeve in her lap and looked at his arm in the lamplight. Three days ago a fourth-tier demon wolf had opened it from wrist to elbow. Now it was a long pink line, closed from end to end, puckered at the wrist where the teeth had gone deepest.
 
@@ -40,7 +40,9 @@ Lin Su sat back on her heels with the strips of sleeve in her lap and looked at 
 
 "I've always healed fast."
 
-"Not like this." She turned his arm over, and then she looked up at his face for a long moment, just as she had on the morning of the fifth day over the water barrel. She did not ask what she wanted to ask. Her son had gone through the organ wall in one night and come out with a new face, and now a wolf's bite had closed in three days. She was a herbalist's daughter, and no herb did that. Whatever it was, it was his, and she would not make him say it aloud. She went and got Lin Bai's salve and rubbed it in anyway, hard, because her hands needed something to do.
+"Not like this." She turned his arm over, and then she looked up at his face for a long moment, just as she had on the morning of the fifth day over the water barrel. Her son had gone through the organ wall in one night and come out with a new face, and now a wolf's bite had closed in three days. She was a herbalist's daughter, and she knew that no herb could do that. She wanted to ask how. But if her son had a secret, asking would only make him lie to her, so she did not ask. She went and got Lin Bai's salve and rubbed it in hard, because she had to do something.
+
+In truth Qin Yan did not know either. It was the gift hidden in his body, which no one in the world knew of. It closed every wound faster than any ordinary youth's, and since the organ wall it had grown stronger.
 
 His father came home after dark. Qin Shou heard about the arm first and the north gate second, and it was the north gate that made him sit down.
 
@@ -56,9 +58,9 @@ His father rubbed his face with both hands. "Yan'er. Qin Hong is steward of the 
 
 "In the hall. In front of the elders. In the same meeting that's meant to set your share." Qin Shou looked at the floor of the ledger room, at the board that was not quite flush. "And Qin Lu has been waiting for a reason to open my accounts."
 
-Qin Yan's jaw set. So that was the game. Not his share. His father's books.
+Qin Yan understood at once. The Great Elder's line did not only want to cut his share. If his name stood beside two dead boys in the hall, they could open his father's books as well.
 
-The family meeting was in three days. He had two pills in the jar and ten to go, and he had meant to go back over the second ridge at first light for another hide. Ten pills was six more fourth-tier wolves, if the Fang pill house kept paying forty a hide and if every wolf came at him one at a time, which they did not.
+The family meeting was in three days. He had two pills in the jar and ten to go, and he had meant to go back over the second ridge at first light for another hide. Ten pills meant five more fourth-tier hides, if the Fang pill house kept paying forty a hide. And demon wolves never came one at a time.
 
 None of it would matter if the hall heard his name next to two dead boys.
 
@@ -72,7 +74,7 @@ His father's head came up. "To Qin Hong?"
 
 "Then I'll stand in front of it until he comes out."
 
-Lin Su laughed once, without much humour in it. "He's your son," she told her husband. Three winters ago Qin Shou had stood in a yard and taken a shortfall rather than write a lie. Now his son would stand at a steward's door rather than let a lie be written about him. She did not need to say the rest.
+Lin Su laughed once, without much humour in it. "He's your son," she told her husband. Three winters ago Qin Shou had stood in a yard and taken a shortfall rather than write a lie. Now his son would stand at a steward's door rather than let a lie be written about him. Father and son were the same.
 
 That night Qin Yan sat on his bed and released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure sat clear inside them. Spiritual energy poured in. It went down through sinew and bone and into the organs he had tempered on the fifth day, and they took it and took it and were full.
 
@@ -84,7 +86,7 @@ He let the lights go out and lay down to sleep a little.
 
 Qin Hong's courtyard stood on the main-line side of the compound, south of the Great Elder's quarter. Qin Yan was halfway down the lane to it when someone stepped out of a side gate and stood in his way.
 
-Qin Changkong wore white this morning, the cuffs worked with gold, his long purple hair loose down his back, and he carried himself like a man who had slept well. His cultivation came off him plainly. The third level of Body Tempering. Twelve days ago he had not broken through at all.
+Qin Changkong wore white this morning, the cuffs worked with gold, his long purple hair loose down his back, and he looked rested and pleased. His cultivation came off him plainly. The third level of Body Tempering. Twelve days ago he had not broken through at all.
 
 "Qin Yan." Changkong smiled. "Out early. This isn't your end of the compound."
 
@@ -96,7 +98,7 @@ Qin Changkong wore white this morning, the cuffs worked with gold, his long purp
 
 "Of course." Changkong stepped a little closer. "You said something at the ceremony, twelve days ago. About the people who used to crowd round me. You said it loudly, so the whole square heard. Then your martial soul came out, seven yellow lights rose behind you in front of the whole square, and you broke through on the spot while I stood there with nothing." The smile stayed where it was. "I've thought about that every day since."
 
-"I'm flattered," Qin Yan said. "Every day? I haven't thought of you once. Twelve days of thinking, and you've reached the third level. I've reached the fourth. Maybe think less."
+"I'm flattered," Qin Yan said. "Every day? I haven't thought of you once. Twelve days of thinking, and you've only reached the third level. I've reached the fourth."
 
 Changkong's smile stiffened. A steward's whelp, mocking him to his face in the main-line lane? Let him laugh. The meeting would settle it.
 
@@ -122,7 +124,7 @@ Qin Hong came out with a spear across his back. He was heavy in the jaw and heav
 
 The woman in the doorway made a sound.
 
-Qin Hong came down the steps until he stood an arm's length away. Up close he smelled of lamp oil and no sleep. "Why?"
+Qin Hong came down the steps until he stood an arm's length away. Up close, his eyes were red. He had not slept. "Why?"
 
 "Because if they're hurt, it's two days to find them without me and one with me." Qin Yan did not look away. "And because I'd rather you see the place than hear about it from me in front of the elders."
 
@@ -166,7 +168,7 @@ They made no fire. The guards ate in silence. Qin Hong did not eat. After a whil
 
 "I broke his nose when I was fourteen, and again the day after the ceremony," Qin Yan said, "and his brother's two days ago. If I'd wanted them dead, steward, I wouldn't have stopped at noses."
 
-Qin Hong turned his head then. In the last of the light his face was all bone.
+Qin Hong turned his head then. In the last of the light his face was grey and hollow.
 
 "Did you?"
 
@@ -182,7 +184,7 @@ The junior guard leaned toward the senior one. He kept his voice low, but the ov
 
 The junior guard shut up. A rumour was cheap in a barracks. In front of the elders, it would have to have a name.
 
-Qin Yan sat with his back to the rock and drew spiritual energy the slow way, without releasing his martial soul. Even the slow way, it came to him faster than it had on his first night of drawing. It went in and settled, and the wall inside him pressed back, and did not open.
+Qin Yan sat with his back to the rock and drew spiritual energy the slow way, without releasing his martial soul. Even the slow way, it came to him faster than it had on his first night of drawing. His body had changed at every wall, and the hidden gift in it drew faster after each one. It went in and settled, and the wall inside him pressed back, and did not open.
 
 ## Fang Xue
 
@@ -206,7 +208,7 @@ Qin Nan meant to go round them. He had gone only a little way when one of the gu
 
 Qin Nan came out. His black hair was tied up high with the small silver crown piece, and the hem of his robe was torn from the mountains. A lesson, he thought. Never trust his cultivation so far that he stopped being careful.
 
-Fang Xue came across the clearing with the other two guards at her back and looked him up and down. "Qin Nan? The Qin family's waste? The one whose place a steward's son took at his own ceremony?" Her lip curled. "The whole city knows. A Yellow seventh rank martial soul from a branch yard, and a Yellow first rank martial soul from the head's house. And now the waste is following me?" "Kneel and apologise, and maybe I'll let you crawl home."
+Fang Xue came across the clearing with the other two guards at her back and looked him up and down. "Qin Nan? The Qin family's waste? The one whose place a steward's son took at his own ceremony?" Her lip curled. "The whole city knows. A Yellow seventh rank martial soul from a branch yard, and a Yellow first rank martial soul from the head's house. And now the waste is following me? Kneel and apologise, and maybe I'll let you crawl home."
 
 "I wasn't following you," Qin Nan said. "I'm leaving."
 
@@ -242,7 +244,7 @@ The slope came out at first light onto a hollow among grey stones, and the smell
 
 There had been a pool here. The ring of grey stones still stood, and the hollow they held was shaped for water. It was dry. The stones at the bottom were dry and pale, and there was not one gold wisp of spiritual energy in the air above them.
 
-Qin Xiao lay on his back at the edge of the stones. His chest was caved in, one blow, and the robe over it was stiff and black. A little way off, Qin Yu lay face down in his white robe with the gold trim, and the back of the robe had been opened by one cut. Something had been at them in the night. Not much. Enough.
+Qin Xiao lay on his back at the edge of the stones. His chest was caved in, one blow, and the robe over it was stiff and black. A little way off, Qin Yu lay face down in his white robe with the gold trim, and the back of the robe had been opened by one cut. Beasts had been at them in the night, though not much.
 
 Qin Hong went down on his knees between his sons.
 
@@ -278,7 +280,7 @@ Qin Yan released his martial soul. Seven yellow lights rose behind him, and his 
 
 He swept.
 
-Prairie Fire rolled out of his hands, one sweep and the second out of the first, the figure's flame following his saber's line. The spear met the first and turned it. It met the second and turned it. It was longer than his saber by a man's height, and every time he swept, the point was already where he meant to be. On the third sweep the spear went under the chain like a snake going under a log, the butt came round, and something in his side broke.
+Prairie Fire Saber rolled out of his hands, one sweep and the second out of the first, the figure's flame following his saber's line. The spear met the first and turned it. It met the second and turned it. It was longer than his saber by a man's height, and every time he swept, the point was already where he meant to be. On the third sweep the spear went under the chain like a snake going under a log, the butt came round, and something in his side broke.
 
 How could a sweep at the fourth level stop a spear at the sixth? Two whole levels!
 
@@ -292,7 +294,7 @@ Then everything in him went quiet and cold.
 
 The pain went far away. Qin Hong's face hung over him, and behind it the four yellow lights. He felt the steward's weight shift. He knew, just as he had known with the wolf, that Qin Hong would pull the spear back to strike again and that he always pulled it back the same length, with his weight on his back foot, as he had pulled it four times already.
 
-The momentum on his chest was still there. It was not as heavy as it had been a moment ago. He had been under it for twenty breaths, and it was taking less of him with every one.
+The momentum on his chest was still there. It was not as heavy as it had been a moment ago. He had been under it for twenty breaths, and it was taking less of him with every one. His body was getting used to it. The hidden gift in him had begun to adapt to the steward's momentum, just as it had to the wolf's pressure.
 
 Qin Hong wrenched the spear free and drew it back.
 
@@ -305,6 +307,8 @@ The seven yellow lights behind him went out. For one heartbeat there was nothing
 Then eight yellow lights rose behind him.
 
 Eight! A Yellow eighth rank martial soul!
+
+Why had it risen? Qin Yan did not know. The martial soul was his own self. In thirteen days his body had gone through four walls, his face had changed, his saber had grown, and the hidden gift had made all of it his. What he had become had outgrown a seventh, and so the martial soul rose to the eighth.
 
 The figure stood up inside them taller than it had ever stood, heavier in the shoulder, and its face was his face as it was now, the face his mother had looked at over the water barrel. Its hands on the hilt had come out as clear as his own hands. The Scarlet Flame Saber in its hand burned up with a sound like a struck forge.
 
@@ -408,7 +412,7 @@ Qin Shou was there, just inside the gate, with half the Shou yard behind him. Wo
 
 Qin Yan grinned at him, crooked and tired, and shook his head once. The wound could wait. If his father came running to him at the gate, the whole lane would read it as fear.
 
-Qin Hong had turned. He looked at Qin Yan across the lamplight at the gate, and the day had put ten years on him. In the guardhouse door the two guards stood together, and they were still not looking at Qin Yan straight.
+Qin Hong had turned. He looked at Qin Yan across the lamplight at the gate. In one day he looked ten years older. In the guardhouse door the two guards stood together, and they were still not looking at Qin Yan straight.
 
 Qin Hong had made the guard write "found by Qin Yan" for one reason. Whatever he believed, two guards had watched the boy lead him to the pool and spare his life with a saber at his throat. If the Great Elder's line hung his sons' deaths on Qin Yan tomorrow and the truth came out after, it would be Qin Hong's name that stood beside the lie.
 
