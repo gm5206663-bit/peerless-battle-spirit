@@ -53,6 +53,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 
 ## Looks
 
+- "red carpet worked with gold dragon roundels" · manhua ch7 p1–38; V-022
+- "dark wooden tables topped with stone" · manhua ch7 p1–38; V-022
 - "A Yellow seventh rank martial soul, and he can't hold three sweeps!" · foundation/MARTIAL_SOUL.md (O009)
 - "Qin Shou's face went white." · reaction
 
@@ -68,8 +70,6 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them." · V-018 (Qin Yan's seven yellow lights and figure); the brightening is the sign before a grade rise, USER message 40, O037 (`foundation/ADAPTATION_TALENT.md` §2.4); canon frame: a soul that rises grows when it comes out (C079)
 - "Seven yellow lights blazed out" · novel ch.8 seven yellow lights blazed out behind him
 - "Four yellow lights" · novel ch.8 four yellow lights rose behind Qin Yu
-- "red carpet worked with gold dragon roundels" · manhua ch7 p1–38; V-022
-- "dark wooden tables topped with stone" · manhua ch7 p1–38; V-022
 - "long blue over-robe with gold borders" · V-021; manhua ch7 p1–38 (blue robe with gold trim)
 - "long silver-white hair hung loose behind him" · V-021
 - "Three old men" · novel ch.6 three old men sat below
@@ -116,7 +116,6 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "the seven yellow lights went out" · V-018
 - "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie" · V-017; foundation/OC.md
 - "His black hair was tied up high with the small silver crown piece" · V-016
-- "On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it" · V-042 (donghua zbnNw5pRAn8 25:45–28:30)
 
 ## Butterfly pass
 
@@ -135,6 +134,22 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Spirit Pool · canon: a Yellow seventh rank once in fifty years, and Qin Yu kneels to the first he has seen · now: "He had watched the first rise behind Qin Yan at the ceremony"
 - Two Pills · kept · no canon premise: Qin Yan comes home (D19, D21)
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.6–8).
+
+- The Council Hall · premise: "And since the head had given twenty pills to Qin Yan of the Shou house on his own word, it had grown worse." · logic: "How was he supposed to draw them now?" · interplay: "Qin Yan has a Yellow seventh rank martial soul, and you gave him twenty in a single day on your own word." · ripple: "Qin Yan's share will be set at the family meeting,"
+- The Chain · premise: "There were no more pills in his hands." · logic: "If the yards believed the head's twenty were the last, then at the meeting the Great Elder's line would argue from it" · interplay: "Which way did you bet?" · ripple: "In the thirty-eighth bout I'll find out what it is."
+- The Great Elder's Door · premise: "The storeroom is five months short now." · logic: "A steward's whelp who had held a good soul for four days, and already he thought he could bite?" · interplay: "The Shou house doesn't bow twice." · ripple: "If the Great Elder's line made his accounts come up short, the meeting would hear of it before it heard of his son's share."
+- Twelve Pills · premise: "One a month, since I stopped at the third level." · logic: "I stayed at the third so that it wouldn't kill me." · interplay: "Those are your years." · ripple: "Eat twice as much tonight,"
+- Six Days · premise: "Father will certainly get me the five hundred pills, but they won't come in the next few days." · logic: "Raising my cultivation isn't enough." · interplay: "My skin and flesh are already tempered very hard." · ripple: "He chose a big saber forged of black iron stone from the family's stores, took five days of rations and set out."
+- The North Gate · premise: "The main line had bet on three before the meeting, and he had done four with days to spare." · logic: "A fourth-tier beast matches the fourth level of Body Tempering, and it kills the third." · interplay: "Need someone to cut beasts with?" · ripple: "The guard at the gate wrote both their names in his book."
+- The Waterfall · premise: "After two double-hours, Qin Nan stepped into the range." · logic: "Water resists." · interplay: "Man and tiger faced each other." · ripple: "He had won, but he was badly wounded."
+- Wolves · premise: "Past the second ridge, the Longhu Mountains were not the mountains Qin Yan knew." · logic: "Three thought together." · interplay: "He went with the wolf's pull instead of against it" · ripple: "Spiritual energy came to him faster than it had the night before."
+- The Brothers · premise: "I told you I'd pick the place," · logic: "Look at his breath. He's at the fourth level." · interplay: "The pool, we only came for the pool…" · ripple: "Two broken noses cost his father nothing."
+- The Spirit Pool · premise: "Both had noses swollen crooked, one from a lane in the Qin compound, one from a stream bed the day before." · logic: "If they killed him here, the Qin family would never find out." · interplay: "Then Qin Nan gets a beating, and the steward's brat after him!" · ripple: "He had watched the first rise behind Qin Yan at the ceremony, and only the day before, in a stream bed, that one had let him walk away."
+- Two Pills · premise: "Qin Yu and Qin Xiao out the morning after." · logic: "His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul." · interplay: "You saw my sons?" · ripple: "And the young master and the two brothers were still out in the Longhu Mountains, and none of them had come back."
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -150,7 +165,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 - playful · "Twelve pills from my father's jar, and the wall my grandfather died at. While you were drawing a map."
 - playful · "Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one."
-- bold · "Come and stand in front of it, then, and count the half for me. Up close."
+- bold · "If it only goes halfway, come and stand in front of it. Half a sweep is still enough to break your face."
 - bold · "The Shou house doesn't bow twice."
 - loyal · "If my father's accounts come up short by one copper," he said pleasantly, "I'll know whose clerk counted them. And I'll come and count you."
 - loyal · "I'll put twelve back in this jar," he said. "Every one."
@@ -187,13 +202,20 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Wolves · cause: "Dinner, and a hide for the Fang pill house." · stakes: "when it lowered its head he felt its pressure: fourth tier." · answer: "The wolf went down and did not get up." · inference: "If the main-line youths had seen it, who would dare say Half-Cut Yan again?" · account: "It had been worth it, and next time he would not let the beast reach his arm."
 - The Brothers · cause: "I told you I'd pick the place," · stakes: "His brother had a Yellow fourth rank martial soul and the second level of Body Tempering, and he had not lasted three breaths." · answer: "They went up the stream bed, Qin Xiao half dragging his brother" · inference: "Two broken noses cost his father nothing." · account: "But what he wanted was twelve pills in a jar, a place in the Xuanling Sect, and his father's head up in the lanes"
 - The Spirit Pool · cause: "If they killed him here, the Qin family would never find out." · stakes: "it was worth about fifty Body Tempering Pills" · answer: "He dropped to his knees and knocked his head on the ground again and again." · inference: "This year the Qin family had two." · account: "don't be arrogant, don't look down on people, and above all don't be shameless and faithless."
-- Two Pills · cause: "In the mountains that is a killing matter." · stakes: "His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul." · answer: "He looked at the arm and said nothing at all, which from Lin Bai was a great deal." · inference: "You're the first of the four back." · account: "Two pills back in the jar, ten still owed to his father."
+- Two Pills · cause: "In the mountains that is a killing matter." · stakes: "His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul." · answer: "He looked at the arm and said nothing at all." · inference: "You're the first of the four back." · account: "Two pills back in the jar, ten still owed to his father."
 
 ## Retired lines
 
 Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
 
 - "And a wolf paid for two. Next time I'll find a meaner wolf." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "Come and stand in front of it, then, and count the half for me. Up close." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "Somebody has to make money out of this family." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "Then hold three." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "Good. Let them shout. Thirty-eight is going to be worth the wait." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "Still half, you said. Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one. And whoever bet against me, pay my cousin double. She bet wrong too, but she's family." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "In the mountains that is a killing matter. I gave him back a nose. Ask him which of us was cheaper." · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
+- "Ten to go," · why: message 77/79 (M-55, rule 77): a quip or withheld line in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept, the reason stated by the narrator
 
 ## Footer
 ### State

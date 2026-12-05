@@ -1113,3 +1113,11 @@ Then:
 > Do.
 
 **Read as:** bring every out-of-date Drive copy up to date now: the chapters and notes named, the history and status files, CANON.md, SARA, the manifest, config, and the message-75 and message-76 leftovers. Each upload replaces the old copy (the old copy trashed by ID), per message 71 (Drive never left out of date).
+
+## Message 79 (2026-12-05)
+
+He quoted the close of my message-78 reply:
+
+> Next I'm going back to the canon-style rewrite. It picks up at Chapter 03, runs through Chapter 10,
+
+**Read as:** do it now: the canon-hand and integration pass (rules 75 and 77) on Chapters 03 through 10 in order, each chapter re-read against the novel's span, rewritten in the novel's hand, checked by the tools, pushed and mirrored to Drive as it lands (message 71). No questions.

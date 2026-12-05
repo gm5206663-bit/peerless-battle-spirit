@@ -4,17 +4,23 @@
 
 On the fourth day after the awakening ceremony, in the council hall of the Qin family, Qin Tian sat in the head's seat.
 
-It was a seat of stone at the top of the hall. A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side. Qin Tian wore his long blue over-robe with gold borders, and his long silver-white hair hung loose behind him. On the wall behind the seat hung a great round seal of gold worked with the name Qin, and tall gold candle stands stood on either side of it.
+Qin Tian wore his long blue over-robe with gold borders, and his long silver-white hair hung loose behind him. He sat upright, and an unseen pressure came off him. A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side.
 
 Three old men sat below him. The one in front had a ruddy face, stiff red hair that stood up from his head, and a white beard. He wore a red and black robe worked with gold, and he sat with his arms crossed. From the moment he had walked into the hall, he had not once looked Qin Tian in the eye.
 
-This was Qin Tiebao, the Great Elder of the Qin family. His son had awakened a Yellow fifth rank martial soul at the ceremony.
+This was Qin Tiebao, the Great Elder of the Qin family. His son had awakened a Yellow fifth rank martial soul at the ceremony. From that day, the quarrel between the Great Elder and the family head had been out in the open. And since the head had given twenty pills to Qin Yan of the Shou house on his own word, it had grown worse.
 
-Behind him sat the Second Elder and the Third Elder. The Second Elder's long white hair hung over a blue-violet robe. The Third Elder was bald and wore a brown-orange robe with a white patterned collar. The family meeting should still have been some time off.
+Behind him sat the Second Elder and the Third Elder. The Second Elder's long white hair hung over a blue-violet robe. The Third Elder was bald and wore a brown-orange robe with a white patterned collar. The two of them sat carefully, their eyes moving back and forth between the head and the Great Elder.
+
+"I wonder what the head has called us here for," Qin Tiebao said flatly, lifting his teacup.
+
+The other two elders were puzzled as well. The family meeting should still have been some time off.
 
 "I called you here only to tell you," Qin Tian said, his face showing nothing, "that in the name of the family head, I am going to draw one thousand Body Tempering Pills for Qin Nan's cultivation."
 
 The faces of all three elders changed at once. Qin Tiebao was so shocked that he sprayed out his mouthful of tea. He slammed his hand on the table. "A thousand Body Tempering Pills for that waste? Have you lost your mind?"
+
+The Second Elder and the Third Elder were stunned too. That was a full thousand Body Tempering Pills!
 
 "Since the Great Elder doesn't agree, then make it five hundred," Qin Tian said. "I have already stepped back once. Shouldn't you step back too?"
 
@@ -26,9 +32,11 @@ What kind of step back was that? From a thousand down to five hundred? Five hund
 
 "Qin Yan's share will be set at the family meeting," Qin Tian said. "I have already decided. From now on, I, Qin Tian, will not take my monthly allotment. All of it will be compensation for these pills."
 
-As head of the Qin family, Qin Tian received a full fifteen Body Tempering Pills a month.
+As head of the Qin family, Qin Tian received a full fifteen Body Tempering Pills a month. Counted over the years ahead, that would more than cover five hundred pills. If anything, the head was the one losing out.
 
 "No! Absolutely not! We cannot give that waste…"
+
+Qin Tiebao's voice went shrill. He had meant to draw a great many pills from the storeroom for his own son. Twenty had already gone to Qin Yan, and now five hundred were gone at one stroke. How was he supposed to draw them now?
 
 "It's settled. All of you, leave!"
 
@@ -46,15 +54,15 @@ In the mornings he took his practice saber to the practice ground and worked thr
 
 Main-line youths came to the edge of the ground to watch the new first genius and went away pleased.
 
-"Half-Cut Yan," one of them said loudly on the third morning. "Still half."
+"Half-Cut Yan," one of them said loudly on the third morning. "Eight years, and his draw cut still stops halfway. Now his sweeps stop halfway too!"
 
 "A Yellow seventh rank martial soul, and he can't hold three sweeps!"
 
 "A steward's son is a steward's son."
 
-Qin Yan set his feet and pointed his practice saber at the loudest one without turning round. "Come and stand in front of it, then, and count the half for me. Up close."
+Qin Yan set his feet and pointed his practice saber at the loudest one without turning round. "If it only goes halfway, come and stand in front of it. Half a sweep is still enough to break your face."
 
-Nobody came. He began again.
+Nobody came. A Yellow seventh rank martial soul at the third level of Body Tempering, with a saber in his hand. Who would stand in front of that? He began again.
 
 Qin Shi came every morning after the forge, sat on the edge of the ground with his hands between his knees and said almost nothing. Qin Wan came with a brush behind her ear and kept count on a scrap of paper. She had kept the Tally for seven years, and she did not miss a number.
 
@@ -62,11 +70,11 @@ Qin Shi came every morning after the forge, sat on the edge of the ground with h
 
 "Which way did you bet?"
 
-"Against you," Qin Wan said. "Somebody has to make money out of this family."
+"Against you," Qin Wan said. "The odds on you are three to one against. If you hold three, I lose ten coppers. If you don't, I win thirty, and the Tally needs paper."
 
 She folded the scrap. "Qin Lu's men are telling the yards the meeting will give you the ordinary one. One a month, like everyone. They say the head's twenty were the last."
 
-Qin Shi spoke for the first time that morning. "Then hold three."
+Qin Shi spoke for the first time that morning. "Then hold three before the meeting, and the rumour dies."
 
 Qin Yan understood what the rumour was for. If the yards believed the head's twenty were the last, then at the meeting the Great Elder's line would argue from it: a Yellow seventh rank martial soul that could not hold three sweeps was worth one pill a month like anyone. The chain on the practice ground was not only a saber skill. It was his share.
 
@@ -86,7 +94,7 @@ The head knew something about his son that the family did not. And five hundred 
 
 Two things followed, and Qin Yan saw both. The young master was hiding something, and the thirty-eighth bout would be worth more than he had thought. And he could not walk into that meeting waiting to be given a share. He would have to be more than they could take from.
 
-He laughed out loud. "Good. Let them shout. Thirty-eight is going to be worth the wait."
+He laughed out loud. "Good. Let the Great Elder shout. Whatever the young master is hiding, the head thinks it is worth five hundred pills. In the thirty-eighth bout I'll find out what it is."
 
 ## The Great Elder's Door
 
@@ -154,7 +162,7 @@ Dull, drum-like bursts sounded deep inside him, one after another.
 
 The fourth level of Body Tempering.
 
-It settled at once, firm and whole. His father had stopped short of this wall for seventeen years. His son had gone through it five days after his awakening.
+It settled at once, firm and whole. That was his bone root: whatever wall his body went through, it held what it had taken. And for five nights his Yellow seventh rank martial soul had drawn spiritual energy for him faster than any Yellow fifth rank martial soul could, so the twelve pills had only to finish what the nights had filled. His father had stopped short of this wall for seventeen years. His son had gone through it five days after his awakening.
 
 The fourth level, five days after his awakening! If the Great Elder heard of it, what face would he make?
 
@@ -168,7 +176,7 @@ When the sun came over the wall, his mother came out for the pot. She stopped at
 
 He looked. The shadows that five nights of cultivation had put under his eyes were gone. His skin was clean, his face leaner and sharper than he remembered it, and the eyes in the water were clear and steady. It was still his own face, his mother's face, the one the whole street knew. It only looked older than sixteen.
 
-Lin Su looked at him a while longer. Her son, it seemed, was a root she had not seen before. Her son had gone through the wall that killed his grandfather, in one night, and come out of it remade. She was proud, and she was frightened, and she showed neither. "Eat twice as much tonight," she said, and took the pot in.
+Lin Su looked at him a while longer. She had seen her husband's face at the third level, and it had never changed like this. Her son had gone through something in one night that his father had not gone through in seventeen years. She was proud, and she was frightened, and she showed neither. "Eat twice as much tonight," she said, and took the pot in.
 
 ## Six Days
 
@@ -190,17 +198,19 @@ On the seventh morning, on the practice ground, the chain held.
 
 Qin Yan, tall and broad in the shoulder, his black hair tied up high with a plain cloth tie, swept his practice saber wide from left to right, and the sweep rolled into a second, and the second into a third, and the third into a fourth, and his feet never stopped to set themselves. The main-line youths at the edge had stopped laughing somewhere around the third.
 
-"It rolled," he said to no one.
+"Four!" Qin Yan laughed out loud. "Four sweeps, and my feet never stopped!"
 
 Prairie Fire Saber had reached entry.
 
+The three mornings of broken chains had not been wasted. Each time the chain broke, he had seen where his feet had stopped, and the next time he had moved them sooner. With his talent for the saber and his understanding, he had brought a middle-grade saber skill to entry in seven mornings, where most disciples of the family needed a month.
+
 Four sweeps! The main line had bet on three before the meeting, and he had done four with days to spare.
 
-"Half-Cut Yan, you said," Qin Yan called to the edge of the ground. "Still half, you said. Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one. And whoever bet against me, pay my cousin double. She bet wrong too, but she's family."
+"Half-Cut Yan, you said," Qin Yan called to the edge of the ground. "You said a Yellow seventh rank who couldn't hold three was worth one pill a month. Count it now. Four. Tell Qin Lu's men to carry that number to the yards with the other one."
 
 The youths who had laughed loudest looked away. The rumour had been that a Yellow seventh rank martial soul could not hold three. Now the whole ground had counted four.
 
-Qin Wan wrote something on her scrap and put it away without showing him. Qin Shi stood up and clapped once, slowly, and the sound went across the whole ground.
+Qin Wan wrote "seventh morning, four, held" on her scrap. She had lost her ten coppers, and she laughed as she said so. Qin Shi stood up and clapped once, slowly, and the sound went across the whole ground.
 
 He did not stay to enjoy it. He went home for Old Notch, then down to the south market, to a small herb shop with racks of drying roots across its front. His mother's father, Lin Bai, looked up from his scales.
 
@@ -264,11 +274,11 @@ Past the second ridge, the Longhu Mountains were not the mountains Qin Yan knew.
 
 On the near slopes he could tell every herb by its smell. Here the air smelled of wet stone and stale blood, and twice on the first day he found tracks wider than his two hands spread side by side. He slept that night in a cleft of rock with Old Notch across his knees, and he drew spiritual energy until dawn instead of sleeping.
 
-On the second day he found what he had come for.
+On the second day he found what he had come for: fresh demon-wolf tracks in the mud by a spring, and one set much larger than the rest.
 
 "Good," Qin Yan said, and grinned. "Dinner, and a hide for the Fang pill house."
 
-Three demon wolves came out of the trees at dusk, spread out the way wolves did, one ahead and two wide. Two were third-tier. The one in front was larger, with a ridge of stiff fur along its back, and when it lowered its head he felt its pressure: fourth tier.
+Three demon wolves came out of the trees at dusk and spread out, one ahead and two wide, as demon wolves always hunted. Two were third-tier. The one in front was larger, with a ridge of stiff fur along its back, and when it lowered its head he felt its pressure: fourth tier.
 
 He had fought one demon wolf in his life. It had come at him alone, at fifteen, and he had had his arm up before he saw it jump. Three was different. Three thought together.
 
@@ -284,7 +294,7 @@ Pain went up his arm to the shoulder. He did not drop the saber.
 
 The wolf's breath was hot on his face, and its teeth ground on the bone. For one moment he knew plainly that he could die here, past the second ridge, where nobody would ever find him.
 
-Then everything in him went quiet and cold. The pain was still there, but far away. He felt the wolf shift its weight to tear, and he knew which way it would pull before it pulled.
+Then everything in him went quiet and cold. This was his combat instinct, and it was never sharper than at the edge of death. The pain was still there, but far away. He felt the wolf shift its weight to tear, and he knew which way it would pull before it pulled.
 
 He released his martial soul. Seven yellow lights rose behind him at once, faster than they ever had, and his own figure stood up inside them with the Scarlet Flame Saber in its hand. He went with the wolf's pull instead of against it, tore his arm free and swept.
 
@@ -300,17 +310,19 @@ He sat down where he was. His breath came in rags. Six sweeps with the soul out 
 
 On the practice ground the chain had held at four. With a wolf on his arm it had held at six, and it had not broken; his strength had run out first. Prairie Fire Saber had reached small success.
 
-"One fourth-tier hide," he told Old Notch. "Whole. Forty."
+Qin Yan patted the wolf. "One fourth-tier hide, and whole. Grandfather says the Fang pill house pays forty for one like this."
 
 He counted it through: forty at the Fang pill house, two pills toward his father's twelve. Prairie Fire Saber one stage higher. A torn arm that would cost him days. It had been worth it, and next time he would not let the beast reach his arm.
 
-He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed. His grandfather had taught him this on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast.
+He bound the arm with strips of his sleeve and skinned the wolves by the last light, slowly, one-handed. His grandfather had taught him this on the near slopes, so that no hide was cut where a buyer would see it. Twice he had to stop and put his head down until the dark went out of his eyes. By morning the bleeding had stopped. By the next evening the torn edges had begun to close. He had always healed fast, and nobody, himself included, knew why. It was a gift hidden in his body, which no one in the world knew of, and it closed every wound faster than any ordinary youth's.
 
 On the third day he could not lift the left arm, so he practised with the right. Wood-Cleaving Saber came out of his hand heavier than it ever had. On the tenth cut it did not stop where the manual ended. The downward cut ran on, his wrist turned over, and the saber came back up from a reversed grip along the rising line of his draw cut, the cut he had worked at for eight years and never landed.
 
+His talent for the saber and his understanding had been turning that cut over for eight years. Now his right hand worked alone, with nothing else to think about, and the answer came out of it. Wood-Cleaving Saber had reached perfection, and it ran on into the rising line of his draw.
+
 He stood still with the saber in his hand. Then he did it again, and again, until the light went.
 
-That night he released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them. Spiritual energy came to him faster than it had the night before. It had been that way since the wolf.
+That night he released his martial soul to draw. Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure stood clearer inside them. Spiritual energy came to him faster than it had the night before. It had been that way since the wolf. He did not know why. The same hidden gift had lived through the wolf with him and made his body draw faster, and his Yellow seventh rank martial soul, already far stronger at drawing than any Yellow fifth rank martial soul, now poured that energy in faster still.
 
 ## The Brothers
 
@@ -426,16 +438,16 @@ Qin Hong turned his head. "You saw my sons?"
 
 Qin Hong's face went dark. "You…"
 
-"He put an arrow at my chest, steward," Qin Yan said. "In the mountains that is a killing matter. I gave him back a nose. Ask him which of us was cheaper."
+"He put an arrow at my chest, steward," Qin Yan said. "In the mountains that is a killing matter. By mountain rules I could have taken his life. I took his nose and let him go on."
 
 Qin Hong looked at the bound arm, and the dried blood on the sleeve, and the pelts. His sons had gone into the mountains the morning after a steward's son with a Yellow seventh rank martial soul. He had told them not to. He was still looking when Qin Yan went in through the gate.
 
-Lin Bai took the large hide to the Fang pill house himself and came back with two Body Tempering Pills in a twist of paper and twelve silver for the others. He looked at the arm and said nothing at all, which from Lin Bai was a great deal.
+Lin Bai took the large hide to the Fang pill house himself and came back with two Body Tempering Pills in a twist of paper and twelve silver for the others. He looked at the arm and said nothing at all. Lin Bai scolded about everything; when he said nothing, it was because he had been truly afraid for his grandson.
 
 At home, Qin Yan went into the ledger room while his father was out and found the loose floorboard. He put the two pills into the empty herb jar and set it back under the floor.
 
 He counted it through. Two pills back in the jar, ten still owed to his father. The fourth level. Prairie Fire Saber one stage higher. A cut that eight years had never landed, landing at last. And the young master and the two brothers were still out in the Longhu Mountains, and none of them had come back.
 
-"Ten to go," he told the jar, and grinned. "One wolf hide paid for two. Next time I'll hunt a fifth-tier beast, and its hide will pay for more."
+"Two back, ten to go." Qin Yan grinned at the jar. "One wolf hide paid for two. Next time I'll hunt a fifth-tier beast, and its hide will pay for more."
 
-His mother found the arm at supper. Then the shouting started, and he let her shout, because he had earned it.
+His mother found the arm at supper. She scolded him until the food went cold, and he sat and let her, because he knew she had been frightened, and a torn arm was his own doing.
