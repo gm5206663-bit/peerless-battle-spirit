@@ -106,6 +106,22 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - True Self · canon: none; the scene is born of the eighth rank (D39) · now: "Qin Yan released his martial soul."
 - Wait · canon: Bai Heng's "of course" serves the Fang only · now: "He had forgotten that the Qin had a Xuanling disciple of their own now"
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.24–27).
+
+- Release Your Martial Soul · premise: "Another had killed Fang Dahai, smiled at him after, and broken a conceding Fang disciple's arm on top of it." · logic: "But the second test did not weigh strength. It weighed the martial soul." · interplay: "'Tell them there are two of us,' you said." · ripple: "And every man there had seen whose martial soul was the highest grade in the row."
+- The White Tiger · premise: "The branch-line youths looked at the tiger, then at the end of the row, and kept quiet." · logic: "An elder stronger than Bai Heng had judged his martial soul with her own mouth!" · interplay: "If you're curious about martial souls, you can't skip mine." · ripple: "With a Yellow eighth rank martial soul at the end of the row, how could he bring up the rib now?"
+- The Hammer · premise: "Only my father and our elders knew I had awakened a Yellow sixth rank martial soul." · logic: "If he could not answer it, the eighth light would not make him a genius. It would make him a liar, or a demon, and the Fang would not need poison." · interplay: "So which is the lie? The seven, or the eight?" · ripple: "Until the sect has looked into it, the Qin boy is no disciple of ours."
+- On His Knees · premise: "She had stopped Bai Heng's palm once, for one young man, and that was all." · logic: "If he struck down the Qin boy before his soul was weighed, the whole arena would say the Fang were afraid of the answer." · interplay: "Changkong slapped the hand away." · ripple: "Then from today you're not Qin, and I don't owe you anything."
+- Live and Die Together · premise: "It was Qin Li, with his right arm bound to his chest where Qin Yan and Qin Shou had set it that morning." · logic: "What was betrayal, beside a man's life?" · interplay: "Then I'll fall over Qin," · ripple: "Unless the Xuanling Sect calls a soul a demon art before it's even looked at it?"
+- True Self · premise: "A martial soul made by a demon art is a cloud," · logic: "If he stayed on his knees, the whole arena would remember a soul that broke under an elder, and Bai Heng's word would stand." · interplay: "Your son chose before you, and he slapped my hand to do it." · ripple: "When we're both in the sect, I'll kill you."
+- Wait · premise: "He had forgotten that the Qin had a Xuanling disciple of their own now, standing right beside Qin Nan." · logic: "Would she still shield a fool like that?" · interplay: "On the whole Qin side, only Qin Yan had asked to see his soul instead of pitying him for it." · ripple: "Whatever stood up behind Qin Nan now, Qin Yan would face it in the thirty-eighth bout."
+- echo kept · "a disciple of the xuanling sect" · why: canon's own name for what every party in the scene is fighting over (novel ch.26–27); Qin Nan's question and Bai Heng's answer both turn on it, as canon has them
+- echo kept · "how long i've waited for this" · why: canon dialogue, novel ch.27: Qin Nan says it three times, to his father, to the traitors and to the elders, as canon has it
+- echo kept · "long i've waited for this day" · why: the same canon line
+- echo kept · "do you know how long i've" · why: the same canon line
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -123,18 +139,16 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9).
 
-- playful · "Elder Bai," he said hoarsely. "Is it scattering yet? I can't see behind me."
+- playful · "Elder Bai," he said hoarsely. "It hasn't scattered."
 - playful · "You forgot one,"
-- playful · "Five is a lot of lights to count. After five a man needs both hands. Take your time."
-- playful · "Is it scattering yet? I can't see behind me."
-- playful · "I know it's hard," Qin Yan went on, kindly. "Five is a lot of lights to count.
+- playful · "But the arena counted eight behind me this morning. If you're curious about martial souls, you can't skip mine."
 - bold · "Count to five and see. Go through me, in front of Elder Xiao, after what you did to Qin Li this morning."
 - bold · "Unless the Xuanling Sect calls a soul a demon art before it's even looked at it?"
 - loyal · "He's Qin,"
 - loyal · "Then I'll fall over Qin,"
 - loyal · "Young master," Qin Yan said to Qin Nan, "take your time. I'd like to see it too."
 - ruthless · push=Qin Tiebao led his line over to the Fang in front of the arena and his son slapped away Qin Yan's hand to kneel to Fang Rulong; now he tries to walk back · "If you put one foot back on the Qin side today, I'll take it off at the ankle."
-- ruthless · push=Qin Lu crossed to the Fang and mocks the young master from the Fang side · "You've been in the Fang a short while, and you've already learned to bark."
+- ruthless · push=Qin Lu crossed to the Fang and mocks the young master from the Fang side · "You've been in the Fang a short while, and you've already learned to bark for them."
 - adaptive · "He did not release his martial soul."
 - adaptive · "He thought about it for a heartbeat."
 
@@ -168,6 +182,13 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
 
 - "You bowed to my father once. Don't forget to bow to your new master. Lower than that. The Fang like it low." · why: message 77 (M-55, rule 77): a quip ending in my own manner, not the novel's; rewritten as a plain line that states his thought or reason in the novel's idiom, the same beat and the same voice kept
+- "Count all you like, young master Fang. Want me to count slower for you? One. Two. Whatever grade you've hidden, the arena saw eight lights behind me this morning. You can't count them away." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "I know it's hard," · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "Five is a lot of lights to count. After five a man needs both hands. Take your time." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "I don't like him either. He owes me a rib. But he's Qin, and if anybody breaks his bones today, it's me. Get in line, young master Fang. I was here first." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "Is it scattering yet? I can't see behind me." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "Come and try then. Start counting. I'll wait." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
+- "You've been in the Fang a short while, and you've already learned to bark. Your new master must be pleased." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
 
 ## Footer
 ### State

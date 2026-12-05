@@ -20,7 +20,7 @@ Fang Rulong walked to the front of the row. He did not look at Qin Nan first. He
 
 "Qin Yan. 'Tell them there are two of us,' you said." He turned the smile on Qin Nan. "The first test is over. This second test doesn't look at strength. It looks at the grade of your martial soul. When it's over, we'll count again and see how many of you there are."
 
-"Count all you like, young master Fang. Want me to count slower for you? One. Two. Whatever grade you've hidden, the arena saw eight lights behind me this morning. You can't count them away."
+"Count all you like, young master Fang. Whatever grade you've hidden, the arena saw eight lights behind me this morning. You can't count them away."
 
 A few Qin youths laughed out loud before they could stop it.
 
@@ -76,7 +76,7 @@ He did not look at the third of them.
 
 Changkong's laugh stopped.
 
-"I know it's hard," Qin Yan went on, kindly. "Five is a lot of lights to count. After five a man needs both hands. Take your time."
+"Five is good," Qin Yan went on. "But the arena counted eight behind me this morning. If you're curious about martial souls, you can't skip mine."
 
 A few of the Qin youths choked. Changkong's neck went red, and the white tiger behind him bared its teeth, and he still did not look round.
 
@@ -86,7 +86,7 @@ A few of the Qin youths choked. Changkong's neck went red, and the white tiger b
 
 "After what?"
 
-Changkong kept his eyes on Fang Rulong.
+Changkong kept his eyes on Fang Rulong. He did not dare answer. With a Yellow eighth rank martial soul at the end of the row, how could he bring up the rib now?
 
 ## The Hammer
 
@@ -172,13 +172,13 @@ Qin Yan stepped between them.
 
 He did not release his martial soul. The plain cloth tie in his black hair had come loose in the first test, and strands hung in his eyes. Bai Heng had just called it a demon art, and he did not mean to wave it at a man who said so. He simply stood there in Fang Rulong's way, with his left hand shaking at his side and his right hand on Old Notch's hilt, and the killing intent came down on him instead.
 
-It was heavy, for a fourth level. Fang Rulong had a Yellow sixth rank martial soul behind his intent, and the intent had a man's hatred in it. Qin Yan breathed it in and out. The second breath came easier than the first.
+It was heavy, for a fourth level. Fang Rulong had a Yellow sixth rank martial soul behind his intent, and the intent had a man's hatred in it. Qin Yan breathed it in and out. The second breath came easier than the first. Today his body had already stood under this elder's weight once, and the hidden gift in it had learned from it.
 
 "He's Qin," Qin Yan said.
 
 Fang Rulong stopped.
 
-"I don't like him either. He owes me a rib. But he's Qin, and if anybody breaks his bones today, it's me. Get in line, young master Fang. I was here first."
+"I don't like him either. He owes me a rib. But he's Qin, and if anybody breaks his bones today, it's me."
 
 "Get out of my way."
 
@@ -336,7 +336,7 @@ And the figure behind him knelt as he knelt, and its light fell round him.
 
 The weight stayed. But it came to him through the figure's light, and the light took some of it first. His spine did not break. His head did not go down onto the stone.
 
-One breath. Two. On the third breath it took a little less of him than on the second. On the fifth breath, less again.
+One breath. Two. On the third breath it took a little less of him than on the second. On the fifth breath, less again. His body had met Qin Hong's momentum, Fang Rulong's intent and this same elder's weight once already today, and each time the hidden gift in it had learned. Now it was learning again.
 
 The figure's edges did not blur. They stayed as sharp as his own shoulders, sharp to the last tied strand of its hair.
 
@@ -348,7 +348,7 @@ He was on his feet. Bent, shaking, blood running out of his nose, but on his fee
 
 He knew why he had to stand. If he stayed on his knees, the whole arena would remember a soul that broke under an elder, and Bai Heng's word would stand.
 
-"Elder Bai," he said hoarsely. "Is it scattering yet? I can't see behind me."
+"Elder Bai," he said hoarsely. "It hasn't scattered."
 
 "Enough, Bai Heng."
 
@@ -388,7 +388,7 @@ The first Qin disciple to enter one of the great sects in the family's history! 
 
 Qin Yan looked round slowly at the men who had crossed to the Fang.
 
-Their faces were something to see. A short while ago they had gone over because the Qin had no disciple in the Xuanling Sect. Now the Qin had one. Qin Tiebao's face had gone the colour of ash. Qin Lu's hands were in his sleeves, and the sleeves were shaking. Changkong was still on his knees in front of Fang Rulong, and he had turned his head, and he was looking at the figure behind Qin Yan and could not look away.
+What faces they had! A short while ago they had gone over because the Qin had no disciple in the Xuanling Sect. Now the Qin had one. Qin Tiebao's face had gone the colour of ash. Qin Lu's hands were in his sleeves, and the sleeves were shaking. Changkong was still on his knees in front of Fang Rulong, and he had turned his head, and he was looking at the figure behind Qin Yan and could not look away.
 
 "Yan'er," Qin Tiebao said. He came one step back toward the Qin side, smiling. "Yan'er, you mustn't misunderstand. The elder had spoken. I only—"
 
@@ -406,7 +406,7 @@ On the Fang side, Fang Rulong's eyes were bloodshot. He let the hammer go out be
 
 "Qin Yan," he said. "When we're both in the sect, I'll kill you."
 
-"In the sect you'll have no Fang seats behind you," Qin Yan said. "Come and try then. Start counting. I'll wait."
+"In the sect you'll have no Fang seats behind you," Qin Yan said. "Come and try then."
 
 He let his martial soul go. The eight yellow lights went out behind him, and the figure with them. His legs shook once, and held.
 
@@ -480,7 +480,7 @@ From the Fang side, the men who had left the Qin found their voices.
 
 "…"
 
-"Steward Lu," Qin Yan said, without turning his head. "You've been in the Fang a short while, and you've already learned to bark. Your new master must be pleased."
+"Steward Lu," Qin Yan said, without turning his head. "You've been in the Fang a short while, and you've already learned to bark for them."
 
 The laughter on the Fang side faltered. Qin Lu's mouth shut.
 
@@ -504,7 +504,7 @@ Qin Yan's hand closed on Old Notch's hilt without his meaning it to. Somewhere i
 
 It was the same blade. Whatever stood up behind Qin Nan now, Qin Yan would face it in the thirty-eighth bout.
 
-Thirty-eight, he thought, and grinned.
+At the thought his blood ran hot.
 
 The last word had barely left Qin Nan's mouth when a momentum surged up behind him. Yellow light blazed out, and a towering, ancient figure in the shape of a man rose from the ground behind him and hung there, looking down on the earth.
 
