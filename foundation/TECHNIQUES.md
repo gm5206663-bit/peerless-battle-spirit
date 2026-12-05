@@ -6,7 +6,7 @@
 
 <!-- SYNC: Chapter 13 -->
 
-**Chapter 13 (days 29–33, message 85).** Prairie Fire Saber reaches high grade on the morning of day 33 (O092): floor one's ultimate skills showed him the fault (the force falling to nothing when the saber reversed); now the return sweep climbs. The Pure Yang Golden Body chosen on day 30 from floor one's last case (C137, O082); Golden Skin lit on the night of day 30, four nights from complete on day 33 (O091). No fight on the page.
+**Chapter 13 (days 29–33, message 85).** Prairie Fire Saber reaches high grade on the morning of day 33 (O092): floor one's ultimate skills showed him the fault (the force falling to nothing when the saber reversed); now the return sweep climbs. The Pure Yang Golden Body chosen on day 30 from floor one's last case (C137, O082); Golden Skin lit on the night of day 30, four nights from complete on day 33 (O091). Old Shan's red token on day 30 (O093): floors one and two, any skill, no limit of time; floor two's saber skills read for how they carry force, none taken before the tournament. No fight on the page.
 
 **Chapter 12 (day 29, message 80).** No skill was used on the page: the sect's first rule and then the elder's ten-day rule forbid fighting. Every row stands as after Chapter 10. Qin Yan has one choice in the Technique Hall (C134), to be weighed against his three middle-grade skills.
 

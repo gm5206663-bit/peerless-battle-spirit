@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 13 -->
 
-**Chapter 13 (message 85).** D62 the hall and the second insult; D63 the stone's cyan; D64 the choice from floor one; D65 the hall days (rows below; O088–O092). D37 and D39 echoed (the crowd that laughed too early at Linshui; the pain met as Bai Heng's pressure was met).
+**Chapter 13 (message 85).** D62 the hall and the second insult; D63 the second purple and the red token (USER message 86); D64 the choice from floor one; D65 the hall days (rows below; O088–O093). D37 and D39 echoed (the crowd that laughed too early at Linshui; the pain met as Bai Heng's pressure was met).
 
 **Message 76 (recorded message 80).** D61 growth from every cause (row below; O072, O078).
 
@@ -103,7 +103,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The bet answered | Ch12 / D60 | current | open | Ch12 | Qin Yan turned down Xiao Qingxue's protection for her bet's sake; "Then win"; sixteen and forty-five; the ten-day rule binds both sides |
 | Growth from every cause | Ch10–12 / D61 | current | open | Ch10, Ch11, Ch12 | every rise of Qin Yan's is credited to the hidden gift, his natural gifts, his soul's grade and draw and his resources; pressure is one road among them; comprehension his own strong talent by day 28 (USER, message 76; O078) |
 | Two teeth | Ch13 / D62 | current | open | Ch13 | Lin Zixiao called Qin Yan the steward's son twice and is owed two teeth at the tournament; banned from the hall, he vows against both youths; Qin Yan refused his stake and took his fist's line on the shoulder |
-| Cyan | Ch13 / D63 | current | open | Ch13 | the floor and Old Shan saw green and cyan; the narration says the stone cannot read the hidden gift; Old Shan alone saw that his levels sit firm; the tournament must show the gap between the reading and the man |
+| A second purple | Ch13 / D63 | current | open | Ch13 | the floor, Qin Nan and Old Shan saw Qin Yan light blue by hand and purple with his soul, two purples in one day; Lin Zixiao, already gone, will hear it; Old Shan alone saw that his levels sit firm; the red token opens floors one and two to him with no limit of time, and floor two's saber skills wait past the tournament |
 | One choice | Ch13 / D64 | bend | open | Ch13 | the ungraded book from floor one's last case; the line laughed; Old Shan's forty years; Huang Long's silence; Lin Zixiao's misreading is owed when he hears of it |
 | The hall days | Ch13 / D65 | current | open | Ch13 | Golden Skin completes on the night of day 37; level nine waits past the tournament; nobody but he has seen Prairie Fire Saber at high grade; the arena will be the first |
 

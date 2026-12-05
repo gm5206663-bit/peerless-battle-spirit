@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 13 -->
 
-**After Chapter 13.** W-GOLDEN-BODY used (the choice, the laughter, Old Shan's forty years, Golden Skin lit; the Qin Nan pure-yang scene still owed, O087); W-TALLY-38 (thirty-seven bouts named), W-SEVEN-RAYS and W-EIGHTH alive. New lines open: two teeth owed to Lin Zixiao, whose vow names both youths (D62); the stone's cyan against the gift it cannot read (D63); the choice and Huang Long's silence (D64); level nine past the tournament (D65).
+**After Chapter 13.** W-GOLDEN-BODY used (the choice, the laughter, Old Shan's forty years, Golden Skin lit; the Qin Nan pure-yang scene still owed, O087); W-TALLY-38 (thirty-seven bouts named), W-SEVEN-RAYS and W-EIGHTH alive. New lines open: two teeth owed to Lin Zixiao, whose vow names both youths (D62); two purples in one day, the news Lin Zixiao and Mo Li will hear, and floor two's saber skills left for after the tournament (D63); the choice and Huang Long's silence (D64); level nine past the tournament (D65).
 
 **After Chapter 12.** W-TALLY-38 alive, with Lin Zixiao now named before it (D57, D59); W-SEVEN-RAYS and W-EIGHTH alive. New lines open: Lin Zixiao's "wait for me" and Qin Yan's promise of his teeth (D59); Huang Long as no enemy (D58); the bet answered (D60); one Technique Hall choice each.
 

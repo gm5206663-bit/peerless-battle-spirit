@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 13 -->
 
-**After Chapter 13.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul; green by hand and cyan with the soul on the Blue Sea Crescent Stone (O089); the Pure Yang Golden Body chosen, Golden Skin four nights from complete (O091); Prairie Fire Saber at high grade (O092); Lin Zixiao owed two teeth and banned from the hall; six days to the tournament.
+**After Chapter 13.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul; blue by hand and purple with the soul on the Blue Sea Crescent Stone (O089); Old Shan's red token, floors one and two (O093); the Pure Yang Golden Body chosen, Golden Skin four nights from complete (O091); Prairie Fire Saber at high grade (O092); Lin Zixiao owed two teeth and banned from the hall; six days to the tournament.
 
 **After Chapter 12.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul, both now known to the plaza with the twenty-nine days; Lin Zixiao (Mo Li's newcomer) named and promised his teeth at the tournament; Huang Long no enemy; one Technique Hall choice; the tournament at dawn in ten days.
 

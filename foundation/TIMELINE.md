@@ -4,7 +4,7 @@
 
 <!-- SYNC: Chapter 13 -->
 
-**Days 29–33 (Ch13):** day 29 from late morning: the plaza after the elder, the five days, Old Shan, floor one, Lin Zixiao, the stone at lamp-lighting, Lin Zixiao banned, Qin Yan's green and cyan, Qin Nan's pavilion and floor three that night; day 30: the choice from floor one's last case, "forty years", lodgings, Golden Skin lit that night; days 31–33: floor one by day, the method by night; the morning of day 33, Prairie Fire Saber at high grade; six days to the tournament (day 39).
+**Days 29–33 (Ch13):** day 29 from late morning: the plaza after the elder, the five days, Old Shan, floor one, Lin Zixiao, the stone at lamp-lighting, Lin Zixiao banned, Qin Yan's blue and purple (two purples in one day), Qin Nan's pavilion and floor three that night; day 30: the choice from floor one's last case, "forty years", Old Shan's red token for Qin Yan, lodgings, Golden Skin lit that night; days 31–33: floors one and two by day, the method by night; the morning of day 33, Prairie Fire Saber at high grade; six days to the tournament (day 39).
 
 **Day 29 (Ch12):** late morning on the white jade plaza: Lin Zixiao; Huang Long; Qin Nan's saber intent; Xiao Qingxue's killing intent; three incense sticks later the elder; the tournament set for dawn ten days on (day 39); the Technique Hall.
 

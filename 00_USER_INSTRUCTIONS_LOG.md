@@ -1202,3 +1202,13 @@ He quoted the close of my message-78 reply:
 > Next chapter
 
 **Read as:** write Chapter 13 (the Technique Hall, novel ch.41–48; donghua 113:19–116:30) in canon style, carrying the golden body (O082–O087) and Prairie Fire Saber's rise (O083); canon re-read first (rule 77); notes, checks, seal, push, Drive mirror.
+
+**Done (message 85):** Chapter 13 "One Choice" written (11 scenes), notes, SCENE_COVERAGE_013, MANHUA_COVERAGE_CH53-57, D62–D65; floor-one correction (M-56); sealed and pushed `f89a557`; Drive mirror half done (rate limit), 14 files owed.
+
+## Message 86 (2026-12-05)
+
+> Well yan also test  Blue Sea Crescent Stone and it's show purple(that' was really purple at this point of course,not future, you can understand
+
+**Read as:** in Chapter 13, Qin Yan's test on the Blue Sea Crescent Stone shows purple, not green and cyan. It is a true reading of his talent as it is now (day 29), not a sign of what he will become later. Sara carries the change through every ripple: the crowd, Old Shan's logic (the red token), the choice, Lin Zixiao, the notes, the ledger and every linked file; rule 73 kept (no earlier correction undone).
+
+**Done (message 86):** "A Second Purple" in Chapter 13 (blue by hand, purple with the soul; Old Shan's red token on day 30, O093); O089 now USER; every linked file carried; checked, sealed, pushed.

@@ -182,7 +182,7 @@ Lin Zixiao stared. Was this Qin Nan mad? Where did his confidence come from?
 
 "Good! I'll bet with you!" Lin Zixiao turned. "And the steward's son? Will you put down the same stake?"
 
-He meant to take both of them out of the hall at once. Qin Yan knew it, and he knew his own count too. His talent was for the saber, and for nothing else. The stone measured talent for every martial skill there was. Against a Yellow ninth rank who wanted this contest this badly, he would lose the hall on a stone, before he had made his one choice. That was a bad trade, and he did not make bad trades.
+He meant to take both of them out of the hall at once. Qin Yan knew it, and he knew his own count too. He had never touched a Blue Sea Crescent Stone, and he could not count what it would say. Lin Zixiao wanted this contest badly, and a man did not want a contest that badly unless he knew his own answer. To stake the hall on a reading he could not count, before he had made his one choice, was a bad trade. He did not make bad trades.
 
 "No, senior brother. My bet with you is at the tournament, with sabers. Today is the young master's." He grinned. "Besides, you can only be thrown out of the hall once."
 
@@ -296,43 +296,67 @@ Then the floor broke into noise.
 
 Qin Nan listened to it with a calm face. These were the same people who had laughed at his red light. When a man showed himself strong, they flattered him. When he showed himself weak, they mocked him. He had long since stopped minding them.
 
-## Cyan
+## A Second Purple
 
 Old Shan's eyes went to the level eight.
 
 "And you. The stone's out already. Do you want to try it? No stake."
 
-Qin Yan thought about it for the space of a breath. With no stake, the stone cost him nothing, and it would tell him something true about himself. Every disciple who had just laughed at red would see it too. He had nothing in it to hide.
+Qin Yan thought about it for the space of a breath. With no stake, the stone cost him nothing, and it would tell him something true about himself. He had nothing in it to hide.
 
 "Thank you, Old Shan."
 
 He laid his palm on the stone.
 
-The light rose through red and orange and yellow, and stopped at green. Green light!
+The light rose through red and orange and yellow. It did not stop at green. It went on to cyan, then to blue, and held there.
 
-"Green. Better than most of us."
+Blue light!
 
-"The level eight is only green? Lower than Lin Zixiao's born colour!"
+The floor had only just begun to quieten. Now it went still again.
+
+"Blue? With his hand alone?"
+
+"Lin Zixiao needed a Yellow ninth rank soul to reach blue!"
+
+"What is it with these two today?"
 
 Qin Yan released his martial soul.
 
 Eight yellow lights rose behind him, and inside them stood the figure in his own shape with the Scarlet Flame Saber in its hands. It laid its free hand on the stone beside his.
 
-The light deepened one step. Cyan.
+The blue deepened, and turned. Purple light rose out of the Blue Sea Crescent Stone, and for the second time that day the crystal floor turned purple.
 
-"Cyan with his soul!"
+Purple light!
 
-"The same as Lin Zixiao's own colour!"
+"Purple again?"
 
-"Lin Zixiao reached blue with his. Still, cyan…"
+"Two purples in one day!"
 
-Old Shan nodded. "Green born, and the soul lifts it one step. Good."
+"Who are these two?"
 
-The stone had read him truly. His natural talent for martial skills was for the saber only. The stone measured talent for every martial skill there was, the spear and the palm and the staff as much as the saber, so it read him at green. What lifted him that far was his comprehension, his own talent and a strong one. Then his soul was himself, and it laid its own hand beside his. That gave him a second reading of the same talent, and one step more. Cyan.
+Old Shan's hands had only just stopped shaking. Now they shook again. Before today he had not seen purple in more years than he could count. Now he had seen it twice in one day, and the second time from a level eight whom nobody on this floor had looked at twice.
 
-What the stone could not read was the gift hidden in his body, which no one knew of. That gift did its work over days and nights, keeping everything and making every skill he mastered his own. A stone touched for one breath had no way to see it. It could not see how Prairie Fire Saber had gone to perfection in seven mornings. Cyan was true. It was also not the whole of him.
+"Take your hand back," Old Shan said, and his voice was not quite steady. "Purple. With your soul, purple."
 
-Old Shan looked at him a moment longer. Cyan with a soul was a fine talent among the Xuanling Sect's top geniuses, and nothing past it. But a level eight in a month, with every level settled firm… The stone did not measure that.
+Qin Yan took his hand away. The purple went out of the stone, and his soul sank back into him.
+
+The stone had read him truly, and it had read him as he was that day. His gift for the saber was good with the saber and ordinary with every other weapon. On its own it would have lit green. What carried the light past green was his comprehension. Comprehension was his own talent and a strong one, and it had already been raised three times: at his awakening, at the wall of the organs and at the wall of the blood. Those raisings were the work of the gift hidden in his body, which no one knew of. That gift kept everything and made every skill he mastered his own, so the talent the stone touched was talent the gift had built. That was why his hand alone lit blue. Then his soul was himself. It laid its own hand on the stone and gave it the same talent a second time, from a soul of the Yellow eighth rank. Blue turned to purple.
+
+It was not the young master's purple. Qin Nan had lit purple from red with his hand alone, and had not even released his soul. But it was purple, and it was true now, not some day.
+
+The disciple beside him was staring.
+
+"You… you said it was still climbing."
+
+"I said it about the young master," Qin Yan said. "Nobody ever put a stone in front of me before."
+
+Qin Nan's eyes were bright. "Yan. You hid that well."
+
+"I didn't hide it, young master. Nobody asked."
+
+The faces round them had changed. These were the same disciples who had laughed at red, and called the level eight a nobody beside Lin Zixiao. Now they looked at him the way they looked at Qin Nan, with awe. Qin Yan noted it, and did not trust it. They had turned once already today. They could turn back as fast.
+
+Old Shan looked at him a moment longer. A purple lifted by a soul was still purple. And a level eight in a month, with every level settled firm… the stone did not measure that. But the other boy had lit purple from red with his bare hand, and had not even released his soul. Old Shan wanted to see that one first. This one could wait for the door.
 
 Then he turned back to Qin Nan, and his face was all smiles.
 
@@ -440,11 +464,11 @@ Someone in the line read the title over his shoulder.
 
 "A body method? Not even graded?"
 
-"He spent his one choice on that? Ten days before the tournament?"
+"A purple talent, and he spent his one choice on that? Ten days before the tournament?"
 
 "There isn't a single move in it! What will he fight with?"
 
-The laughter went down the line. They were geniuses, and they wanted strength they could use in ten days. A book with no grade was worth nothing to them. Qin Yan let them laugh. Each of them had judged the book by its cover. He had judged it by what it asked and what it gave.
+The laughter went down the line. They were geniuses, and they wanted strength they could use in ten days. A book with no grade was worth nothing to them, and a purple talent who chose it was wasting the purple. Qin Yan let them laugh. Each of them had judged the book by its cover. He had judged it by what it asked and what it gave.
 
 "Have you read the first page?" Old Shan asked.
 
@@ -459,6 +483,16 @@ Old Shan laughed aloud, so suddenly that the line went quiet.
 Old Shan wrote it down. He did not tell the boy what he was thinking. In three hundred years, everyone who had taken that book down had failed one of its three conditions, or two. This one might be the first to meet all three. The narrowed eyes said none of it. But it was true. Qin Yan met all three, the first in three hundred years to do it.
 
 Further down the line stood Huang Long, bare to the waist, waiting to make the first of his two choices. He looked at the title of the book, and then at Qin Yan's shoulders, and he did not laugh. A man who fought with a bare chest and a blood-red sword knew what a body was worth.
+
+When the line had gone through, Old Shan took a red token out of his sleeve.
+
+"Take this. The first and second floors are open to you whenever you like. Choose any martial skill on them, and take as long as you want."
+
+Qin Yan did not reach for it at once. "Old Shan, I've already made my choice. Does this change it?"
+
+"Your choice stands. You chose that book when you thought it was the only one you'd get." Old Shan pushed the token into his hand. "I like a high martial talent. I like it better when they don't need ten days' worth of moves to feel brave."
+
+Qin Yan bowed lower than he had the day before. The young master would have refused it once and asked why. Qin Yan had heard why already, and it was a good reason. A second floor, and no limit of time. He put the token away inside his robe.
 
 An outer disciple took Qin Yan to his lodgings that noon.
 
@@ -480,7 +514,9 @@ The gift hidden in his body kept every thread of it. Not one thread of the golde
 
 ## Prairie Fire
 
-From the thirty-first day to the thirty-third, Qin Yan read on the first floor by day, and ran the method in his room by night. At every dawn he stood in the yard of his lodgings with Old Notch in his hands.
+From the thirty-first day to the thirty-third, Qin Yan read on the first and second floors by day, and ran the method in his room by night.
+
+The second floor had saber skills. They were stronger than anything the Qin family owned. He read every one, and took none of them yet. In six days a new saber skill would get no further than its first stage, and that was not what he needed on the arena. His nights already belonged to Golden Skin. The token had no limit of time, so the saber skills would still be there after the tournament. For now he read them for how they carried force. At every dawn he stood in the yard of his lodgings with Old Notch in his hands.
 
 He swung Prairie Fire Saber. The first sweep, the second, the third, each one heavier. The saber reversed, and the force went back to nothing.
 

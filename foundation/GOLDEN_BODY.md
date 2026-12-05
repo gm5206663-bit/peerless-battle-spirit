@@ -64,7 +64,7 @@
 | **What triggers it** | He runs it at will, sitting; the soul's flame turns inward and smelts the yang. The parts the realm has already tempered go fast. The ones it has not reached go with the realm (§4). |
 | **How it grows, and at what rate** | By parts, never mastery words: a part is refined or not. A part below his level takes days, because the hidden gift tempered it completely the first time. Golden Marrow goes with levels nine and ten. The Full Body comes at the perfected peak of the realm. Laws, never a schedule (§4). |
 | **How it joins his other gifts** | The soul is himself, so each part the body takes, the figure takes: heavier, more solid (USER, §5). Fire affinity and the Scarlet Flame Saber's flame are the furnace. Physique and bone root hold each part. Comprehension reads the incomplete volume and writes the missing Full Body. The hidden gift keeps every part and, at completion, makes the method his constitution (§6). |
-| **How the world reads it** | A new disciple spending his one choice on an ungraded, broken book with no moves in it: a waste, and they laugh (O087). Old Shan warns him and records it. Lin Zixiao reads it as proof that his levels are hollow and he is patching them. He is wrong, and the narration says why (rule 76). Huang Long, a body man himself, does not laugh. Qin Nan, told the pure-yang condition, teases him for it (O087; §7). |
+| **How the world reads it** | A new disciple who has just lit purple on the Blue Sea Crescent Stone (O089) spending his one choice on an ungraded, broken book with no moves in it: a waste, and they laugh (O087). Old Shan warns him and records it. Lin Zixiao reads it as proof that his levels are hollow and he is patching them. He is wrong, and the narration says why (rule 76). Huang Long, a body man himself, does not laugh. Qin Nan, told the pure-yang condition, teases him for it (O087; §7). |
 
 ---
 
@@ -136,7 +136,7 @@ The True Self Martial Spirit is himself (MARTIAL_SOUL R1, A8: what he becomes, i
 | Who | What they think | Why | The truth the narration states |
 |---|---|---|---|
 | Old Shan | "Nobody has taken that down in forty years." He warns him of the conditions and records it | he keeps the hall and knows the book's dead | he is the first to meet all three conditions in three hundred years |
-| New disciples | they laugh: a fool who spent his one choice on an ungraded book with no end and no moves in it, ten days before the tournament (O087) | they want fighting power now, and a book with no grade is worth nothing to them | the method is his fighting power: weight, a skin that turns cuts, and the body under every sweep |
+| New disciples | they laugh: a purple talent who wasted the purple and spent his one choice on an ungraded book with no end and no moves in it, ten days before the tournament (O087) | they want fighting power now, and a book with no grade is worth nothing to them | the method is his fighting power: weight, a skin that turns cuts, and the body under every sweep |
 | Lin Zixiao | proof his levels are hollow and he is patching them | it fits what he said on the plaza | his levels settled at once; the method needs a flawless foundation or it fails |
 | Huang Long | he does not laugh | a fighter with a bare chest and a blood-red sword knows what a body is worth | — |
 | Qin Nan | first: "A body method? Good. Then thirty-eight will hurt more." Then Qin Yan tells him the pure-yang condition, and Qin Nan teases him for it (O087) | they know each other; he reads it as a rival, and he has heard Qin Yan count "beauty" as his own second trouble (Ch12) | — |
@@ -161,7 +161,7 @@ The True Self Martial Spirit is himself (MARTIAL_SOUL R1, A8: what he becomes, i
 | The causes (rule 76: every cause, never one) | his comprehension, his own strong talent (O078), reading floor one's ultimate skills for their methods (in canon, reading them raised Qin Nan's insight, C135); his soul's flame carried into every sweep (fire affinity, O030); the hidden gift making the skill his own (O038); and Mountain-Bearing Step under it |
 | What changes | the force no longer resets when the saber reverses: a sweep can climb on the way back. The flame rides the edge. High grade |
 | Mastery | once his own, it keeps no mastery stages (rule 74); it does not climb from entry again |
-| When (WORKING) | in the Technique Hall, days 30–33, before Golden Skin completes. His one choice is spent on the body method, so the saber rises by his own hand |
+| When (WORKING) | in the Technique Hall, days 30–33, before Golden Skin completes. His one choice is spent on the body method, so the saber rises by his own hand. Old Shan's red token follows the choice (O093): floor two is open, and its saber skills wait past the tournament |
 
 ## 10 · Page rules
 

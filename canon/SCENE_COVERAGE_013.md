@@ -2,7 +2,7 @@
 
 **Owns: the beat-by-beat inventory of the canon behind Chapter 13, with the type and reading status of each beat and the adaptation sources used.** Novel ch.41–45 read in full (fun8.us 30600041–30600045, messages 82 and 85; C135, C137); manhua ch.53–55 and ch.57 viewed page by page (message 85; `canon/MANHUA_COVERAGE_CH53-57.md`); donghua zbnNw5pRAn8 113:19–125:00 watched densely (messages 75 and 85; C133, C137).
 
-Chapter 13 was written on rule 75 (integration) and rule 77 (the canon hand): Qin Yan walks into the Technique Hall beside Qin Nan, reads Old Shan by counting, takes Lin Zixiao's second insult and answers it for the tournament, declines the stake for reasons he states, reads green and cyan on the stone, and spends his one choice on the ungraded book at the end of floor one (O088–O092). Qin Nan's purple light, the shattered stone and the Purple Dragon Red Fang Token stay his alone.
+Chapter 13 was written on rule 75 (integration) and rule 77 (the canon hand): Qin Yan walks into the Technique Hall beside Qin Nan, reads Old Shan by counting, takes Lin Zixiao's second insult and answers it for the tournament, declines the stake for reasons he states, lights blue and then purple on the stone, and spends his one choice on the ungraded book at the end of floor one (O088–O093). Qin Nan's purple light, the shattered stone and the Purple Dragon Red Fang Token stay his alone.
 
 ## Source inventory
 
@@ -28,7 +28,8 @@ Chapter 13 was written on rule 75 (integration) and rule 77 (the canon hand): Qi
 | "Beyond heaven"; red; the laughter; "is that so?"; purple | altered | novel Ch.43–44 | read | C137; manhua ch.55 p4–20; O088: Qin Yan does not laugh, and remembers Linshui (D37) |
 | Lin Zixiao banned; his vow | altered | novel Ch.44 | read | C137; manhua ch.55 p21–25; O088: the vow names both youths |
 | The crowd's turn; Qin Nan's view of them | retained | novel Ch.44 | read | C137 |
-| (new) Qin Yan on the stone: green, cyan with the soul | altered | — | — | O089 |
+| (new) Qin Yan on the stone: blue by hand, purple with the soul | altered | — | — | O089 (USER message 86) |
+| (new) Old Shan's red token for Qin Yan at the door; floor two read, nothing taken | altered | novel Ch.44 | read | O093: the canon reason (high talent) applied to a second purple |
 | The pavilion; the red token; the eighth level; the stone shattered; the Purple Dragon Red Fang Token; "I have found" | retained | novel Ch.44–45 | read | C137; donghua 120:46–123:20 |
 | The floor-three keeper; "you may, you may" | retained | novel Ch.45 | read | C137; manhua ch.57 p2–9; donghua 123:42 |
 | (new) the ungraded book at the end of floor one; the choice; "forty years" | altered | — | — | O082, O087, O090; `foundation/GOLDEN_BODY.md` |

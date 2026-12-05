@@ -7,9 +7,9 @@ STATUS: draft
 CANON BASE: novel ch.41–45 (read in full on fun8.us 30600041–30600045, messages 82 and 85; C135, C137); manhua ch.53–55 and ch.57 viewed page by page (C137; `canon/MANHUA_COVERAGE_CH53-57.md`); donghua zbnNw5pRAn8 113:19–125:00 watched densely in messages 75 and 85 (C133, C137)
 EVIDENCE: I
 WITNESS: W-01
-STAGING: O010, O029, O043, O048, O057, O068, O038, O071, O078, O082, O083, O084, O087, O088, O089, O090, O091, O092, D61, D62, D63, D64, D65 (WORKING; BUTTERFLY_REGISTRY); every panel Qin Yan's but U7, Qin Nan's canon panel with Old Shan (STORY_LAWS L1)
+STAGING: O008, O010, O029, O043, O048, O057, O068, O038, O071, O078, O082, O083, O084, O087, O088, O089, O090, O091, O092, O093, D61, D62, D63, D64, D65 (WORKING; BUTTERFLY_REGISTRY); every panel Qin Yan's but U7, Qin Nan's canon panel with Old Shan (STORY_LAWS L1)
 OC PRESENT: yes (Qin Yan)
-QIN YAN DRIVES: want="What he lacked was a body method, and the window for one was closing." · against="He spent his one choice on that? Ten days before the tournament?" · choice="Qin Yan closed the book and stood up." · deed="He put his shoulder in front of the young master, and his hands stayed empty."
+QIN YAN DRIVES: want="What he lacked was a body method, and the window for one was closing." · against="A purple talent, and he spent his one choice on that? Ten days before the tournament?" · choice="Qin Yan closed the book and stood up." · deed="He put his shoulder in front of the young master, and his hands stayed empty."
 ```
 
 ## Canon span and how it was carried
@@ -63,11 +63,12 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=C137 · "If you dare to come again, you will be killed without mercy!"
 - U5 · fact=O088 · "Qin Nan. Steward's son. At the Myriad Phenomena Tournament, I'll make you both regret ever standing against me!"
 - U5 · fact=C137 · "When a man showed himself strong, they flattered him."
-- U6 · fact=O089 · "The light rose through red and orange and yellow, and stopped at green."
-- U6 · fact=O089 · "The light deepened one step. Cyan."
-- U6 · fact=O089 · "Green born, and the soul lifts it one step. Good."
-- U6 · fact=O089 · "His natural talent for martial skills was for the saber only."
-- U6 · fact=O089 · "Cyan was true. It was also not the whole of him."
+- U6 · fact=O089 · "It did not stop at green. It went on to cyan, then to blue, and held there."
+- U6 · fact=O089 · "Purple light rose out of the Blue Sea Crescent Stone, and for the second time that day the crystal floor turned purple."
+- U6 · fact=O089 · "Purple. With your soul, purple."
+- U6 · fact=O089 · "His gift for the saber was good with the saber and ordinary with every other weapon."
+- U6 · fact=O089 · "But it was purple, and it was true now, not some day."
+- U6 · fact=O090 · "A purple lifted by a soul was still purple."
 - U6 · fact=C137 · "This isn't a place to talk. Qin Nan, would you like to take a walk with the old man?"
 - U6 · fact=O090 · "The first floor is open to new disciples, and your one choice comes from it."
 - U7 · fact=C137 · "The old man is poor, so this is all he could build."
@@ -83,13 +84,16 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U8 · fact=O084 · "Every level he had reached had settled at once, and every pill had gone into him whole."
 - U8 · fact=O082 · "A method that lacked its end was one he could finish."
 - U9 · fact=O090 · "Nobody has taken that down in forty years."
-- U9 · fact=O087 · "He spent his one choice on that? Ten days before the tournament?"
+- U9 · fact=O087 · "A purple talent, and he spent his one choice on that? Ten days before the tournament?"
 - U9 · fact=O090 · "The last one to take it down was forty years ago. He stopped on the ninth night."
 - U9 · fact=O090 · "Qin Yan met all three, the first in three hundred years to do it."
 - U9 · fact=O090 · "A man who fought with a bare chest and a blood-red sword knew what a body was worth."
+- U9 · fact=O093 · "Your choice stands. You chose that book when you thought it was the only one you'd get."
+- U9 · fact=C137 · "I like a high martial talent."
 - U10 · fact=O091 · "Toward dawn, black sweat broke out of him all over, foul and sticky."
 - U10 · fact=O091 · "The golden energy took half of what his martial soul drew that night."
 - U10 · fact=O091 · "With half his drawing going to the refining, level nine would not come before the tournament. Golden Skin would."
+- U11 · fact=O093 · "He read every one, and took none of them yet."
 - U11 · fact=O092 · "Prairie Fire Saber had reached high grade!"
 - U11 · fact=O092 · "The sweep on the way back climbed from where the last had ended."
 - U11 · fact=O091 · "Golden Skin was four nights from complete."
@@ -135,12 +139,8 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "the purple left the stone" · novel ch.44 text (the purple light fades from the stone)
 - "laughed at his red light" · manhua ch55 p9
 - "laughed at red" · manhua ch55 p9
-- "stopped at green" · novel ch.43 text (the stone's fourth colour; Qin Yan's reading O089)
-- "only green" · novel ch.43 text (the stone's fourth colour; O089)
 - "tall and broad for sixteen, sun-browned" · V-017 (Qin Yan: tall and broad for sixteen, sun-browned)
 - "the figure in his own shape with the Scarlet Flame Saber in its hands" · V-018 (True Self Martial Spirit: his likeness holding the Scarlet Flame Saber)
-- "reached blue with his" · manhua ch54 p24
-- "so it read him at green" · novel ch.43 text (the stone's fourth colour; O089)
 - "two storeys high" · novel ch.44 text (Old Shan's pavilion, two storeys high; C137)
 - "took out a red token" · novel ch.44 text (a red token; C137)
 - "Eight yellow lights rose behind him, and he laid his hand on the stone" · novel ch.44 text (the War God Soul's eight yellow lights; C137)
@@ -150,6 +150,25 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "golden body" · foundation/GOLDEN_BODY.md
 - "blood-red sword" · novel ch.39 text (the blood-red giant sword; C134)
 - "black sweat" · foundation/GOLDEN_BODY.md
+- "The light rose through red and orange and yellow" · novel ch.43 text (the light climbing the seven colours; C137; Qin Yan's reading O089)
+- "It did not stop at green" · novel ch.43 text (the seven colours; O089)
+- "It went on to cyan, then to blue" · novel ch.43 text (the seven colours; O089)
+- "needed a Yellow ninth rank soul to reach blue" · novel ch.43 text (Lin Zixiao blue with his soul; C137)
+- "The blue deepened, and turned" · novel ch.43 text (blue to purple; O089)
+- "Purple light rose out of the Blue Sea Crescent Stone" · novel ch.44 text (the purple light rising from the stone; C137) and manhua ch55 p17 (V-050)
+- "had not seen purple in more years" · novel ch.44 text (Old Shan: how many years since purple; C137)
+- "With your soul, purple" · novel ch.44 text (purple; O089)
+- "The purple went out of the stone" · novel ch.44 text (the purple light fades from the stone)
+- "would have lit green" · foundation/NATURAL_TALENTS.md
+- "carried the light past green" · foundation/NATURAL_TALENTS.md
+- "his hand alone lit blue" · novel ch.43 text (blue; O089)
+- "Blue turned to purple" · novel ch.43 text (blue to purple; O089)
+- "the young master's purple" · novel ch.44 text (Qin Nan's purple; C137)
+- "lit purple from red" · novel ch.43 text (Qin Nan's red to purple by the hand; C137)
+- "But it was purple" · novel ch.44 text (purple; O089)
+- "A purple lifted by a soul was still purple" · novel ch.44 text (purple; O089, O090)
+- "purple talent" · novel ch.44 text (purple martial talent; C137)
+- "took a red token out of his sleeve" · novel ch.44 text (Old Shan's red token; C137)
 
 ## Butterfly pass
 
@@ -169,14 +188,17 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Blue Sea Crescent Stone · canon: no one answers for a third party · now: "No, senior brother. My bet with you is at the tournament, with sabers. Today is the young master's."
 - Purple · canon: the whole floor laughs at red · now: "Qin Yan did not laugh."
 - Purple · canon: Lin Zixiao's vow is for Qin Nan · now: "Qin Nan. Steward's son. At the Myriad Phenomena Tournament, I'll make you both regret ever standing against me!"
-- Cyan · canon: the stone is put away when Old Shan leads Qin Nan off · now: "And you. The stone's out already. Do you want to try it? No stake."
-- Cyan · canon: Old Shan takes one youth away and leaves the floor · now: "The first floor is open to new disciples, and your one choice comes from it."
+- A Second Purple · canon: the stone is put away when Old Shan leads Qin Nan off · now: "And you. The stone's out already. Do you want to try it? No stake."
+- A Second Purple · canon: purple is seen once, from Qin Nan alone · now: "Purple again?"
+- A Second Purple · canon: Old Shan takes one youth away and leaves the floor · now: "This one could wait for the door."
 - The Purple Dragon Red Fang Token · kept · the pavilion, the red token, the eighth level, the shattered stone, the Purple Dragon Red Fang Token, "I have found" and the keeper stand in canon words; Qin Yan is on floor one and none of it changes
 - The Last Shelf · canon: no one reads floor one to its end · now: "By morning he had reached the last shelves, where the young master had never come."
 - The Last Shelf · canon: the floor holds only ultimate martial skills that anyone sees · now: "Every other book on the first floor said ultimate martial skill. This one said nothing at all."
 - Forty Years · canon: Old Shan registers choices without remark · now: "Nobody has taken that down in forty years."
+- Forty Years · canon: the red token goes to Qin Nan alone · now: "When the line had gone through, Old Shan took a red token out of his sleeve."
 - Forty Years · canon: Huang Long's two choices are never shown · now: "He looked at the title of the book, and then at Qin Yan's shoulders, and he did not laugh."
 - Golden Skin · canon: no new disciple tempers his body in these days · now: "Toward dawn, black sweat broke out of him all over, foul and sticky."
+- Prairie Fire · canon: no new disciple but Qin Nan reads past floor one · now: "The second floor had saber skills."
 - Prairie Fire · canon: floor one raises Qin Nan's insight · now: "Prairie Fire Saber had reached high grade!"
 
 ## Integration
@@ -188,10 +210,10 @@ How each scene is born from a world that has always held Qin Yan, not canon with
 - Ten Thousand Ultimate Skills · premise: "And the steward's son as well." · logic: "If the Technique Hall had allowed fighting, he would have killed this trash on the spot." · interplay: "He put his shoulder in front of the young master, and his hands stayed empty." · ripple: "So he would take it on the shoulder, and Lin Zixiao would be the one who had struck first, in the Technique Hall, in front of ten witnesses."
 - The Blue Sea Crescent Stone · premise: "He meant to take both of them out of the hall at once." · logic: "A contest of talent was made for him!" · interplay: "Today is the young master's." · ripple: "Somebody in the crowd choked."
 - Purple · premise: "Eight years and thirty-seven bouts had taught him the young master's talent for martial skills better than any stone could." · logic: "Furious as he was, he did not have the nerve to defy this mysterious old man." · interplay: "It's still climbing." · ripple: "I'll make you both regret ever standing against me!"
-- Cyan · premise: "With no stake, the stone cost him nothing, and it would tell him something true about himself." · logic: "Cyan with a soul was a fine talent among the Xuanling Sect's top geniuses, and nothing past it." · interplay: "I have ten thousand books to get through." · ripple: "When you've made it, bring it to the door."
+- A Second Purple · premise: "With no stake, the stone cost him nothing, and it would tell him something true about himself." · logic: "But the other boy had lit purple from red with his bare hand, and had not even released his soul." · interplay: "I didn't hide it, young master. Nobody asked." · ripple: "They had turned once already today. They could turn back as fast."
 - The Purple Dragon Red Fang Token · premise: "Even a new disciple had only one choice." · logic: "I like disciples with high martial talent, that's all." · interplay: "Old Shan, may I try once more?" · ripple: "Senior brother, the one you were looking for, I have found."
 - The Last Shelf · premise: "He had not chosen yet, so no one had given him lodgings, and he had no wish for any." · logic: "A book without its end had never been graded." · interplay: "For eight years his dawns had gone to stances and his days to the young master's saber and the rent rounds." · ripple: "Qin Yan closed the book and stood up."
-- Forty Years · premise: "Old Shan's eyes opened a crack." · logic: "They were geniuses, and they wanted strength they could use in ten days." · interplay: "I've spent eight years being beaten by the young master at dawn." · ripple: "An outer disciple took Qin Yan to his lodgings that noon."
+- Forty Years · premise: "Old Shan's eyes opened a crack." · logic: "They were geniuses, and they wanted strength they could use in ten days." · interplay: "I've spent eight years being beaten by the young master at dawn." · ripple: "A second floor, and no limit of time."
 - Golden Skin · premise: "His soul's flame had always gone out along the saber." · logic: "The method said to turn the fire inward." · interplay: "It burned the whole night, from the soles of his feet to his scalp, and he did not stop." · ripple: "With half his drawing going to the refining, level nine would not come before the tournament. Golden Skin would."
 - Prairie Fire · premise: "He thought of the spear on the first floor that turned its force at the end of a thrust." · logic: "Lin Zixiao was barred from the hall for life, and owed two teeth." · interplay: "Qin Nan was on the third floor." · ripple: "Golden Skin was four nights from complete."
 
@@ -201,7 +223,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 - held · "his hands stayed empty" · under the elder's ten-day rule a soul released at Lin Zixiao is a fight begun and expulsion; he takes the blow on the shoulder instead
 - shown · A7 · "It laid its free hand on the stone beside his."
-- shown · A3 · "Then his soul was himself, and it laid its own hand beside his."
+- shown · A3 · "It laid its own hand on the stone and gave it the same talent a second time, from a soul of the Yellow eighth rank."
 - shown · A2 · "Now he drew it back through his own body."
 - shown · draw · "The golden energy took half of what his martial soul drew that night."
 - shown · A2 · "His soul's flame rode the edge as it came round."
@@ -216,6 +238,8 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 - playful · "When would I have had time to spend it?"
 - bold · "My bet with you is at the tournament, with sabers."
 - bold · "It's still climbing."
+- playful · "I said it about the young master,"
+- loyal · "I didn't hide it, young master. Nobody asked."
 - ruthless · push=Lin Zixiao calls him the steward's son again, after the warning on the plaza, with his levels "floated up on pills", before more than ten disciples · "On the plaza I promised you teeth for it. At the tournament I'll take two."
 - loyal · "He put his shoulder in front of the young master, and his hands stayed empty."
 - loyal · "Go, young master,"
@@ -229,12 +253,12 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46). Each
 - A Hypocrite · cause: "A man who could change faces that fast meant none of either face." · stakes: "Ten days of hard pushing might bring him the ninth." · answer: "Five days, senior sister," · inference: "It might also bring him the hollow level that Lin Zixiao had accused him of." · account: "Qin Yan was at level eight with a Yellow eighth rank soul."
 - Old Shan · cause: "Qin Nan's foot stopped for half a step." · stakes: "The sect had put ten thousand martial skills behind this old man's chair." · answer: "Three things. Qin Yan bowed lower than he had bowed to anyone that day." · inference: "At level eight, a strong man's cultivation was beyond his eyes." · account: "Pills did not leave levels like that."
 - Ten Thousand Ultimate Skills · cause: "The steward's son. He had said it again, after Qin Yan's warning on the plaza, in front of more than ten disciples." · stakes: "The elder had said that anyone who fought in these ten days would be expelled." · answer: "He put his shoulder in front of the young master, and his hands stayed empty." · inference: "The spear did not lose its force at the turn. Why should his saber?" · account: "He had no answer yet. He knew where to look for it, and that was half of it."
-- The Blue Sea Crescent Stone · cause: "He meant to take both of them out of the hall at once." · stakes: "Whoever loses never sets foot in the Technique Hall again in this life!" · answer: "No, senior brother." · inference: "Against a Yellow ninth rank who wanted this contest this badly, he would lose the hall on a stone, before he had made his one choice." · account: "His talent was for the saber, and for nothing else."
+- The Blue Sea Crescent Stone · cause: "He meant to take both of them out of the hall at once." · stakes: "Whoever loses never sets foot in the Technique Hall again in this life!" · answer: "No, senior brother." · inference: "Lin Zixiao wanted this contest badly, and a man did not want a contest that badly unless he knew his own answer." · account: "He had never touched a Blue Sea Crescent Stone, and he could not count what it would say."
 - Purple · cause: "Red light rose inside it." · stakes: "This contest goes to Qin Nan," · answer: "Keep laughing," · inference: "A stone that called that hand red had not finished reading it." · account: "At sixteen, before his soul had even awakened, Qin Nan had made a saber skill of his own, and the family had ranked it middle grade."
-- Cyan · cause: "The stone's out already. Do you want to try it? No stake." · stakes: "Every disciple who had just laughed at red would see it too." · answer: "Thank you, Old Shan." · inference: "A stone touched for one breath had no way to see it." · account: "What lifted him that far was his comprehension, his own talent and a strong one."
+- A Second Purple · cause: "The stone's out already. Do you want to try it? No stake." · stakes: "Lin Zixiao needed a Yellow ninth rank soul to reach blue!" · answer: "Thank you, Old Shan." · inference: "Old Shan wanted to see that one first." · account: "That was why his hand alone lit blue."
 - The Purple Dragon Red Fang Token · cause: "I like disciples with high martial talent, that's all." · stakes: "Nobody has reached it in a hundred years." · answer: "Old Shan, may I try once more?" · inference: "Qin Nan's talent had gone past what the stone could bear." · account: "He knew his War God Soul could lift his martial talent."
 - The Last Shelf · cause: "There was still no saber skill." · stakes: "Second, the book had to be begun inside the realm, and he stood at level eight of ten." · answer: "Qin Yan closed the book and stood up." · inference: "The gap to him was body and realm, not moves." · account: "He had made two martial skills of his own already."
-- Forty Years · cause: "Someone in the line read the title over his shoulder." · stakes: "He spent his one choice on that? Ten days before the tournament?" · answer: "I know it." · inference: "He had judged it by what it asked and what it gave." · account: "In three hundred years, everyone who had taken that book down had failed one of its three conditions, or two."
+- Forty Years · cause: "Someone in the line read the title over his shoulder." · stakes: "A purple talent, and he spent his one choice on that? Ten days before the tournament?" · answer: "I know it." · inference: "He had judged it by what it asked and what it gave." · account: "In three hundred years, everyone who had taken that book down had failed one of its three conditions, or two."
 - Golden Skin · cause: "The method said to turn the fire inward." · stakes: "At level eight, half a night's drawing was half a night's climb." · answer: "It burned the whole night, from the soles of his feet to his scalp, and he did not stop." · inference: "His body had been tempered completely at every level, and still there had been this much left in the flesh." · account: "The gift hidden in his body kept every thread of it."
 - Prairie Fire · cause: "The saber reversed, and the force went back to nothing." · stakes: "Six days to the tournament." · answer: "It turned with the edge." · inference: "And Mountain-Bearing Step stood under every sweep, so the force had somewhere to come from." · account: "Many things had done it."
 
@@ -250,8 +274,9 @@ New chapter, message 85. Nothing retired yet.
 - **Xiao Qingxue on her own logic.** She tells Qin Nan to raise his level; the level eight's danger is the other way, a level forced before the tournament. She gives both five days.
 - **Old Shan read without Qin Nan's eyes (rule 75).** Qin Nan sees through the old man; Qin Yan counts three signs and bows lower. Old Shan, in turn, notices that the level eight's levels sit firm, which fits his own strength and breaks Lin Zixiao's reading.
 - **The fist and the shoulder.** Loyal and adaptive at once: under the ten-day rule a blow taken is no fight. Old Shan stops the fist before it lands, as in canon.
-- **The stake declined (rule 71).** His talent is for the saber only (O029); the stone reads every skill; his one choice is unmade. Bold is not a bad trade. His line puts Lin Zixiao's loss in the crowd's ear before the stone is out.
-- **The stone (O089, rule 76).** Green by hand, cyan with the soul: comprehension lifts him to green, the soul, being himself, gives one step more, and the hidden gift is beyond any stone. Below Lin Zixiao's blue and far below purple; no token. The narrator says what the stone measures and what it cannot.
+- **The stake declined (rule 71).** He has never touched the stone and cannot count its reading; Lin Zixiao wants the contest too badly not to know his own answer; his one choice is unmade. Bold is not a bad trade. His line puts Lin Zixiao's loss in the crowd's ear before the stone is out.
+- **The stone (O089, USER message 86, rule 76).** Purple, true on day 29, not a future sign. Blue by the hand, purple with the soul, so it is his own path and not Qin Nan's red-to-purple by the bare hand (no echo, rule 75). Causes named: the saber gift alone would light green; comprehension, raised three times by the hidden gift, carries the hand to blue; the soul, being himself, gives the same talent a second time. Below Qin Nan, no eighth level, no shattering. Old Shan, a canon character on his own logic, wants to see the bare-hand purple first and leaves this one for the door.
+- **The red token (O093).** Old Shan's canon reason (he likes disciples with high martial talent) applies to two purples, so Qin Yan gets one too, on day 30, after he has chosen the golden body believing it his only choice. He takes no floor-two saber skill yet, and says why.
 - **Lin Zixiao's vow** names both youths, so the tournament carries two debts.
 - **The choice (O082, O087, O090).** The five reasons of `GOLDEN_BODY.md` §1 in his own count; the laughter; Old Shan's "forty years" and the last who stopped on the ninth night; Huang Long does not laugh. The pure-yang condition is stated once, as the volume states it; the only joke about it is his own. Lin Zixiao's misreading waits for the tournament, since he is barred from the hall.
 - **Golden Skin and Prairie Fire (O091, O092).** Nothing golden shown. The draw is shared and the number is given. Prairie Fire Saber's high grade comes from what floor one showed him, and every cause is named.
@@ -265,11 +290,11 @@ New chapter, message 85. Nothing retired yet.
 - Time: day 29 late morning to the morning and night of day 33; six days to the tournament (day 39)
 - Qin Nan realm: 5; the contest won (purple), the stone shattered, the Purple Dragon Red Fang Token; on floor three since the night of day 29
 - Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining since day 30, so level nine waits past the tournament (O091); Prairie Fire Saber at high grade since the morning of day 33, wholly his (O092); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); the Pure Yang Golden Body chosen on day 30, Golden Skin lit that night, four nights from complete on day 33 (O082, O091)
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released once at the stone (green to cyan, O089); its flame turned inward each night for the refining
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released once at the stone (blue by hand to purple, O089); the red token, floors one and two (O093); its flame turned inward each night for the refining
 - Wounds: none
 ### Butterflies shown
 - B61 the steward's son (D59) and the ten-day rule (D60) -> Lin Zixiao's second insult; two teeth; the shoulder in front of Qin Nan; the stake declined; the vow names both youths [D62]
-- B62 his talent for the saber only (O029) and comprehension (O078) -> green by hand, cyan with the soul; no token; Old Shan sees his levels sit firm [D63]
+- B62 comprehension raised by the hidden gift (O078) and the soul as himself (O008) -> blue by hand, purple with the soul; two purples in one day; Old Shan sees his levels sit firm; the red token at the door [D63]
 - B63 the golden-body design (O082, O087) and the bottom-floor rule (C137) -> the ungraded book at the end of floor one; the laughter; "forty years"; Huang Long silent [D64]
 - B64 the choice (D64) and floor one's methods -> Golden Skin lit, the draw shared, level nine past the tournament; Prairie Fire Saber at high grade [D65]
 ### Wires
@@ -283,14 +308,15 @@ SPENT: none | ALIVE: W-GOLDEN-BODY, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED:
 - U6 Qin Yan — home | AU: D63 / C137, O089, O090
 - U7 Qin Nan — canon | AU: none / C137
 - U8 Qin Yan — home | AU: D64 / O082, O084, O087
-- U9 Qin Yan — home | AU: D64 / O087, O090
+- U9 Qin Yan — home | AU: D63, D64 / O087, O090, O093
 - U10 Qin Yan — home | AU: D65 / O091
-- U11 Qin Yan — home | AU: D65 / O091, O092
+- U11 Qin Yan — home | AU: D63, D65 / O091, O092, O093
 ### Discoveries
-- O089 Qin Yan's stone reading, green and cyan: KNOWN by Old Shan and the new disciples on floor one
+- O089 Qin Yan's stone reading, blue and purple: KNOWN by Old Shan, Qin Nan and the new disciples on floor one (not by Lin Zixiao, gone before it)
+- O093 the red token: KNOWN by Old Shan and Qin Yan
 - O090 his levels sit firm: KNOWN by Old Shan alone
 - O082 the Pure Yang Golden Body chosen: KNOWN by Old Shan, the new disciples in the line and Huang Long; its condition: KNOWN by Old Shan and Qin Yan
 - O092 Prairie Fire Saber at high grade: KNOWN by Qin Yan alone
 - C137 Qin Nan's purple light: KNOWN by the floor; the shattered stone and the Purple Dragon Red Fang Token: KNOWN by Old Shan, Qin Nan and the floor-three keeper, not by Qin Yan
-- S-09 and the Talent: kept; the stone reads cyan, not the gift
+- S-09 and the Talent: kept; the stone reads the talent the gift built, and no one learns of the gift
 SPECTATOR TEST: PASS

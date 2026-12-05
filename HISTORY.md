@@ -4,6 +4,15 @@
 
 ---
 
+## 2026-12-05 — Qin Yan's purple (Sara; message 86)
+
+- **Read:** his message 86: Qin Yan also tests on the Blue Sea Crescent Stone, and it shows purple, a true reading at this point, not a future one.
+- **Canon re-read first:** novel ch.43–44 (Qin Nan red to purple by the bare hand, no soul released; "how many years"; the red token given purely for high talent; the eighth level; the shattered stone).
+- **Done in Chapter 13:** "Cyan" rewritten as "A Second Purple": blue by his hand, purple with his soul (so it is his own path, not Qin Nan's), every cause named (the saber gift alone would light green; comprehension raised three times by the hidden gift; the soul as himself). Qin Nan: "Yan. You hid that well." Old Shan, on his canon logic, takes the bare-hand purple to the pavilion first and leaves this one for the door; on day 30, after the choice, he gives Qin Yan a red token (floors one and two, no limit of time; O093). The stake refusal now rests on a reading he cannot count before he touches the stone. The laughter becomes "A purple talent, and he spent his one choice on that?" Days 31–33 he reads floors one and two and takes no floor-two saber skill before the tournament, with the reason. The eighth level, the shattering and the Purple Dragon Red Fang Token stay Qin Nan's.
+- **Carried through:** O089 (USER), O090, O093 (new); notes; D63 and its §B row; NATURAL_TALENTS (the stone paragraph); GOLDEN_BODY, TECHNIQUES, OC, OC_PANEL, KNOWLEDGE, RELATIONSHIPS, TIMELINE, WORLD_STATE, PREWRITE_BOARD, STORY, STATUS, CHARACTER_STATS, SCENE_COVERAGE_013. Every earlier correction kept (rule 73), the floor-one correction included.
+
+---
+
 ## 2026-12-05 — Chapter 13 "One Choice" (Sara; message 85)
 
 - **Read:** his message 85, "Next chapter". Novel ch.41–45 re-read in full; manhua ch.53–55 and ch.57 viewed page by page (`canon/MANHUA_COVERAGE_CH53-57.md`, new); donghua 116:30–125:00 watched densely at one frame a second with subtitle strips (DONGHUA_COVERAGE_S1, new section). Facts C137, O088–O092.
