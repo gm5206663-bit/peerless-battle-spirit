@@ -56,7 +56,7 @@ So he decided it there. What he had felt today, nobody would ever hear from him.
 
 Then he grinned, and raised his voice so the whole arena could hear it.
 
-"Young master Fang Rulong! This morning you counted five breaths over Qin Li's arm. This afternoon you counted my lights and asked the arena whether it was seven or eight. You like counting so much. Why stop now? Keep counting. You're at six."
+"Young master Fang Rulong! This morning you counted five breaths over Qin Li's arm. This afternoon you counted my lights and asked the arena whether it was seven or eight. You like counting so much. Then count the young master's martial soul as well."
 
 The Qin youths burst out laughing. The words were Fang Rulong's own, and every one of them had heard him say them.
 
@@ -108,7 +108,7 @@ Thirty-seven times, that boy had put him on the ground. Every time, Qin Yan had 
 
 The thirty-eighth bout could be won.
 
-The crooked grin started at one corner of his mouth and kept going.
+The crooked grin started at one corner of his mouth and spread across his face.
 
 ## Turning the Tide
 
@@ -449,6 +449,8 @@ Qin Yan understood exactly what she was asking, and what she was not. She was no
 The truth he could tell was enough.
 
 "Both, Elder Xiao," he said. "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, at Body Tempering level four, with a sixth-level steward's spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died."
+
+That was all he knew of it. He did not know the whole of why. In thirteen days his body had gone through four walls, his face had changed, his saber had grown, and the gift hidden in him had made every one of those changes his own. All of it had gone into that rise. The spear had only been there on the day it happened.
 
 Xiao Qingxue was silent for a while.
 

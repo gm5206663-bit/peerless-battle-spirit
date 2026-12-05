@@ -125,6 +125,19 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Wall · canon: one youth leaves Linshui in silence · now: "Today it was sending two."
 - The Wall · kept · Qin Tian's farewell to Qin Nan stands in canon words; nothing Qin Yan did makes it false
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.27–31).
+
+- Six, Seven, Eight · premise: "And a branch-line steward and his son had stood on his father's side of the stone from dawn until now, and had not moved once." · logic: "A Yellow first rank waste was a man nobody watched." · interplay: "What he had felt today, nobody would ever hear from him." · ripple: "On paper, for the first time in his life, he stood level with Qin Nan."
+- Turning the Tide · premise: "Elder Bai closed the second test with two names," · logic: "Was that worth two enemies like these?" · interplay: "A grade can't decide which of us is first. In the sect, I'll fight him the thirty-eighth time." · ripple: "Qin Yan wrote Elder Bai down in his heart."
+- None of You Are Qin · premise: "Qin Yan told you where your feet go. He was being kind." · logic: "He would not cross it now to pull Qin Lu back." · interplay: "The sentence is the young master's. The arm is my debt." · ripple: "On the bench behind the Qin seats, Qin Li lifted his head."
+- An Arm for Qin Li · premise: "If Fang Rulong had to be crippled, he would take this one down with him!" · logic: "Fang Rulong threw from the right shoulder and took half a breath at the top to put his weight behind it." · interplay: "He asked first." · ripple: "That meant this branch-line steward's son kept his accounts exactly, and in full."
+- The Council Hall · premise: "An under-steward had never sat in this hall at a family council." · logic: "They had stood on the right side today, but only because they had stood still." · interplay: "It was the young master's story, and from today it was his to keep as well." · ripple: "Thirty Body Tempering Pills from the Great Elder's line's store go with you tomorrow."
+- Qingxue · premise: "I overruled him on my own judgment, and the sect will ask me why." · logic: "If it was a lie, it was a lie that would show itself in the sect soon enough." · interplay: "Call Qin Yan here," · ripple: "From today, an elder of the Xuanling Sect would be watching him."
+- The Wall · premise: "And one of them was a branch-line steward's son, the kind of boy every family in the lower streets had in its own house." · logic: "Don't make an enemy you can't answer yet." · interplay: "Learn the saber with your left hand," · ripple: "the two of them walked side by side down the road out of Linshui."
+- echo kept · "a disciple of the xuanling sect" · why: canon's own name for the rank every party in the scene is weighing (novel ch.28); Qin Nan asks and Bai Heng answers in it, as canon has them
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7).
@@ -140,7 +153,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9 as corrected by `foundation/CANON_ENGINE.md` §3: playful is the enemy's own words turned back in public, bold is a declaration with its reason).
 
-- playful · "You like counting so much. Why stop now? Keep counting. You're at six."
+- playful · "You like counting so much. Then count the young master's martial soul as well."
 - playful · "Young master Changkong," Qin Yan said pleasantly.
 - playful · "All right."
 - bold · "In the sect, I'll fight him the thirty-eighth time. That bout will decide it."
@@ -183,6 +196,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46): the 
 ## Retired lines
 - "Seven at the ceremony. Eight at a drained pool in the Longhu Mountains, with a Body Tempering level four spear at my throat and nowhere to step back to. Both were true on their own day. How far it can rise, this disciple doesn't know. What I know is that it rose on the day I would otherwise have died." · why: Qin Hong is at the sixth level, not the fourth; "a Body Tempering level four spear" misread as his. The line now puts the fourth level on Qin Yan and the spear in a sixth-level steward's hands, every other word kept (message 73 continuity check)
 - "Beyond men there are men, and beyond heaven there is heaven. In Linshui City you are geniuses. In the Xuanling Sect there are many disciples with souls like yours. The Xuanling Sect is only the start. Beyond it lies the whole of the Canglan Kingdom. Don't let one afternoon go to your heads." · why: the canon's warning is that the Xuanling Sect is only the start of the Canglan Continent (C015, novel ch.33); "Canglan Kingdom" was my slip (the kingdom is Luohe). Now "the whole Canglan Continent", every other word kept (message 73)
+- "Young master Fang Rulong! This morning you counted five breaths over Qin Li's arm. This afternoon you counted my lights and asked the arena whether it was seven or eight. You like counting so much. Why stop now? Keep counting. You're at six." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
 
 ## Footer
 ### State
