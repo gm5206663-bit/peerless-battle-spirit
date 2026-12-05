@@ -4,7 +4,9 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan. This file keeps every bond in detail; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 12 -->
+<!-- SYNC: Chapter 13 -->
+
+**Chapter 13 (days 29–33).** Lin Zixiao: calls Qin Yan the steward's son a second time and is promised two teeth; offers him the same stake and is refused; banned from the hall, he vows against both youths (O088). Old Shan: registers Qin Yan, sees his levels sit firm, opens floor one to him and warns him of the book's forty years (O090). Xiao Qingxue: five days for both, with opposite warnings (O088). Huang Long: does not laugh at the choice (O090). Qin Nan: Qin Yan's shoulder in front of him; "Go, young master"; on floor three since the night of day 29.
 
 **Chapter 12 (day 29).** Lin Zixiao: Mo Li's newcomer, called Mo Li's errand boy by Qin Yan, called Qin Shou a servant, promised his teeth at the tournament; "one move" for both youths; "wait for me" (O079, O081). Huang Long: took back "trash" from Qin Nan, asked Qin Yan's soul, and told Lin Zixiao to beat him himself (O080). Xiao Qingxue: offered to handle Lin Zixiao; Qin Yan answered with her bet, and she said "Then win" (O081).
 

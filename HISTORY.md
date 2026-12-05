@@ -4,6 +4,13 @@
 
 ---
 
+## 2026-12-05 — Chapter 13 "One Choice" (Sara; message 85)
+
+- **Read:** his message 85, "Next chapter". Novel ch.41–45 re-read in full; manhua ch.53–55 and ch.57 viewed page by page (`canon/MANHUA_COVERAGE_CH53-57.md`, new); donghua 116:30–125:00 watched densely at one frame a second with subtitle strips (DONGHUA_COVERAGE_S1, new section). Facts C137, O088–O092.
+- **Canon over design (rule 69):** the donghua says a new disciple chooses from the bottom floor only (121:28), and the novel's red token is a gift because it opens floors one and two. My message-82 design had put the golden-body volume on floor two. It now sits ungraded at the end of floor one's last case; `GOLDEN_BODY.md` §1, `TECHNIQUES.md`, `PREWRITE_BOARD.md` and O082 corrected (the message-82 entry below stands as written; this entry supersedes its "floor two"). M-56.
+- **Done:** `chapters/Chapter_13_One_Choice.md`, eleven titled scenes, about 5,860 words, opening on the plaza after the elder. Qin Yan reads Old Shan by counting; Lin Zixiao's second "steward's son" and two teeth; the shoulder in front of Qin Nan, hands empty; the stake refused, with his reasons; green by hand and cyan with his soul, no token (O089); the choice, the laughter, "forty years", Huang Long silent (O090); Golden Skin lit, half the draw, level nine past the tournament (O091); Prairie Fire Saber at high grade on day 33 (O092). Nothing golden shown. Qin Nan's purple, the shattered stone and the token stay his (one canon panel). D37 and D39 echoed. Notes, `canon/SCENE_COVERAGE_013.md`, V-049 (Old Shan) and V-050 (the hall, the stone, the keeper), D62–D65 and every sync doc.
+- **Held for Chapter 14:** floor three and Gong Yang, Lin Zixiao and Mo Li at the door, Xiao Qingxue on day 34, and the Qin Nan pure-yang scene (O087).
+
 ## 2026-12-05 — The golden body, discussed (Sara; messages 83–84)
 
 - **Message 83:** he invited suggestions and questions. Sara gave seven (the pure-yang condition's end, who completes the method, golden patterns, a weakness, its grade, the soul's ninth rank, a Qin Nan scene). The NATURAL_TALENTS line claimed at message 82 but missing was added (`cf8da85`).

@@ -2,7 +2,9 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 12 -->
+<!-- SYNC: Chapter 13 -->
+
+**Chapter 13 (days 29–33).** Qin Nan: Body Tempering level five; purple on the Blue Sea Crescent Stone, then the stone shattered (C137); the Purple Dragon Red Fang Token. Qin Yan: Body Tempering level eight; green, cyan with the soul (O089); Prairie Fire Saber at high grade (O092); Golden Skin lit (O091). Lin Zixiao: cyan born, blue with his soul; banned from the hall for life (C137).
 
 **Chapter 12 (day 29).** Qin Nan: Body Tempering level five; saber intent shown, man and saber as one at great success. Qin Yan: Body Tempering level eight; Yellow eighth rank soul told aloud; skills as after Ch10. Lin Zixiao (enters): Yellow ninth rank, Body Tempering level eight within three months of awakening, the fire flute (C134); silver-white hair with a braid (manhua, donghua). Huang Long (enters): Yellow ninth rank, Body Tempering level ten, a blood-red giant sword (C134). The elder (enters): white-haired, a long white beard (C134).
 

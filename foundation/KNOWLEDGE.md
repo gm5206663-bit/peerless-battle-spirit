@@ -2,7 +2,9 @@
 
 **Owns: every secret in play, who knows it, who suspects it, who does not know, how it can be discovered, and the probes that catch a leak.**
 
-<!-- SYNC: Chapter 12 -->
+<!-- SYNC: Chapter 13 -->
+
+**Chapter 13 (days 29–33).** Known to the floor and Old Shan: Qin Nan's purple light; Qin Yan's green and cyan (O089). Known to Old Shan alone: Qin Yan's levels sit firm (O090); the shattered stone and the Purple Dragon Red Fang Token (with Qin Nan and the floor-three keeper; not known to Qin Yan, who hears only that a new disciple went up to floor three). Known to Old Shan, the line at the door and Huang Long: Qin Yan's choice of the Pure Yang Golden Body; its condition: Old Shan and Qin Yan. Known to Qin Yan alone: Golden Skin's progress and Prairie Fire Saber at high grade (O091, O092). S-09 kept.
 
 **Chapter 12 (day 29).** Known to the plaza, Lin Zixiao and Huang Long: both youths awakened at one ceremony a month ago, twenty-nine days (O079); Qin Yan's soul is a Yellow eighth rank (O080). Known to no one: the causes of his level eight (S-09 kept). Known to Qin Yan, Qin Nan and Xiao Qingxue: Lin Zixiao is Mo Li's newcomer (O081). Known to all new disciples: the tournament in ten days at dawn, one Technique Hall choice (two for Lin Zixiao and Huang Long), the rule against private fights (C134).
 

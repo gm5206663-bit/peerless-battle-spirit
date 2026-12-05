@@ -1,982 +1,1040 @@
 {
-  "owner": "canon/visual_registry.json — text-only visual observations (donghua stills and sequences, manhua panels) and original AU designs, kept apart. No images, video or base64 ever: pictures never live in the workshop (USER rule 36, M-13). Checked by tools/visual_desk.py; method in canon/VISUAL_WORKFLOW.md.",
-  "references": [
-    {
-      "id": "V-002",
-      "subject": "Qin Nan and a pink-haired girl, manhua cover art",
-      "kind": "manhua_panel",
-      "url": "https://m.ac.qq.com/comic/index/id/643504",
-      "locator": "Tencent Comics horizontal cover, Tiancangzi Animation",
-      "observed": "Cel-shaded anime style, saturated colour. Qin Nan: long black hair in a high ponytail tied with a red ribbon, loose bangs, amber-brown eyes, sharp brows; blue robe with a yellow collar; gold-orange flame from his hand. Behind him a girl with pink-lilac hair, a teal hair piece, blue eyes and a white high collar.",
-      "not_established": "the girl's identity; which arc the costume belongs to",
-      "identity_corroborated": false,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-003",
-      "subject": "Qin Nan portrait and profile, manhua character page",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/juese/842253/",
-      "locator": "Kanman character page for Qin Nan",
-      "observed": "Head portrait: long black hair in a high ponytail with a blue ribbon, brown eyes, thin handsome face, faint smile. Profile text: 180 cm, 70 kg, sword-straight brows and bright eyes, fair skin, slender, a bookish air, long black hair, likes black robes.",
-      "not_established": "whether the profile text is official or a fan-maintained page; era",
-      "identity_corroborated": true,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-004",
-      "subject": "Qin Nan with the God of War Soul, manhua splash",
-      "kind": "manhua_panel",
-      "url": "https://zhuanlan.zhihu.com/p/425341782",
-      "locator": "Kanman-watermarked splash; caption I'll show you who the real waste is!",
-      "observed": "Qin Nan in a purple-navy robe with gold bands, wide sleeves, crossed collar and a knotted sash, boots, saber held low, black ponytail streaming. Behind him a giant red-armoured warrior with gold trim, a horned crested helm, one glowing red eye and long white-silver hair, several times his height. Red-orange lightning and white wind.",
-      "not_established": "chapter number; whether the soul's look is the same in the donghua",
-      "identity_corroborated": true,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-005",
-      "subject": "Qin Nan close-up and a purple-haired rival, manhua",
-      "kind": "manhua_panel",
-      "url": "https://zhuanlan.zhihu.com/p/425341782",
-      "locator": "two panels: 'Fang Rulong, you won't accept it, is that it?' then 'Yes, I just won't accept it! You're trash!'",
-      "observed": "Qin Nan: black-brown hair in a high ponytail with a red ribbon, orange-red eyes, a black robe with an orange collar band over a white inner collar. Rival: spiky violet hair, white robe over a red inner collar, a red shoulder badge with a cord, a clenched fist.",
-      "not_established": "that the rival is Fang Rulong (inferred from the address in the panel before); chapter number",
-      "identity_corroborated": false,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-006",
-      "subject": "Qin Nan and the leading lady, 3D donghua key art",
-      "kind": "donghua_still",
-      "url": "https://luciferdonghua.in/peerless-battle-spirit-jueshi-zhan-hun-episode-01-subtitle/",
-      "locator": "official poster used for episode 1 listings (also on donghuaking.in and anichin)",
-      "observed": "Realistic 3D render. Qin Nan: shorter layered black hair with a heavy fringe, part tied into a topknot held by a silver-and-blue crown piece set with a blue stone; navy and black armoured robe of leather and straps, with blue silk panels patterned in silver; chains; gold lightning. The woman: black hair up under a silver hair-crown with hanging pins, silver earrings, a white and pale-cyan high-collared gown with white flower appliqué. Night-blue grading.",
-      "not_established": "the woman's identity (Xiao Qingxue per the Baike synopsis only); whether this is the arc-1 costume; any episode frame",
-      "identity_corroborated": false,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-007",
-      "subject": "Qin Nan, manhua arc-1 costume",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/3.html",
-      "locator": "manhua kanman ch3 p4; ch2 p28, p30, p49; ch5 p30; ch1 p14 (full figure, captioned; hair clearly black there)",
-      "observed": "Long dark-brown hair, side locks, high ponytail tied with a red ribbon; amber eyes. Charcoal sleeveless over-robe with yellow-gold edge bands and a gold diamond-knot motif on the skirt; lavender/pale-blue inner sleeves; white inner collar; dark belt with a white lattice weave; grey trousers; black boots banded in gold.",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-008",
-      "subject": "Qin Changkong, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/2.html",
-      "locator": "manhua kanman ch2 p3–5, p13; ch1 p6–22",
-      "observed": "Long purple hair; white long robe with black trim; dark short open over-coat; black belt with a silver clasp; black boots. Stands at the centre of a crowd of blue-robed youths.",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether V-005's purple-haired rival is Changkong rather than Fang Rulong",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-009",
-      "subject": "Xiao Qin, Qin Nan's maid, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/4.html",
-      "locator": "manhua kanman ch4 p3–6",
-      "observed": "Dark hair in twin side buns tied with pink ribbons; amber eyes; white robe with a blue butterfly print over a pink inner dress; dark-blue sash. Carries an orange cloth-wrapped tray with a pale celadon pill bottle.",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether she is Baike's Xiao Qing (C038)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-010",
-      "subject": "Qin Xiao and Qin Yu, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/5.html",
-      "locator": "manhua kanman ch5 p4 (Qin Xiao, captioned); ch5 p33 (Qin Yu, captioned)",
-      "observed": "Qin Xiao: long pale silver-blue hair, pale-blue eyes, grey-green long robe with white lapels, grey trousers; soul Green Flame Sword, a jade-green sword with a gold eye-guard in blue flame. Qin Yu: silver hair in a high ponytail with a jade ornament, sharp face, olive-green vest over a cream robe, baggy grey trousers, black boots; blue frost aura with a bow motif (Frost Bow).",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-011",
-      "subject": "Elder Ying, keeper of the pavilion, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/5.html",
-      "locator": "manhua kanman ch5 p22–28",
-      "observed": "Bald crown with long white hair at the back; long white beard; a scar on the cheek; white robe with gold lapels over black; sits at a desk behind a wooden railing inside the pavilion door.",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-012",
-      "subject": "Qin compound places, manhua: awakening platform, Qin Nan's courtyard, gatehouse, pavilion",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/2.html",
-      "locator": "manhua ch1 p2, p4; manhua kanman ch2 p2, p11, p23; ch3 p2; ch4 p2, p26; ch5 p17, p20–21, p31",
-      "observed": "Awakening square: circular stone platform with a radial segmented disk, stairs on four sides, a glowing ring, a multi-tier wooden hall and a pagoda tower behind. Qin Nan's courtyard: square paved yard with one tree, red-pillared halls with brown tiled roofs on three sides, a two-storey red-pillared pavilion with a gold finial. Gatehouse: painted beam in green/red/blue, red pillars, stone steps, red gate leaves. Martial Skill Pavilion: tall four-tier pagoda-hall, dark grey sweeping eaves, red-brown brackets, red lattice doors, plank floors; floor two with ceiling-high shelves, hanging bronze lamps and a carved reading desk.",
-      "not_established": "the donghua's compound (P-003); where branch courtyards stand",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-013",
-      "subject": "Clan youths and elders at the ceremony, manhua (how ordinary disciples dress)",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/2.html",
-      "locator": "manhua kanman ch2 p7, p11, p14–17",
-      "observed": "Boys in pale-blue robes with black sashes, topknots tied with cloth ribbons; a bald heavy youth in a black robe over white; girls in pink or lilac dresses, twin braids or twin buns. Two elders: one grey topknot with a hairpin and a dark grey robe; one long white hair and beard, white robe with frog buttons. Townsfolk in plain blue and khaki robes (ch2 p18–22).",
-      "not_established": "branch vs main-line dress is not marked in these panels; the donghua's version",
-      "identity_corroborated": false,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-014",
-      "subject": "Qin Nan, 3D donghua still (Baike)",
-      "kind": "donghua_still",
-      "url": "https://baike.baidu.com/item/%E7%BB%9D%E4%B8%96%E6%88%98%E9%AD%82/63926505",
-      "locator": "Baike 63926505 still gallery (image_search result, viewed and deleted 2026-12-03)",
-      "observed": "Night, stone-pillared terrace with steps and balustrade. Hair gathered high under a small silver crown (guan), loose fringe; dark navy layered robe with white-grey crossed front panels, armoured shoulder guards and bracers, red-brown sash. A second still: same crown; dark robe with a blue embroidered under-layer, leather arm straps.",
-      "not_established": "the episode; whether this is the arc-1 costume",
-      "identity_corroborated": true,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-015",
-      "subject": "The awakening as the manhua draws it: the platform, the light, Changkong's white tiger, Red Flame Blade",
-      "kind": "manhua_panel",
-      "url": "https://webmota.com/comic/chapter/jueshizhanhun-chuanqimanye/0_1.html",
-      "locator": "manhua ch1 p2–30 (mirror of the kanman release; kanman ch1 403)",
-      "observed": "The Qin hall: a multi-tier red-and-gold palace with a dark green tiled roof and a plaque Qin Manor, pagoda towers behind. The youth sits cross-legged on the circular stone platform; golden light gathers in his cupped hands; a pillar of light shoots up over the hall roofs. Changkong's soul: a white tiger with green eyes in gold rings of light. Qin Nan's soul: a dark-red single-edged curved saber with a gold ring pommel and gold guard, wrapped in yellow flame and rune-script, above his head. The crowd stands round the platform on cracked stone paving.",
-      "not_established": "the donghua's ceremony; the novel's 'black altar' colour against this grey stone platform",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-016",
-      "subject": "Qin Nan, 3D donghua still: seated with a sheathed saber",
-      "kind": "donghua_still",
-      "url": "https://baike.baidu.com/item/%E7%BB%9D%E4%B8%96%E6%88%98%E9%AD%82/63926505",
-      "locator": "Baike 63926505 still gallery (image_search result, viewed and deleted 2026-12-03, message 26)",
-      "observed": "Realistic 3D render. Black hair in a high ponytail held by a small silver crown piece set with blue; slim, fair, handsome face; white inner robe with a crossed collar, dark navy armoured outer robe with blue edging, one shoulder guard, black bracers and trousers; a long sheathed saber held upright; a golden light behind him. A second still (bilibili 4K ep 166 thumbnail): same silver crown piece and high ponytail, dark armoured robe with a yellow lining.",
-      "not_established": "the episode; his look in episode 1; whether the crown piece is worn at the ceremony",
-      "identity_corroborated": true,
-      "era_corroborated": false
-    },
-    {
-      "id": "V-017",
-      "subject": "Qin Yan, the OC, as he looks at the ceremony (original design)",
-      "kind": "original_au",
-      "url": "",
-      "locator": "foundation/OC.md Appearance; foundation/QIN_YAN_COMPLETE_DESIGN.md §14",
-      "observed": "Tall and broad for sixteen; sun-browned, handsome, straight dark brows, a small bump on the nose, a crooked grin; black hair tied high with a plain cloth tie, strands loose; disciple blue robe washed to grey-blue, brown leather belt, no gold, no crown piece. Drawn to sit beside the manhua youths (V-013) and the donghua Qin Nan (V-006, V-014, V-016)."
-    },
-    {
-      "id": "V-018",
-      "subject": "The True Self Martial Spirit and the Scarlet Flame Saber at awakening (original design)",
-      "kind": "original_au",
-      "url": "",
-      "locator": "foundation/MARTIAL_SOUL.md §1, §3; foundation/OC.md 'His spirit'",
-      "observed": "A figure of yellow light in Qin Yan's own shape, with his face, roughly tied hair and practice-tied sleeves, among seven separate yellow lights; much bigger than he is, so that he looks small sitting under it. In its right hand, the Scarlet Flame Saber: single-edged, scarlet, wrapped in flame (MARTIAL_SOUL §1, §3.2). Length, guard and hilt not designed."
-    },
-    {
-      "id": "V-019",
-      "subject": "Linshui's street and teahouse, where the news spreads (manhua)",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/",
-      "locator": "manhua kanman ch2 p18–22",
-      "observed": "A city street with a hanging \"Tea\" banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first.",
-      "not_established": "the donghua's street; the time of day"
-    },
-    {
-      "id": "V-020",
-      "subject": "Qin Nan's sacrifice of the Red Flame Blade (manhua)",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/",
-      "locator": "manhua kanman ch2 p24–49",
-      "observed": "He cultivates seated in a paved courtyard with the flame blade above him (red blade, gold ring pommel, gold guard with cloud scroll); then summons it, it shatters into flaming pieces, blue rune-script floats around him, a purple-white flash at his lower belly; he ends exhausted and sweating. The red thunder in the dantian and the God of War Soul are drawn at p31–32.",
-      "not_established": "the donghua's version; the novel sets it by night (C042)"
-    },
-    {
-      "id": "V-021",
-      "subject": "Qin Tian, the family head, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/6.html",
-      "locator": "manhua kanman ch6 p29, p33-35",
-      "observed": "Long silver-white hair swept back and hanging loose behind; thick white brows; white moustache and pointed white beard; stern lined face; amber eyes. Long blue sleeveless over-robe with gold borders and a darker blue cloud and roundel pattern, over a white robe with a black crossed collar; black boots; hands behind his back. Caption: the Qin family head, the only one to reach the Innate realm, Qin Nan's father.",
-      "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); his council dress (the novel's purple sable coat, ch.6)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-022",
-      "subject": "The Qin council hall, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/7.html",
-      "locator": "manhua kanman ch7 p1–38",
-      "observed": "The head sits on a stone seat at the top of the hall. A red carpet with gold dragon roundels runs down the middle; dark wooden tables with stone tops stand on both sides. Qin Tian here in a blue-and-white robe with gold trim, white hair and beard.",
-      "not_established": "the donghua's hall (P-003); the novel's purple sable coat (ch.6) is not drawn; the hall's outside",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-023",
-      "subject": "The Great Elder, the Second Elder and the Third Elder in council, manhua",
-      "kind": "manhua_panel",
-      "url": "https://www.kanman.com/107271/7.html",
-      "locator": "manhua kanman ch7 p1–38",
-      "observed": "Great Elder Qin Tiebao (caption: Qin family Great Elder, Qin Changkong's father): spiky red hair standing up, white beard, red-and-black robe with gold pattern, wrapped forearms, arms crossed, seated on the left. Second Elder: long white hair, blue-violet robe, seated on the right. Third Elder: bald, brown-orange robe with a white patterned collar.",
-      "not_established": "the donghua's elders; the novel dresses the Great Elder in a gold robe (ch.6), as Chapter 01 does on ceremony day",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-024",
-      "subject": "The Striped Tiger, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/8.html",
-      "locator": "manhua kanman ch8 p1–41",
-      "observed": "A great tiger, white with blue stripes, a blue glow around it, glowing blue eyes. Caption: third tier, comparable to Body Tempering level three.",
-      "not_established": "the novel's coat is multicoloured stripes (ch.7), a contest kept, not averaged; the donghua's tiger",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-025",
-      "subject": "The demon ape, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/9.html",
-      "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p25–32",
-      "observed": "A black ape with a purple flame aura around its body and red eyes; it knocks Qin Nan back and leaps; fourth tier, not third.",
-      "not_established": "the donghua's ape; its size",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-026",
-      "subject": "The waterfall and the spirit pool in the Longhu, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/10.html",
-      "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p33–43",
-      "observed": "The waterfall falls into a pool; Qin Nan stands on a rock below it to cut the water. The spirit pool: a small pool ringed with grey stones, gold wisps of spiritual energy rising from it; he later sits cross-legged in it.",
-      "not_established": "the novel's spirit pool is white with white mist (ch.7), a contest kept; the donghua's versions",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-027",
-      "subject": "Qin Yu and Qin Xiao in the Longhu, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/10.html",
-      "locator": "manhua kanman ch9 p1–41; ch10 p1–16",
-      "observed": "Both silver-haired, in dark green robes with cream collars and a white sash; Qin Xiao's long silver hair loose, his sword glowing blue; Qin Yu's hair tied up in a ponytail; Qin Yu's aura blue at Body Tempering level two.",
-      "not_established": "the donghua's brothers; the ice bow's own shape in these pages",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-028",
-      "subject": "Tie San, the head's guard, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/19.html",
-      "locator": "manhua kanman ch19 p9–16; ch25 p15–16; ch27 p14–20; ch28 p2–23",
-      "observed": "Tall and broad, heavy in the jaw, stubbled. Black hair tied back, streaked with grey, with a white streak at one temple. A grey robe patterned with round scrolls, red trim at the collar and cuffs, a black sash; dark cloth wrappings round both forearms. Caption: Qin Tian's close guard, second only to Qin Tian in cultivation in the Qin family. Qin Nan calls him Third Uncle.",
-      "not_established": "the novel dresses him in black with darkish skin and a cold face (novel ch.12; kept in prose); the donghua's guard (black armour, ep.3) is not used",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-029",
-      "subject": "The five hundred pills in their chest, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/19.html",
-      "locator": "manhua kanman ch19 p9–13; ch25 p23; ch26 p2–12",
-      "observed": "A big wooden chest of dark wood bound at the edges in gold-coloured metal, studded, with a round gold clasp; inside, round orange-red pills sit packed in rows of round hollows and glow faintly.",
-      "not_established": "the novel sets the pills out in jade bottles (novel ch.12; kept in prose where Tie San delivers them)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-030",
-      "subject": "Fang Xue and her three guards, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/13.html",
-      "locator": "manhua kanman ch13 p10–18; ch14 p2–22; ch15 p2–23; ch16 p2–18",
-      "observed": "Fang Xue: long wavy purple hair with small braids at the temples, violet eyes, a thin gold circlet across her brow set with a green stone; a blue robe with gold borders and a white fur collar; rides a white horse. Her three guards: middle-aged, in purple tunics with brown collars and dark sashes, on brown horses; one bald with a scar over one eye, one long-haired, one moustached. The bald one's Mist Grass shows as green vines and leaves of light twining round his hands; the three join their souls into one great green ball of light.",
-      "not_established": "the novel's white fur cape and ice-blue skirt (novel ch.9; kept in prose)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-031",
-      "subject": "The broken stone cave and the palm print, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/17.html",
-      "locator": "manhua kanman ch17 p2–20; ch18 p2–21",
-      "observed": "The old map: a torn sheet of brown parchment inked with mountains. The cave opens high in a cliff of red-brown rock beside a waterfall, its mouth hung with grass and vines; inside, a grotto grown with grass. On the rock wall, under the grass, a five-fingered palm print pressed into the stone; when the God of War Soul comes out the print lights blue and a vast blue palm comes down.",
-      "not_established": "the novel's threads of cold off the print (novel ch.11; kept); the donghua's version (an empty cave by night, ep.5)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-032",
-      "subject": "The council hall at the family meeting, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/20.html",
-      "locator": "manhua kanman ch20 p2–3; ch21 p2; ch22 p2–30; ch23 p7–30",
-      "observed": "A long hall with a dark plaque over the door and guards with spears at the steps. Inside, a red carpet patterned with round gold flower medallions runs up to a raised dais; the head sits on a high seat before a screen of white stone carved with clouds; elders and stewards sit at low tables and chairs down both sides.",
-      "not_established": "V-022 (ch.7) draws the carpet with gold dragon roundels; both are the same hall",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-033",
-      "subject": "Qin Changkong in the hall fight, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/22.html",
-      "locator": "manhua kanman ch20 p4; ch22 p2–29; ch23 p2–28",
-      "observed": "Long purple hair; a white robe under a dark open over-robe with a high collar; a black sash. His soul a white tiger, white with black stripes and green eyes, in a storm of blue force; his high-grade martial skill White Tiger Devour sends a great tiger of blue force leaping from his hands. Thrown down, he skids along the red carpet past the tables, blood at his mouth.",
-      "not_established": "the novel's white robe with gold-worked cuffs (novel ch.12; kept); the donghua's black robe with a purple scarf and white fur collar (ep.2, ep.6)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-034",
-      "subject": "Qin Hai, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/24.html",
-      "locator": "manhua kanman ch24 p11–21",
-      "observed": "Wavy light-brown hair; a blue robe patterned all over with cloud scrolls, over white. Caption: the family's genius disciple second only to Qin Changkong, a Yellow fourth rank martial soul. The training ground: grey paving below tiled halls, youths in white robes with dark-green collars.",
-      "not_established": "his height and age",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-035",
-      "subject": "Fang Li and Fang Rulong, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/25.html",
-      "locator": "manhua kanman ch25 p1–14; ch31 p13–23; ch32 p12–28",
-      "observed": "Fang Li: long dark hair swept back, a short beard and moustache, a heavy mantle of white-and-grey fur over a dark robe; a painted folding fan; a dim secret room with a carved dark chair. Fang Rulong: spiky purple hair, red eyes, a white robe with a red collar and red-and-gold edging, a red-and-black sash with a grey cord; red flame round him.",
-      "not_established": "the novel's white tiger skin and Fang Rulong's height (novel ch.17, ch.20; kept)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-036",
-      "subject": "Qin Nan's room and the eighth yellow light, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/26.html",
-      "locator": "manhua kanman ch25 p22–24; ch26 p2–24",
-      "observed": "A dark wooden bed-platform under red lattice windows; he sits cross-legged with the pill chest in his lap; the God of War Soul (red armour, red helm, white plume) stands behind in flame; at the rise a burst of gold and the words: the eighth yellow light. After it he can see every line of bark on a tree outside and the frogs and fish in a side pool.",
-      "not_established": "the donghua's room",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-037",
-      "subject": "Tie San's notes and the night of rain, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/28.html",
-      "locator": "manhua kanman ch28 p2–26; ch29 p2–13",
-      "observed": "Tie San hands over a blue thread-bound book, worn, torn at the edges, a title down its cover. Qin Nan reads it sitting on the grey paving of his courtyard before a red hall; Xiao Qin (dark hair in twin side buns with red ties, a white robe printed with blue flowers over a pink skirt, a dark-blue sash) brings a tray with a cup. Night: thunder and heavy rain; he sits on in it; rings of gold light round him on the wet stones. Dawn breaks on drying paving.",
-      "not_established": "the donghua's version",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-038",
-      "subject": "The selection square before the stone gateway, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/29.html",
-      "locator": "manhua kanman ch29 p14–24; ch30 p2–29",
-      "observed": "A great paved square before a stone gateway with tiered roofs at the head of a flight of steps; the clan below in ranks. Qin Tian at the top of the steps under the gateway reads the names from a paper. The Great Elder Qin Tiebao: stiff red hair, a red coat over a dark robe, white trousers, wrapped wrists.",
-      "not_established": "the novel's practice ground (novel ch.19; kept as the place)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-039",
-      "subject": "The Fang gate and arena; Elder Bai Heng; Xiao Qingxue, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/31.html",
-      "locator": "manhua kanman ch31 p13–28; ch32 p2–28",
-      "observed": "The Fang gate: a great red gate hall with a gold plaque; a long red carpet set with round gold medallions down the steps across grey paving; Fang men in red in ranks either side. The Fang arena: a broad paved ground before a stone wall cut with the word martial; a roofed viewing stand above. Elder Bai Heng: grey hair tied up, round spectacles, a white open robe over a green inner robe, seated in a carved chair. Xiao Qingxue: long dark-purple hair with a bun and a small ornament, a red mark on her brow that glows, violet eyes, a lilac-and-white robe. A round jade disc on a stand between them.",
-      "not_established": "the novel's white jade platform (novel ch.20; kept); their ages",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-040",
-      "subject": "The awakening plaza, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 3:00–6:45 (episode 1)",
-      "observed": "A round plaza paved in grey stone with a ring of runes; two tall black pillars carved with runes that glow blue stand at its edge; a dais; a storm sky; a white tiger of blue light rises over the platform. An elder in a brown robe holds the Soul Pearl.",
-      "not_established": "the manhua's black altar and red hall (V-012, V-015) stay the project's square; the pillars are added at its edge",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-041",
-      "subject": "Qin Nan's courtyard, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 12:45–20:30 (episode 2)",
-      "observed": "A courtyard with pink blossom trees, red pillars and a lattice gallery; a maid carries a tray; a white-haired elder in a dark-green robe under a gold-edged white over-robe hands over pills.",
-      "not_established": "the manhua's grey-brick courtyard and pavilion (V-012) stay; the blossom tree is added",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-042",
-      "subject": "The Qin hall, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 25:45–28:30 (episode 3); 40:15–46:45 (episode 6)",
-      "observed": "Dark wood walls with lattice windows; on the back wall a great round seal of gold worked with the Qin name; tall gold candle stands; a long carpet patterned black and red; tables down both sides; the head's raised seat before the seal.",
-      "not_established": "the donghua's orange-hooded elders and Qin Tian's purple crane robe are not used (the manhua's V-021, V-032 rule the people)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-043",
-      "subject": "The Longhu range, pool and cave, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 28:45–39:45 (episodes 4–5)",
-      "observed": "Mist on a crag; a hawk; a great dome of blue light over green peaks; a forest of tall trees; by night a pool glowing blue among blue crystals; a moonlit valley; a dark empty cave; a grey cliff with a waterfall.",
-      "not_established": "the trap laid in the forest and the straight sword (not the novel's)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-044",
-      "subject": "The selection arena and Tie San's notes, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 56:30–58:45; 61:00–67:15 (episodes 7–8)",
-      "observed": "Tie San with grey hair tied back and a white streak hands over a yellowed book of notes under a pink blossom tree by moonlight. The selection ground: a round paved arena ringed with stone, banners on poles, pink blossom trees and misted green peaks round it; a red railing with gold posts; the crowd on grey cobbles.",
-      "not_established": "Tie San's armour; the glowing pool in the arena's heart; the manhua's Fang wall and stand (V-039) stay",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-045",
-      "subject": "The first test at the Fang arena, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/33.html",
-      "locator": "manhua ch33 p2–25; ch34 p16–28; ch35 p2–29; ch36 p2–29; ch37 p2–17",
-      "observed": "A wooden box marked 'lot' and folded paper slips with the formal numeral; Fang Li in a white fur mantle at the box; Qin Hai in a blue cloud-scroll robe; Qin Li with dark spiky hair, a white sleeveless robe with a dark green collar, dark wrappings on both forearms; Fang Rulong's red aura and red eyes; Fang Yu with brown hair tied up, a maroon vest over white; Fang Huo dark-haired in a maroon robe over white; Bai Heng with round spectacles in a white coat over green; a great purple hand of force over the arena; Xiao Qingxue's wave of blue water-light; her white outer robe over lilac.",
-      "not_established": "the fire fist Fang Rulong throws at the end of ch37 and the official who stops it (ch38 p2–3); the manhua's five names stand only where Qin Yan's place does not change them (D34)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-046",
-      "subject": "The first test, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 67:15–83:15 (episodes 9–11)",
-      "observed": "A gold gong hung from a red post, struck to open the bouts; the paved arena with banners and pink blossom trees; a red-roofed viewing pavilion; the stout referee in red over green with a black cap.",
-      "not_established": "the melee, the order of fights, the hooded elders turning in the first test, the woman in white and the man in blue as the elders",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-047",
-      "subject": "The Xuanling Sect, the plaza and the newcomers, donghua",
-      "kind": "donghua_sequence",
-      "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
-      "locator": "donghua zbnNw5pRAn8 104:30–116:30",
-      "observed": "A long carved stone stair between two cloud peaks to a glowing blue gate; tiered halls with blue-green roofs; a lotus pool before a tiered tower (the technique hall). The plaza: pale stone with a great carved circle, chains and stone posts, a glowing blue gate; new disciples in many colours, some sitting cross-legged in yellow light (106:50). Bai Heng on the climb in a pale blue robe with an orange sash; his subtitled line 'the hall master is an old monster. Don't be impulsive' (106:16). Mo Li: long purple-brown hair, dark purple robe with gold fastenings, pink-purple energy. Lin Zixiao: long silver-white hair with a braid, white robe with a purple overrobe, a fire-red flute, a ring of flame. Huang Long: short brown hair, red energy and a great red sword; an open black jacket over a bare chest, a red sash, a round metal belt plate. The deputy master of the Punishment Hall: dark robe, red scarf. The technique hall's keeper: bald, white-bearded, white robe over green, a golden sun-ring fan. Burned-in subtitles in C133.",
-      "not_established": "Mo Li's look (the manhua's red-brown hair stands, C132); the elder's arrival before the technique hall is the donghua's order, to be checked against novel ch.39 on",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    },
-    {
-      "id": "V-048",
-      "subject": "Lin Zixiao, Huang Long and the elder on the plaza, manhua",
-      "kind": "manhua_panel",
-      "url": "https://m.kanman.com/107271/51.html",
-      "locator": "manhua ch51 p2–27, ch52 p1–23 (kanman 107271)",
-      "observed": "Lin Zixiao: long silver-white hair tied loosely behind with a braid at the side, narrow eyes, a white robe under a red-lined outer robe, a red cord at the collar, yellow sash ties; flame all round him; a jade flute (green, red tassel) flies from the fire to his hand. Huang Long: bald, bare to the waist, heavily muscled, a dark belt with a metal plate; a great sword in purple flame behind him. The elder: comes down through the air in golden light; white hair in a topknot with a gold pin, a long white beard, a white robe trimmed with gold, a high dark collar. Qin Nan: high ponytail with a red ribbon, black vest trimmed in yellow; saber intent and flame round him.",
-      "not_established": "The flute's colour (novel fire-red, manhua green; no colour used); Huang Long's hair (manhua bald, donghua short brown; none used); the elder's robe colour (novel black, manhua white and gold, donghua dark; none used)",
-      "identity_corroborated": true,
-      "era_corroborated": true
-    }
-  ],
-  "reviews": [
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "tall hall of several storeys, red and gold, with a dark green tiled roof",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "In the middle of the square stood a pitch-black altar",
-      "ref": "V-012",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "The youths wore pale blue robes with black sashes",
-      "ref": "V-013",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "long white hair and a long white beard, and wore a white robe trimmed with gold",
-      "ref": "V-013",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "He had long purple hair and purple eyes",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "Its fur was white with black stripes, and its eyes were green",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "His black hair was tied up high with a plain cloth tie",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "long black hair was tied up high with a small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "cupped his hands in front of his belly and closed his eyes",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "a broad, curved, single-edged blade of dark red, with a gold ring at the end of its hilt and a gold guard worked with clouds",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "a pillar of light went straight up over the roofs of the hall into the red clouds",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "bald, heavy youth in a black robe over white",
-      "ref": "V-013",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "It had his face.",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "The blade was scarlet and wrapped in flame",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "courtyard paved with grey brick",
-      "ref": "V-020",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "Lines of blue script appeared in the air around him",
-      "ref": "V-020",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "a flash of purple-white light at his belly",
-      "ref": "V-020",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "a banner with the word \"Tea\" hung outside a teahouse under a string of red lanterns",
-      "ref": "V-019",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
-      "quote": "Qin Nan's gatehouse had a painted beam and red pillars",
-      "ref": "V-012",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "still in yesterday's long black robe",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "grey brick beside the red-pillared pavilion",
-      "ref": "V-012",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "long silver-white hair was swept back and hung loose behind him",
-      "ref": "V-021",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "long pale silver-blue hair and pale blue eyes, and he wore a grey-green long robe with white lapels and grey trousers",
-      "ref": "V-010",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "silver hair tied in a high ponytail with a jade ornament",
-      "ref": "V-010",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "long white beard and a scar on his cheek",
-      "ref": "V-011",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets",
-      "ref": "V-012",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side",
-      "ref": "V-022",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "long blue over-robe with gold borders, and his long silver-white hair hung loose behind him",
-      "ref": "V-021",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "stiff red hair that stood up from his head, and a white beard",
-      "ref": "V-023",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "The Second Elder's long white hair hung over a blue-violet robe",
-      "ref": "V-023",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "long white hair",
-      "ref": "V-013",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "Seven yellow lights rose behind him, and inside them his own figure sat cross-legged as he sat, the Scarlet Flame Saber in its right hand",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "Its coat was white with blue stripes.",
-      "ref": "V-024",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "It was black, with purple flames burning around its body and red eyes",
-      "ref": "V-025",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "a small pool ringed with grey stones. Gold wisps of spiritual energy rose from it",
-      "ref": "V-026",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
-      "quote": "Both had silver hair, and both wore dark green robes with cream collars",
-      "ref": "V-027",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
-      "quote": "the tall hall of red and gold with the dark green tiled roof",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "The spirit pool lay still in its ring of grey stones, and gold wisps of spiritual energy rose from the water",
-      "ref": "V-026",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure sat clear inside them",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "The figure stood up inside them taller than it had ever stood, heavier in the shoulder, and its face was his face as it was now",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "his long purple hair loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "from the plain cloth tie in his black hair down to his boots",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_04_The_Drained_Pool.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "his long white hair down over his blue-violet robe, and the bald Third Elder",
-      "ref": "V-023",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "his long purple hair loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "A huge green-eyed white tiger rose with a roar",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "the plain cloth tie in his black hair",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_05_Wall_Grass.md",
-      "quote": "A red carpet worked with gold dragon roundels ran down the middle, and dark wooden tables topped with stone stood on either side",
-      "ref": "V-022",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
-      "quote": "the Great Elder called him up the red carpet in front of the whole hall",
-      "ref": "V-022",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
-      "quote": "his long purple hair loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
-      "quote": "the plain cloth tie in his black hair",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_07_The_Top_Shelf.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_07_The_Top_Shelf.md",
-      "quote": "The plain cloth tie in his black hair",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_07_The_Top_Shelf.md",
-      "quote": "Changkong's long purple hair hung loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_08_True_Self.md",
-      "quote": "His long purple hair hung loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_08_True_Self.md",
-      "quote": "His black hair was tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_08_True_Self.md",
-      "quote": "The plain cloth tie in his black hair",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_08_True_Self.md",
-      "quote": "a huge green-eyed white tiger rose out of them",
-      "ref": "V-015",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_09_Turning_the_Tide.md",
-      "quote": "his long purple hair loose down his back",
-      "ref": "V-008",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_09_Turning_the_Tide.md",
-      "quote": "the wind in his black hair, tied up high with the small silver crown piece",
-      "ref": "V-016",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_09_Turning_the_Tide.md",
-      "quote": "The tie in his black hair had come loose again",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_09_Turning_the_Tide.md",
-      "quote": "the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_09_Turning_the_Tide.md",
-      "quote": "sat on the stone seat at the top of the red carpet",
-      "ref": "V-022",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_10_A_Hundred_Steps.md",
-      "quote": "The red ribbon in his high ponytail snapped out behind him",
-      "ref": "V-007",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_10_A_Hundred_Steps.md",
-      "quote": "The plain cloth tie in his black hair had come loose, and strands hung in his eyes",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_10_A_Hundred_Steps.md",
-      "quote": "The figure moved with him step for step, the Scarlet Flame Saber in its grip, its face his face",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "The red ribbon in Qin Nan's high ponytail hung still",
-      "ref": "V-007",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "a youth tall and broad for sixteen, sun-browned, with his black hair tied high with a plain cloth tie",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
-      "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
-      "ref": "V-018",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_12_Twenty_Nine_Days.md",
-      "quote": "The red ribbon in his high ponytail lifted in it",
-      "ref": "V-007",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_12_Twenty_Nine_Days.md",
-      "quote": "a youth tall and broad for sixteen, sun-browned",
-      "ref": "V-017",
-      "verdict": "met"
-    },
-    {
-      "chapter": "Chapter_12_Twenty_Nine_Days.md",
-      "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
-      "ref": "V-018",
-      "verdict": "met"
-    }
-  ]
+ "owner": "canon/visual_registry.json — text-only visual observations (donghua stills and sequences, manhua panels) and original AU designs, kept apart. No images, video or base64 ever: pictures never live in the workshop (USER rule 36, M-13). Checked by tools/visual_desk.py; method in canon/VISUAL_WORKFLOW.md.",
+ "references": [
+  {
+   "id": "V-002",
+   "subject": "Qin Nan and a pink-haired girl, manhua cover art",
+   "kind": "manhua_panel",
+   "url": "https://m.ac.qq.com/comic/index/id/643504",
+   "locator": "Tencent Comics horizontal cover, Tiancangzi Animation",
+   "observed": "Cel-shaded anime style, saturated colour. Qin Nan: long black hair in a high ponytail tied with a red ribbon, loose bangs, amber-brown eyes, sharp brows; blue robe with a yellow collar; gold-orange flame from his hand. Behind him a girl with pink-lilac hair, a teal hair piece, blue eyes and a white high collar.",
+   "not_established": "the girl's identity; which arc the costume belongs to",
+   "identity_corroborated": false,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-003",
+   "subject": "Qin Nan portrait and profile, manhua character page",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/juese/842253/",
+   "locator": "Kanman character page for Qin Nan",
+   "observed": "Head portrait: long black hair in a high ponytail with a blue ribbon, brown eyes, thin handsome face, faint smile. Profile text: 180 cm, 70 kg, sword-straight brows and bright eyes, fair skin, slender, a bookish air, long black hair, likes black robes.",
+   "not_established": "whether the profile text is official or a fan-maintained page; era",
+   "identity_corroborated": true,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-004",
+   "subject": "Qin Nan with the God of War Soul, manhua splash",
+   "kind": "manhua_panel",
+   "url": "https://zhuanlan.zhihu.com/p/425341782",
+   "locator": "Kanman-watermarked splash; caption I'll show you who the real waste is!",
+   "observed": "Qin Nan in a purple-navy robe with gold bands, wide sleeves, crossed collar and a knotted sash, boots, saber held low, black ponytail streaming. Behind him a giant red-armoured warrior with gold trim, a horned crested helm, one glowing red eye and long white-silver hair, several times his height. Red-orange lightning and white wind.",
+   "not_established": "chapter number; whether the soul's look is the same in the donghua",
+   "identity_corroborated": true,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-005",
+   "subject": "Qin Nan close-up and a purple-haired rival, manhua",
+   "kind": "manhua_panel",
+   "url": "https://zhuanlan.zhihu.com/p/425341782",
+   "locator": "two panels: 'Fang Rulong, you won't accept it, is that it?' then 'Yes, I just won't accept it! You're trash!'",
+   "observed": "Qin Nan: black-brown hair in a high ponytail with a red ribbon, orange-red eyes, a black robe with an orange collar band over a white inner collar. Rival: spiky violet hair, white robe over a red inner collar, a red shoulder badge with a cord, a clenched fist.",
+   "not_established": "that the rival is Fang Rulong (inferred from the address in the panel before); chapter number",
+   "identity_corroborated": false,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-006",
+   "subject": "Qin Nan and the leading lady, 3D donghua key art",
+   "kind": "donghua_still",
+   "url": "https://luciferdonghua.in/peerless-battle-spirit-jueshi-zhan-hun-episode-01-subtitle/",
+   "locator": "official poster used for episode 1 listings (also on donghuaking.in and anichin)",
+   "observed": "Realistic 3D render. Qin Nan: shorter layered black hair with a heavy fringe, part tied into a topknot held by a silver-and-blue crown piece set with a blue stone; navy and black armoured robe of leather and straps, with blue silk panels patterned in silver; chains; gold lightning. The woman: black hair up under a silver hair-crown with hanging pins, silver earrings, a white and pale-cyan high-collared gown with white flower appliqué. Night-blue grading.",
+   "not_established": "the woman's identity (Xiao Qingxue per the Baike synopsis only); whether this is the arc-1 costume; any episode frame",
+   "identity_corroborated": false,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-007",
+   "subject": "Qin Nan, manhua arc-1 costume",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/3.html",
+   "locator": "manhua kanman ch3 p4; ch2 p28, p30, p49; ch5 p30; ch1 p14 (full figure, captioned; hair clearly black there)",
+   "observed": "Long dark-brown hair, side locks, high ponytail tied with a red ribbon; amber eyes. Charcoal sleeveless over-robe with yellow-gold edge bands and a gold diamond-knot motif on the skirt; lavender/pale-blue inner sleeves; white inner collar; dark belt with a white lattice weave; grey trousers; black boots banded in gold.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-008",
+   "subject": "Qin Changkong, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/2.html",
+   "locator": "manhua kanman ch2 p3–5, p13; ch1 p6–22",
+   "observed": "Long purple hair; white long robe with black trim; dark short open over-coat; black belt with a silver clasp; black boots. Stands at the centre of a crowd of blue-robed youths.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether V-005's purple-haired rival is Changkong rather than Fang Rulong",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-009",
+   "subject": "Xiao Qin, Qin Nan's maid, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/4.html",
+   "locator": "manhua kanman ch4 p3–6",
+   "observed": "Dark hair in twin side buns tied with pink ribbons; amber eyes; white robe with a blue butterfly print over a pink inner dress; dark-blue sash. Carries an orange cloth-wrapped tray with a pale celadon pill bottle.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); whether she is Baike's Xiao Qing (C038)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-010",
+   "subject": "Qin Xiao and Qin Yu, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/5.html",
+   "locator": "manhua kanman ch5 p4 (Qin Xiao, captioned); ch5 p33 (Qin Yu, captioned)",
+   "observed": "Qin Xiao: long pale silver-blue hair, pale-blue eyes, grey-green long robe with white lapels, grey trousers; soul Green Flame Sword, a jade-green sword with a gold eye-guard in blue flame. Qin Yu: silver hair in a high ponytail with a jade ornament, sharp face, olive-green vest over a cream robe, baggy grey trousers, black boots; blue frost aura with a bow motif (Frost Bow).",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-011",
+   "subject": "Elder Ying, keeper of the pavilion, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/5.html",
+   "locator": "manhua kanman ch5 p22–28",
+   "observed": "Bald crown with long white hair at the back; long white beard; a scar on the cheek; white robe with gold lapels over black; sits at a desk behind a wooden railing inside the pavilion door.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-012",
+   "subject": "Qin compound places, manhua: awakening platform, Qin Nan's courtyard, gatehouse, pavilion",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/2.html",
+   "locator": "manhua ch1 p2, p4; manhua kanman ch2 p2, p11, p23; ch3 p2; ch4 p2, p26; ch5 p17, p20–21, p31",
+   "observed": "Awakening square: circular stone platform with a radial segmented disk, stairs on four sides, a glowing ring, a multi-tier wooden hall and a pagoda tower behind. Qin Nan's courtyard: square paved yard with one tree, red-pillared halls with brown tiled roofs on three sides, a two-storey red-pillared pavilion with a gold finial. Gatehouse: painted beam in green/red/blue, red pillars, stone steps, red gate leaves. Martial Skill Pavilion: tall four-tier pagoda-hall, dark grey sweeping eaves, red-brown brackets, red lattice doors, plank floors; floor two with ceiling-high shelves, hanging bronze lamps and a carved reading desk.",
+   "not_established": "the donghua's compound (P-003); where branch courtyards stand",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-013",
+   "subject": "Clan youths and elders at the ceremony, manhua (how ordinary disciples dress)",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/2.html",
+   "locator": "manhua kanman ch2 p7, p11, p14–17",
+   "observed": "Boys in pale-blue robes with black sashes, topknots tied with cloth ribbons; a bald heavy youth in a black robe over white; girls in pink or lilac dresses, twin braids or twin buns. Two elders: one grey topknot with a hairpin and a dark grey robe; one long white hair and beard, white robe with frog buttons. Townsfolk in plain blue and khaki robes (ch2 p18–22).",
+   "not_established": "branch vs main-line dress is not marked in these panels; the donghua's version",
+   "identity_corroborated": false,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-014",
+   "subject": "Qin Nan, 3D donghua still (Baike)",
+   "kind": "donghua_still",
+   "url": "https://baike.baidu.com/item/%E7%BB%9D%E4%B8%96%E6%88%98%E9%AD%82/63926505",
+   "locator": "Baike 63926505 still gallery (image_search result, viewed and deleted 2026-12-03)",
+   "observed": "Night, stone-pillared terrace with steps and balustrade. Hair gathered high under a small silver crown (guan), loose fringe; dark navy layered robe with white-grey crossed front panels, armoured shoulder guards and bracers, red-brown sash. A second still: same crown; dark robe with a blue embroidered under-layer, leather arm straps.",
+   "not_established": "the episode; whether this is the arc-1 costume",
+   "identity_corroborated": true,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-015",
+   "subject": "The awakening as the manhua draws it: the platform, the light, Changkong's white tiger, Red Flame Blade",
+   "kind": "manhua_panel",
+   "url": "https://webmota.com/comic/chapter/jueshizhanhun-chuanqimanye/0_1.html",
+   "locator": "manhua ch1 p2–30 (mirror of the kanman release; kanman ch1 403)",
+   "observed": "The Qin hall: a multi-tier red-and-gold palace with a dark green tiled roof and a plaque Qin Manor, pagoda towers behind. The youth sits cross-legged on the circular stone platform; golden light gathers in his cupped hands; a pillar of light shoots up over the hall roofs. Changkong's soul: a white tiger with green eyes in gold rings of light. Qin Nan's soul: a dark-red single-edged curved saber with a gold ring pommel and gold guard, wrapped in yellow flame and rune-script, above his head. The crowd stands round the platform on cracked stone paving.",
+   "not_established": "the donghua's ceremony; the novel's 'black altar' colour against this grey stone platform",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-016",
+   "subject": "Qin Nan, 3D donghua still: seated with a sheathed saber",
+   "kind": "donghua_still",
+   "url": "https://baike.baidu.com/item/%E7%BB%9D%E4%B8%96%E6%88%98%E9%AD%82/63926505",
+   "locator": "Baike 63926505 still gallery (image_search result, viewed and deleted 2026-12-03, message 26)",
+   "observed": "Realistic 3D render. Black hair in a high ponytail held by a small silver crown piece set with blue; slim, fair, handsome face; white inner robe with a crossed collar, dark navy armoured outer robe with blue edging, one shoulder guard, black bracers and trousers; a long sheathed saber held upright; a golden light behind him. A second still (bilibili 4K ep 166 thumbnail): same silver crown piece and high ponytail, dark armoured robe with a yellow lining.",
+   "not_established": "the episode; his look in episode 1; whether the crown piece is worn at the ceremony",
+   "identity_corroborated": true,
+   "era_corroborated": false
+  },
+  {
+   "id": "V-017",
+   "subject": "Qin Yan, the OC, as he looks at the ceremony (original design)",
+   "kind": "original_au",
+   "url": "",
+   "locator": "foundation/OC.md Appearance; foundation/QIN_YAN_COMPLETE_DESIGN.md §14",
+   "observed": "Tall and broad for sixteen; sun-browned, handsome, straight dark brows, a small bump on the nose, a crooked grin; black hair tied high with a plain cloth tie, strands loose; disciple blue robe washed to grey-blue, brown leather belt, no gold, no crown piece. Drawn to sit beside the manhua youths (V-013) and the donghua Qin Nan (V-006, V-014, V-016)."
+  },
+  {
+   "id": "V-018",
+   "subject": "The True Self Martial Spirit and the Scarlet Flame Saber at awakening (original design)",
+   "kind": "original_au",
+   "url": "",
+   "locator": "foundation/MARTIAL_SOUL.md §1, §3; foundation/OC.md 'His spirit'",
+   "observed": "A figure of yellow light in Qin Yan's own shape, with his face, roughly tied hair and practice-tied sleeves, among seven separate yellow lights; much bigger than he is, so that he looks small sitting under it. In its right hand, the Scarlet Flame Saber: single-edged, scarlet, wrapped in flame (MARTIAL_SOUL §1, §3.2). Length, guard and hilt not designed."
+  },
+  {
+   "id": "V-019",
+   "subject": "Linshui's street and teahouse, where the news spreads (manhua)",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/",
+   "locator": "manhua kanman ch2 p18–22",
+   "observed": "A city street with a hanging \"Tea\" banner and strings of red lanterns, wooden shop fronts and townsfolk; inside the teahouse, commoners in plain blue and khaki robes round a table with teacups, talking of Qin Nan's Yellow first.",
+   "not_established": "the donghua's street; the time of day"
+  },
+  {
+   "id": "V-020",
+   "subject": "Qin Nan's sacrifice of the Red Flame Blade (manhua)",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/",
+   "locator": "manhua kanman ch2 p24–49",
+   "observed": "He cultivates seated in a paved courtyard with the flame blade above him (red blade, gold ring pommel, gold guard with cloud scroll); then summons it, it shatters into flaming pieces, blue rune-script floats around him, a purple-white flash at his lower belly; he ends exhausted and sweating. The red thunder in the dantian and the God of War Soul are drawn at p31–32.",
+   "not_established": "the donghua's version; the novel sets it by night (C042)"
+  },
+  {
+   "id": "V-021",
+   "subject": "Qin Tian, the family head, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/6.html",
+   "locator": "manhua kanman ch6 p29, p33-35",
+   "observed": "Long silver-white hair swept back and hanging loose behind; thick white brows; white moustache and pointed white beard; stern lined face; amber eyes. Long blue sleeveless over-robe with gold borders and a darker blue cloud and roundel pattern, over a white robe with a black crossed collar; black boots; hands behind his back. Caption: the Qin family head, the only one to reach the Innate realm, Qin Nan's father.",
+   "not_established": "the 3D donghua's version (the donghua rules looks; this is the fallback); his council dress (the novel's purple sable coat, ch.6)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-022",
+   "subject": "The Qin council hall, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/7.html",
+   "locator": "manhua kanman ch7 p1–38",
+   "observed": "The head sits on a stone seat at the top of the hall. A red carpet with gold dragon roundels runs down the middle; dark wooden tables with stone tops stand on both sides. Qin Tian here in a blue-and-white robe with gold trim, white hair and beard.",
+   "not_established": "the donghua's hall (P-003); the novel's purple sable coat (ch.6) is not drawn; the hall's outside",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-023",
+   "subject": "The Great Elder, the Second Elder and the Third Elder in council, manhua",
+   "kind": "manhua_panel",
+   "url": "https://www.kanman.com/107271/7.html",
+   "locator": "manhua kanman ch7 p1–38",
+   "observed": "Great Elder Qin Tiebao (caption: Qin family Great Elder, Qin Changkong's father): spiky red hair standing up, white beard, red-and-black robe with gold pattern, wrapped forearms, arms crossed, seated on the left. Second Elder: long white hair, blue-violet robe, seated on the right. Third Elder: bald, brown-orange robe with a white patterned collar.",
+   "not_established": "the donghua's elders; the novel dresses the Great Elder in a gold robe (ch.6), as Chapter 01 does on ceremony day",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-024",
+   "subject": "The Striped Tiger, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/8.html",
+   "locator": "manhua kanman ch8 p1–41",
+   "observed": "A great tiger, white with blue stripes, a blue glow around it, glowing blue eyes. Caption: third tier, comparable to Body Tempering level three.",
+   "not_established": "the novel's coat is multicoloured stripes (ch.7), a contest kept, not averaged; the donghua's tiger",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-025",
+   "subject": "The demon ape, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/9.html",
+   "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p25–32",
+   "observed": "A black ape with a purple flame aura around its body and red eyes; it knocks Qin Nan back and leaps; fourth tier, not third.",
+   "not_established": "the donghua's ape; its size",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-026",
+   "subject": "The waterfall and the spirit pool in the Longhu, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/10.html",
+   "locator": "manhua kanman ch8 p1–41; ch9 p1–41; ch10 p33–43",
+   "observed": "The waterfall falls into a pool; Qin Nan stands on a rock below it to cut the water. The spirit pool: a small pool ringed with grey stones, gold wisps of spiritual energy rising from it; he later sits cross-legged in it.",
+   "not_established": "the novel's spirit pool is white with white mist (ch.7), a contest kept; the donghua's versions",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-027",
+   "subject": "Qin Yu and Qin Xiao in the Longhu, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/10.html",
+   "locator": "manhua kanman ch9 p1–41; ch10 p1–16",
+   "observed": "Both silver-haired, in dark green robes with cream collars and a white sash; Qin Xiao's long silver hair loose, his sword glowing blue; Qin Yu's hair tied up in a ponytail; Qin Yu's aura blue at Body Tempering level two.",
+   "not_established": "the donghua's brothers; the ice bow's own shape in these pages",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-028",
+   "subject": "Tie San, the head's guard, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/19.html",
+   "locator": "manhua kanman ch19 p9–16; ch25 p15–16; ch27 p14–20; ch28 p2–23",
+   "observed": "Tall and broad, heavy in the jaw, stubbled. Black hair tied back, streaked with grey, with a white streak at one temple. A grey robe patterned with round scrolls, red trim at the collar and cuffs, a black sash; dark cloth wrappings round both forearms. Caption: Qin Tian's close guard, second only to Qin Tian in cultivation in the Qin family. Qin Nan calls him Third Uncle.",
+   "not_established": "the novel dresses him in black with darkish skin and a cold face (novel ch.12; kept in prose); the donghua's guard (black armour, ep.3) is not used",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-029",
+   "subject": "The five hundred pills in their chest, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/19.html",
+   "locator": "manhua kanman ch19 p9–13; ch25 p23; ch26 p2–12",
+   "observed": "A big wooden chest of dark wood bound at the edges in gold-coloured metal, studded, with a round gold clasp; inside, round orange-red pills sit packed in rows of round hollows and glow faintly.",
+   "not_established": "the novel sets the pills out in jade bottles (novel ch.12; kept in prose where Tie San delivers them)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-030",
+   "subject": "Fang Xue and her three guards, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/13.html",
+   "locator": "manhua kanman ch13 p10–18; ch14 p2–22; ch15 p2–23; ch16 p2–18",
+   "observed": "Fang Xue: long wavy purple hair with small braids at the temples, violet eyes, a thin gold circlet across her brow set with a green stone; a blue robe with gold borders and a white fur collar; rides a white horse. Her three guards: middle-aged, in purple tunics with brown collars and dark sashes, on brown horses; one bald with a scar over one eye, one long-haired, one moustached. The bald one's Mist Grass shows as green vines and leaves of light twining round his hands; the three join their souls into one great green ball of light.",
+   "not_established": "the novel's white fur cape and ice-blue skirt (novel ch.9; kept in prose)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-031",
+   "subject": "The broken stone cave and the palm print, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/17.html",
+   "locator": "manhua kanman ch17 p2–20; ch18 p2–21",
+   "observed": "The old map: a torn sheet of brown parchment inked with mountains. The cave opens high in a cliff of red-brown rock beside a waterfall, its mouth hung with grass and vines; inside, a grotto grown with grass. On the rock wall, under the grass, a five-fingered palm print pressed into the stone; when the God of War Soul comes out the print lights blue and a vast blue palm comes down.",
+   "not_established": "the novel's threads of cold off the print (novel ch.11; kept); the donghua's version (an empty cave by night, ep.5)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-032",
+   "subject": "The council hall at the family meeting, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/20.html",
+   "locator": "manhua kanman ch20 p2–3; ch21 p2; ch22 p2–30; ch23 p7–30",
+   "observed": "A long hall with a dark plaque over the door and guards with spears at the steps. Inside, a red carpet patterned with round gold flower medallions runs up to a raised dais; the head sits on a high seat before a screen of white stone carved with clouds; elders and stewards sit at low tables and chairs down both sides.",
+   "not_established": "V-022 (ch.7) draws the carpet with gold dragon roundels; both are the same hall",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-033",
+   "subject": "Qin Changkong in the hall fight, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/22.html",
+   "locator": "manhua kanman ch20 p4; ch22 p2–29; ch23 p2–28",
+   "observed": "Long purple hair; a white robe under a dark open over-robe with a high collar; a black sash. His soul a white tiger, white with black stripes and green eyes, in a storm of blue force; his high-grade martial skill White Tiger Devour sends a great tiger of blue force leaping from his hands. Thrown down, he skids along the red carpet past the tables, blood at his mouth.",
+   "not_established": "the novel's white robe with gold-worked cuffs (novel ch.12; kept); the donghua's black robe with a purple scarf and white fur collar (ep.2, ep.6)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-034",
+   "subject": "Qin Hai, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/24.html",
+   "locator": "manhua kanman ch24 p11–21",
+   "observed": "Wavy light-brown hair; a blue robe patterned all over with cloud scrolls, over white. Caption: the family's genius disciple second only to Qin Changkong, a Yellow fourth rank martial soul. The training ground: grey paving below tiled halls, youths in white robes with dark-green collars.",
+   "not_established": "his height and age",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-035",
+   "subject": "Fang Li and Fang Rulong, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/25.html",
+   "locator": "manhua kanman ch25 p1–14; ch31 p13–23; ch32 p12–28",
+   "observed": "Fang Li: long dark hair swept back, a short beard and moustache, a heavy mantle of white-and-grey fur over a dark robe; a painted folding fan; a dim secret room with a carved dark chair. Fang Rulong: spiky purple hair, red eyes, a white robe with a red collar and red-and-gold edging, a red-and-black sash with a grey cord; red flame round him.",
+   "not_established": "the novel's white tiger skin and Fang Rulong's height (novel ch.17, ch.20; kept)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-036",
+   "subject": "Qin Nan's room and the eighth yellow light, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/26.html",
+   "locator": "manhua kanman ch25 p22–24; ch26 p2–24",
+   "observed": "A dark wooden bed-platform under red lattice windows; he sits cross-legged with the pill chest in his lap; the God of War Soul (red armour, red helm, white plume) stands behind in flame; at the rise a burst of gold and the words: the eighth yellow light. After it he can see every line of bark on a tree outside and the frogs and fish in a side pool.",
+   "not_established": "the donghua's room",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-037",
+   "subject": "Tie San's notes and the night of rain, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/28.html",
+   "locator": "manhua kanman ch28 p2–26; ch29 p2–13",
+   "observed": "Tie San hands over a blue thread-bound book, worn, torn at the edges, a title down its cover. Qin Nan reads it sitting on the grey paving of his courtyard before a red hall; Xiao Qin (dark hair in twin side buns with red ties, a white robe printed with blue flowers over a pink skirt, a dark-blue sash) brings a tray with a cup. Night: thunder and heavy rain; he sits on in it; rings of gold light round him on the wet stones. Dawn breaks on drying paving.",
+   "not_established": "the donghua's version",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-038",
+   "subject": "The selection square before the stone gateway, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/29.html",
+   "locator": "manhua kanman ch29 p14–24; ch30 p2–29",
+   "observed": "A great paved square before a stone gateway with tiered roofs at the head of a flight of steps; the clan below in ranks. Qin Tian at the top of the steps under the gateway reads the names from a paper. The Great Elder Qin Tiebao: stiff red hair, a red coat over a dark robe, white trousers, wrapped wrists.",
+   "not_established": "the novel's practice ground (novel ch.19; kept as the place)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-039",
+   "subject": "The Fang gate and arena; Elder Bai Heng; Xiao Qingxue, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/31.html",
+   "locator": "manhua kanman ch31 p13–28; ch32 p2–28",
+   "observed": "The Fang gate: a great red gate hall with a gold plaque; a long red carpet set with round gold medallions down the steps across grey paving; Fang men in red in ranks either side. The Fang arena: a broad paved ground before a stone wall cut with the word martial; a roofed viewing stand above. Elder Bai Heng: grey hair tied up, round spectacles, a white open robe over a green inner robe, seated in a carved chair. Xiao Qingxue: long dark-purple hair with a bun and a small ornament, a red mark on her brow that glows, violet eyes, a lilac-and-white robe. A round jade disc on a stand between them.",
+   "not_established": "the novel's white jade platform (novel ch.20; kept); their ages",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-040",
+   "subject": "The awakening plaza, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 3:00–6:45 (episode 1)",
+   "observed": "A round plaza paved in grey stone with a ring of runes; two tall black pillars carved with runes that glow blue stand at its edge; a dais; a storm sky; a white tiger of blue light rises over the platform. An elder in a brown robe holds the Soul Pearl.",
+   "not_established": "the manhua's black altar and red hall (V-012, V-015) stay the project's square; the pillars are added at its edge",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-041",
+   "subject": "Qin Nan's courtyard, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 12:45–20:30 (episode 2)",
+   "observed": "A courtyard with pink blossom trees, red pillars and a lattice gallery; a maid carries a tray; a white-haired elder in a dark-green robe under a gold-edged white over-robe hands over pills.",
+   "not_established": "the manhua's grey-brick courtyard and pavilion (V-012) stay; the blossom tree is added",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-042",
+   "subject": "The Qin hall, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 25:45–28:30 (episode 3); 40:15–46:45 (episode 6)",
+   "observed": "Dark wood walls with lattice windows; on the back wall a great round seal of gold worked with the Qin name; tall gold candle stands; a long carpet patterned black and red; tables down both sides; the head's raised seat before the seal.",
+   "not_established": "the donghua's orange-hooded elders and Qin Tian's purple crane robe are not used (the manhua's V-021, V-032 rule the people)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-043",
+   "subject": "The Longhu range, pool and cave, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 28:45–39:45 (episodes 4–5)",
+   "observed": "Mist on a crag; a hawk; a great dome of blue light over green peaks; a forest of tall trees; by night a pool glowing blue among blue crystals; a moonlit valley; a dark empty cave; a grey cliff with a waterfall.",
+   "not_established": "the trap laid in the forest and the straight sword (not the novel's)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-044",
+   "subject": "The selection arena and Tie San's notes, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 56:30–58:45; 61:00–67:15 (episodes 7–8)",
+   "observed": "Tie San with grey hair tied back and a white streak hands over a yellowed book of notes under a pink blossom tree by moonlight. The selection ground: a round paved arena ringed with stone, banners on poles, pink blossom trees and misted green peaks round it; a red railing with gold posts; the crowd on grey cobbles.",
+   "not_established": "Tie San's armour; the glowing pool in the arena's heart; the manhua's Fang wall and stand (V-039) stay",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-045",
+   "subject": "The first test at the Fang arena, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/33.html",
+   "locator": "manhua ch33 p2–25; ch34 p16–28; ch35 p2–29; ch36 p2–29; ch37 p2–17",
+   "observed": "A wooden box marked 'lot' and folded paper slips with the formal numeral; Fang Li in a white fur mantle at the box; Qin Hai in a blue cloud-scroll robe; Qin Li with dark spiky hair, a white sleeveless robe with a dark green collar, dark wrappings on both forearms; Fang Rulong's red aura and red eyes; Fang Yu with brown hair tied up, a maroon vest over white; Fang Huo dark-haired in a maroon robe over white; Bai Heng with round spectacles in a white coat over green; a great purple hand of force over the arena; Xiao Qingxue's wave of blue water-light; her white outer robe over lilac.",
+   "not_established": "the fire fist Fang Rulong throws at the end of ch37 and the official who stops it (ch38 p2–3); the manhua's five names stand only where Qin Yan's place does not change them (D34)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-046",
+   "subject": "The first test, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 67:15–83:15 (episodes 9–11)",
+   "observed": "A gold gong hung from a red post, struck to open the bouts; the paved arena with banners and pink blossom trees; a red-roofed viewing pavilion; the stout referee in red over green with a black cap.",
+   "not_established": "the melee, the order of fights, the hooded elders turning in the first test, the woman in white and the man in blue as the elders",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-047",
+   "subject": "The Xuanling Sect, the plaza and the newcomers, donghua",
+   "kind": "donghua_sequence",
+   "url": "https://www.youtube.com/watch?v=zbnNw5pRAn8",
+   "locator": "donghua zbnNw5pRAn8 104:30–116:30",
+   "observed": "A long carved stone stair between two cloud peaks to a glowing blue gate; tiered halls with blue-green roofs; a lotus pool before a tiered tower (the technique hall). The plaza: pale stone with a great carved circle, chains and stone posts, a glowing blue gate; new disciples in many colours, some sitting cross-legged in yellow light (106:50). Bai Heng on the climb in a pale blue robe with an orange sash; his subtitled line 'the hall master is an old monster. Don't be impulsive' (106:16). Mo Li: long purple-brown hair, dark purple robe with gold fastenings, pink-purple energy. Lin Zixiao: long silver-white hair with a braid, white robe with a purple overrobe, a fire-red flute, a ring of flame. Huang Long: short brown hair, red energy and a great red sword; an open black jacket over a bare chest, a red sash, a round metal belt plate. The deputy master of the Punishment Hall: dark robe, red scarf. The technique hall's keeper: bald, white-bearded, white robe over green, a golden sun-ring fan. Burned-in subtitles in C133.",
+   "not_established": "Mo Li's look (the manhua's red-brown hair stands, C132); the elder's arrival before the technique hall is the donghua's order, to be checked against novel ch.39 on",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-048",
+   "subject": "Lin Zixiao, Huang Long and the elder on the plaza, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/51.html",
+   "locator": "manhua ch51 p2–27, ch52 p1–23 (kanman 107271)",
+   "observed": "Lin Zixiao: long silver-white hair tied loosely behind with a braid at the side, narrow eyes, a white robe under a red-lined outer robe, a red cord at the collar, yellow sash ties; flame all round him; a jade flute (green, red tassel) flies from the fire to his hand. Huang Long: bald, bare to the waist, heavily muscled, a dark belt with a metal plate; a great sword in purple flame behind him. The elder: comes down through the air in golden light; white hair in a topknot with a gold pin, a long white beard, a white robe trimmed with gold, a high dark collar. Qin Nan: high ponytail with a red ribbon, black vest trimmed in yellow; saber intent and flame round him.",
+   "not_established": "The flute's colour (novel fire-red, manhua green; no colour used); Huang Long's hair (manhua bald, donghua short brown; none used); the elder's robe colour (novel black, manhua white and gold, donghua dark; none used)",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-049",
+   "subject": "Old Shan, keeper of the Technique Hall's door, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/53.html",
+   "locator": "manhua ch53 p10–15, ch54 p2–26, ch55 p3, p18–20 (kanman 107271)",
+   "observed": "Bald; long white eyebrows hanging past his eyes; a long white beard and moustache; eyes narrowed almost shut, opening wide at the purple light (ch55 p18); a white robe under a dark vest; sits in a wooden chair at the top of the steps before the hall's door; flame round him in Qin Nan's sight (ch53 p11); stands between Lin Zixiao and Qin Nan and stops the fist (ch54 p2–5); calls the stone out with a sweep of blue light (ch54 p15).",
+   "not_established": "The vest's trim colour and the donghua's golden sun-ring fan (C133; the manhua shows none); neither used",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  },
+  {
+   "id": "V-050",
+   "subject": "The Technique Hall, the Blue Sea Crescent Stone and the floor-three keeper, manhua",
+   "kind": "manhua_panel",
+   "url": "https://m.kanman.com/107271/56.html",
+   "locator": "manhua ch53 p8, p16–17; ch54 p16–26; ch55 p12–17; ch57 p2–10 (kanman 107271)",
+   "observed": "The hall: a red many-tiered pagoda palace in golden light, a turning rune circle in the sky above (ch53 p8); floor one, tall wooden shelves of books and scrolls under hanging lanterns (ch53 p16–17). The stone: a great crescent of clear blue crystal as tall as a man, blue light turning in it (ch54 p16); cyan then blue for Lin Zixiao (ch54 p20–24); red, then green, then blue, then a purple pillar for Qin Nan, the floor turned purple (ch55 p12–17). Floor three: red lattice walls and shelves; its keeper a hooded old man in a black robe with a grey beard (ch57 p3–9); the token a dragon's head, mouth open, with the character for 'order' (ch57 p6).",
+   "not_established": "The pagoda's colour (manhua red, donghua green, novel none; no colour used); the keeper's beard and eyes (manhua grey beard and yellow eyes, donghua white hair, white beard and a silver half-mask; only the novel's black robe used); the token's colour in the manhua panel (the novel's purple with a red dragon head is used); the rune circle not used",
+   "identity_corroborated": true,
+   "era_corroborated": true
+  }
+ ],
+ "reviews": [
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "tall hall of several storeys, red and gold, with a dark green tiled roof",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "In the middle of the square stood a pitch-black altar",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "The youths wore pale blue robes with black sashes",
+   "ref": "V-013",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "long white hair and a long white beard, and wore a white robe trimmed with gold",
+   "ref": "V-013",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "He had long purple hair and purple eyes",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "Its fur was white with black stripes, and its eyes were green",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "His black hair was tied up high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "long black hair was tied up high with a small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "cupped his hands in front of his belly and closed his eyes",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "a broad, curved, single-edged blade of dark red, with a gold ring at the end of its hilt and a gold guard worked with clouds",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "a pillar of light went straight up over the roofs of the hall into the red clouds",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "bald, heavy youth in a black robe over white",
+   "ref": "V-013",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "It had his face.",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "The blade was scarlet and wrapped in flame",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "courtyard paved with grey brick",
+   "ref": "V-020",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "Lines of blue script appeared in the air around him",
+   "ref": "V-020",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "a flash of purple-white light at his belly",
+   "ref": "V-020",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "a banner with the word \"Tea\" hung outside a teahouse under a string of red lanterns",
+   "ref": "V-019",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_01_Thirty_Seven_to_Nothing.md",
+   "quote": "Qin Nan's gatehouse had a painted beam and red pillars",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "still in yesterday's long black robe",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "Seven yellow lights rose behind him, one after another, and inside them his own figure stood up: his face, his tied hair, the Scarlet Flame Saber in its right hand",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "grey brick beside the red-pillared pavilion",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "long silver-white hair was swept back and hung loose behind him",
+   "ref": "V-021",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "long pale silver-blue hair and pale blue eyes, and he wore a grey-green long robe with white lapels and grey trousers",
+   "ref": "V-010",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "silver hair tied in a high ponytail with a jade ornament",
+   "ref": "V-010",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "long white beard and a scar on his cheek",
+   "ref": "V-011",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "tall hall of four storeys, with sweeping eaves of dark grey tile and red-brown timber brackets",
+   "ref": "V-012",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "A red carpet worked with gold dragon roundels ran down the middle of the floor, and dark wooden tables topped with stone stood on either side",
+   "ref": "V-022",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "long blue over-robe with gold borders, and his long silver-white hair hung loose behind him",
+   "ref": "V-021",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "stiff red hair that stood up from his head, and a white beard",
+   "ref": "V-023",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "The Second Elder's long white hair hung over a blue-violet robe",
+   "ref": "V-023",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "long white hair",
+   "ref": "V-013",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Seven yellow lights rose behind him, and inside them his own figure sat cross-legged as he sat, the Scarlet Flame Saber in its right hand",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "tall and broad in the shoulder, his black hair tied up high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Its coat was white with blue stripes.",
+   "ref": "V-024",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "It was black, with purple flames burning around its body and red eyes",
+   "ref": "V-025",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "a small pool ringed with grey stones. Gold wisps of spiritual energy rose from it",
+   "ref": "V-026",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_03_Five_Hundred_and_Twelve.md",
+   "quote": "Both had silver hair, and both wore dark green robes with cream collars",
+   "ref": "V-027",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_02_Ten_Pills_and_Twenty.md",
+   "quote": "the tall hall of red and gold with the dark green tiled roof",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "The spirit pool lay still in its ring of grey stones, and gold wisps of spiritual energy rose from the water",
+   "ref": "V-026",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "Seven yellow lights rose behind him, brighter than they had been at the ceremony, and his own figure sat clear inside them",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "The figure stood up inside them taller than it had ever stood, heavier in the shoulder, and its face was his face as it was now",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "his long purple hair loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "from the plain cloth tie in his black hair down to his boots",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_04_The_Drained_Pool.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "his long white hair down over his blue-violet robe, and the bald Third Elder",
+   "ref": "V-023",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "his long purple hair loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "A huge green-eyed white tiger rose with a roar",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "the plain cloth tie in his black hair",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_05_Wall_Grass.md",
+   "quote": "A red carpet worked with gold dragon roundels ran down the middle, and dark wooden tables topped with stone stood on either side",
+   "ref": "V-022",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
+   "quote": "the Great Elder called him up the red carpet in front of the whole hall",
+   "ref": "V-022",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
+   "quote": "his long purple hair loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_06_A_Cut_Without_a_Name.md",
+   "quote": "the plain cloth tie in his black hair",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "The plain cloth tie in his black hair",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_07_The_Top_Shelf.md",
+   "quote": "Changkong's long purple hair hung loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_08_True_Self.md",
+   "quote": "His long purple hair hung loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_08_True_Self.md",
+   "quote": "His black hair was tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_08_True_Self.md",
+   "quote": "The plain cloth tie in his black hair",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_08_True_Self.md",
+   "quote": "a huge green-eyed white tiger rose out of them",
+   "ref": "V-015",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_09_Turning_the_Tide.md",
+   "quote": "his long purple hair loose down his back",
+   "ref": "V-008",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_09_Turning_the_Tide.md",
+   "quote": "the wind in his black hair, tied up high with the small silver crown piece",
+   "ref": "V-016",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_09_Turning_the_Tide.md",
+   "quote": "The tie in his black hair had come loose again",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_09_Turning_the_Tide.md",
+   "quote": "the figure in his own shape stood up inside them, with his face and his roughly tied hair, the Scarlet Flame Saber burning in its hands",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_09_Turning_the_Tide.md",
+   "quote": "sat on the stone seat at the top of the red carpet",
+   "ref": "V-022",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_10_A_Hundred_Steps.md",
+   "quote": "The red ribbon in his high ponytail snapped out behind him",
+   "ref": "V-007",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_10_A_Hundred_Steps.md",
+   "quote": "The plain cloth tie in his black hair had come loose, and strands hung in his eyes",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_10_A_Hundred_Steps.md",
+   "quote": "The figure moved with him step for step, the Scarlet Flame Saber in its grip, its face his face",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
+   "quote": "The red ribbon in Qin Nan's high ponytail hung still",
+   "ref": "V-007",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
+   "quote": "a youth tall and broad for sixteen, sun-browned, with his black hair tied high with a plain cloth tie",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_11_The_Life_and_Death_Hall.md",
+   "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_12_Twenty_Nine_Days.md",
+   "quote": "The red ribbon in his high ponytail lifted in it",
+   "ref": "V-007",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_12_Twenty_Nine_Days.md",
+   "quote": "a youth tall and broad for sixteen, sun-browned",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_12_Twenty_Nine_Days.md",
+   "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "the red ribbon in his high ponytail streamed back",
+   "ref": "V-007",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "tall and broad for sixteen, sun-browned",
+   "ref": "V-017",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "the figure in his own shape with the Scarlet Flame Saber in its hands",
+   "ref": "V-018",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "His long white eyebrows hung down past his eyes, and a long white beard hung down to his chest",
+   "ref": "V-049",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "a great crescent of clear blue crystal",
+   "ref": "V-050",
+   "verdict": "met"
+  },
+  {
+   "chapter": "Chapter_13_One_Choice.md",
+   "quote": "Fang Rulong called Qin Changkong a clown",
+   "ref": "V-008",
+   "verdict": "met"
+  }
+ ]
 }

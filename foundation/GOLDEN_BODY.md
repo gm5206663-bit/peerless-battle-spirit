@@ -70,7 +70,7 @@
 
 ## 1 · Where it comes from (WORKING)
 
-- **The shelf.** Floor two of the Technique Hall, which is open to new disciples (Old Shan's red token covers floors one and two, C135). The canon never shows what floor two holds, because Qin Nan skipped it. Here it holds methods and notes below the Martial King level, and among them this volume.
+- **The shelf (corrected message 85, rule 69).** Floor one of the Technique Hall, on the lowest shelf of the last case. A new disciple chooses from floor one only: the donghua says it outright (zbnNw5pRAn8 121:28, "can only choose a technique at the bottom"), and the novel implies it (Old Shan's red token is a gift because it opens floors one and two, C135, C137). The first design put the volume on floor two; canon overrules it. Every other book on floor one is marked "ultimate martial skill"; this one carries no grade at all, and the hall has shelved it at the far end, past the thousand books Qin Nan read (Ch13).
 - **The book.** Old, bound in dark hide, its first page a single line in the maker's hand: *"Pure Yang Golden Body. Only a body of pure yang may cultivate it. Begin it inside the Body Tempering realm, or never begin it."* The rest gives the five parts, how the fire is turned inward to make golden energy, and how the golden energy is laid into each part, with the maker's notes. The last page names the step after Golden Marrow, the full body refined as one, and says only that it "went with my disciple". The book stops there.
 - **Ungraded (USER, O087).** The hall grades what it holds. A volume without its end was never graded: on the shelf it has no grade at all. That is why nobody wants it, and why the new disciples laugh.
 - **The maker.** A Xuanling Martial King of about three hundred years ago, unnamed in the book. Old Shan knows the name and does not say it.
@@ -115,7 +115,7 @@
 - **The Full Body.** At the peak of the realm, perfected. He completes the step the volume lacks there, and the golden body becomes his constitution as he gains the innate body (§6).
 - **The draw is shared.** On a night he runs the method, half of what his martial soul draws goes into the refining. The level climbs more slowly while a part is open. The page gives that number every time (rule 74: what he holds is used, and what it costs is shown).
 - **Pills.** Body Tempering Pills feed the refining as well as the level. He has none on day 29; the tournament's rewards and the sect's monthly share come later.
-- **Sara's working line for the hall and the tournament (WORKING, Chapter 13 on).** Day 30, floor two, the choice. Night of day 30, Golden Skin lit. Golden Skin complete on the night of day 37, two nights before the tournament; Golden Bones lit on the night of day 38. The realm stays at level eight through those days, because the draw went to the refining. The tournament sees a level eight whose skin turns a cut into a white line, and the narrator says why.
+- **Sara's working line for the hall and the tournament (WORKING, Chapter 13 on).** Day 30, floor one's last case, the choice (Ch13). Night of day 30, Golden Skin lit. Golden Skin complete on the night of day 37, two nights before the tournament; Golden Bones lit on the night of day 38. The realm stays at level eight through those days, because the draw went to the refining. The tournament sees a level eight whose skin turns a cut into a white line, and the narrator says why.
 
 ## 5 · The soul's golden body (USER)
 

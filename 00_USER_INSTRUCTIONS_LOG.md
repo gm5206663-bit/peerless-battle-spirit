@@ -1196,3 +1196,9 @@ He quoted the close of my message-78 reply:
 7. The Qin Nan scene (Yan tells him the pure-yang condition, Qin Nan teases him): okay.
 
 **Done (message 84):** GOLDEN_BODY.md rewritten in full; O082, O084, O085, O086 updated, O087 added; TECHNIQUES, MARTIAL_SOUL, ADAPTATION_TALENT, NATURAL_TALENTS, master design, PREWRITE_BOARD wire updated; HISTORY; checked, sealed, pushed, mirrored.
+
+## Message 85 (2026-12-05)
+
+> Next chapter
+
+**Read as:** write Chapter 13 (the Technique Hall, novel ch.41–48; donghua 113:19–116:30) in canon style, carrying the golden body (O082–O087) and Prairie Fire Saber's rise (O083); canon re-read first (rule 77); notes, checks, seal, push, Drive mirror.

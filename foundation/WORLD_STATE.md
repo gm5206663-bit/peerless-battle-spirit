@@ -2,7 +2,9 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 12 -->
+<!-- SYNC: Chapter 13 -->
+
+**After Chapter 13 (day 33).** Qin Nan on floor three of the Technique Hall with the Purple Dragon Red Fang Token; Xiao Qingxue to wait at the door on day 34; Lin Zixiao barred from the hall for life; the Blue Sea Crescent Stone shattered in Old Shan's pavilion; Qin Yan in outer-disciple lodgings, level eight, Golden Skin four nights from complete, Prairie Fire Saber at high grade; Huang Long has made the first of his two choices; six days to the tournament.
 
 **After Chapter 12 (day 29, late morning).** On the white jade plaza: the new disciples, now including Lin Zixiao (Yellow ninth rank, level eight) and Huang Long (Yellow ninth rank, level ten); Xiao Qingxue; Qin Nan (level five) and Qin Yan (level eight), outer disciples, each with one Technique Hall choice. The Myriad Phenomena Tournament opens at dawn in ten days; private fights mean expulsion; outer disciples will arrange lodgings.
 

@@ -2,7 +2,7 @@
 
 **Owns: the current position, the chapter ledger, the current state (which must agree with the footers), and the next step. The machine half is printed by `python3 tools/status_gen.py`.**
 
-<!-- SYNC: Chapter 12 -->
+<!-- SYNC: Chapter 13 -->
 
 ## Position
 
@@ -10,6 +10,7 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Chapter ledger
 
+- Chapter_13_One_Choice.md — draft (message 85, "Next chapter"; built in the canon hand, rule 77, on rule 75 integration from the first draft): eleven titled scenes, Qin Yan home in ten, Qin Nan's pavilion and token as one canon panel; novel ch.41–45 whole; manhua ch.53–57 page by page; donghua to 125:00 watched densely (C137); Lin Zixiao's second insult and two teeth, the shoulder, the stake refused, green and cyan on the stone (O088, O089), the ungraded Pure Yang Golden Body chosen from floor one's last case (the donghua's bottom-floor rule), forty years, Golden Skin lit, Prairie Fire Saber at high grade (O090–O092); about 5,900 words.
 - Chapter_12_Twenty_Nine_Days.md — draft (message 80, "Do"; built in the canon hand, rule 77, on rule 75 integration from the first draft): five titled scenes, Qin Yan home in all five; novel ch.39–40 whole; manhua ch.51–52 (C134); Lin Zixiao's own words (D57), Huang Long's turn (D58), the errand boy and the father (D59), the bet answered (D60)
 - Chapter_11_The_Life_and_Death_Hall.md — draft (message 74, "Continue"; built on `foundation/CANON_ENGINE.md` from the first draft, gate 46 green): five titled scenes, Qin Yan home in all five; novel ch.37–38 whole; manhua ch.49–50 looks (C132); Bai Heng's courtesy (D52), the plaza count (D53), Mo Li made a fool of twice and his genius asked to greet Qin Yan first (D54), the Life-and-Death Hall as the honest road (D55)
 - Chapter_10_A_Hundred_Steps.md — draft (message 70, "Next chapter"; built on `foundation/CANON_ENGINE.md` from the first draft, gate 46 green): seven titled scenes, Qin Yan home in all seven; novel ch.34–36 whole; manhua ch.45–48 looks; the grove bet (D46), the pressure bet (D47), a hundred steps under the whole aura and Drifting Step at perfection (D48), level seven on the first night of the road and level eight on the ridge (D49), Prairie Fire Saber at perfection and Mountain-Bearing Step, his own (D51), the tournament as the place of bout thirty-eight (D50); rebuilt for his full strength in messages 72–73; donghua 97:00–104:30 (C131)
@@ -25,15 +26,15 @@ Foundation built on 2026-12-03. **Chapter 01 drafted** (message 20, "Go"), unacc
 
 ## Current state
 
-- Location: the white jade plaza of the Xuanling Sect
-- Time: day 29, late morning (Lin Zixiao, Huang Long, the elder; the ten days begin)
-- Qin Nan realm: 5 (since day 18; saber intent shown on the plaza, man and saber as one at great success); an outer disciple of the Xuanling Sect; one Technique Hall choice
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); one Technique Hall choice
-- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); held on the plaza under the first rule; told aloud on the plaza
+- Location: the Technique Hall of the Xuanling Sect (floor one) and Qin Yan's lodgings
+- Time: day 29 late morning to the morning and night of day 33; six days to the tournament (day 39)
+- Qin Nan realm: 5; the contest won (purple), the stone shattered, the Purple Dragon Red Fang Token; on floor three since the night of day 29
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining since day 30, so level nine waits past the tournament (O091); Prairie Fire Saber at high grade since the morning of day 33, wholly his (O092); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); the Pure Yang Golden Body chosen on day 30, Golden Skin lit that night, four nights from complete on day 33 (O082, O091)
+- Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released once at the stone (green to cyan, O089); its flame turned inward each night for the refining
 - Wounds: none
 
 ## Next step
 
-1. He reads Chapters 01 to 12 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet. Chapter 11 was rebuilt for integration on his message 75.
-2. Next chapter: Chapter 13, novel ch.41 (the Technique Hall, day 29): one choice each for Qin Nan and Qin Yan (two for Lin Zixiao and Huang Long); donghua 113:19–116:30 watched (C133); manhua ch.53 onward to be read. Built on rules 75–77.
+1. He reads Chapters 01 to 13 and accepts them or gives corrections (accepted only on his word, `tools/accept.py`). None is accepted yet. Chapter 11 was rebuilt for integration on his message 75.
+2. Next chapter: Chapter 14, novel ch.46–48 (floor three, Gong Yang and Flying Sky Saber; Lin Zixiao and Mo Li at the door; Xiao Qingxue on day 34) with the Qin Nan pure-yang scene (O087); Golden Skin completes on the night of day 37. Manhua ch.56 and ch.58 on, donghua from 125:00 to be read. Built on rules 75–77.
 3. Rule 72, rule 75 and rule 77 together: Chapters 01–10 are re-read for integration and the canon hand from Ch01 forward, each beside its novel span (`canon/CANON_HAND.md`); each joins `integration_done` in `tools/config.json` when rebuilt. **Chapters 01 and 02 done (message 77); Chapters 03 to 10 done (message 79): quips and withheld lines rewritten in the novel's idiom with the narrator stating each reason, every growth accounted to all its causes (rule 76), `## Integration` in every note, `integration_done` = 1–10.** Next: Chapter 03. The "the way" similes and quip endings are already cleared from Ch02–11 (gate 50).
