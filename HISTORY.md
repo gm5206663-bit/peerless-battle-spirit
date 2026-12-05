@@ -4,6 +4,14 @@
 
 ---
 
+## 2026-12-05 — Chapter 11 "The Life-and-Death Hall" (Sara; message 74)
+
+- **Read:** his message 74, "Continue". Novel ch.37–38 re-read on fun8.us; manhua ch.49–50 viewed as contact sheets (each kanman file repeats the chapter before after its own pages; own pages recorded only, C132); donghua 104:45 on (C131).
+- **Done:** Drive batch 2. Chapter 11 drafted (day 29): the sect and its rules through Bai Heng; the Life-and-Death Hall read from bout seventeen (D55); the plaza count, fourteen at the eighth beside Qin Nan's forty-three (D53); Bai Heng's courtesy and bow (D52); Mo Li made a fool of twice, his genius asked to greet Qin Yan first (D54); the killing flute. O073–O076; C132; `canon/MANHUA_COVERAGE_CH49-50.md`; continuity header; every sync file moved.
+- **Butterflies recomputed (rule 70, M-43):** "Body Tempering 5 trash" only for Qin Nan; Mo Li's heckle counts two pretty boys; "too rash" goes to both; Mo Li's genius greets both.
+- **Not followed:** the manhua's fire blast for the flute; the donghua's purple-haired Mo Li.
+- **Kept:** every earlier correction (rule 73); Qin Nan's canon lines whole.
+
 ## 2026-12-04 — Message 72 carried through every chapter and file (Sara; message 73)
 
 - **Read:** his message 73, "There is many corrections needed you check and do". My message 72 work stopped at Chapter 10.

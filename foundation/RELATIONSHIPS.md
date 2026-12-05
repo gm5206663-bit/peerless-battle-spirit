@@ -4,7 +4,7 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan. This file keeps every bond in detail; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
 
 **How this file is laid out (message 71 rewrite).** The Engine card is the summary, in the order of `CANON_ENGINE.md` §4. Below it: the moves by chapter, the Ledger (every bond on the page, canon and his, with its label and row), and the sixteen years of shared past he carried into Chapter 01. Each bond is written as the canon writes one: who, what each side owes and why, the numbers that measure it, what it has cost, what moves it, and how others read it (rule 71). His standing beside Qin Nan is never fixed in advance (O011). Every row moves only through causes on the page.
 
@@ -32,6 +32,8 @@
 ---
 
 ## 1. The moves by chapter (newest first)
+
+**Chapter 11 (day 29).** Bai Heng: felt level eight at first light, explains the sect warmly to both and bows to Qin Yan as deeply as to Qin Nan (O073). Xiao Qingxue: "You were rash just now. Both of you"; hears his word on the Life-and-Death Hall and believes it (O076). Mo Li (new): shamed Xiao Qingxue; made a fool of by both youths; his genius is to greet both, Qin Yan first by his own asking (O075). Qin Nan: stood with him before a Martial King; "And the tournament?" "His genius greets me first. Then I come for you."
 
 **Chapter 10 (days 21–29).** Bai Heng: loses one Innate Pill to Qin Yan in the grove (O065); presses his aura on him every double-hour of daylight for eight days, then the whole of it in anger; bows and takes back "demon art" ("Junior brother Qin Yan's martial soul is no demon art. I take it back.", O067). Xiao Qingxue: allows the pressure bet for her own reason ("Not all of it at once… If it breaks, you'll carry him to the sect yourself."); "if anyone in the sect says those words about your martial soul, send him to me"; she names his footwork no longer low grade in its movement. Qin Nan: walks the Hundred Mystic Eight Steps waking and asleep; Qin Yan bet on him and won; the God of War Soul's help with comprehension spoken before the three of them; "Your rib." "Whole enough." "Thirty-eight, then."; "If the lots put us there." (O069).
 
@@ -78,6 +80,9 @@
 | Bai Heng | Qin Yan (Ch10) | lost one Innate Pill to him in the grove; took the pressure bet; eight days of aura and then the whole of it in anger; a hundred steps walked; bowed and took back "demon art" before Xiao Qingxue | WORKING (D46, D47, O065, O067) | his face; the sect | O065, O067 |
 | Xiao Qingxue | Qin Yan (Ch08–09) | stopped Bai Heng's pressure; had him move with the saber; judged him a Yellow eighth rank martial soul, human, in his likeness, holding a saber, for slaughter; "He can enter the Xuanling Sect"; asked which reading was true, and will watch him; still no romance | WORKING (O057, O017) | the sect | O057 |
 | Xiao Qingxue | Qin Yan (Ch10) | allowed the aura bet, capped at the arena's weight to begin ("If it breaks, you'll carry him to the sect yourself"); saw eight days of clean edges; "send him to me"; "What you just walked doesn't move like a low-grade skill anymore." | WORKING (D47, O067) | the sect; the tournament | O067 |
+| Bai Heng | Qin Yan (Ch11) | felt level eight at first light; resolved not to make him an enemy a third time; bowed to him as deeply as to Qin Nan at the plaza | WORKING (D52, O073) | the sect | O073 |
+| Xiao Qingxue | Qin Yan (Ch11) | he stood in front of her before Mo Li for her shield of him (Ch08, Ch10); "You were rash just now. Both of you"; believed his word on the Life-and-Death Hall | WORKING (D54, D55, O075, O076) | the sect; the tournament | O075, O076 |
+| Mo Li | Qin Yan (Ch11) | the Third Elder's son, a Martial King, Yellow seventh rank (C129); made a fool of by Qin Yan's "Also an outer disciple"; "Level eight is a little better"; his genius to greet Qin Yan first, by Qin Yan's asking; owed the rest of his answer in the Life-and-Death Hall | WORKING (D54, D55, O075, O076) | the tournament; the Life-and-Death Hall | O075, O076 |
 
 **Qin Nan's later bonds (canon, beyond Arc 1).** His dao partners include Princess Miaomiao, Jiang Bilan and Xue Mengyao; Empress Feiyue is listed by Baike's summary but not her own entry (C021). Not in play in Arc 1.
 

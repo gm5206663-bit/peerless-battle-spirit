@@ -2,7 +2,9 @@
 
 **Owns: the world registry (every entity with a goal of its own, the probes that find it in prose, and the move it would make if left alone) and the current positions.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**After Chapter 11 (day 29, morning).** On the white jade plaza of the Xuanling Sect: several hundred new disciples (Body Tempering four to ten); Xiao Qingxue; Qin Nan (Body Tempering five) and Qin Yan (Body Tempering eight), both outer disciples. Bai Heng has gone into the halls. Mo Li, son of the Third Elder, has gone as black mist with a grudge on both youths and a genius to set on them at the tournament. A killing flute has just sounded over the plaza.
 
 **After Chapter 10 (dawn of day 29).** On the road at the foot of Tianfeng Mountain: Xiao Qingxue, Bai Heng, Qin Nan (Body Tempering five, Hundred Mystic Eight Steps at its highest state, fifty Innate Pills) and Qin Yan (Body Tempering eight, Prairie Fire Saber at perfection, two middle-grade skills of his own, every pill refined). The Myriad Phenomena Tournament ahead (C128).
 

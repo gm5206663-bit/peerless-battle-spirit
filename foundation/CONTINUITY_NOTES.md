@@ -86,3 +86,21 @@ CARRIED FROM LAST FOOTER: wires alive W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATH
 CANON BEATS (novel ch.9–11, in order): the pool, a third to the wounds, the rest to the organs over three double-hours, level four · Collapsing Fist's hidden force; sharper senses · the five hundred need time; he stays to hone · the Fang family and the rumour · Fang Xue, three guards, the old map, the broken cave · Mist Grass · "Kneel and apologise" · three souls joined, one cut · her brother's Yellow sixth rank martial soul; "who would know?" · twenty-odd pills and the map · the palm print, the Martial King's will, a day of will-tempering, man and saber as one · home as the meeting opens
 LEAVING (for Chapter 05): dusk of day 13. Qin Nan on his way home, Body Tempering level four, man and saber first stepped into, twenty-odd pills of Fang Xue's. Qin Yan at the north gate: Body Tempering level five, a Yellow eighth rank martial soul since the drained pool (seen by Qin Hong and two guards of the roster), a rib broken and the left shoulder pierced; Qin Hong will tell the family meeting all of it; A5 owed by Ch05
 ```
+
+## Chapter 11 (draft, `Chapter_11_The_Life_and_Death_Hall.md`)
+
+```
+CANON ANCHOR: novel ch.37–38 (W-01, read in full message 70, re-read message 74; C129); manhua ch.49–50 (C132); donghua zbnNw5pRAn8 104:45 on (C131)
+TIMELINE: day 29, morning: the foot of Tianfeng Mountain to the white jade plaza, before the elder opens the Myriad Phenomena Tournament
+LOCATION: Tianfeng Mountain (the arch, the green stone path); the white jade plaza of the Xuanling Sect
+ACTIVE CHARACTER STATE (entering):
+- Qin Nan: Body Tempering level five; Hundred Mystic Eight Steps at its highest state (day 28); fifty Innate Pills from Bai Heng; God of War Soul known to Xiao Qingxue and Bai Heng as a Yellow eighth rank
+- Qin Yan: Body Tempering level eight since the night of day 28 (O068), no pills left; Prairie Fire Saber at perfection; Mountain-Bearing Step and his own saber skill, middle grade, wholly his; True Self Martial Spirit, Yellow eighth rank, drawing no less than the God of War Soul (O072); "demon art" taken back; Old Notch at his hip; his mother's salve
+- Xiao Qingxue: inner disciple, Martial King, Yellow eighth rank; her doubt answered by the hundred steps ("send him to me")
+- Bai Heng: peak Innate; lost fifty Innate Pills and one to Qin Yan; felt level eight at first light
+- Mo Li (enters): son of the Third Elder, Martial King, Yellow seventh rank, vicious
+CARRIED FROM LAST FOOTER: wires alive W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH
+CANON BEATS (novel ch.37–38, in order): the sect and the arch · ranks of disciples · the six halls and the Life-and-Death Hall · the ten rules · the plaza, several hundred at Body Tempering 4–10 · Bai leaves · Xiao: start no quarrels · the gossip · forty-three dangerous · the heckle · Mo Li · "never seen a man so shameless" · "do you know who I am" and the outer-disciple trick · the threat · Xiao's pressure · the genius who will greet him · black mist · the Third Elder's son · "Life-and-Death Hall" · "knowing you is a good thing" · the killing flute
+BUTTERFLIES TO RECOMPUTE (rule 70, M-43): "Body Tempering 5 trash" can only fall on Qin Nan; Qin Yan stands above most of the forty-three; Mo Li's genius greets whom; bout thirty-eight; Qin Yan drives at Mo Li, never watches
+LEAVING (for Chapter 12): day 29, the flute and the killing intent over the plaza; Mo Li's grudge on both; fourteen faces fixed
+```

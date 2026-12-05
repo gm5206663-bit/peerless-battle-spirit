@@ -5,7 +5,9 @@
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind it; where they differ, the master design wins.
 
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Chapter 11 (day 29).** Qin Yan enters the Xuanling Sect an outer disciple at Body Tempering level eight, every pill refined. He stands with Qin Nan before Mo Li (Martial King, the Third Elder's son) for Xiao Qingxue, makes him a fool a second time, and asks that Mo Li's genius greet him first (O075); he counts fourteen new disciples at his level or above (O074); he names the Life-and-Death Hall as the place he will answer Mo Li in full (O076).
 
 **Chapter 10 (days 21–29).** Qin Yan reaches Body Tempering level seven on the first night of the road on the head's thirty pills (O070) and level eight on the night of day 28 (O068), three levels above Qin Nan; Prairie Fire Saber to perfection by dawn practice, and Drifting Step, at perfection under a peak Innate aura (O067), made his own as Mountain-Bearing Step, middle grade, wholly his (O071); his soul draws no less than the God of War Soul at the eighth (O072); Bai Heng has taken back "demon art" before Xiao Qingxue; bout thirty-eight has a place, the Myriad Phenomena Tournament (O069).
 

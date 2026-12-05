@@ -574,3 +574,9 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Read:** his message 73. I had fixed the newest chapter and called the order done.
 - **Done:** M-51; Ch04, Ch07, Ch09, Ch10 and every design and record file brought to his full strength and to the true day counts.
 - **What I carry forward:** an order about Qin Yan is a sweep of every chapter and every file, by grep for the old words, before I say it is done; every spoken day count is checked against its Time line.
+
+### 2026-12-05 (Chapter 11)
+
+- **Read:** his message 74, "Continue": the Drive mirror first, then the next chapter without stopping.
+- **Done:** Drive batch 2; manhua ch.49–50 recorded (C132); Chapter 11 "The Life-and-Death Hall" with every canon outcome recomputed for a level eight standing beside Qin Nan (D52–D55).
+- **What I carry forward:** a kanman chapter file repeats the chapter before after its own pages; find the next credits page before recording. When Qin Nan holds a canon scene, Qin Yan's turn must come from a cause in that scene (here Mo Li's own carefulness), not from my wish to give him lines.

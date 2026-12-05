@@ -4,7 +4,9 @@
 
 > **The master design (message 55):** `foundation/QIN_YAN_MASTER_DESIGN.md` is the one complete, readable design of Qin Yan: his traits, looks, martial soul, Adaptation Talent, gifts, skills, realm and what he carries. This file keeps the detail and sources behind his skills; where they differ, the master design wins, and the difference is a fault to fix in the same turn.
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Chapter 11 (day 29, message 74).** No skill was used in a fight on the page: the sect's first rule forbids fighting among disciples, and Mo Li's threat was answered in words. Every row stands as after Chapter 10. His body met Xiao Qingxue's Martial King pressure on the plaza easier at the second breath, from eight days under a peak Innate aura (Ch10).
 
 **How this file is written.** No ability is just a name (K7). Grades come from canon or are marked `AU-defined: O###` (K9). Mastery uses the canon's own words (ch.158; rule 54): not learned · not yet entered · entry · small success · great success · perfection · subtle mastery · n/a. **A skill he makes himself, or upgrades into his own, has no mastery stages: it is wholly his from the moment it is made (USER, message 72; O038), and its row says n/a.** Grades climb as the canon names them: low → middle → high → ultimate (ch.34, C128), and above as the text shows. His skills rise in grade at their peak (USER, message 40, O038); no row writes a ceiling for him (rule 60). The Adaptation Talent row is his (message 5, O001).
 

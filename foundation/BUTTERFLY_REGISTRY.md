@@ -2,7 +2,9 @@
 
 **Owns: the forward duty of every divergence: §A the debts the story owes on the page, §B every open line of consequence with its last echo. The divergence itself (cause, ruling, magnitude) lives in the ledger of `foundation/ADAPTATION_LOG.md`; this file says what each one still demands.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Chapter 11 (message 74).** D52 Bai Heng's courtesy and bow; D53 the plaza count; D54 Mo Li made a fool of twice; D55 the Life-and-Death Hall as the honest road (rows below; O073–O076).
 
 **Chapter 10 (message 70).** D46 the grove bet; D47 the pressure bet; D48 the hundred steps; D49 levels seven and eight (rebuilt message 72); D50 the place of bout thirty-eight; D51 his own footwork and Prairie Fire at perfection (message 72) (rows below).
 
@@ -81,7 +83,11 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | A hundred steps | Ch10 / D48 | storm | open | Ch10 | Drifting Step at perfection under the whole aura of an Innate peak; Bai Heng bows and takes back "demon art"; Xiao Qingxue: "send him to me"; what perfection grows into (O038) is open |
 | Levels seven and eight | Ch10 / D49 | bend | open | Ch10 | Qin Yan enters the sect at Body Tempering eight, three levels above Qin Nan, every pill he held refined (seven on the first night, the Innate Pill the night it was won, eight on the ridge; message 72); the sect's new disciples run from four to ten (C129) |
 | His own footwork; Prairie Fire at perfection | Ch10 / D51 | bend | open | Ch10 | Mountain-Bearing Step, made from Drifting Step, middle grade, wholly his; Prairie Fire Saber at perfection; Qin Nan has an ultimate footwork at its highest state, so bout thirty-eight weighs a middle-grade skill of his own against an ultimate one |
-| The place of thirty-eight | Ch10 / D50 | current | open | Ch10 | bout thirty-eight named for the Myriad Phenomena Tournament; Qin Nan: "If the lots put us there" |
+| The place of thirty-eight | Ch10 / D50 | current | open | Ch11 | bout thirty-eight named for the Myriad Phenomena Tournament; Qin Nan: "If the lots put us there" |
+| Bai Heng's third mistake | Ch11 / D52 | current | open | Ch11 | Bai Heng felt level eight at first light and bows to Qin Yan as deeply as to Qin Nan; his elder brother is an outer elder, and his grudge now runs under courtesy |
+| Fourteen at the eighth | Ch11 / D53 | bend | open | Ch11 | the plaza's "trash" falls on Qin Nan alone; Qin Yan has fixed the faces of fourteen new disciples at level eight or above, three at ten; the tournament must weigh them |
+| Mo Li, twice a fool | Ch11 / D54 | storm | open | Ch11 | the Third Elder's son was made a fool of by both youths before the plaza; his genius is to greet both, Qin Yan first by his own asking; Mo Li's revenge (canon: offenders meet it sooner or later) now has two names |
+| The honest road | Ch11 / D55 | current | open | Ch11 | Qin Yan owes Mo Li the rest of his answer in the Life-and-Death Hall, when he can walk in and out again |
 
 ## §C · Absorbed
 

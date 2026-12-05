@@ -2,7 +2,9 @@
 
 **Owns: the canon chronology as far as it is read, the branch point once ruled, and the forward arcs in order.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Day 29 (Ch11):** morning, the arch at the foot of Tianfeng Mountain; Bai Heng on the sect on the stone path; the white jade plaza; Bai Heng leaves; Mo Li; the killing flute before the elder opens the Myriad Phenomena Tournament.
 
 **Days 21–29 (Ch10):** day 21 the plain, the Hundred Mystic Eight Steps, the grove bet (five double-hours), the second bet and the pressure bet; days 21–28 the road under Bai Heng's aura; evening of day 28 Qin Nan's eight steps and Qin Yan's hundred; first night of the road (before dawn of day 21) level seven on the head's thirty pills; night of day 21 the Innate Pill; night of day 28 level eight; dawn of day 29 Tianfeng Mountain in sight.
 

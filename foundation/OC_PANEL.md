@@ -2,7 +2,9 @@
 
 **Owns: the OC's one-screen status panel (station, soul, realm, body, techniques, wounds, resources, knowledge), refreshed every sync from the last chapter footer and `foundation/OC.md`. It never holds a fact that its home file doesn't.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**After Chapter 11.** Qin Yan: an outer disciple of the Xuanling Sect at Body Tempering level eight; stood with Qin Nan before Mo Li, a Martial King, and stood under Xiao Qingxue's Martial King pressure easier at the second breath; Mo Li's genius asked to greet him first.
 
 **After Chapter 10.** Qin Yan: Body Tempering level eight (seven before dawn of day 21 on the head's thirty pills, O070; eight on the night of day 28, O068); every pill he held refined; his own saber skill and Mountain-Bearing Step (made from Drifting Step), both middle grade and wholly his from their making (O048, O071); Prairie Fire Saber at perfection (O071); True Self Martial Spirit, Yellow eighth rank, drawing above a normal eighth (O072), pressed eight days by a peak Innate aura with clean edges; at the foot of Tianfeng Mountain at dawn of day 29.
 

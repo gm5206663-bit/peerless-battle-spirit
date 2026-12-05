@@ -2,7 +2,9 @@
 
 **Owns: every secret in play, who knows it, who suspects it, who does not know, how it can be discovered, and the probes that catch a leak.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Chapter 11 (day 29).** Known to the plaza: Qin Yan's level eight; Mo Li's grudge on both youths (O075). Known to Bai Heng: level eight, felt at first light (O073). Known to Qin Yan and Qin Nan: their counts, forty-three and fourteen (O074). Known to Xiao Qingxue and Qin Nan: Qin Yan's word on the Life-and-Death Hall (O076). Known to all three from Bai Heng: the ranks of disciples, the halls, the Life-and-Death Hall and the ten rules (C129).
 
 **Chapter 10 (days 21–29).** Known to Xiao Qingxue, Bai Heng and Qin Nan: the grove bet (O065), the hundred steps and Bai Heng's retraction (O067). Known to Qin Yan, Xiao Qingxue and Bai Heng: Qin Nan's soul helps him comprehend martial skills (C128). Known to Bai Heng and Xiao Qingxue (felt at dawn of day 21), and Qin Nan: level seven on the first night (O070). Known to Xiao Qingxue, Bai Heng and Qin Nan: Prairie Fire Saber at perfection and Mountain-Bearing Step (O071). Known to Qin Yan alone: level eight (O068). The Talent stays unnamed and unknown (O005); S-09 kept.
 

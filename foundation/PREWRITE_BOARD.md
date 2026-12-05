@@ -2,7 +2,9 @@
 
 **Owns: the one page Sara reads before drafting: the laws in force, the live wires and their rest counts, the locks, the footer contract and the all-or-nothing state line. Its WIRES table is machine-read by `tools/prewrite_board.py`.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**After Chapter 11.** W-TALLY-38 alive: Mo Li's genius now stands between Qin Yan and the bout by Qin Yan's asking (D54); W-SEVEN-RAYS and W-EIGHTH alive. New lines open: Mo Li's grudge on both (D54), the Life-and-Death Hall owed (D55), the fourteen (D53). Next canon: ch.39, the flute.
 
 **After Chapter 10.** W-TALLY-38 alive: the Myriad Phenomena Tournament named as its place (D50); W-SEVEN-RAYS and W-EIGHTH alive. Next canon: ch.37 the sect and its rules, ch.38 Mo Li.
 

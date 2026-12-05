@@ -2,7 +2,9 @@
 
 **Owns: every number written for a canon character (age, soul grade, realm, rank, measured feat), each with its fact row. A number not in this file with a row is an AU number and must be labelled AU on the page and in the footer.**
 
-<!-- SYNC: Chapter 10 -->
+<!-- SYNC: Chapter 11 -->
+
+**Chapter 11 (day 29).** Qin Nan: Body Tempering level five; outer disciple. Qin Yan: Body Tempering level eight; outer disciple; skills as after Ch10. Mo Li (enters): son of the Third Elder, Martial King, Yellow seventh rank (C129), long red-brown hair, purple mark on the brow, yellow eyes, black robe (manhua ch50 p2–3, C132). Xiao Qingxue: inner disciple, Martial King, Yellow eighth rank. New disciples on the plaza: Body Tempering four to ten (C129).
 
 **Chapter 10 (days 21–29).** Qin Nan: Body Tempering level five; Hundred Mystic Eight Steps at its highest state (C128); fifty Innate Pills. Qin Yan: Body Tempering level eight (O068; seven on the first night, O070); Prairie Fire Saber at perfection; Mountain-Bearing Step, his own, middle grade (O071); no pills left. Bai Heng: peak Innate; a hundred and fifty-one Innate Pills paid out on the road.
 
