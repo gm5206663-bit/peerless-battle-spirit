@@ -100,6 +100,20 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Myriad Phenomena Tournament · canon: the tournament is news to Qin Nan alone · now: "Then the thirty-eighth bout has a place."
 - The Myriad Phenomena Tournament · canon: one youth reaches the sect at Body Tempering 5 · now: "Body Tempering level eight."
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.32–36).
+
+- Nine Days and Nights · premise: "Body Tempering level seven, on the first night out of Linshui." · logic: "A pill had to be sat with and refined, and a man could not sit and walk at the same time." · interplay: "Qin Nan has none, and I have one scroll." · ripple: "In the thirty-eighth bout, that was what would be under Qin Nan's feet."
+- Eleven Double-Hours · premise: "You ate your thirty Body Tempering Pills on the first night." · logic: "A man who goes in faster than an elder of the sect won't need what a Yellow ninth rank needs." · interplay: "Eh? Qingxue, Elder Bai, Yan. Why do the three of you have those expressions?" · ripple: "A hundred and one Innate Pills, gone in one afternoon, to two Body Tempering boys!"
+- A Hundred Steps · premise: "On the arena, Elder Bai pressed your aura on my back." · logic: "Nine days of a peak Innate aura on this boy's back would answer half of that question for her." · interplay: "And in the thirty-eighth bout, Qin Nan will have an ultimate martial skill under his feet." · ripple: "Start from what you used on the arena."
+- Born Martial Fanatic · premise: "A hundred steps, before the sect," · logic: "A hundred Body Tempering Pills did not go into a body in one night, however whole it took them." · interplay: "Ninety, after one day," · ripple: "What was left lay in his bones and his blood, waiting to be refined."
+- Eight Days · premise: "In those same eight days, Bai Heng pressed his aura on Qin Yan's back every double-hour of daylight." · logic: "How could a pressure grow lighter by being carried?" · interplay: "Qin Yan's own hundred steps under the aura were learning the same thing, from the other side." · ripple: "On the seventh day Qin Yan walked seventy steps. On the eighth, eighty-eight."
+- Eight Steps · premise: "And this brat had spent eight days walking a little farther every day under his aura" · logic: "For eight nights he had watched Qin Nan's hundred steps fold toward eight, and seen what a footwork was for." · interplay: "In the thirty-eighth bout, you'll have your eight steps, and I'll have mine." · ripple: "Junior brother Qin Yan's martial soul is no demon art. I take it back."
+- The Myriad Phenomena Tournament · premise: "Every new outer disciple who has entered the sect since the last one takes part." · logic: "Body Tempering level seven would not be the top of that field." · interplay: "If the lots put us there." · ripple: "And a thirty-eighth bout, which now had a place."
+- echo kept · "one innate pill against one innate" · why: the stake named twice in the same words so the grove and the witness hear the same bet: Qin Yan offers it and Bai Heng repeats it to bind it before Xiao Qingxue; then Qin Yan names it to Qin Nan; a bet's terms are repeated word for word, not copied
+- echo kept · "innate pill against one innate pill" · why: the same stake
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7).

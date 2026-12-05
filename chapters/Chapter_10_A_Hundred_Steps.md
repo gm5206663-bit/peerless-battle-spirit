@@ -18,7 +18,7 @@ Bai Heng's eyes narrowed behind his round spectacles. Such dense spiritual energ
 
 Qin Yan, walking on his other side, did not release his. He had worked that out on the first night, sitting beside the road with the bundle open on his knees. A pill had to be sat with and refined, and a man could not sit and walk at the same time. So he had sat.
 
-Thirty pills, wrapped twice. He had taken them one after another with his martial soul sitting behind him, and refined each one before the next. Every pill's force had gone into his body whole, as the twenty and the twelve had gone before them. A little after midnight the sixth level was full. Before dawn the wall to the seventh gave.
+Thirty pills, wrapped twice. He had taken them one after another with his martial soul sitting behind him, and refined each one before the next. His Yellow eighth rank martial soul drew each pill's force in faster than an ordinary eighth could, and every pill's force had gone into his body whole, as the twenty and the twelve had gone before them. That was the gift hidden in his body: whatever came into him, it kept. A little after midnight the sixth level was full. Before dawn the wall to the seventh gave.
 
 Body Tempering level seven, on the first night out of Linshui. The bundle held only his mother's salve now.
 
@@ -140,7 +140,7 @@ Bai Heng's face went from red to white. He took a jade bottle from his robe and 
 
 Qin Yan took it in two fingers.
 
-It was five times smaller than a Body Tempering Pill, and clear as crystal. The spiritual energy inside it was at least ten times denser, and there was something in it besides the energy that he could not name. One pill. A hundred Body Tempering Pills.
+It was five times smaller than a Body Tempering Pill, and clear as crystal. The spiritual energy inside it was at least ten times denser, and far purer than any Body Tempering Pill's. One pill. A hundred Body Tempering Pills.
 
 He wrapped it in a strip of cloth and put it in the bundle beside the salve.
 
@@ -310,7 +310,7 @@ And on the nights Qin Nan walked in his sleep, Qin Yan watched his feet. A hundr
 
 On the second day Qin Yan walked ten steps under it before he fell. On the third, twenty-two. On the fourth day the rib stopped flaring each time the aura came down, and he walked forty, and Bai Heng's smile went away. On the fifth day Bai Heng pressed harder than the arena, and Qin Yan fell at the first step. By evening he was walking thirty under the new weight.
 
-Bai Heng saw it, and did not understand it.
+Bai Heng saw it, and did not understand it. Nobody in the world knew of the gift hidden in the boy's body. Whatever weight it carried, it learned, and the next time it paid less.
 
 How could a pressure grow lighter by being carried? A peak Innate aura was a peak Innate aura on the first day and the fifth. Yet every time he raised it, the boy went down, and every time he held it, the boy came up a little higher than the time before, and walked a little farther. Bai Heng had stood under heavy auras himself as a young man. Each one had cost him the same on the tenth day as on the first. He had never seen a body pay less the second time.
 
@@ -432,7 +432,9 @@ Qin Nan looked at him across the ridge.
 
 "Whole enough."
 
-"Then the thirty-eighth bout. Here, today."
+"Then the thirty-eighth bout. Not here. In the sect, in front of everyone."
+
+Qin Nan wanted it in the open. Thirty-seven bouts had been fought in front of the Qin family. The thirty-eighth, whoever won it, should be seen by the whole sect.
 
 ## The Myriad Phenomena Tournament
 

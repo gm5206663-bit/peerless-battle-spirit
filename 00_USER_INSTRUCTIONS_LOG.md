@@ -1121,3 +1121,5 @@ He quoted the close of my message-78 reply:
 > Next I'm going back to the canon-style rewrite. It picks up at Chapter 03, runs through Chapter 10,
 
 **Read as:** do it now: the canon-hand and integration pass (rules 75 and 77) on Chapters 03 through 10 in order, each chapter re-read against the novel's span, rewritten in the novel's hand, checked by the tools, pushed and mirrored to Drive as it lands (message 71). No questions.
+
+**Done (message 79):** Chapters 03 to 10 rebuilt in order, each against its novel span, each pushed as it landed (fb50a67, f20efa8, b7c1536, 20b1434, 54b7ca6, a226cd3, 44dac10, then Ch10 with this entry). Every chapter now carries `## Integration` and sits in `integration_done` (1–10). Drive mirrored after the pushes.
