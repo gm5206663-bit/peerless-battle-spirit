@@ -11,6 +11,7 @@ Binds 0.0.0.0 so the Arena live preview can reach it; the page uses relative URL
 """
 import datetime
 import json
+from urllib.parse import urlsplit
 import sys
 import pathlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -51,6 +52,26 @@ class H(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(data)
 
+    def do_HEAD(self):
+        p = self.path.split("?")[0]
+        known = p in ("/", "/index.html", "/api/summary", "/api/notes")
+        self.send_response(200 if known else 404)
+        self.send_header("Content-Type", ("text/html" if p in ("/", "/index.html") else "application/json") + "; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
+        self.end_headers()
+
+    def _same_origin(self):
+        """Writes only from the page itself. Behind the Arena preview proxy the Host header can be
+        the internal address while Origin is https://{port}-{sandbox}.e2b.app, so accept the
+        forwarded host and the preview host for this port as well."""
+        origin = self.headers.get("Origin")
+        if not origin:
+            return True
+        o = urlsplit(origin).netloc
+        hosts = {self.headers.get("Host", ""), self.headers.get("X-Forwarded-Host", "")} - {""}
+        port = str(self.server.server_address[1])
+        return o in hosts or o.startswith(port + "-")
+
     def do_GET(self):
         p = self.path.split("?")[0]
         if p in ("/", "/index.html"):
@@ -64,8 +85,7 @@ class H(BaseHTTPRequestHandler):
     def do_POST(self):
         if self.path.split("?")[0] != "/api/notes":
             return self._send(404, {"error": "not found"})
-        origin = self.headers.get("Origin")
-        if origin and self.headers.get("Host", "") not in origin:
+        if not self._same_origin():
             return self._send(403, {"error": "cross-origin write refused"})
         n = int(self.headers.get("Content-Length", 0))
         if n > 4000:
