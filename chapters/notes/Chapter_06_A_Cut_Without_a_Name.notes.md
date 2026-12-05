@@ -110,6 +110,19 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Ten Cun of Rain · canon: Qin Tian tells his son the rules and nothing else · now: "And this morning Qin Yan made Qin Lu write him in as the thirtieth."
 - The Fang Gate · canon: Qin Tian stands alone on the practice ground and goes to the Fang with his son and Tie San · now: "Qin Yan stopped behind the family head's left shoulder, set his feet and stood there."
 
+## Integration
+
+Each scene born from a world that has had Qin Yan in it for sixteen years (rule 75, gate 48, M-52; message 79 pass, measured against novel ch.15–20).
+
+- One Move · premise: "Of all who had awakened this year, only Qin Changkong and Qin Yan stood above him" · logic: "When Qin Tian falls, he falls with him. Him and the waste both." · interplay: "He said no. To the Great Elder's face." · ripple: "Which of them on this practice ground could stand beside either one?"
+- Ten to Go · premise: "Once in this yard on the fourth day, and that was between us and Qin Lu." · logic: "Then nobody in the Great Elder's quarter has anything left to buy from this house, and nothing to break either." · interplay: "I said I would put twelve back, father. I'm filling it, not emptying it." · ripple: "If his left hand could not hold the scabbard, he would draw with the right hand alone"
+- Two Days · premise: "And now they say a disciple of theirs, a steward's son, came out of the Longhu with a Yellow eighth rank martial soul." · logic: "We want the Qin family wiped out clean, with nothing left behind to trouble us later." · interplay: "Our pill house bought a fourth-tier demon wolf hide from a Qin boy a few days ago." · ripple: "If the gossip is true, he does not walk out of the arena."
+- The Last Ten Pills · premise: "If the sect looks at souls," · logic: "He stood by me today without being asked. I won't use him for it." · interplay: "That one had the same grade now, and that one had felt something." · ripple: "He would enter the Xuanling Sect."
+- Elder Ying's Book · premise: "This elder heard it landed," · logic: "A low-grade skill is a cut. A middle-grade skill is a cut with a road in it, a beginning that hides its end." · interplay: "Qin Yan knew whom he meant. The young master, Qin Nan, at sixteen." · ripple: "When it lands on someone who has watched it start,"
+- Thirty Names · premise: "And the thirtieth place the Great Elder keeps in his own hand." · logic: "A thirtieth place cost less than that." · interplay: "A palm for a palm, young master. Mine is whole. Now you know it." · ripple: "In the arena I'll hit it again."
+- Ten Cun of Rain · premise: "Took Changkong's palm on a broken rib in front of the whole practice ground and didn't move his feet." · logic: "He had not expected him to stay home." · interplay: "My notes on Startling Thunder Saber." · ripple: "Man and saber as one, at great success."
+- The Fang Gate · premise: "If the family head stood alone at the Fang gate, the Fang would read the Qin family's split at a glance, and so would the Xuanling elders." · logic: "Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight." · interplay: "Only Qin Yan knew the question he meant to ask with it." · ripple: "His eyes went over the Qin party with open contempt and came to rest on Qin Yan"
+
 ## Soul
 
 What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes: `foundation/QIN_YAN_MASTER_DESIGN.md` 3.7, rebuilt from the canon in message 56).
@@ -121,7 +134,7 @@ What True Self Martial Spirit did in this chapter (gate 44, rule 66, M-38; codes
 
 His own words (message 6, O010): playful, bold, ruthless when angered and pushed, adaptive, extremely loyal. Each line quotes him being it (rule 64, gate 43; `foundation/STYLE_CANON.md` §9). Rewritten in message 50 ("Correct all chapters").
 
-- playful · "Mine's whole. Yours, I'm not sure. You should have it looked at."
+- playful · "A palm for a palm, young master. Mine is whole. Now you know it."
 - playful · "Afterwards they'll call me what I tell them."
 - bold · "Write me in, steward."
 - bold · "Come to the arena, head Fang, and count the lights yourself."
@@ -159,6 +172,12 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Thirty Names · cause: "He will not send a disciple with a strapped arm and a broken rib into an arena tomorrow." · stakes: "Without a place at the Fang gate, it was a soul for a steward's yard." · answer: "Write me in, steward." · inference: "A thirtieth place cost less than that." · account: "Changkong had put everything into that palm. The bone had held."
 - Ten Cun of Rain · cause: "My notes on Startling Thunder Saber." · stakes: "The fifth level of Body Tempering: blades could not pierce it, water and fire could not harm it." · answer: "He had not expected him to stay home." · inference: "Took Changkong's palm on a broken rib in front of the whole practice ground and didn't move his feet." · account: "Man and saber as one, at great success."
 - The Fang Gate · cause: "Qin Yan would not give them that." · stakes: "The seat would be lost at the Fang family today, or it would not." · answer: "It was more than any elder had done." · inference: "This was a slap across his face." · account: "Whatever the Great Elder's line did to the Shou house now, it would have to do to a man who stood straight."
+
+## Retired lines
+
+Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
+
+- "Now the whole practice ground knows. A palm for a palm, young master. Mine's whole. Yours, I'm not sure. You should have it looked at." · why: message 79 (M-55, rule 77): a quip ending in my own manner; rewritten as a plain line in the novel's idiom, the same beat and the same voice kept
 
 ## Footer
 ### State

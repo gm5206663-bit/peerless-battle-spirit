@@ -78,6 +78,8 @@ His father stared at him. His hands had stopped shaking. "And then what? To them
 
 Lin Su looked at him. Every time he came home cut and pretended it was nothing, she had looked at him like this. Long ago she had noticed how fast he healed, and she gave the credit to her teas. "Then drink all of it," she said, and went back into the kitchen.
 
+It was not the teas. It was the gift hidden in his body, which no one knew of, and which had closed every wound he had ever taken faster than any other youth's.
+
 After dark Qin Shou brought the jar up from under the floor. Two pills rolled in the bottom, the two Qin Yan had bought with wolf hides and put back where twelve had been. His father held the jar out to him.
 
 "Take them. For the selection."
@@ -88,7 +90,7 @@ His father opened his mouth, shut it, and laughed for the first time in days. He
 
 In his own room he sat cross-legged on the bed and released his martial soul, the True Self Martial Spirit. Eight yellow lights rose behind him, and the figure sat behind him as he sat, taller and heavier than it had been before the drained pool, the Scarlet Flame Saber across its knees. Spiritual energy came in from every side and gathered around him as a faint white mist.
 
-Tonight it did not go to the edge of the fifth level. It went to the rib first, and then to the shoulder, and stayed there. His body wanted the bone mended before anything else, and he let it.
+Tonight it did not go to the edge of the fifth level. It went to the rib first, and then to the shoulder, and stayed there. His body wanted the bone mended before anything else, and he let it. The hidden gift in him sent the energy where the hurt was worst, and with his Yellow eighth rank martial soul drawing for it, the bone would knit in days instead of a month.
 
 While it worked, he thought about the cut.
 
@@ -100,7 +102,7 @@ He would ask Qin Nan himself. Thirty-eight was still owed. When his shoulder was
 
 But Qin Nan had seen his draw eight times. So had Changkong. It started at his left hip, the left hand holding the scabbard steady while the right drew it rising, and anyone who had watched it eight times knew where it began. Tonight his left arm was strapped to his chest and could hold nothing.
 
-Then the cut would have to start somewhere else. If his left hand could not hold the scabbard, he would draw with the right hand alone, from the right side, where nobody in the Qin family had ever seen him begin. A draw that eight watchings had not learned would be a new draw.
+Then the cut would have to start somewhere else. If his left hand could not hold the scabbard, he would draw with the right hand alone, from the right side, where nobody in the Qin family had ever seen him begin. A draw that eight watchings had not learned would be a new draw. His understanding had always been quick, and it worked on the problem until he slept.
 
 He fell asleep sitting up, with the saber across his knees.
 
@@ -188,7 +190,7 @@ For two days he had worked the cut in the yard with the scabbard tied across his
 
 The saber came out over his right shoulder. It came down first, just as Wood-Cleaving Saber came down, and at the bottom of that stroke his grip turned over and the same edge went up again along the line it had just cut. Two strokes and one line. The rising half was the cut he had built over eight years. Only now it came last, after a heavy downward stroke that anyone who had watched him eight times would take for the whole cut.
 
-The strap had made it. Without the left hand to steady a scabbard at his hip, the draw had nowhere to start but from above.
+The strap had made it. Without the left hand to steady a scabbard at his hip, the draw had nowhere to start but from above. But the strap had only closed the first road. It was his understanding of the saber, eight years of the same cut in his hands, and the saber sense that had grown since the eighth light, that found the new road in two days.
 
 He took it to the martial-skill pavilion.
 
@@ -230,7 +232,7 @@ A middle-grade martial skill, made by his own hand at sixteen! How many disciple
 
 "Qin Yan, sixteen years, a saber martial skill of his own making. Middle grade." Elder Ying blew on the ink. "In all the years this elder has kept the pavilion, only one other disciple of this family brought me a saber of his own at sixteen."
 
-Qin Yan did not have to ask who.
+Qin Yan knew whom he meant. The young master, Qin Nan, at sixteen.
 
 "His was middle grade too, by its road," Elder Ying said. "By its power it reached only the low grade. Yours reaches." He held the brush over the page. "Its name?"
 
@@ -292,7 +294,7 @@ He breathed in, slowly, all the way. Then he breathed out.
 
 It was an open palm, to the same place on the left side of the chest, with the fifth level of Body Tempering behind it. Changkong flew back three steps, landed on his heels and doubled over coughing.
 
-"You said you would find out whether my rib was whole," Qin Yan said. "Now the whole practice ground knows. A palm for a palm, young master. Mine's whole. Yours, I'm not sure. You should have it looked at."
+"You said you would find out whether my rib was whole," Qin Yan said. "Now the whole practice ground knows. A palm for a palm, young master. Mine is whole. Now you know it."
 
 "You hit him!"
 
@@ -312,7 +314,7 @@ Changkong had straightened up, his face purple. He leaned in close. "In the aren
 
 Qin Shi picked up the strap and handed it to him without a word. Qin Yan did not put it on. He walked off the practice ground with his back straight, and only in the lane behind the branch yards, where nobody could see, did he lean on the wall and let the breath out of him in pieces.
 
-Changkong had put everything into that palm. The bone had held.
+Changkong had put everything into that palm. The bone had held. Five days ago a sixth-level spear had broken it. The hidden gift in his body had knitted it whole, and with the eighth light drawing for it, it had knitted faster than his mother's teas could ever explain.
 
 That night he sat again. The rib took its share first, as it had every night, but there was less for it to take now. What was left went where it had been going in a slow stream since the drained pool, and toward the middle of the night he felt the fifth level fill to its brim and stop, with nowhere left to go but up. He did not push it. Four nights of drawing had gone into bone and skin, and the sixth level would take more than the one night that was left.
 
@@ -356,7 +358,7 @@ If the family head stood alone at the Fang gate, the Fang would read the Qin fam
 
 He walked across the practice ground.
 
-It was not far. It felt far. Every eye on the ground followed him, the Great Elder's included. Qin Yan stopped behind the family head's left shoulder, set his feet and stood there.
+It was only fifty steps, but every eye on the ground followed him, the Great Elder's included. Qin Yan stopped behind the family head's left shoulder, set his feet and stood there.
 
 Qin Tian did not turn round. "Your rib?"
 
@@ -368,7 +370,7 @@ What a scene! The whole council on one side, and on the other the family head an
 
 Then Qin Nan and Tie San came onto the practice ground together, and the looks changed. The elders and stewards looked at Qin Nan with plain contempt. Some of the disciples looked away. Qin Hai sneered under his breath.
 
-Qin Nan crossed the ground without looking at any of them and stopped beside Qin Yan. His black hair was tied up high with the small silver crown piece, and the black iron saber hung at his hip. To Qin Yan's saber sense it was not the saber of the council hall. It lay there heavy and still, and the stillness went on further than a saber should.
+Qin Nan crossed the ground without looking at any of them and stopped beside Qin Yan. His black hair was tied up high with the small silver crown piece, and the black iron saber hung at his hip. To Qin Yan's saber sense it was not the saber of the council hall. Saber intent lay in it, heavy and still. In five days, the young master had gone another step.
 
 "Your shoulder," Qin Nan said.
 
@@ -377,6 +379,8 @@ Qin Nan crossed the ground without looking at any of them and stopped beside Qin
 "After the selection, then."
 
 "After the selection."
+
+Both of them knew what that meant: the thirty-eighth bout. Only Qin Yan knew the question he meant to ask with it.
 
 Qin Tian looked over the ground. "Good. Everyone knows the rules. Everyone is here. Let's go to the Fang family." He waved a hand and walked out first, with Qin Nan, Tie San and Qin Yan behind him, and only then did the Great Elder lead the rest of the Qin family after them.
 
@@ -400,7 +404,7 @@ Fang Li led them in, talking only with Qin Tian. He asked after Qin Nan. Then hi
 
 "So they say at the north gate," Qin Yan said. "Come to the arena, head Fang, and count the lights yourself."
 
-Fang Li laughed, and the laugh did not reach his eyes. "Brother Qin Tian, the Qin family is lucky this year."
+Fang Li laughed, but his eyes stayed cold. "Brother Qin Tian, the Qin family is lucky this year."
 
 The Fang practice ground had a high platform paved with white jade. Below it lay an arena a hundred and fifty feet across, with rows of seats all round. At the far end a stone wall was cut with the single word Martial, and a roofed viewing stand rose above the platform. Banners hung from poles round the arena, and pink blossom trees stood among them. Qin Yan looked first at the Fang disciples. One young man in a white robe stood a head taller than the rest, built like his father, with an aura of only the third level of Body Tempering. His eyes went over the Qin party with open contempt and came to rest on Qin Yan, and stayed there a breath longer than on anyone else.
 
