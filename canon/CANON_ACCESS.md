@@ -49,6 +49,7 @@ Read: ch.1–5 page by page, 164 pages, and ch.7–10 (`canon/MANHUA_COVERAGE_CH
 | donghua Season One 0:00–67:15 (episodes 1–8) | staging and looks through the selection arena | viewed as frames (YouTube zbnNw5pRAn8; C110) |
 | donghua Season One 67:15–104:30 | the selection to the road | viewed as frames (C131) |
 | donghua Season One 104:30–116:30 | Tianfeng Mountain, the plaza, Mo Li, Lin Zixiao, Huang Long, the tournament opened, the technique hall | **watched densely** (message 75): one section downloaded with yt-dlp (format 243, `--download-sections`, `--ffmpeg-location`), one frame a second, every burned-in subtitle read through subtitle strip sheets (C133; `canon/DONGHUA_COVERAGE_S1.md`) |
+| (tool) | the whole method in one command | `python3 tools/watch_donghua.py START END` (message 93): download span, one frame a second, contact sheets and subtitle strips; tested 140:00–140:30 |
 | donghua Season One 116:30–125:00 | the Technique Hall: Old Shan, the stone, the bottom-floor rule (121:28), the token, the floor-three keeper | **watched densely** (message 85): one frame a second with subtitle strips (C137) |
 
 ## 5 · NEXT

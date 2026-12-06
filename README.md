@@ -94,6 +94,7 @@ A Peerless Battle Spirit fan fiction with an original character, built on the au
 | `status_gen.py` | prints the machine half of STATUS from the live tree |
 | `file_inventory.py` | measured inventory and the diff since last session |
 | `causal_review.py` | read-only consequence questions before a big act |
+| `watch_donghua.py` | how Sara watches the donghua: yt-dlp downloads only the needed span (360p), ffmpeg cuts one frame a second, and Pillow builds timestamped contact sheets plus subtitle strips that are read as images (`python3 tools/watch_donghua.py 140:00 145:00`); scratch goes in `/tmp/dh` and is deleted after |
 | `studio_server.py` | the text-only study studio (`--port 8765`, binds 0.0.0.0) |
 | `research_workbench.html` | the studio's page: sources, facts, decisions, problems, chapters, episodes, visual refs, notebook |
 | `story_systems.json` | machine map of the twenty-two systems: layer, tool, home doc, the gates parsed from RULES.md §1 |

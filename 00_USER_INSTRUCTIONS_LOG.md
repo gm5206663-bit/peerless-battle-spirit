@@ -1276,3 +1276,9 @@ He quoted the close of my message-78 reply:
 > This perfect example of your fault, your foundation problems and mistakes, you can see difference complete
 
 **Status (message 92):** M-60 and rule 81 (gate 54, voice_check TURN). The turn-and-copy is gone from eight places in Ch12–14; each speaker now meets Qin Yan from his own logic. The Ch13 scene "A Second Purple" is retitled "No Stake". Chapter 15 is still owed.
+
+## Message 93
+
+> Hey give me method or tool that you watch donghua episode
+
+**Status (message 93):** explained the method. Added `tools/watch_donghua.py` and tested it on 140:00–140:30.
