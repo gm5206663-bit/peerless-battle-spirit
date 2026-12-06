@@ -10,7 +10,9 @@ Qin Nan went to the nearest shelf and took one down. The words inside made his f
 
 "Inner disciple Jiang Liu of the Xuanling Sect, on cultivating the ultimate martial skill Chasing Mystic Sword Technique. Recorded here and kept in the Technique Hall."
 
-He had picked up a book at random, and it was the cultivation notes of a Martial King!
+He had picked up a book at random, and it was the cultivation notes of an inner disciple, a Martial King!
+
+Notes like these were rare. An ordinary disciple could go his whole life without seeing one. Qin Nan could not help feeling a little excited.
 
 "A new disciple?"
 
@@ -18,149 +20,189 @@ The voice behind him sounded surprised. Qin Nan turned and saw a youth with long
 
 The youth was even more surprised than he was. This was the third floor. Even outer disciples found it hard to get in. How had a new disciple at Body Tempering level five done it? Then his eyes fell on the token at Qin Nan's waist, and his face changed completely.
 
-A token of a Supreme Elder? On a new disciple?
+A token of a Supreme Elder? On a new disciple? Who was this youth?
 
 He steadied himself fast and smiled. "I am Gong Yang, an inner disciple. How should I address you?"
 
-"Senior brother Gong Yang. I am Qin Nan."
+This was their first meeting, and Qin Nan found the man neither humble nor arrogant. He liked him at once, and cupped his fists. "Senior brother Gong Yang. I am Qin Nan."
 
 "Junior brother Qin Nan." Gong Yang gave a wry smile. "That token at your waist. Don't let it show so easily. It's too frightening."
 
-Qin Nan understood, and thanked him. When he said he had come for a saber skill, Gong Yang hesitated and fetched one book from the shelves. "A self-created martial skill, with its maker's saber experience in it. But to learn it, you need a very high talent for martial skills…"
+Qin Nan understood, and thanked him. If the other disciples saw the Purple Dragon Red Fang Token, the whole Xuanling Sect would know his name by evening. He had always kept a low profile, and he had never liked that kind of talk.
 
-Qin Nan heard none of the last part. On the cover was written: "Self-created Flying Sky Saber Technique. One move. Learn it, and kill above your level."
+Gong Yang liked him too. This Qin Nan was not proud, and he was straightforward, with nothing put on. Gong Yang was glad to make a friend of him. At the very least, being friends with a man who carried a Supreme Elder's token could not be a bad thing.
 
-He sat down cross-legged on the spot and opened it.
+"Junior brother, did you come up for cultivation notes, or for a martial skill?"
 
-Gong Yang watched him. Qin Nan read as if drunk, sometimes laughing like a fool, sometimes lost in thought, sometimes full of killing intent, deaf to everything. Gong Yang drew a cold breath.
+"For saber notes, senior brother. If there is a saber skill, even better."
+
+"A saber skill?" Gong Yang hesitated. "There is one. A self-created martial skill, with its maker's saber experience in it. But to learn it, you need a very high talent for martial skills…"
+
+Qin Nan heard none of the last part. A self-created saber skill, left on the third floor! "Could I trouble senior brother to fetch it?"
+
+Gong Yang paused. This junior brother had simply ignored his warning. He went along the shelves and came back with an old book.
+
+On the cover was written: "Self-created Flying Sky Saber Technique. One move. Learn it, and kill above your level."
+
+A few plain words, and a boundless pride in every one of them. Qin Nan sat down cross-legged on the spot and opened it.
+
+Gong Yang paused again. This junior brother had character, to start on a skill the moment he had it in hand. He found it a little funny. But when his eyes fell on Qin Nan, shock rose in them once more.
+
+Qin Nan read as if drunk, sometimes laughing like a fool, sometimes lost in thought, sometimes full of killing intent, deaf to everything around him. Gong Yang drew a cold breath.
 
 "A born martial fanatic?"
 
-The Flying Sky Saber Technique held one move, Hundred Steps Flying Sky. The saber left the hand and took a head anywhere within a hundred steps. Two days passed. The saber intent on Qin Nan's body grew fiercer and thicker, but there was a door in front of him that would not open. In those two days the floor's keeper, the black-robed old man, came up once, saw the two of them cultivating, and went down again without a word.
+Others might not know what that meant, but Gong Yang did. On the Canglan Continent a born martial fanatic counted for less than a martial soul's grade. But a born martial fanatic could break through to a new realm in the middle of a fight and turn the whole battle. That was frightening.
+
+Before, the token had only made him wary of the boy's background. Now Qin Nan had earned his respect. "When he comes out, I'll make a friend of him," Gong Yang thought.
+
+## Saber Intent at Perfection
+
+"Whoever made this was a genius," Qin Nan thought as he read. "One move, Hundred Steps Flying Sky. The saber leaves the hand and takes a head anywhere within a hundred steps! But to learn it, a man needs very sharp eyes and a very strong will."
+
+There was more than the one move in the book. Its maker had written down everything he knew of the saber.
+
+"So a saber does not only have to be fierce. It can change, and twist, and come where no one can guess. With Startling Thunder Saber I went down the wrong road. I thought a saber only had to be fast, accurate and ruthless. But a battlefield changes every moment. A man has to use the saber that fits the moment."
+
+His eyes kept opening wider. And without his knowing it, saber intent rose off his whole body by itself, sharp and trembling.
+
+Gong Yang saw it and stared. "A level five who holds saber intent, at great success of man and saber as one! And it came out by itself. Reading those notes has taken his understanding deeper."
+
+Even Gong Yang felt envious. His own martial soul was a Yellow tenth rank, a super genius. But no book of notes had ever raised his realm. He remembered clearly that when he reached great success of man and weapon as one, his cultivation had already been at Body Tempering level eight.
+
+A strange thought came to him. Could this Qin Nan reach perfection with one book of notes?
+
+He shook his head and laughed at himself. Between great success and perfection the distance was huge, as huge as between a boulder and an ant. Even a born martial fanatic would need a whole month of cultivation for it. Gong Yang took a book of notes from a shelf and began cultivating too.
+
+Two days passed fast. The saber intent on Qin Nan's body grew fiercer and thicker. In those two days the floor's keeper, the black-robed old man, came up once, saw the two of them cultivating, and went down again without a word.
 
 Then news went round the Xuanling Sect. The third floor of the Technique Hall was closed for repairs, and would not open for ten days. Outer and inner disciples complained, but it was the hall's decision.
 
 None of them guessed the truth. The keeper simply did not want anyone disturbing the youth who carried a Supreme Elder's token. If that youth was disturbed and his cultivation went astray, could he bear the blame?
 
-On the fourth day, the War God Soul rose behind Qin Nan by itself.
+Qin Nan knew none of this. He had read the whole book in two days. But Hundred Steps Flying Sky and the experience of a Martial King were too deep to take in at once. A door stood in front of him, and however he looked at it, it would not open.
 
-In that instant every knot in his head came loose. Flying Sky was not the body's strength gathered to a point. It was a heart's eye: his own saber will spread over a hundred steps, and an enemy anywhere inside them could be cut.
+"Flying Sky is the body's whole strength gathered to one point, so the saber reaches a hundred steps… No. It can't be that shallow."
 
-And the saber experience in the notes was not about smoothness at all. It was about the heart. A saber could be smooth, or crooked, or vicious, or sharp. Only saber intent that came from his own heart was truly his.
+"And the notes. Everywhere in them there is something smooth. A smooth saber? That's wrong too. Hundred Steps Flying Sky is a domineering move. It has nothing to do with smoothness."
+
+"Then what haven't I understood?"
+
+On the fourth day, the War God Soul rose behind Qin Nan by itself, its head lifted as if it were looking up at the sky.
+
+In that instant he understood.
+
+"I see it! Flying Sky is not the body's strength gathered to a point. It is a heart's eye. My own saber will spreads over a hundred steps, as if an eye had opened, and an enemy anywhere inside them can be cut!"
+
+"And the notes are not about smoothness at all. They are about the heart! A saber can be smooth, or crooked, or vicious, or sharp. It can be anything. Only saber intent that comes from my own heart is truly mine. That is real man and saber as one!"
 
 The saber intent on his body broke through a barrier. It turned vaster, heavier, and in it there was a will that was unruly, decisive, brave and unbending.
 
 Man and saber as one, at perfection!
 
-Gong Yang opened his eyes across the floor and stared with his mouth open. In four short days, with one book of notes! Not even the true disciples he had seen could do that. This was more than a born martial fanatic, and by more than a little.
+Gong Yang opened his eyes across the floor and stared with his mouth open. In four short days, with one book of notes! Not even the true disciples he had seen could do that.
 
-"I'm a plain man," Gong Yang said, when Qin Nan had come back to himself. "In these few days you've won me over. Don't call me senior brother any more. Call me brother Yang."
+"No," Gong Yang thought, and drew a deep breath. "This is more than a born martial fanatic, and by more than a little."
+
+From that moment he no longer looked at Qin Nan as a level five. He looked at him as a rival of his own rank.
+
+He did not know that another disciple of the Xuanling Sect had already been won over by Qin Nan. That disciple was Bai Heng. Bai Heng was far below Gong Yang, and by the end he served Qin Nan like a servant serving a young master, and did not dare offend him.
+
+"Senior brother Gong? Why are you looking at me like that?" Qin Nan asked.
+
+"I'm a plain man," he said, and smiled. "In these few days you've won me over. Don't call me senior brother any more. Call me brother Yang."
 
 Qin Nan laughed. "Good. From now on, I'll count on brother Yang."
 
-## Two Purples
+## Two Men at the Door
 
-On the thirty-first day, two pieces of news went round the Xuanling Sect together.
+In the days Qin Nan spent on Flying Sky, two men waited outside the door of the Technique Hall. They were Lin Zixiao and Mo Li.
 
-"Have you heard? The third floor of the Technique Hall is closed for ten days!"
+Lin Zixiao needed no explaining. Qin Nan had slapped his face in front of everyone and got him barred from the Technique Hall for life. That had cut his road short, and he hated Qin Nan to the bone.
 
-"Who cares about the third floor? On the twenty-ninth, on the Blue Sea Crescent Stone, two new disciples lit purple! Two in one day!"
+Mo Li was different. Lin Zixiao was the genius he had found, so Lin Zixiao was his man. If a level five ant could treat his man that way, wasn't that a slap on Mo Li's face? And on the white jade plaza he had already wanted Qin Nan dead.
 
-"Purple? Nobody's lit purple in years!"
+There was a second name in their talk now. On the thirty-first day the news reached Mo Li's courtyard that two new disciples had lit purple on the Blue Sea Crescent Stone on the twenty-ninth. One was Qin Nan. The other was the steward's son, Qin Yan.
 
-"Both of them out of the same small city. Linshui, or some such place."
+Lin Zixiao had left the first floor with his face burning before Qin Yan ever touched the stone. Now he heard the numbers. Qin Yan had lit blue with his bare hand, and purple with his martial soul. Lin Zixiao's own hand had lit only cyan, and his Yellow ninth rank soul had carried it to blue. A steward's son with a Yellow eighth rank had beaten him both times!
 
-"I heard about the level eight from a man who went through Linshui. At their city's test a Fang disciple poisoned him, then begged to concede twice, and he killed him on the arena! And afterwards he opened the arm of the Fang family's genius with two strokes, and the man crippled his own cultivation!"
+Mo Li remembered the steward's son too. On the white jade plaza that level eight had put his hand on his saber in front of a Martial King, and then called Mo Li the lingering ghost to his face, in front of the whole plaza.
 
-"And then that same level eight took a book with his one choice that nobody's touched in forty years. No grade, no moves, no end. Isn't that a waste?"
+The Technique Hall had one door. Whoever went in came out of it.
 
-Lin Zixiao heard it second-hand, in Mo Li's courtyard among the inner disciples' residences. He had left the first floor of the Technique Hall on the twenty-ninth with his face burning, before the steward's son ever touched the stone. Now he learned what he had missed.
+That evening, when Qin Yan came down the steps of the Technique Hall, the two of them were standing at the bottom.
 
-"With his soul," he said. "The stone said purple with his soul."
-
-He said it as if it were less. But his own hand had lit cyan, and his Yellow ninth rank soul had carried it to blue. The steward's son had lit blue with his bare hand. That one fact sat in his chest and would not go down.
-
-Mo Li was a careful man, and he counted. Qin Nan had beaten his man on the Blue Sea Crescent Stone, made him kneel, and got him barred from the Technique Hall for life. That was a slap on Lin Zixiao's face, and Lin Zixiao was the genius Mo Li had found, so it was a slap on Mo Li's face. The other one had put his hand on his saber in front of Mo Li on the white jade plaza, before four hundred people, and had stood straight in Xiao Qingxue's Martial King pressure while Qin Nan locked his knees. Now both of them had lit purple, and the old keeper of the hall had looked at both of them.
-
-A man the old keeper had looked at was not killed at the old keeper's door. But nobody had said he could not be made to kneel there.
-
-"The Technique Hall has one door," Mo Li said. "Whoever goes in comes out of it."
-
-## The Door
-
-That evening, when Qin Yan came down the steps of the Technique Hall, two men were standing at the bottom of them.
-
-One was thin and in black, with long dark red hair. The other had long silver-white hair with a braid at one side, and a jade flute in his hand.
-
-Qin Yan came on down the steps at the same pace.
-
-"Steward's son," Lin Zixiao said.
-
-"Senior brother Lin. You're not allowed in the hall. You know that, so I didn't expect you at its door."
-
-Several disciples coming out behind him slowed down. Outer disciples, a few inner disciples, new ones with books under their arms. In the Xuanling Sect, when an inner disciple of Mo Li's name stood waiting at a door, everyone wanted to see who for.
+He had a red token from the hall's old keeper for floors one and two, and he read there every day. He had seen the two men from the top of the steps. He came on down at the same pace.
 
 "Qin Yan." Mo Li's yellow eyes went over him slowly. "Where is Qin Nan?"
 
-"Reading," Qin Yan said. "Some people do that in a Technique Hall, senior brother."
+"On a floor I can't go up to, senior brother."
 
-A new disciple behind him choked on a laugh and turned it into a cough.
-
-Mo Li's face did not change. "Then I'll tell you what I came to say, and you can carry it up to him. Kneel here, knock your head a hundred times to Lin Zixiao, and I'll forget the plaza. Otherwise you'll learn what kind of man Mo Li is."
+"Then I'll say it to you, and you can carry it to him." Mo Li's voice was soft. "Kneel here, knock your head a hundred times to Lin Zixiao, and I'll forget the plaza. Otherwise you'll learn what kind of man Mo Li is."
 
 His pressure came down.
 
-It was the pressure of a Martial King. On the plaza Xiao Qingxue's had swept over four hundred people. This one was aimed at him alone. Qin Yan felt it on his shoulders, on his knees, in his chest. The disciples on the steps behind him felt the edge of it and stepped back.
+It was the pressure of a Martial King. This one was aimed at Qin Yan alone. He felt it on his shoulders, on his knees, in his chest. The disciples coming out behind him felt only the edge of it, and still stepped back.
 
-Pressure was not the worst thing a man had put on him. On the morning of the drained pool, Qin Hong had come at him with the Iron Spear at the sixth level, sure that the steward's son had killed both his sons, and Qin Yan had been at level four. That had been meant to kill. This was meant to make him kneel.
+"That's Mo Li of the inner disciples!"
 
-And it was not all of Mo Li's strength. Qin Yan understood why. The elder had said that anyone who fought in these ten days would be expelled. A pressure that broke a disciple's bones was a blow. So Mo Li pressed as hard as a man could press without striking, at the door of a hall whose keeper had looked at both of them, and waited for the knees to bend.
+"Who's the level eight? What did he do to Mo Li?"
+
+"He's the other purple. The steward's son from Linshui!"
+
+It was not all of Mo Li's strength. Qin Yan understood why. The elder had said that anyone who fought in these ten days would be expelled. A pressure that broke a disciple's bones was a blow. And the old keeper of this hall had looked at both purples. So Mo Li pressed as hard as a man could press without striking, and waited for the knees to bend.
+
+Qin Yan's face went cold. Kneel? To Lin Zixiao, who had called him the steward's son twice and promised to make the young master kneel?
 
 The knees did not bend.
 
 Qin Yan took the next step down. Then the next.
 
-Mountain-Bearing Step had been made for this. He had built it himself for carrying weight he could not throw off, and it put the weight into the ground through his heels instead of through his knees. Every level of his Body Tempering had settled completely, so there was nothing loose in him for the pressure to find.
-
-And his martial soul was himself. It did not stand behind him to be crushed. It stood in him.
+Why could a level eight walk in a Martial King's pressure? Mountain-Bearing Step was a footwork he had made himself for carrying weight he could not throw off, and it put the weight into the ground through his heels instead of his knees. Every level of his Body Tempering had settled completely, so there was nothing loose in his body for the pressure to find. And his martial soul was himself. It did not stand behind him to be crushed. It stood in him.
 
 Nine steps. He walked down all nine and stood on the paving in front of Mo Li, a little out of breath, with sweat at his temples.
 
 "Senior brother, I don't kneel," he said. "Not to you, and not to the man you brought."
 
-Mo Li's eyes narrowed.
+The disciples on the steps sucked in cold air.
 
-On the plaza this level eight had stood still in a Martial King's pressure. Now he had walked through Mo Li's own, nine steps, in front of a dozen witnesses. If he pressed harder, it stopped being pressure. If he struck, he would be expelled, and the old keeper would know whose disciple he had struck.
+"He walked through it!"
 
-He drew the pressure back.
+"A level eight, in a Martial King's pressure!"
 
-"Good," he said softly. "Very good. Go. My business today is with the other one."
+Mo Li's eyes narrowed. If he pressed harder, it stopped being pressure. If he struck, he would be expelled, and the old keeper would know whose disciple had done it. He drew the pressure back.
 
-"Then you'll be waiting a while," Qin Yan said, and walked off between them.
+"Good," he said softly. "Very good. My business is with the other one."
 
-Lin Zixiao's hand tightened on his flute until the knuckles showed. He said nothing. There was nothing he could do about it in these ten days, and he knew it.
+Qin Yan walked off between the two of them. Lin Zixiao's hand tightened on his jade flute until the knuckles showed. In these ten days there was nothing he could do, and he knew it.
 
-Qin Yan went the same way on the thirty-second day and the thirty-third. They were there both evenings. On the thirty-second he nodded to them. On the thirty-third he asked whether senior brother Mo had thought of bringing a stool. Mo Li did not press him again. A careful man did not lose to the same thing twice in front of witnesses.
+On the thirty-second and the thirty-third days, Qin Yan came out of the same door. The two of them were there both evenings. Mo Li did not press him again. A careful man did not lose to the same thing twice in front of witnesses.
 
-Warning the young master was out of his reach. Floor three was closed, and his red token did not open it. But he had done the sum. The keeper had closed the floor for ten days in the same days the young master was up there, so the keeper did not want him disturbed. And Xiao Qingxue had given the young master five days, from the twenty-ninth. On the thirty-fourth she would be at this door.
+He could not warn the young master. Floor three was closed, and his red token did not open it. But he could count. The keeper had closed the floor for ten days in the same days the young master was up there, so the keeper did not want him disturbed. And Xiao Qingxue had given the young master five days from the twenty-ninth. On the thirty-fourth she would come to this door. The young master would come down to meet her.
 
-So on the thirty-fourth, Qin Yan would be at this door too.
+So on the morning of the thirty-fourth, Qin Yan sat on the bottom step from dawn.
 
 ## Brother Yang
 
-On the morning of the thirty-fourth day, two men came out of the Technique Hall. The one in front, with the red ribbon in his high ponytail, was Qin Nan.
+Mo Li and Lin Zixiao had waited three days. Mo Li was a very patient man, but three days of waiting for the same youth had worn his temper thin.
 
-Qin Yan stood up from the bottom step. He had been sitting there since dawn.
+"Could Qin Nan know we're waiting? Is that why he stays inside?"
 
-Before he could say a word, Mo Li had seen Qin Nan too, and was already striding forward, his face full of a dark joy.
+Lin Zixiao's face was dark too, and he said nothing.
+
+Just then two men came out of the Technique Hall. The one in front, with the red ribbon in his high ponytail, was Qin Nan.
+
+Mo Li's heart leapt with joy. He strode forward at once, his face full of a dark pleasure.
 
 "Qin Nan, you finally dare to come out! I'll give you one chance. Kneel down this instant and knock your head a hundred times. Otherwise I'll show you what Mo Li can do!"
 
-The Martial King pressure rolled out at the level five.
+The Martial King pressure rolled out over the level five. Beside Mo Li, Lin Zixiao smiled coldly. Mo Li and he together, against a level five! What use was a talent for martial skills now?
 
-"He wasn't hiding from you, senior brother," Qin Yan said from the side. "He didn't know you were here. I knew, and I came out every evening."
+Qin Yan stood up from the step and came to Qin Nan's side, his hand on Old Notch's hilt. He did not draw. A drawn saber in these ten days was a fight.
 
-Mo Li's face twitched. Before he could answer, the man behind Qin Nan spoke, flat and cold.
+Qin Nan was startled for a moment. He had only just come out. Then his face turned cold. He had no deep feud with this Mo Li, yet the man had waited at this door just to order him to kneel and knock his head a hundred times. Who did Mo Li think he was? A Martial King and the Third Elder's disciple, so Qin Nan had to kneel to him? It was too much!
+
+Before he could answer, the man behind him spoke, flat and cold.
 
 "What a big mouth. You open it and tell people to kneel. Do you really think you're somebody?"
 
@@ -170,7 +212,13 @@ That voice carried a weight it had not carried upstairs. Mo Li looked up at the 
 
 "Lin Zixiao, shut your mouth!" Mo Li barked. "This is senior brother Gong Yang!"
 
-He stepped forward and squeezed out a smile. "Senior brother Gong Yang, I had no idea you were here. If I offended you just now, please forgive me. This Lin Zixiao has only just joined the sect and doesn't know better." He smiled wider. "And senior brother mustn't misunderstand. What I said was aimed at this garbage beside you, not at you."
+He stepped forward and squeezed out a smile. "Senior brother Gong Yang, I had no idea you were here. If I offended you just now, please forgive me."
+
+Gong Yang glanced at Lin Zixiao. "Mo Li, you don't need to apologize. I'm only a small disciple."
+
+Mo Li's face froze. Lin Zixiao's face went white. Even a fool could see now that this Gong Yang was no ordinary man, or Mo Li would not bow so low. And Lin Zixiao had just shouted at him! In the Xuanling Sect there were many geniuses. A Yellow ninth rank was a super genius, but in a sect this size there were still many men he could not afford to offend.
+
+"This is Lin Zixiao. He has only just joined the sect and doesn't know better." Mo Li laughed dryly and changed the subject. "And senior brother mustn't misunderstand. What I said was aimed at this garbage beside you, not at you."
 
 He meant it as a hint: this has nothing to do with you, so stay out of it.
 
@@ -178,45 +226,51 @@ Gong Yang gave a cold laugh. "Garbage? Qin Nan is my brother. And you insult him
 
 Killing intent poured off him.
 
-Mo Li's face turned ugly, as if he had swallowed filth. This Qin Nan, a level five without any background, had Xiao Qingxue behind him, and now Gong Yang called him brother? And the level eight beside him walked through Martial King pressure?
+Mo Li's face turned ugly, as if he had swallowed filth. This Qin Nan, a level five without any background, had Xiao Qingxue behind him, and now Gong Yang called him brother?
 
-"I offended you, I offended you. We'll go at once." Mo Li did not dare go up to the Life-and-Death Hall with Gong Yang. He took Lin Zixiao by the arm and left fast.
+"I offended you, I offended you. We'll go at once." Mo Li did not dare go up to the Life-and-Death Hall with Gong Yang. He took Lin Zixiao by the arm and left fast. They had waited three days to shame Qin Nan, and they were the ones shamed!
 
-"Senior brother Mo," Qin Yan said to his back, and Mo Li's step slowed. "You called the young master garbage twice, in front of me. I counted."
+"Lin Zixiao."
 
-Mo Li kept walking.
+Qin Yan said it to Lin Zixiao's back, not to Mo Li's. Lin Zixiao's step slowed.
 
-"You're a Martial King, and out of my reach. Lin Zixiao isn't." Qin Yan's voice stayed level. "He came into the sect owing me two teeth. Now he owes for your word as well. At the tournament I'll collect all of it from him on the same day. Tell him so, since he's your man."
+"You came into the sect owing me two teeth. Now your senior brother has called the young master garbage in front of me. A Martial King is out of my reach, and you are his man. At the tournament I'll take it from you, with the two teeth."
 
 Lin Zixiao's back stiffened. Mo Li pulled him on, and they were gone.
 
-The disciples on the steps looked at each other. A level eight, saying that to a Martial King's face! And the Martial King had walked away without answering!
+The disciples on the steps looked at each other.
 
-Gong Yang turned and looked at Qin Yan properly for the first time.
+"Did you hear that? A level eight said that in front of Mo Li!"
 
-He saw a youth tall and broad for sixteen, sun-browned, at Body Tempering level eight. A new disciple, and a high level for a new disciple, but nothing to make Mo Li walk away. Except that, by the level eight's own account, he had come out past Mo Li every evening, and today Mo Li had not pressed him at all.
+"He's the one who walked down through Mo Li's pressure three days ago."
+
+Qin Nan's eyes flashed cold as the two men went. Then he cupped his fists to Gong Yang. "Thank you, brother Yang. Without you, those two would not have left so easily."
+
+Gong Yang waved it away. "Between us, no thanks. We're friends." He looked at Qin Yan. He saw a youth tall and broad for sixteen, sun-browned, at Body Tempering level eight. The disciples had said this level eight walked through Mo Li's pressure. A level eight could not do that. Yet the boy stood here, and Mo Li had not pressed him today at all.
 
 "Brother Yang, this is Qin Yan," Qin Nan said. "We came up from Linshui together."
 
-"The other purple," Qin Yan said, before Gong Yang could ask.
+"So you're the other purple," Gong Yang said.
 
-Gong Yang's eyebrows went up. Then he asked how a new disciple had made an enemy of Mo Li, and Qin Nan told him everything: the plaza, the flute, the stone. Qin Yan filled in the parts he had left out, including the evenings at this door. When it was done, Gong Yang looked at Qin Nan strangely.
+"Yes, senior brother."
+
+Gong Yang was curious. "How did a new disciple make an enemy of Mo Li?"
+
+Qin Nan told him everything that had happened. Qin Yan added the evenings at this door, which Qin Nan had not known. When it was done, Gong Yang looked at Qin Nan strangely.
 
 "You're on such good terms with Xiao Qingxue?"
 
-"Qingxue helped me many times on the road. Those are debts."
+Qin Nan hid nothing. "Qingxue helped me many times on the road. Those are debts."
 
-Gong Yang nodded and said nothing. There was something in his eyes, a hesitation, as if he were weighing whether to warn Qin Nan of something about Xiao Qingxue. Then he thought of the Purple Dragon Red Fang Token, and laughed at himself, and let it go.
-
-## Five Days
+Gong Yang nodded and said nothing. There was a hesitation in his eyes, as if he were weighing whether to warn Qin Nan of something about Xiao Qingxue. Then he thought of the Purple Dragon Red Fang Token, laughed at himself, and let it go.
 
 "Qin Nan, you're out? Eh? Isn't this senior brother Gong Yang?"
 
-Xiao Qingxue was coming across the paving. She stopped, and her eyes went from Qin Nan to Gong Yang and back. Since when were these two on such terms?
+Xiao Qingxue was coming across the paving in a long cyan dress, its hem drifting like smoke, so that she looked like an immortal maiden. Her eyes went from Qin Nan to Gong Yang and back. Since when were these two on such terms?
 
 "Ah, junior sister Qingxue. I met Qin Nan in the Technique Hall. Our tempers suited, so we became friends. Now you're here, and I've something to see to, so I won't keep you." Gong Yang cupped his fists and was gone almost before he had finished.
 
-Qin Nan stared after him. Why had he left so fast?
+Qin Nan stared after him. Why had he left so fast the moment she came?
 
 Xiao Qingxue suspected nothing. Her eyes were bright. "Qin Nan, your luck is really something. You don't know who that is, do you? Gong Yang is one of the top ten among the inner disciples. His martial soul is a Yellow tenth rank. He's very strong."
 
@@ -226,111 +280,147 @@ Then Xiao Qingxue turned to Qin Yan, and her face changed.
 
 "And you. The whole sect is saying a level eight lit purple on the Blue Sea Crescent Stone and then spent his one choice on a book nobody has taken down in forty years. A book with no grade. Is it true?"
 
-"It's true, senior sister."
+"It's true, senior sister. It's a body method, and I had none. It has no grade because the volume is incomplete, so the sect never graded it."
 
-"Why?"
+"And your ninth level?"
 
-"Because it's a body method, and I lacked one," Qin Yan said. "You told me on the twenty-ninth not to force the ninth level before the tournament. I didn't. I spent the nights on my body instead. In five days you'll see what that bought."
+"You told me on the twenty-ninth not to force the ninth level before the tournament. I won't. Half of every night goes into the method, so the ninth level will come after the tournament."
 
-Xiao Qingxue looked at him for a long moment. Purple, and a level eight, and he had thrown it at a dead book? But in Linshui she had judged his soul with her own eyes, and he had not yet once been wrong about himself.
+Xiao Qingxue looked at him for a long moment. Purple, and a level eight, and he had spent it on a broken book? But in Linshui she had judged his soul with her own eyes, and so far he had not once been wrong about himself.
 
-"You had better be right," she said. In Linshui she had taken the two of them as equals and said that which of them was first, the sect would see. The sect was seeing now, and it was not what she had expected.
+"You had better be right," she said.
 
 Then her face turned serious. "Enough. There are five days left before the Myriad Phenomena Tournament. Both of you, come with me. Qin Nan, in these five days you must push your cultivation as far as you can. Level six, if it can be done."
 
-## Two Hundred and Seventy
+Qin Nan's face turned serious too. He nodded and said nothing more. His War God Soul was strong, and his man and saber as one was at perfection. But against geniuses at level eight and level ten, a level five was not even on the same level!
 
-In Mo Li's courtyard, neither of the two men spoke for a full double-hour.
+## Mo Li's Scheme
 
-"Senior brother. I don't care any more." Lin Zixiao spoke at last, and his eyes were red. "When the tournament starts, I'll go for them both. Qin Nan first. I'll drain his blood and scrape his bones with a thousand cuts. And the steward's son…"
+In Mo Li's cave dwelling among the inner disciples' residences, the two men sat without a word for a full double-hour.
 
-"Stupid," Mo Li said. "The tournament scatters every disciple at random. Are you sure you'll even meet them?"
+"Senior brother. I don't care any more." Lin Zixiao spoke at last, and his eyes were red. "When the tournament starts, I'll go for Qin Nan. I'll drain his blood and scrape his bones with a thousand cuts. Otherwise I can't swallow this!"
 
-Lin Zixiao bit back his words.
+"Stupid!" Mo Li's face was dark. "I have a better way. You and I bring in the geniuses among the new disciples. When the tournament opens, all of them strike together, and Qin Nan dies for certain."
 
-Ouyang Jun wanted the first place of this tournament out of Xiao Qingxue's hands, for the bet, and Mo Li meant to give it to him.
+"We need other geniuses? For that garbage, I'm enough alone!"
 
-"So we bring in the other geniuses," Mo Li said. "You're a Yellow ninth rank. These new disciples don't dare offend you for the sake of a Qin Nan. They'll want to get close to you. That's one. The Third Elder is my father. That's two. And three, if the reward is big enough on top of those two…" His face twisted. "I won't make big promises. But if three hundred take part in the tournament, at least two hundred and seventy of them will agree to our terms."
+Mo Li gave him a cold look. "The tournament scatters every disciple at random. Are you sure you'll even meet him? So we bring in the others. Whoever meets him kills him. And even if your cultivation is higher, you have to leave nothing to chance. If he escapes, everything is wasted."
+
+Lin Zixiao held his breath. "But why would those geniuses help us?"
+
+"You're too stupid." Mo Li shook his head. "You're a Yellow ninth rank, a super genius. These new disciples don't dare offend you for the sake of a Qin Nan. They'll want to get close to you. That's one. The Third Elder is my father. That's two. And three, if the reward is big enough on top of those two…" His face twisted. "I won't make big promises. But if three hundred take part in the tournament, at least two hundred and seventy of them will agree to our terms."
 
 "Two hundred and seventy," Lin Zixiao breathed.
 
-"Against two men," Mo Li said. "Not one."
+"And not only for Qin Nan," Mo Li said. "For the steward's son too."
 
-He had counted that too. The level five would die easily; any genius at level seven who met him on the tournament ground could take him. The level eight was another matter. A man who walked through Martial King pressure was not killed by one genius at level seven, or two.
+He had counted that at the door. The level five would die easily. Any genius at level seven who met him could take him. The level eight was another matter. He had walked down nine steps under Mo Li's own pressure. One genius at level seven could not hold that, or two.
 
-"For Qin Nan, the price is one thing. For Qin Yan, three times that. Whoever meets the level eight is to send word and hold him, and wait for more. Nobody is to fight him alone." Mo Li looked at Lin Zixiao. "Not even you. You'll reach the ninth level before the tournament, or I'll have wasted my eyes on you. Even so, you don't fight him alone. A man who says on a Martial King's back that he'll collect a debt has counted something we haven't."
+"For Qin Nan, the price is one thing. For Qin Yan, three times that. Whoever meets the level eight is to send word and hold him, and wait for more. Nobody is to fight him alone." Mo Li looked at Lin Zixiao. "Not even you. Reach the ninth level before the tournament. Even then, don't fight him alone."
 
-Lin Zixiao's face was white and red by turns. A Yellow ninth rank, told not to fight a Yellow eighth rank alone! But two hundred and seventy!
+Lin Zixiao's face went white and red by turns. A Yellow ninth rank, told not to fight a Yellow eighth rank alone! But then he thought of the number, and the excitement came back into his eyes.
 
-With a net like that, what hope did either of them have?
+Two hundred and seventy against two. With a net like that, what hope did either of them have?
 
-## Room Twenty
+## Numbers Nineteen and Twenty
 
 Xiao Qingxue led them to a courtyard about three li around, divided into more than two hundred rooms, each with its own number over the door. Four Martial King strong men guarded its gate.
 
-"This courtyard is for new disciples, before the tournament," she said. "Qin Nan, you're number nineteen. Qin Yan, twenty. Every room has an array laid on it by the strong. Whatever martial soul you release, whatever aura you cultivate, none of it gets out."
+"This courtyard is for new disciples," she said. "Qin Nan, you're number nineteen. Qin Yan, twenty. Every room has an array laid on it by the strong. Whatever martial soul you release, whatever aura you cultivate, none of it gets out."
 
-That suited both of them better than she knew.
+Qin Nan nodded. Without that array, he would not have dared cultivate here at all. Qin Yan thought the same. A soul in his own shape, holding a saber of fire, was not something he wanted the whole courtyard to see.
 
-"On the last day, come out early," she said. "I'll meet you here."
+"On the last day, come out early," Xiao Qingxue said. "I'll meet you here."
 
-When she had gone, the two of them stood between the doors of nineteen and twenty.
+When she had gone, the two of them registered their names at the gate and stood between the doors of nineteen and twenty.
 
 "Senior sister made it sound like you'd thrown your choice down a well," Qin Nan said.
 
-"It's a body method. It has no end, so it was never graded."
+"It's a body method, young master. The volume has no end, so the sect never graded it."
 
 "A body method." Qin Nan nodded slowly. "Good. Then thirty-eight will hurt more."
 
-"It has a condition, young master." Qin Yan said it plainly, in the book's own words. "Pure yang. No woman, and nothing by my own hand, until it's complete. Break it, and the method stops."
+"It has a condition." Qin Yan said it plainly, in the book's own words. "Pure yang. No woman, and nothing by my own hand, until it's complete. Break it, and the method stops."
 
-Qin Nan looked at him for a moment. Then he laughed out loud, and he did not try to stop.
+Qin Nan looked at him for a moment. Then he laughed out loud, and did not try to stop.
 
-"On the plaza you worked out two things about me," he said. "Number one, I attract trouble. Number two, beauty. So now I've worked out one about you. In the Qin family every maid turned her head when you went past. Qin Wan wrote 'the ugly one' against your name in the Tally because of it. And five days into the sect, you've sworn off number two!"
+"On the plaza you worked out two things about me," he said. "Number one, I attract trouble. Number two, beauty. Now I've worked out one about you. In the Qin family every maid turned her head when you went past. Qin Wan wrote 'the ugly one' against your name in the Tally because of it. And five days into the sect, you've sworn off number two!"
 
-He had reason to laugh. For eight years, at dawn in the Qin yard, Qin Yan had won every exchange of words between them and lost every exchange of sabers. Now he had handed over a whole exchange of words, free.
+He had reason to laugh. For eight years, at dawn in the Qin yard, Qin Yan had won every exchange of words between them and lost every exchange of sabers. This time Qin Yan had handed him the words himself.
 
-Qin Yan took it calmly. He had read the condition at the end of floor one, and counted it before he took the book down. Nine men in three hundred years had stopped inside a month, and that condition was one of the reasons.
+Qin Yan took it calmly. He had read the condition at the end of the volume, and weighed it, before he took the book down.
 
 "Until it's complete, young master. Not for life," he said. "And by then I'll have a skin that turns a blade, and you'll still be explaining number two to senior sister."
 
-Qin Nan stopped laughing. Number two was not something he meant to discuss, in a courtyard or anywhere else. He opened the door of number nineteen and went in.
+Qin Nan stopped laughing. He went into number nineteen and shut the door.
 
 Qin Yan went into number twenty and closed the door.
 
-## Fifty Innate Pills
+## The War God's Eyes
 
-In number nineteen, Qin Nan took out the fifty Innate Pills he had won from Bai Heng.
+Number nineteen was about thirty paces across. A cushion lay in the middle, and dry rations were stacked along the walls for the new disciples in closed-door cultivation.
 
-One Innate Pill was worth at least a hundred Body Tempering Pills. He swallowed one, and his War God Soul drew all of its force in. He swallowed ten. Then ten at a time, three times over. The soul did not stir.
+Qin Nan sat on the cushion, and the War God Soul rose behind him.
 
-Forty Innate Pills. Four thousand Body Tempering Pills. And nothing? Cold sweat came out on his forehead. He swallowed the last ten.
+"Last time I got fifty Innate Pills from Bai Heng. Now I'll take them all and see what grade the War God Soul reaches."
 
-For the length of an incense stick, nothing happened.
+He was a little uneasy. Body Tempering Pills could raise the War God Soul. Could Innate Pills, which were higher? He swallowed one. The War God Soul let out a strange pull and drew the whole of its spiritual energy in.
 
-Then, in the empty face of the War God Soul, two eye sockets slowly took shape, sharp as if cut with a knife. An ancient voice burst in his head. "War God's Eyes. They see heaven and examine earth. Nothing escapes them…"
+He breathed out and kept going, one at a time. Ten pills, and the soul did not stir.
 
-Qin Nan fainted, and lay that way for two days.
+"One at a time is too slow. Ten at once!"
+
+He did it three times over. The War God Soul still did not stir. Even Qin Nan broke into a cold sweat. Forty Innate Pills! One Innate Pill was worth at least a hundred Body Tempering Pills. That was four thousand Body Tempering Pills. And nothing?
+
+He gritted his teeth and swallowed the last ten.
+
+One breath. Two breaths. A hundred breaths. For the length of an incense stick, nothing happened.
+
+Qin Nan smiled bitterly. "So every grade of the War God Soul needs more pills than I can imagine." He did not stay disappointed long. A martial soul that could raise its own grade was domineering enough. He set his mind on cultivating.
+
+At that moment, something happened.
+
+In the empty face of the War God Soul, as if a brush were drawing them slowly, two eye sockets took shape, sharp as if cut with a knife. They had no eyes in them. But an ancient, chaotic, distant air came off them.
+
+An ancient voice burst in his head. "War God's Eyes. They see heaven and examine earth. Nothing escapes them…"
+
+Before he could think, a splitting pain burst in his head, and Qin Nan fainted.
+
+He lay that way for two days.
+
+When he woke, his head ached as if it would split, as it had the last time. It took him the length of an incense stick to bear it. Then he found something that shook him to the core.
+
+His eyes went straight through the walls. The whole courtyard, three li around, lay in front of him as clear as if he were flying above it and looking down. He could even see, faintly, a round array under the courtyard, turning without stop.
+
+Even a Martial King could not do that!
+
+He released the War God Soul, saw the two eye sockets, and understood. Since his awakening the War God Soul had been an empty human shape, with no face and no parts. Now, after fifty Innate Pills, it had eye sockets, and he had the War God's Eyes.
+
+Then if he fed it more pills, would its eyes, nose, ears, mouth, neck and chest all appear, one by one, until it was a real giant? And would each part give him a power of its own?
+
+"I need more pills," Qin Nan thought, and his eyes burned. "If the War God Soul ever shows its whole body, whose martial soul in this world could compare with mine?"
+
+He calmed down fast. The pills for that were a number past counting, and he had not one left. For the next three days he drew the spiritual energy into his organs. By the dawn of the third day his whole body crackled like frying beans. His organs had reached the peak of level five. The last step to level six could not be taken in days. Even with a Yellow eighth rank soul, he would need ten more.
 
 ## Golden Skin
 
 In number twenty, where no aura could get out, Qin Yan released his martial soul.
 
-Eight yellow lights rose behind him, and the figure in his own shape stood up inside them, the Scarlet Flame Saber in its hands. He looked at it for a while. Its outline was firmer than it had been on the twenty-ninth, when it had laid its hand on the Blue Sea Crescent Stone. The edges of it no longer wavered when the air in the room moved. The method worked on the soul as it worked on him, because the soul was himself. Four nights of Golden Skin in him were four nights in it.
+Eight yellow lights rose behind him, and the figure in his own shape stood up inside them, the Scarlet Flame Saber in its hands. He looked at it for a while. Its outline was firmer than it had been on the twenty-ninth, when it had laid its hand on the Blue Sea Crescent Stone. The edges no longer wavered when the air in the room moved. The method worked on the soul as it worked on him, because the soul was himself. Four nights of Golden Skin in him were four nights in it.
 
 He turned its flame inward, and began.
 
-The black sweat had stopped by the thirty-fourth night. What was left was the burning. The golden energy went through his skin and flesh part by part, and the pain followed it. Half of every draw went to it.
+The black sweat of the first nights had stopped. What was left was the burning. The golden energy went through his skin and flesh part by part, and the pain followed it. Half of every draw went to it.
 
-The other half went to his level, and on this sect's thick spiritual air even half of a Yellow eighth rank's draw was more than most level eights drew whole. But the ninth level needed more than five days of half. He had known that on the thirtieth, and it was still true.
+The other half went to his level. On this sect's thick spiritual air, even half of a Yellow eighth rank's draw was more than most level eights drew whole. But the ninth level needed more than five days of half, and he had known that when he chose.
 
 By the night of the thirty-sixth day his skin was done everywhere but the palms of his hands and the soles of his feet.
 
-He had counted four nights, on the thirty-third. It took five. The palms had held Old Notch every dawn for eight years, and the soles had carried Mountain-Bearing Step over every kind of ground. The skin there was thicker than anywhere else on him, and the golden energy took a night longer to go through it. That was the only reason, and he did not mind it.
+On the thirty-third he had counted it done by the night of the thirty-sixth. It took one night more. Why? The palms had held Old Notch every dawn for eight years, and the soles had carried him over every kind of ground. The skin there was the thickest on his body, and the golden energy needed a night longer to go through it.
 
 On the night of the thirty-seventh day, the burning reached the last of the soles and stopped.
 
-Golden Skin was complete.
+Golden Skin was complete!
 
 Nothing showed. No light, no sheen. He drew Old Notch, laid its edge on his left forearm, and drew it across at full force, as hard as he would cut a man.
 
@@ -338,35 +428,39 @@ A white line rose on the skin, and faded. There was no blood.
 
 An iron saber, at full force, from a level eight's arm. Before the thirtieth it would have opened him to the bone!
 
-He released his martial soul again. The figure stood a little heavier in the shoulder than it had five days ago, and its outline did not waver at all. When he pressed it with his own will, as Mo Li had pressed him on the steps, it gave less than before.
+He released his martial soul again. The figure stood a little heavier in the shoulder than five days before, and its outline did not waver at all.
 
-Many things had done it.
+Why had it gone so fast, when nine men in three hundred years had stopped short? There was more than one reason. His body had been tempered completely at every level, so the golden energy found nothing loose to lock in. His fire was his own and could be turned inward. His soul was himself, so every night worked on both. And the gift hidden in his body, which no one knew of, had kept every thread of golden energy he made. Not one night of the eight had been lost.
 
-The method, which no one in three hundred years had kept to. His body, tempered completely at every level, so the golden energy had found nothing to lock in. His fire, which was his own and could be turned inward. And the gift hidden in his body, which no one knew of, had kept every thread of golden energy he made. Not one night of the eight had been lost.
-
-Level eight still. Level nine was more than half a level off, and the tournament was a day and a night away. He had known it when he chose, and he did not regret it.
+But he was still at level eight. Level nine was more than half a level off, and the tournament was a day and a night away. He had known it when he chose, and he did not regret it.
 
 ## Xiao Leng
 
-On the morning of the thirty-eighth day, Qin Nan and Qin Yan came out of the courtyard within a few breaths of each other.
+On the morning of the thirty-eighth day, the last day, Qin Nan and Qin Yan came out of the courtyard within a few breaths of each other.
 
-Qin Nan's eyes went over the courtyard as he came out, and for a moment they stopped on the ground under the gate, as if he could see something lying under the paving. Qin Yan noticed it. The young master had found something in number nineteen. He left it. The young master would say it when he wanted to.
+Qin Nan's eyes went over the courtyard as he came out, and for a moment they stopped on the ground under the gate, as if he could see something under the paving. Qin Yan noticed it. The young master had found something in number nineteen. He did not ask. The young master would tell him when he wanted to.
 
-Xiao Qingxue was waiting outside. Beside her stood a youth in black, with a cold air about him. His eyes went over both of them and stayed on neither.
+Xiao Qingxue was waiting outside in blue, standing tall and graceful. Beside her stood a youth in black, with a cold air about him. Qin Nan swept him once with the War God's Eyes and saw at once that his cultivation was at Body Tempering level seven.
 
-"Qin Nan." Xiao Qingxue looked at him with a little surprise. His level was still five, as she had expected. But somehow, in these few days, something about him had changed, an air that had not been there before. She let it go.
+"Qin Nan." Xiao Qingxue looked at him with a little surprise. His level was still five, as she had expected. But somehow, in these few days, something about him had changed. There was a noble air on him that had not been there before. She did not dwell on it.
 
-"The tournament is about to begin. I have something to give you." In her palm lay a perfectly round bead. "An Earth Escape Bead. Crush it, and it carries you a li away in an instant."
+"The tournament is about to begin. I have something to give you." In her white palm lay a jet-black bead, perfectly round. "An Earth Escape Bead. Crush it, and it carries you a li away in an instant."
 
-"Qingxue, you've helped me enough. This is a rare treasure. I can't take it."
+Qin Nan shook his head. "Qingxue, you've helped me enough. This is a rare treasure. I can't take it."
 
-"I'm giving it to you, so take it. Unless you don't count me as a friend any more."
+"I'm giving it to you, so take it." Her face went stern. "Unless you don't count me as a friend any more."
 
-Qin Nan had no answer to that, and took it. Qin Yan thought it the right gift to the right man. A level five on a tournament ground full of level sevens needed a way out more than anyone. He had no use for one. He meant to stay on that ground to the end.
+Qin Nan smiled bitterly. He could face Lin Zixiao and Mo Li without changing his face. Against this, he had no answer at all. At last he took it. "Qingxue, I'll remember all of it."
 
-"This is my younger brother, Xiao Leng," Xiao Qingxue said. "He's a new disciple too. In the tournament, you can look out for each other."
+He meant every word. In Linshui and now, she had helped him at every turn that mattered.
 
-"Look out?" Xiao Leng gave Qin Nan a cold glance. "Which new disciple doesn't know the name Qin Nan? I don't know where you found the nerve to offend Lin Zixiao. Your level is five. Your martial soul is a Yellow eighth rank. Apart from a talent for martial skills, where are you Lin Zixiao's equal?"
+Qin Yan thought it the right gift to the right man. A level five on a tournament ground full of level sevens needed a way out more than anyone. He meant to stay on that ground to the end.
+
+"This is my younger brother, Xiao Leng," Xiao Qingxue said, happy again. "He's a new disciple too. In the tournament, you can look out for each other."
+
+Qin Nan understood a little, and cupped his fists. "I am Qin Nan. I'll count on brother Xiao."
+
+"Count on me?" Xiao Leng gave him a cold glance. "Which new disciple doesn't know the name Qin Nan? I don't know where you found the nerve to offend Lin Zixiao. Your level is five. Your martial soul is a Yellow eighth rank. Apart from a talent for martial skills, where are you Lin Zixiao's equal?"
 
 "Xiao Leng!" Xiao Qingxue's face changed. "Apologise to him!"
 
@@ -374,15 +468,19 @@ Qin Nan had no answer to that, and took it. Qin Yan thought it the right gift to
 
 Qin Nan said lightly, "It's true. I can't compare with Lin Zixiao."
 
-"You're judging a book you haven't read, brother Xiao," Qin Yan said. "If the tournament puts Lin Zixiao in front of me, watch. Then tell your sister which of us the book was wasted on."
+Qin Yan did not say it. "Brother Xiao, count it properly. Lin Zixiao and I are both level eight. On the stone his hand lit cyan, and mine lit blue. If the tournament puts him in front of me, you can count the rest yourself."
 
-Xiao Leng looked at him with contempt. "A tournament isn't won on talent or on books. It's won on cultivation. My advice to both of you is to bow your heads to Lin Zixiao before it begins. A wise man knows the times." He paused. "That's all I'll say."
+Xiao Leng looked at him with contempt. "A tournament isn't won on talent or on a stone. It's won on cultivation. My advice to both of you is to bow your heads to Lin Zixiao before it begins. A wise man knows the times." He paused. "That's all I'll say."
 
 His toe touched the ground, and he was gone.
 
-Xiao Qingxue's face was dark. "Don't take it to heart. He's been proud since he was small." Then she turned to Qin Nan. "Qin Nan, in the tournament you must be careful. Don't be rash. Your talent is at the top of this year's disciples, but you've cultivated for less than a month. Your level is far behind theirs. So hold back, don't be like before…"
+Xiao Qingxue's face was dark. "Don't take it to heart. He's been proud since he was small."
 
-She noticed Qin Nan's half-smile, and stopped, and her face went a little red. What was the matter with her today? Why so much fuss? She put on a senior sister's face. "Junior brother Qin Nan, did you hear me?"
+"It doesn't matter," Qin Nan said. Xiao Leng's words had not been pleasant, but he was Xiao Qingxue's brother. Qin Nan would give her that much face.
+
+She breathed out, and then could not help warning him. "Qin Nan, in the tournament you must be careful. Don't be rash. Your talent is at the top of this year's disciples, but you've cultivated for less than a month. Your level is far behind theirs. So hold back, don't be like before…"
+
+She noticed Qin Nan's half-smile, and stopped, and her face went a little red. What was the matter with her today? Why so much fuss? Why was she so worried about him? He was the genius she had found, that was all. She put on a senior sister's face. "Junior brother Qin Nan, did you hear me?"
 
 "As senior sister commands," Qin Nan said gravely.
 
@@ -396,10 +494,10 @@ Qin Yan bowed to her once, and followed him.
 
 On the night of the thirty-eighth day, in number twenty, Qin Yan lit Golden Bones.
 
-The method went from skin and flesh to sinew and bone, in the order the book gave. The golden energy went deeper this time. It did not burn on the surface of him. It burned inside the bone, and the pain was slower and heavier, and it did not stop when he breathed.
+The method went from skin and flesh to sinew and bone, in the order the book gave. The golden energy went deeper this time. It did not burn on the surface. It burned inside the bone, and the pain was slower and heavier, and it did not stop when he breathed.
 
 One night would not make the bones anything yet. The book said the bones would grow harder and heavier, and his weight would rise by about a third with no more size. That would take days, and there were none left. The tournament began at dawn.
 
-He would walk onto it at level eight, with a Yellow eighth rank soul, Prairie Fire Saber at high grade, man and saber as one at great success, Mountain-Bearing Step under him, and a skin that an iron saber could not open. Lin Zixiao would be on that ground, and whoever Mo Li could buy, and all of them would be waiting for the young master and for him.
+He would walk onto it at level eight, with a Yellow eighth rank soul, Prairie Fire Saber at high grade, man and saber as one at great success, Mountain-Bearing Step under him, and a skin that an iron saber could not open. Lin Zixiao would be on that ground, and two hundred and seventy men bought by Mo Li, though Qin Yan did not know the number yet.
 
-Qin Yan sat in number twenty, let the fire burn in his bones, and did not stop until dawn.
+He sat in number twenty, let the fire burn in his bones, and did not stop until dawn.

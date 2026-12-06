@@ -111,7 +111,7 @@ In every chapter, on the page:
 - **AGAINST:** someone or something acts against him in a scene (the Great Elder's line, Qin Xiao and Qin Yu, a beast, the organ wall, the family's arithmetic).
 - **CHOICE:** he makes a choice that changes what happens next. Being given things is not a choice; what he does with them can be.
 - **DEED:** his body does it: a fight, a hunt, a breakthrough he forces, a trade, a cut.
-- **SHARE:** his panels carry at least 60% of the chapter's words. A Qin Nan panel is short (900 words at most). The rest of canon reaches the page through him or as news (L1).
+- **SHARE:** his panels carry at least 60% of the chapter's words. A Qin Nan panel is short (900 words at most). The rest of canon reaches the page through him or as news (L1). **Never met by summarising canon or by piling invented scenes on (rule 79, M-58, message 89):** a canon scene he is present in is his panel and is rendered whole, in the novel's words and thoughts; a canon scene he cannot enter keeps the novel's details within its 900 words.
 
 **Check:** `tools/presence_audit.py` SHARE (panel words from the footer's `### Panels`) and DRIVE (the card line `QIN YAN DRIVES: want=… · against=… · choice=… · deed=…`, each part quoted from the prose).
 

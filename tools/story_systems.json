@@ -1,5 +1,5 @@
 {
-  "owner": "tools/story_systems.json — the machine map of the twenty-two systems: layer, tool, home doc, the RULES.md §1 gates it holds (parsed from RULES.md, never typed), and what it reads. tools/test_story_systems.py fails if this drifts from RULES.md or run_all.py.",
+  "owner": "tools/story_systems.json \u2014 the machine map of the twenty-two systems: layer, tool, home doc, the RULES.md \u00a71 gates it holds (parsed from RULES.md, never typed), and what it reads. tools/test_story_systems.py fails if this drifts from RULES.md or run_all.py.",
   "systems": [
     {
       "layer": 1,
@@ -334,6 +334,7 @@
     }
   ],
   "sara_only_gates": [
-    13
+    13,
+    52
   ]
 }

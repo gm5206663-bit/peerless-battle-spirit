@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-05 — Chapter 14 rebuilt in the novel's hand (Sara; message 89)
+
+- **Read:** his message 89: "The stone said purple…" is nonsense; too many mistakes; the writing style is too bad; canon style and canon things missing; too many things.
+- **Audit (M-58):** Chapter 14 had summarised novel ch.46–50 and dropped its inner thoughts and details (Gong Yang's calculations, the born martial fanatic, the Thunder Saber critique, the two wrong theories, the soul looking at the sky, Bai Heng, Mo Li's three days, "a small disciple", the cyan dress, the reflection on levels eight to ten, the cave dwelling, the room, the array, the parts, the three days, the noble air, Xiao Leng at level seven, the black bead); it had an invented crowd-news scene, three evenings of quips at the door, stacked Qin Yan lines inside canon exchanges, and the nonsense line. All gates had passed.
+- **Done:** novel ch.46–50 re-read in full; Chapter 14 rebuilt in ten scenes in the novel's order, every canon scene rendered with its thoughts and details; Qin Yan at the door (the nine steps, one scene), at Qin Nan's side on day 34 with one line to Lin Zixiao's back, in room twenty (the tease), Golden Skin, before Xiao Leng with the stone's count, and Golden Bones. Notes rewritten (Claims, Looks, Butterfly, Integration, Soul, Voice, Engine, Footer); twenty dropped lines retired with reasons; O094, O095, O098, D66, D67, BUTTERFLY_REGISTRY, KNOWLEDGE, PREWRITE_BOARD, STORY_LAWS L10 carried; D21, D24, D34 and D42 taken off Chapter 14.
+- **Guard:** rule 79 and gate 52 (by eye, beside the cold read): passing the tools is not proof of the canon hand.
+- **Not changed (rule 73):** the purple (O089), the red token (O093), the tease (O087), room twenty and Golden Skin (O097), Golden Bones (O098), the saber realm (D69), no pills, no romance in Arc 1, nothing golden shown.
+
+---
+
 ## 2026-12-05 — Man and saber as one, and saber intent (Sara; message 88)
 
 - **Read:** his message 88: a high-grade technique of his own making without saber intent is impossible; and why the mistake was not caught.
