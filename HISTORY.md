@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-05 — Man and saber as one, and saber intent (Sara; message 88)
+
+- **Read:** his message 88: a high-grade technique of his own making without saber intent is impossible; and why the mistake was not caught.
+- **Canon first:** novel ch.11, 19 and 20 re-read in full (C139): man and weapon as one is a realm (first formed, great success, perfection; the subtle realm above); saber intent only at great success; then a skill is measured by the realm, not its grade.
+- **Why it happened (M-57):** every gain was checked against its own skill row; no file or gate compared his state with the canon's power laws, and the design had put saber intent off to "in time".
+- **Done:** Ch04 (the spear: Old Notch moves with his intent), Ch05 (the name, in the council hall), Ch06 (Elder Ying: first formed, the three levels, saber intent at great success; the causes; the gap reopened at the Fang gate), Ch09 (the weighing against Qin Nan), Ch10 (great success with saber intent on the seventh morning, every cause, Xiao Qingxue's naming, Qin Nan's "Eight days behind me"), Ch11 (Bai Heng counts it), Ch12 (saber intent behind every middle-grade cut), Ch13 (it carried Prairie Fire's force through the reverse), Ch14 (the last accounting). O099, O100, C139, D69 with its §B row; TECHNIQUES (M1 row, ledger rows for both), NATURAL_TALENTS, ADAPTATION_TALENT, MASTER_DESIGN, ADVANTAGE_LEDGER, GLOSSARY, POWER_MODEL §6a, OC, OC_PANEL, KNOWLEDGE, TIMELINE, CHARACTER_STATS, STORY, notes N04–N14 (claims, panels, footer State), STATUS.
+- **Guard:** rule 78; `coherence_check.py` POWER (four laws), red-tested on a copy (removing the line from N13's State fails PL1 and PL2).
+- **Not changed (rule 73):** the purple (O089), the red token (O093), Golden Skin and Golden Bones (O097, O098), Qin Nan ahead in the realm (perfection on day 33), Ch11's plaza pressure account (Qin Nan had saber intent and his knees still went tight, so saber intent is not written as a guard against pressure).
+
+---
+
 ## 2026-12-05 — Chapter 14, Two Hundred and Seventy (Sara; message 87)
 
 - **Read:** his message 87, "Next chapter".

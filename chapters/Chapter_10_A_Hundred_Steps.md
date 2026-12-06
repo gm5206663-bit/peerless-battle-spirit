@@ -302,7 +302,21 @@ In those same eight days, Bai Heng pressed his aura on Qin Yan's back every doub
 
 Every morning, before the aura, Qin Yan cut Prairie Fire Saber on the grass with his martial soul out. It had been at small success since the wolf, because from the wolf to the arena he had hardly had two whole arms to sweep with. The bitten arm closed on the eleventh day, and on the thirteenth Qin Hong's spear went through the shoulder above it. Now both arms were whole, and he had a saber skill of his own in his hands, and his own skill had shown him where Prairie Fire's sweeps lost a turn of the wrist between one and the next. And the flame that climbed each sweep with the soul out was the Scarlet Flame Saber's own fire. The skill and the soul had never been strangers. On the third morning the chain ran to eight sweeps without a reset, and the flame climbed all eight: great success. On the seventh it ran to twelve, and the flame did not weaken on the last of them: perfection.
 
-"From small success to perfection in seven mornings," Xiao Qingxue said. "Your saber talent is rare."
+On that seventh morning something more came with it. On the last sweep a sharp saber intent burst off him. The dew on the grass in front of him dried in a line ten steps long, and the blades lay flat along it.
+
+Man and saber as one, at great success!
+
+Qin Yan stood still with Old Notch in his hands. Elder Ying had told him in the pavilion yard that saber intent came out only at great success, and that most men who reached first formed never reached it. He had stood at first formed since the spear, fourteen days.
+
+It had not come from one thing. Every morning since the spear he had cut with the saber in his hands and his soul out, and his soul was himself holding a saber. At the Fang gate his saber sense had felt the young master's saber intent from a step away, and on the arena he had watched it crush Qin Hai, so he knew what he was reaching for. His own saber skill had taught him where his cuts lost a turn of the wrist. His comprehension had been raised twice since the awakening. And the gift hidden in his body, which no one knew of, had kept every morning's gain, so nothing had to be found twice.
+
+His saber intent was not the young master's. Qin Nan's was unruly and unbending, and it went straight. His climbed with every sweep, just as Prairie Fire did.
+
+"From small success to perfection in seven mornings," Xiao Qingxue said. "And saber intent on the seventh. Man and saber as one at great success. Your saber talent is rare."
+
+Qin Nan looked at the dry line in the grass. "Eight days behind me."
+
+"Eight days, and you had Tie San's notes." Qin Yan grinned. "I had a wolf, a spear and Elder Bai."
 
 Every night, after the aura, he sat with his martial soul behind him and refined what the Innate Pill had left in him. Bai Heng watched the white mist gather round the boy on the second night and frowned. It was as thick as the mist round Qin Nan on the plain, the day Xiao Qingxue gave him the scroll, when Qin Nan's drawing had made him think a Yellow eighth rank really was something else. Two Yellow eighth rank martial souls, and the one in the boy's own likeness drew no less than the God of War Soul.
 
@@ -478,7 +492,7 @@ He sat a while longer and let it settle. It settled at once, and held.
 
 And when he went back over the hundred steps in his mind, as he went back over every bout, he saw three places where they could still be shorter. Before tonight he had not seen them. The tempering that had reached his blood had cleared his head with it, as the awakening once had.
 
-Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. A saber skill of his own and a footwork of his own, both middle grade, both whole. A comprehension that had grown at every wall he crossed. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
+Level eight, three levels above Qin Nan, on the night before the sect. Prairie Fire Saber at perfection. Man and saber as one at great success, with saber intent. A saber skill of his own and a footwork of his own, both middle grade, both whole. A comprehension that had grown at every wall he crossed. A martial soul a peak Innate cultivator had pressed for eight days and called clean in front of Elder Xiao. And a thirty-eighth bout, which now had a place.
 
 At dawn, Xiao Qingxue stood up and pointed north.
 

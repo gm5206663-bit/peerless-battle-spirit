@@ -78,6 +78,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U10 · fact=C138 · "A wise man knows the times."
 - U10 · fact=C138 · "As senior sister commands,"
 - U11 · fact=O098 · "On the night of the thirty-eighth day, in number twenty, Qin Yan lit Golden Bones."
+- U11 · fact=O100 · "Prairie Fire Saber at high grade, man and saber as one at great success"
 
 ## Looks
 
@@ -252,7 +253,7 @@ New chapter, message 87. Nothing retired yet.
 - Location: the Technique Hall's door and the new disciples' courtyard of the Xuanling Sect (number twenty)
 - Time: day 29 night to the dawn of day 39; the tournament begins at dawn
 - Qin Nan realm: 5, peak (fifty Innate Pills); the War God's Eyes since day 34; Flying Sky Saber Technique learned; man and saber as one at perfection; the Earth Escape Bead
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining, so level nine waits past the tournament; Golden Skin complete on the night of day 37 (O097); Golden Bones lit on the night of day 38 (O098); Prairie Fire Saber at high grade, wholly his (O092); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048)
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining, so level nine waits past the tournament; Golden Skin complete on the night of day 37 (O097); Golden Bones lit on the night of day 38 (O098); Prairie Fire Saber at high grade, wholly his (O092); man and saber as one at great success, with saber intent (O100); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); its outline firmer with Golden Skin (O097); the red token, floors one and two (O093)
 - Wounds: none
 ### Butterflies shown
@@ -274,7 +275,7 @@ SPENT: none | ALIVE: W-GOLDEN-BODY, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED:
 - U8 Qin Nan — canon | AU: none / C138
 - U9 Qin Yan — home | AU: D68 / O091, O097
 - U10 Qin Yan — home | AU: D67 / C138, O098
-- U11 Qin Yan — home | AU: D68 / O098
+- U11 Qin Yan — home | AU: D68, D69 / O098, O100
 ### Discoveries
 - O089 Qin Yan's purple: KNOWN by the whole sect as news; Lin Zixiao and Mo Li learn it second-hand on day 31
 - O094 the nine steps through Mo Li's pressure: KNOWN by Mo Li, Lin Zixiao and a dozen disciples at the door

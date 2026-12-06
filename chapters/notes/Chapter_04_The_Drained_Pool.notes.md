@@ -42,6 +42,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U7 · fact=C100 · "The will of a Martial King."
 - U7 · fact=C100 · "Man and saber as one."
 - U7 · fact=C100 · "monthly family meeting would open"
+- U6 · fact=O099 · "Old Notch moved at the same moment as his intent, not a moment after it."
 
 ## Looks
 
@@ -191,7 +192,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46; rebui
 - Location: the Qin compound, Linshui City (the Shou yard; the lane to the Great Elder's quarter; Qin Hong's courtyard); the north gate; the Longhu Mountains (the stream bed below the second ridge; the deer path; the overhang; the drained spirit pool; the Fang treasure cave)
 - Time: day 11 to day 13 (the pool and the Shou yard the night of day 11; Changkong and Qin Hong's door at dawn of day 12; the stream bed day 12; the drained pool at first light of day 13; the gate at dusk of day 13; Qin Nan starts home before dawn of day 14, the morning the family meeting opens)
 - Qin Nan realm: 4 (the spirit pool drawn dry on the evening of day 11: the ape's hidden wounds healed, the organs tempered in three double-hours, Body Tempering level four; Collapsing Fist with a hidden force; Fang Xue and her three guards killed on day 12, twenty-odd pills and the map taken; the palm print in the Fang cave, a day and a night of will-tempering, Startling Thunder Saber first into man and saber as one; the God of War Soul Yellow seventh rank, secret)
-- Qin Yan realm: 5 (a week of drawing at the rate of a Yellow seventh rank martial soul filled the organs; at the edge of death in the fight with Qin Hong at the drained pool on day 13, the wall gave: Body Tempering level five, O044); Prairie Fire Saber at small success; the joined cut landed in a real fight (O045)
+- Qin Yan realm: 5 (a week of drawing at the rate of a Yellow seventh rank martial soul filled the organs; at the edge of death in the fight with Qin Hong at the drained pool on day 13, the wall gave: Body Tempering level five, O044); Prairie Fire Saber at small success; the joined cut landed in a real fight (O045); man and saber as one first glimpsed on that cut (O099)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043): eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Yan's left forearm healed to a pink line by the night of day 11; on day 13 a rib broken and the left shoulder pierced through by Qin Hong's spear, bound; Qin Hong's right arm burned by the cut
 ### Butterflies shown
@@ -207,7 +208,7 @@ SPENT: W-QIN-LU-BOW | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W
 - U3 Qin Yan — home | AU: D22, D23 / O041
 - U4 Qin Yan — home | AU: D23 / PB-15
 - U5 Qin Nan — canon: novel ch.9–11 / C098, C099
-- U6 Qin Yan — home | AU: D24 / O042, O043, O044, O045
+- U6 Qin Yan — home | AU: D24, D69 / O042, O043, O044, O045, O099
 - U7 Qin Nan — canon: novel ch.11 / C100
 - U8 Qin Yan — home | AU: D25 / O043
 ### Discoveries

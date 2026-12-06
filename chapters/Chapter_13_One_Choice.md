@@ -528,7 +528,7 @@ Qin Yan stood still in the yard, breathing hard.
 
 Prairie Fire Saber had reached high grade!
 
-Many things had done it. His comprehension, his own talent and a strong one, had read the way of force in a hundred ultimate martial skills and found the fault in his own. His soul's flame had gone into every sweep, because fire was his. The gift hidden in his body, which no one knew of, had made the skill wholly his own when it reached perfection, so it had no stages to climb again. And Mountain-Bearing Step stood under every sweep, so the force had somewhere to come from.
+Many things had done it. His comprehension, his own talent and a strong one, had read the way of force in a hundred ultimate martial skills and found the fault in his own. His saber intent, at great success since the road, had gone into every sweep and held the force when the edge turned. His soul's flame had gone into every sweep, because fire was his. The gift hidden in his body, which no one knew of, had made the skill wholly his own when it reached perfection, so it had no stages to climb again. And Mountain-Bearing Step stood under every sweep, so the force had somewhere to come from.
 
 He went back inside. Three nights of black sweat had thinned to almost nothing. Golden Skin was four nights from complete.
 

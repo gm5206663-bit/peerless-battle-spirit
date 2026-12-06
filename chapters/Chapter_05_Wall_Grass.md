@@ -298,6 +298,8 @@ Not heard it. Felt it, just as he felt Old Notch's edge in the dark, or the Scar
 
 It had not reached so far before the drained pool. When the eighth light rose, the figure's hands on the hilt had come out as clear as his own, and since that morning his saber sense had gone past his own hand. His understanding of the saber had always been good. Now it had something more to work with.
 
+And now he had a name for what had happened to him on Qin Hong's spear. Man and saber as one. For that one cut, Old Notch had moved at the same moment as his intent. The family head said the young master had only glimpsed the door. Then Qin Yan had glimpsed it too, on a steward's spear, and nobody there had known what they were looking at.
+
 He had seen that line yesterday morning. Across the back of a white robe with gold trim, beside a drained pool. One cut, from above, heavy, and nothing before it or after it.
 
 Qin Yan looked at the black iron saber in Qin Nan's hand, and his heart went cold.

@@ -8,6 +8,10 @@ OPEN.md, 00_*.md logs, dated audits (*_YYYY-MM-DD.md), Sara/.
   INDEX    foundation/FOUNDATION.md names every foundation file; CANON.md §9 names every
            canon/ file; README.md names every root file (check.py MAP)
   OPENS    every OPEN-NN cited anywhere exists in OPEN.md
+  POWER    (rule 78, M-57; his message 88: "How can even this possible that' yan created High
+           level technique but don't yet achieve saber intent") every chapter's footer State for
+           the OC is checked against the canon power laws in canon/POWER_MODEL.md §6a, not only
+           against its own row: POWER_LAWS below (if the State says X, it must also say Y)
   OCCARD   foundation/OC_HISTORY.md §0 completeness card: every row GREEN; and once any
            chapter is past skeleton the file must exist (M-11: never draft an OC who
            "just appears" — sixteen years, butterflies, relationships, reputation first)
@@ -20,6 +24,19 @@ import pathlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import _common as C  # noqa: E402
+
+# Canon power laws (canon/POWER_MODEL.md §6a, C139). Each: (name, if-regex, then-regex, why).
+POWER_LAWS = [
+    ("PL1 own skill", r"own saber martial skill, middle grade|of his own making", r"man and saber as one",
+     "a middle-grade skill of his own making needs man and saber as one, first formed at least (C139, O099)"),
+    ("PL2 high grade", r"Prairie Fire Saber at high grade|saber [^;]*high grade", r"man and saber as one at great success",
+     "a saber skill raised to high grade by his own hand needs man and saber as one at great success (C139, O100)"),
+    ("PL3 perfection", r"Prairie Fire Saber at perfection", r"man and saber as one at great success",
+     "a saber skill at perfection by day 27 came with great success the same morning (O100)"),
+    ("PL4 intent", r"man and saber as one at (great success|perfection)", r"saber intent",
+     "great success of man and saber as one brings saber intent (novel ch.20, C139)"),
+]
+OC_STATE_KEYS = ("Qin Yan realm", "Qin Yan soul")
 
 RECORD = re.compile(r"^(HISTORY|LESSONS|OPEN)\.md$|^00_|_\d{4}-\d{2}-\d{2}\.md$")
 
@@ -72,6 +89,19 @@ def run():
     elif any(ch for ch in C.chapters(include_skeletons=False)):
         rep.bad("OCCARD a chapter is drafted but foundation/OC_HISTORY.md (the OC completeness card) does not exist (M-11)")
     rep.ok(f"{len(ops)} OPEN entries ({len(resolved)} resolved)")
+    # POWER: the OC's state against every canon power law (rule 78)
+    for ch in C.chapters(include_skeletons=False):
+        st = ch.state()
+        if not st:
+            continue
+        line = " ; ".join(st.get(k, "") for k in OC_STATE_KEYS)
+        broke = False
+        for name, cond, need, why in POWER_LAWS:
+            if re.search(cond, line, re.I) and not re.search(need, line, re.I):
+                rep.bad(f"POWER {ch.path.name}: State fails {name}: {why}")
+                broke = True
+        if not broke:
+            rep.ok(f"POWER {ch.path.name}: State coherent with the canon power laws")
     return rep
 
 

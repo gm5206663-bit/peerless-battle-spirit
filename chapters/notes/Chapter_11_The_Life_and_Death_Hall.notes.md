@@ -77,6 +77,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=C133 · "No wonder senior sister has been troubled all the way here. It's that Ouyang."
 - U5 · fact=O077 · "Either way it stays in your hand."
 - U5 · fact=C129 · "And with it came the sound of a flute, sharp and murderous"
+- U1 · fact=O100 · "on the seventh his man and saber as one had reached great success, with saber intent"
 
 ## Looks
 
@@ -239,7 +240,7 @@ Rebuilt message 75 for integration (rule 75, M-52). Each spoken line of the mess
 - Location: Tianfeng Mountain: the arch, the green stone path; the white jade plaza of the Xuanling Sect
 - Time: day 29, morning (arrival; Mo Li; the flute before the tournament opens)
 - Qin Nan realm: 5 (since day 18; Hundred Mystic Eight Steps at its highest state; an outer disciple of the Xuanling Sect)
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); an outer disciple of the Xuanling Sect
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); man and saber as one at great success, with saber intent (O100); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); an outer disciple of the Xuanling Sect
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); held on the plaza under the first rule; drawing at the plaza's array
 - Wounds: none fresh; Qin Yan's rib whole; Qin Nan unhurt
 ### Butterflies shown
@@ -251,7 +252,7 @@ Rebuilt message 75 for integration (rule 75, M-52). Each spoken line of the mess
 ### Wires
 SPENT: none | ALIVE: W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED: none
 ### Panels
-- U1 Qin Yan — home | AU: D52, D56 / C129, C132, C133, O058, O073
+- U1 Qin Yan — home | AU: D52, D56, D69 / C129, C132, C133, O058, O073, O100
 - U2 Qin Yan — home | AU: D55 / C129, C132, C133, O076
 - U3 Qin Yan — home | AU: D52, D53 / C129, C132, C133, O073, O074
 - U4 Qin Yan — home | AU: D54 / C129, C132, C133, O075

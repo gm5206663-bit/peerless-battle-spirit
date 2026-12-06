@@ -48,6 +48,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=C105 · "And you are wall-grass."
 - U6 · fact=O046 · "Twenty a month from the storeroom, the same as Changkong's at most, beginning next month"
 - U6 · fact=O047 · "For one heartbeat another man's blade had been inside his saber sense as plainly as his own"
+- U6 · fact=O099 · "And now he had a name for what had happened to him on Qin Hong's spear."
 
 ## Looks
 
@@ -171,7 +172,7 @@ Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
 - Location: the Qin compound, Linshui City (Qin Nan's courtyard; the council hall; the council hall steps)
 - Time: day 14, one morning (the family meeting; the Xuanling Sect announced for five days on, day 19)
 - Qin Nan realm: 4 (shown to the whole hall on day 14; Startling Thunder Saber, middle grade, at the first glimpse of man and saber as one, beats Changkong's White Tiger Pounce in one move and overdraws him; the five hundred pills received from Tie San; the God of War Soul Yellow seventh rank, secret)
-- Qin Yan realm: 5 (known to the hall since day 14 through Qin Hong); Prairie Fire Saber at small success; saber sense reached another man's blade outside a fight on day 14 (O047)
+- Qin Yan realm: 5 (known to the hall since day 14 through Qin Hong); Prairie Fire Saber at small success; saber sense reached another man's blade outside a fight on day 14 (O047); man and saber as one glimpsed on day 13, named for him on day 14 (O099)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), told to the hall on day 14 and not shown there; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Yan's rib broken and left shoulder pierced (day 13), the shoulder scabbed over by day 14, the arm strapped; Qin Hong's right arm burned; Changkong thrown into the wall by Startling Thunder; the Great Elder spat blood
 ### Butterflies shown
@@ -186,7 +187,7 @@ SPENT: W-GREAT-ELDER-NO, W-PILL-POOL | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE
 - U3 Qin Yan — home | AU: D26 / C103, C057
 - U4 Qin Nan — canon: novel ch.14–15 / C104
 - U5 Qin Nan — canon: novel ch.15–16 / C104, C105
-- U6 Qin Yan — home | AU: D27, D28 / O046, O047
+- U6 Qin Yan — home | AU: D27, D28, D69 / O046, O047, O099
 - U7 Qin Yan — home | AU: D28 / PB-10
 ### Discoveries
 - O043 the Yellow eighth rank martial soul: KNOWN by the whole council hall since day 14 (Qin Hong's word; not shown there)

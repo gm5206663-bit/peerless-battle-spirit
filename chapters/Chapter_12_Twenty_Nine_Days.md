@@ -310,7 +310,11 @@ Qin Yan asked about the Technique Hall.
 
 "There are eight layers in the Technique Hall," Xiao Qingxue said. "Martial skills left by the strong of the Xuanling Sect through the ages, and their cultivation notes. Choose a saber technique that suits you. But you can't spend too long inside. Use your talent, and remember what you read."
 
-Eight layers. Qin Yan turned it over. Prairie Fire Saber was at perfection, and it was a middle-grade martial skill. His own saber skill was middle grade. Mountain-Bearing Step was middle grade. Against a level eight with a Yellow ninth rank soul, all three would be used, and all three were middle grade. What he lacked was a saber skill above them, or one that his soul's fire could carry further than any he had. He had one choice. He would make it inside the hall, with the skills in front of him.
+Eight layers. Qin Yan turned it over. Prairie Fire Saber was at perfection, and it was a middle-grade martial skill. His own saber skill was middle grade. Mountain-Bearing Step was middle grade. Against a level eight with a Yellow ninth rank soul, all three would be used, and all three were middle grade.
+
+But his man and saber as one had stood at great success since the seventh morning on the road, and saber intent went into every cut he made. A middle-grade skill with saber intent behind it struck far harder than its grade. Even the first glimpse of man and saber as one had let the young master's middle-grade Startling Thunder beat a high-grade skill on the day of the family meeting.
+
+What he lacked was a saber skill above them, or one that his soul's fire could carry further than any he had. He had one choice. He would make it inside the hall, with the skills in front of him.
 
 Then he counted the rest, as honestly as his father closed a ledger.
 

@@ -46,7 +46,7 @@ His ruling: "No fix like this, things go naturally." This table records **causes
 |---|---|---|---|
 | Realm | Body Tempering level five (since day 18) | Body Tempering level eight (day 28) | pills, pools, nights of drawing, the Talent's full absorption, fights |
 | Soul | the God of War Soul, Yellow eighth rank, devours pills and raises its grade (C010) | True Self, Yellow eighth rank, drawing no less than the God of War Soul at the eighth (O072) | causes (MARTIAL_SOUL §5), any of them |
-| Saber | man and saber as one at great success, saber intent; Startling Thunder Saber | his own saber skill (middle grade, whole); Prairie Fire Saber at perfection; the Scarlet Flame Saber in hand | practice, his own work, fights, the sect's halls |
+| Saber | man and saber as one at great success, saber intent; Startling Thunder Saber | man and saber as one at great success with saber intent since day 27 (O100; first formed day 17, O099); his own saber skill (middle grade, whole); Prairie Fire Saber at high grade since day 33 (O092); the Scarlet Flame Saber in hand | practice, his own work, fights, the sect's halls |
 | Footwork | Hundred Mystic Eight Steps, ultimate, at its highest state (day 28) | Mountain-Bearing Step, his own, middle grade (day 28) | comprehension, weight, practice |
 | Body | a ten-fist man at 10, a tiger-killer at 11 (C007) | tempered through the organs, the blood begun; eight days under a peak Innate aura | Body Tempering levels; the Talent |
 | Resources | fifty Innate Pills from Bai Heng (Ch10) | none left; everything refined | merit, bets, the sect |

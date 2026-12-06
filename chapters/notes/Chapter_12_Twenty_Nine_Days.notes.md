@@ -73,6 +73,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=C134 · "anyone who dares to fight privately, or to arrange a duel, will be dealt with as breaking the sect's rules, and expelled from the sect!"
 - U5 · fact=C134 · "At the Myriad Phenomena Tournament, I'll make you wish you were dead."
 - U5 · fact=O081 · "It cut both ways."
+- U4 · fact=C139 · "A middle-grade skill with saber intent behind it struck far harder than its grade."
 
 ## Looks
 
@@ -203,7 +204,7 @@ New chapter, message 80. Nothing retired yet.
 - Location: the white jade plaza of the Xuanling Sect
 - Time: day 29, late morning (Lin Zixiao, Huang Long, the elder; the ten days begin)
 - Qin Nan realm: 5 (since day 18; saber intent shown on the plaza, man and saber as one at great success); an outer disciple of the Xuanling Sect; one Technique Hall choice
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); one Technique Hall choice
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, O071); man and saber as one at great success, with saber intent (O100); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); one Technique Hall choice
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); held on the plaza under the first rule; told aloud on the plaza
 - Wounds: none
 ### Butterflies shown
@@ -217,7 +218,7 @@ SPENT: none | ALIVE: W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED: none
 - U1 Qin Yan — home | AU: D57, D59 / C129, C134, O079, O081
 - U2 Qin Yan — home | AU: D57, D58 / C129, C133, C134, O081
 - U3 Qin Yan — home | AU: D57, D58 / C134, O072, O079, O080
-- U4 Qin Yan — home | AU: D60 / C133, C134, O081
+- U4 Qin Yan — home | AU: D60, D69 / C133, C134, C139, O081, O100
 - U5 Qin Yan — home | AU: D60 / C134, O081
 ### Discoveries
 - O068 level eight: KNOWN by the plaza, Lin Zixiao and Huang Long

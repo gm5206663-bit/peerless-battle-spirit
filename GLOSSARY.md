@@ -48,7 +48,8 @@
 | aptitude | how far a person can go; tested with an aptitude stone at the sect |
 | martial skill | a fighting art. Grades: low-grade, middle-grade, high-grade, ultimate |
 | mastery stages | **entry → small success → great success → perfection → subtle mastery** (and "not yet entered" before entry) |
-| saber intent | a deep understanding of the saber, reached in stages like a martial skill |
+| man and saber as one | the first realm a weapon skill is cultivated into (man and weapon as one): first formed, great success, perfection; the subtle realm above it (novel ch.20, C139). Once there, a skill is measured by the realm, not its grade |
+| saber intent | the saber's will coming off a fighter's body; held only when man and saber as one reaches great success (novel ch.20, C139) |
 
 ## The family and the city
 

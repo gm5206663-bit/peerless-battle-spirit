@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 14 -->
 
+**Message 88 correction.** Saber line of the panel: man and saber as one, first formed since day 17 (O099), great success with saber intent since day 27 (O100); every cut carries it, so his middle-grade skills strike above their grade and Prairie Fire Saber's high grade rests on it (C139).
+
 **After Chapter 14.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul; Golden Skin complete (night of day 37; an iron saber leaves a white line), Golden Bones lit (night of day 38) (O097, O098); Prairie Fire Saber high grade; Mountain-Bearing Step and his own saber skill middle grade; the red token. Known at the door for walking through Mo Li's pressure (O094); priced three times Qin Nan in Mo Li's net (O096).
 
 **After Chapter 13.** Qin Yan: Body Tempering level eight, Yellow eighth rank soul; blue by hand and purple with the soul on the Blue Sea Crescent Stone (O089); Old Shan's red token, floors one and two (O093); the Pure Yang Golden Body chosen, Golden Skin four nights from complete (O091); Prairie Fire Saber at high grade (O092); Lin Zixiao owed two teeth and banned from the hall; six days to the tournament.

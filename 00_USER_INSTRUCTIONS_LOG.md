@@ -1222,3 +1222,13 @@ He quoted the close of my message-78 reply:
 **Read as:** write Chapter 14 in canon style: novel ch.46 onward (floor three, Lin Zixiao and Mo Li, Xiao Qingxue at the door, the days to the tournament), carrying the Qin Nan pure-yang scene (O087), Golden Skin's completion (GOLDEN_BODY), the red token (O093) and the purple's ripples (O089); canon re-read first (rule 77; novel, manhua, donghua); notes, checks, seal, push, Drive mirror (including the 19 files still owed).
 
 **Done (message 87):** Chapter 14 "Two Hundred and Seventy" written (novel ch.46–50; manhua ch.58–62; donghua to 140:00): the door and the nine steps, the debt on Lin Zixiao, two hundred and seventy priced for two, room twenty and the pure-yang tease, Golden Skin complete, Xiao Leng, Golden Bones lit; C138, O094–O098, D66–D68; checked, sealed, pushed.
+
+## Message 88 (2026-12-05)
+
+> How can even this possible that' yan created High level technique but don't yet achieve saber intent,
+>
+> Why you do such mistakes even do why you don't learn and correct yourself
+
+**Read as:** a canon power-law contradiction. Qin Yan made a middle-grade saber skill of his own (day 16), took Prairie Fire Saber to perfection (day 27) and then to high grade by his own hand (day 33), yet the story gave him no man and saber as one and no saber intent, while Qin Nan has had saber intent since day 19 with a middle-grade skill. Canon (novel ch.11, 19, 20) makes man and weapon as one the first realm of a martial skill (first formed, great success, perfection; the subtle realm above), with saber intent only at great success, and says a skill is then measured by that realm, not by its grade. The fix goes back from Chapter 04 (rule 72) without undoing any earlier correction (rule 73), with every cause named (rule 76), and the second question asks for a lasting guard so a power gain is never again checked only against its own row.
+
+**Done (message 88):** novel ch.11, 19, 20 re-read (C139); man and saber as one carried into Chapters 04–14: glimpsed on Qin Hong's spear (day 13), first formed in Elder Ying's yard (day 17), great success with saber intent on the road (day 27), behind every later cut and Prairie Fire's high grade (O099, O100, D69); every design file, note and STATUS carried; M-57, rule 78 and the POWER gate in coherence_check; checked, sealed, pushed, mirrored.

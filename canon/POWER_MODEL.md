@@ -57,6 +57,16 @@ What is held: it is from the remote past, it can devour pills and resources to g
 
 Full law in `foundation/MARTIAL_SOUL.md` §4–§5 and `foundation/ADAPTATION_TALENT.md`.
 
+## 6a · Man and weapon as one, and saber intent (CANON, C139 verified; message 88)
+
+| Law | Canon | Row |
+|---|---|---|
+| A realm, not a skill | man and weapon as one (man and saber as one) is the first realm a weapon skill is cultivated into: first formed, great success, perfection; above it the subtle realm, and higher realms Tie San does not know (ch.20) | C139 |
+| Saber intent | held only when man and saber as one is understood to a certain depth and reaches great success (ch.20); it held the rain off ten cun around Qin Nan (ch.19) | C108, C139 |
+| Realm over grade | once a skill reaches man and weapon as one it is measured by the realm, not by its grade; a middle-grade skill at great success can face high-grade and ultimate skills (ch.20) | C139 |
+| Pace in canon | Tie San held it for decades; Qin Nan: first entered day ~13 (ch.11), great success day 19 with Tie San's notes (ch.20), perfection day 33 with the Flying Sky notes (ch.47) | C100, C109, C138 |
+| **Coherence law (rule 78, M-57)** | a skill of his own making at middle grade or above needs man and saber as one at least first formed; a saber skill raised to high grade by his own hand, or any feat measured above its grade, needs great success and saber intent. Every power gain is checked against every law in this file, not only against its own row | O099, O100 |
+
 ## 7 · Readings shown on the page
 
 Every measured reading a chapter shows (an awakening stone, a test pillar, an elder's appraisal) goes into `canon/REALM_READINGS.md` as a snapshot with its source, and is never treated as a maximum.

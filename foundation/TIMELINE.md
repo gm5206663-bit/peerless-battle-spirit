@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 14 -->
 
+**Message 88 correction.** Day 13: man and saber as one first glimpsed on Qin Hong's spear (Ch04). Day 14: named for him in the council hall (Ch05). Day 17: first formed, by Elder Ying's grading (Ch06). Day 19: Qin Nan's great success felt at the Fang gate (Ch06). Day 27: great success with saber intent, the same morning as Prairie Fire's perfection (Ch10) (O099, O100).
+
 **Days 29–39 (Ch14):** night of day 29: Qin Nan on floor three, Gong Yang; days 30–33: Flying Sky, the ten-day closing, perfection on the fourth day; day 31: the sect's news of two purples, Mo Li and Lin Zixiao at the door, Qin Yan's nine steps; evenings of days 32–33 the same; day 34 morning: Gong Yang's rescue, Xiao Qingxue, the courtyard (nineteen and twenty), the tease; Mo Li's two hundred and seventy; days 34–36: Qin Nan unconscious after the War God's Eyes; night of day 37: Golden Skin complete; day 38: Xiao Leng and the Earth Escape Bead, Golden Bones lit that night; dawn of day 39: the tournament.
 
 **Days 29–33 (Ch13):** day 29 from late morning: the plaza after the elder, the five days, Old Shan, floor one, Lin Zixiao, the stone at lamp-lighting, Lin Zixiao banned, Qin Yan's blue and purple (two purples in one day), Qin Nan's pavilion and floor three that night; day 30: the choice from floor one's last case, "forty years", Old Shan's red token for Qin Yan, lodgings, Golden Skin lit that night; days 31–33: floors one and two by day, the method by night; the morning of day 33, Prairie Fire Saber at high grade; six days to the tournament (day 39).

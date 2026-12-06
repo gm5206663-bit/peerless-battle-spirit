@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 14 -->
 
+**Message 88 (corrections, Ch04–Ch14).** D69 man and saber as one for Qin Yan: first formed on Qin Hong's spear and in Elder Ying's yard, great success with saber intent on the road (O099, O100).
+
 **Chapter 14 (message 87).** D66 the door and the debt; D67 two hundred and seventy against two and Xiao Leng's second contempt; D68 room twenty and the golden body (rows below; O094–O098). D21, D24, D34, D40 and D42 echoed (Qin Hong's spear remembered at the door; the Linshui stories carried as sect news; Xiao Qingxue's "the sect will see").
 
 **Chapter 13 (message 85).** D62 the hall and the second insult; D63 the second purple and the red token (USER message 86); D64 the choice from floor one; D65 the hall days (rows below; O088–O093). D37 and D39 echoed (the crowd that laughed too early at Linshui; the pain met as Bai Heng's pressure was met).
@@ -111,6 +113,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | The door and the debt | Ch14 / D66 | current | open | Ch14 | Qin Yan walked nine steps through Mo Li's pressure before a dozen witnesses and put Mo Li's "garbage" on Lin Zixiao's debt; two teeth and the word are owed at the tournament; Gong Yang has seen the other purple |
 | Two hundred and seventy against two | Ch14 / D67 | current | open | Ch14 | Mo Li's net is priced for both youths, three times for Qin Yan, send word and hold, nobody alone; Xiao Leng's contempt for both is owed its answer |
 | Room twenty | Ch14 / D68 | current | open | Ch14 | Golden Skin complete (a white line under an iron saber, seen by nobody yet); Golden Bones lit; level eight at the tournament; Qin Nan knows the condition |
+| Man and saber as one | Ch04–Ch10 / D69 | current | open | Ch14 | first formed since day 17 (Elder Ying knows), great success with saber intent since day 27 (Xiao Qingxue, Bai Heng and Qin Nan saw it); the sect has not yet seen it in a fight; the tournament will |
 
 ## §C · Absorbed
 

@@ -226,6 +226,16 @@ Qin Yan did it slowly. The rib bit at the turn, and he let it bite.
 
 Elder Ying grunted. "Wounds teach. Most boys don't listen." He walked up to the post and put a finger into the cut. It went in to the second knuckle, and the two edges of the cut lay together as one. "A low-grade skill is a cut. A middle-grade skill is a cut with a road in it, a beginning that hides its end. This has a road."
 
+Then he looked at the saber in Qin Yan's hand, not at the post. "And the saber moved with you, not after you. Man and saber as one, first formed. Since when?"
+
+"Since Qin Hong's spear. Once, there. Since then, every time."
+
+"Man and saber as one has three stages," Elder Ying said. "First formed, great success, perfection. Saber intent only comes out at great success. Most men who reach first formed never see great success in their lives."
+
+Man and saber as one, first formed, at sixteen! The young master had shown the first glimpse of it in the council hall. Now a branch disciple stood at the same door.
+
+It had not come from nothing. Eight years of the same saber and the same cut. His talent for the saber. His comprehension, raised at the awakening and again at the organ wall. On Qin Hong's spear his martial soul, which was himself holding a saber, had gone into the cut with him. And the gift hidden in his body, which no one knew of, had kept that one cut, so it did not leave him.
+
 He went back into the pavilion. When Qin Yan followed him to the door, the old man had the pavilion's book open on his knees and was writing.
 
 A middle-grade martial skill, made by his own hand at sixteen! How many disciples in the whole history of the Qin family had done that?
@@ -371,6 +381,10 @@ What a scene! The whole council on one side, and on the other the family head an
 Then Qin Nan and Tie San came onto the practice ground together, and the looks changed. The elders and stewards looked at Qin Nan with plain contempt. Some of the disciples looked away. Qin Hai sneered under his breath.
 
 Qin Nan crossed the ground without looking at any of them and stopped beside Qin Yan. His black hair was tied up high with the small silver crown piece, and the black iron saber hung at his hip. To Qin Yan's saber sense it was not the saber of the council hall. Saber intent lay in it, heavy and still. In five days, the young master had gone another step.
+
+Great success. Elder Ying had said most men never reached it, and the young master had reached it in five days, while Qin Yan still stood at first formed. The gap between them had opened again.
+
+Thirty-seven bouts had taught him what to do about a gap. He meant to close it.
 
 "Your shoulder," Qin Nan said.
 

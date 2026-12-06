@@ -400,6 +400,6 @@ The method went from skin and flesh to sinew and bone, in the order the book gav
 
 One night would not make the bones anything yet. The book said the bones would grow harder and heavier, and his weight would rise by about a third with no more size. That would take days, and there were none left. The tournament began at dawn.
 
-He would walk onto it at level eight, with a Yellow eighth rank soul, Prairie Fire Saber at high grade, Mountain-Bearing Step under him, and a skin that an iron saber could not open. Lin Zixiao would be on that ground, and whoever Mo Li could buy, and all of them would be waiting for the young master and for him.
+He would walk onto it at level eight, with a Yellow eighth rank soul, Prairie Fire Saber at high grade, man and saber as one at great success, Mountain-Bearing Step under him, and a skin that an iron saber could not open. Lin Zixiao would be on that ground, and whoever Mo Li could buy, and all of them would be waiting for the young master and for him.
 
 Qin Yan sat in number twenty, let the fire burn in his bones, and did not stop until dawn.

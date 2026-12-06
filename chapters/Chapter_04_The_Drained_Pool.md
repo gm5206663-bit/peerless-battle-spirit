@@ -318,6 +318,8 @@ Qin Yan met it from the ground. Wood-Cleaving Saber's downward cut beat the poin
 
 It was the cut he had worked at for eight years. It landed.
 
+For that one cut, Old Notch moved at the same moment as his intent, not a moment after it.
+
 Eight years! Half-Cut Yan had finally finished his cut, and it had finished on a steward at the sixth level!
 
 Fire ran up the spear shaft. Qin Hong's sleeve split from wrist to shoulder and the arm under it was scored with a long black line, and he staggered back with a shout. The Iron Spear rang on the stones.
@@ -360,7 +362,7 @@ The guards were not afraid of the boy's saber. They were afraid of what they had
 
 Qin Yan bound his shoulder one-handed with the last of his sleeve. His side hurt when he breathed. Under the hurt, everything that had come up through him in the fight was still there. None of it had gone out with the lights.
 
-He counted it through. The fifth level of Body Tempering. A Yellow eighth rank martial soul. The draw cut, eight years unfinished, finished at last. Against it: a pierced shoulder and a broken rib, a steward at the sixth level who still wanted somebody to pay, two guards who would talk, and a family meeting in the morning where the Great Elder's line would hang two dead boys on whoever they could. They would try to hang them on him. He would make them say it to his face.
+He counted it through. The fifth level of Body Tempering. A Yellow eighth rank martial soul. The draw cut, eight years unfinished, finished at last, and for that one cut the saber had moved with his intent. Against it: a pierced shoulder and a broken rib, a steward at the sixth level who still wanted somebody to pay, two guards who would talk, and a family meeting in the morning where the Great Elder's line would hang two dead boys on whoever they could. They would try to hang them on him. He would make them say it to his face.
 
 ## The Palm Print
 

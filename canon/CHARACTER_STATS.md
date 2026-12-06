@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 14 -->
 
+**Message 88 correction.** Qin Yan: man and saber as one, first formed from day 17 (Ch06–Ch09 stats), great success with saber intent from day 27 (Ch10–Ch14 stats) (O099, O100). Qin Nan, for comparison: first glimpse day 13–14, great success with saber intent day 19, perfection day 33 (C100, C109, C138).
+
 **Chapter 14 (days 29–39).** Qin Nan: Body Tempering level five, peak; Flying Sky Saber Technique; man and saber as one at perfection; the War God's Eyes (fifty Innate Pills); the Earth Escape Bead (C138). Qin Yan: Body Tempering level eight; Yellow eighth rank; Golden Skin complete, Golden Bones lit (O097, O098). Gong Yang: inner disciple, Martial King, top ten of the inner disciples, Yellow tenth rank. Xiao Leng: new disciple, level seven, top ten of the new disciples (donghua). Lin Zixiao: Yellow ninth rank, level eight, pushing for nine.
 
 **Chapter 13 (days 29–33).** Qin Nan: Body Tempering level five; purple on the Blue Sea Crescent Stone, then the stone shattered (C137); the Purple Dragon Red Fang Token. Qin Yan: Body Tempering level eight; blue by hand, purple with the soul on the Blue Sea Crescent Stone (O089); the red token (O093); Prairie Fire Saber at high grade (O092); Golden Skin lit (O091). Lin Zixiao: cyan born, blue with his soul; banned from the hall for life (C137).

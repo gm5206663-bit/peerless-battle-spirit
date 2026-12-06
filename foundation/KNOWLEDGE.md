@@ -4,6 +4,8 @@
 
 <!-- SYNC: Chapter 14 -->
 
+**Message 88 correction.** Who knows of Qin Yan's man and saber as one (O099, O100): Qin Hong and the two guards saw the day-13 cut and did not know what it was; Elder Ying named first formed on day 17; Xiao Qingxue, Bai Heng and Qin Nan saw great success and saber intent on day 27. Mo Li, Lin Zixiao and the sect have not seen it in a fight.
+
 **Chapter 14 (days 29–39).** Known to the whole sect: two purples in one day, the ungraded choice, and the Linshui stories (Fang Dahai; Fang Rulong's arm). Known at the door: the nine steps (Mo Li, Lin Zixiao, a dozen disciples); the debt put on Lin Zixiao (also Gong Yang and Qin Nan). Known to Mo Li and Lin Zixiao only: the price on two, three times for Qin Yan, nobody alone (O096). Known to Qin Nan alone: the War God's Eyes. Known to Qin Yan alone: Golden Skin complete (O097). The pure-yang condition now known to Qin Nan.
 
 **Chapter 13 (days 29–33).** Known to the floor and Old Shan: Qin Nan's purple light; Qin Yan's blue by hand and purple with his soul (O089; Lin Zixiao gone before it, so he hears it at second hand). Known to Old Shan and Qin Yan: the red token (O093). Known to Old Shan alone: Qin Yan's levels sit firm (O090); the shattered stone and the Purple Dragon Red Fang Token (with Qin Nan and the floor-three keeper; not known to Qin Yan, who hears only that a new disciple went up to floor three). Known to Old Shan, the line at the door and Huang Long: Qin Yan's choice of the Pure Yang Golden Body; its condition: Old Shan and Qin Yan. Known to Qin Yan alone: Golden Skin's progress and Prairie Fire Saber at high grade (O091, O092). S-09 kept: the stone read the talent the gift built, and no one learned of the gift.

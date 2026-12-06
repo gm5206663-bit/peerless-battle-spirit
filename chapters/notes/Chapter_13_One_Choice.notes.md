@@ -97,6 +97,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U11 · fact=O092 · "Prairie Fire Saber had reached high grade!"
 - U11 · fact=O092 · "The sweep on the way back climbed from where the last had ended."
 - U11 · fact=O091 · "Golden Skin was four nights from complete."
+- U11 · fact=O100 · "His saber intent, at great success since the road, had gone into every sweep"
 
 ## Looks
 
@@ -289,7 +290,7 @@ New chapter, message 85. Nothing retired yet.
 - Location: the Technique Hall of the Xuanling Sect (floor one) and Qin Yan's lodgings
 - Time: day 29 late morning to the morning and night of day 33; six days to the tournament (day 39)
 - Qin Nan realm: 5; the contest won (purple), the stone shattered, the Purple Dragon Red Fang Token; on floor three since the night of day 29
-- Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining since day 30, so level nine waits past the tournament (O091); Prairie Fire Saber at high grade since the morning of day 33, wholly his (O092); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); the Pure Yang Golden Body chosen on day 30, Golden Skin lit that night, four nights from complete on day 33 (O082, O091)
+- Qin Yan realm: 8 (since the night of day 28, O068; no pills); half of each night's draw to the refining since day 30, so level nine waits past the tournament (O091); Prairie Fire Saber at high grade since the morning of day 33, wholly his (O092); man and saber as one at great success, with saber intent (O100); Mountain-Bearing Step, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his (O048); the Pure Yang Golden Body chosen on day 30, Golden Skin lit that night, four nights from complete on day 33 (O082, O091)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released once at the stone (blue by hand to purple, O089); the red token, floors one and two (O093); its flame turned inward each night for the refining
 - Wounds: none
 ### Butterflies shown
@@ -310,7 +311,7 @@ SPENT: none | ALIVE: W-GOLDEN-BODY, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED:
 - U8 Qin Yan — home | AU: D64 / O082, O084, O087
 - U9 Qin Yan — home | AU: D63, D64 / O087, O090, O093
 - U10 Qin Yan — home | AU: D65 / O091
-- U11 Qin Yan — home | AU: D63, D65 / O091, O092, O093
+- U11 Qin Yan — home | AU: D63, D65, D69 / O091, O092, O093, O100
 ### Discoveries
 - O089 Qin Yan's stone reading, blue and purple: KNOWN by Old Shan, Qin Nan and the new disciples on floor one (not by Lin Zixiao, gone before it)
 - O093 the red token: KNOWN by Old Shan and Qin Yan

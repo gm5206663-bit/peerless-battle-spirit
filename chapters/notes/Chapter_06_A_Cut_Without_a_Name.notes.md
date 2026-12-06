@@ -37,6 +37,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U5 · fact=O048 · "Qin Yan, sixteen years, a saber martial skill of his own making. Middle grade."
 - U5 · fact=O048 · "His was middle grade too, by its road"
 - U5 · fact=C029 · "There was no noise and no fighting allowed inside the pavilion."
+- U5 · fact=O099 · "Man and saber as one, first formed. Since when?"
+- U5 · fact=C139 · "Saber intent only comes out at great success."
 - U6 · fact=O050 · "And the thirtieth place the Great Elder keeps in his own hand."
 - U6 · fact=O050 · "His feet had not moved."
 - U6 · fact=O049 · "he felt the fifth level fill to its brim and stop"
@@ -49,6 +51,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U8 · fact=C109 · "His smile was warm, and his eyes never once went to the Great Elder."
 - U8 · fact=C109 · "Below it lay an arena a hundred and fifty feet across, with rows of seats all round."
 - U8 · fact=O051 · "And this must be the young man with the Yellow eighth rank martial soul."
+- U8 · fact=O099 · "while Qin Yan still stood at first formed"
 
 ## Looks
 
@@ -184,7 +187,7 @@ Spoken lines a rebuild changed, each with its reason (gate 47, rule 73).
 - Location: the Qin compound and the Fang family, Linshui City (the Shou yard; the martial-skill pavilion; the Qin practice ground; the Fang gate and practice ground)
 - Time: dawn of day 19 (the Xuanling selection at the Fang family, before the lots)
 - Qin Nan realm: 5 (since day 18, three days and nights and five double-hours of pain; the God of War Soul a Yellow eighth rank martial soul since day 14, secret, with the outline of its eyes and tenfold sight; Startling Thunder Saber with man and saber as one at great success and saber intent since dawn of day 19)
-- Qin Yan realm: 5 (full to the brim since day 18's night; no breakthrough, the drawing went to the wounds first); Prairie Fire Saber at small success; his own saber martial skill, middle grade, graded by Elder Ying on day 17 and unnamed (O048)
+- Qin Yan realm: 5 (full to the brim since day 18's night; no breakthrough, the drawing went to the wounds first); Prairie Fire Saber at small success; his own saber martial skill, middle grade, graded by Elder Ying on day 17 and unnamed (O048); man and saber as one, first formed, named by Elder Ying on day 17 (O099)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043), known to the family and named by Fang Li; eight yellow lights when it comes out, the figure taller and heavier, its face his face as it is now; the Scarlet Flame Saber in the figure's hand
 - Wounds: Qin Yan's shoulder closed to new skin (day 17) and the rib knit, struck by Changkong on day 18 and holding, still aching; Qin Hong's right arm burned
 ### Butterflies shown
@@ -199,7 +202,7 @@ SPENT: none | ALIVE: W-QN-JOY, W-FORECAST, W-ELDER-LINE, W-FATHER-BOW, W-SEVEN-R
 - U2 Qin Yan — home | AU: D29 / O049
 - U3 Fang Li — canon: novel ch.17 / C106, O051
 - U4 Qin Nan — canon: novel ch.18 / C107
-- U5 Qin Yan — home | AU: D29 / O048
+- U5 Qin Yan — home | AU: D29, D69 / O048, O099
 - U6 Qin Yan — home | AU: D30 / O050, O049
 - U7 Qin Nan — canon: novel ch.19–20 / C108, C109
 - U8 Qin Yan — home | AU: D31, D32 / C109, O051

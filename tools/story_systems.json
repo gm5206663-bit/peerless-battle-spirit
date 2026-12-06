@@ -74,7 +74,9 @@
         44,
         45,
         46,
-        47
+        47,
+        48,
+        50
       ],
       "reads": [
         "WRITING.md",
@@ -179,7 +181,8 @@
         33,
         39,
         40,
-        41
+        41,
+        49
       ],
       "reads": [
         "STORY.md"
@@ -204,7 +207,8 @@
       "system": "coherence",
       "home_doc": "README.md",
       "gates": [
-        20
+        20,
+        51
       ],
       "reads": [
         "foundation/FOUNDATION.md",

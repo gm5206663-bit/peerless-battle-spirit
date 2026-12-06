@@ -104,7 +104,7 @@ Eight yellow lights.
 
 Qin Yan counted them again, slowly, to be sure. Eight. The same as his.
 
-Thirty-seven times, that boy had put him on the ground. Every time, Qin Yan had stood up believing the gap was a little smaller. Now he could weigh it for the first time. The same grade of martial soul. Body Tempering level six against level five. Man and saber as one at great success against his saber sense and a saber skill of his own making. On paper, for the first time in his life, he stood level with Qin Nan.
+Thirty-seven times, that boy had put him on the ground. Every time, Qin Yan had stood up believing the gap was a little smaller. Now he could weigh it for the first time. The same grade of martial soul. Body Tempering level six against level five. Man and saber as one at great success against his own man and saber as one, only first formed, with his saber sense and a saber skill of his own making. On paper, for the first time in his life, he stood level with Qin Nan.
 
 The thirty-eighth bout could be won.
 

@@ -55,6 +55,9 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U7 · fact=O069 · "Then the thirty-eighth bout has a place."
 - U7 · fact=O068 · "Body Tempering level eight."
 - U7 · fact=C129 · "Tianfeng Mountain,"
+- U5 · fact=O100 · "Man and saber as one, at great success!"
+- U5 · fact=O100 · "And saber intent on the seventh. Man and saber as one at great success."
+- U5 · fact=C139 · "saber intent came out only at great success"
 
 ## Looks
 
@@ -195,7 +198,7 @@ Lines removed in the message 72 rebuild (M-50, rule 74): Qin Yan no longer sits 
 - Location: the road north from Linshui to the Xuanling Sect: the plain, the grove, the ridge; Tianfeng Mountain in sight at dawn
 - Time: day 21 (a day out of Linshui; the gift and the grove bet) to the evening of day 28 (eight steps; a hundred steps) and the dawn of day 29
 - Qin Nan realm: 5 (since day 18; Hundred Mystic Eight Steps at its highest state on day 28; fifty Innate Pills from Bai Heng, a hundred more to Xiao Qingxue's bottle)
-- Qin Yan realm: 8 (level seven before dawn of day 21 on the head's thirty pills, O070; the Innate Pill refined from the night of day 21; level eight on the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, day 27, O071); Mountain-Bearing Step, his own footwork made from Drifting Step on day 28, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his since its making, unnamed on the page (O048)
+- Qin Yan realm: 8 (level seven before dawn of day 21 on the head's thirty pills, O070; the Innate Pill refined from the night of day 21; level eight on the night of day 28, O068; no pills left); Prairie Fire Saber at perfection (middle grade, day 27, O071); man and saber as one at great success, with saber intent, day 27 (O100); Mountain-Bearing Step, his own footwork made from Drifting Step on day 28, middle grade, wholly his (O071); his own saber martial skill, middle grade, wholly his since its making, unnamed on the page (O048)
 - Qin Yan soul: True Self Martial Spirit, Yellow eighth rank since day 13 (O043); released under a peak Innate aura on day 25 with clean edges; Bai Heng has taken back "demon art" before Xiao Qingxue
 - Wounds: Qin Yan's rib whole enough (stopped flaring on day 24); bruised knees and back from eight days of falls
 ### Butterflies shown
@@ -212,7 +215,7 @@ SPENT: none | ALIVE: W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED: none
 - U2 Qin Yan — home | AU: D46 / C128, C130, O065
 - U3 Qin Yan — home | AU: D47 / C128, O066
 - U4 Qin Yan — home | AU: D47, D49 / C128, O067, O070
-- U5 Qin Yan — home | AU: D48, D51 / C128, C130, O067, O071, O072
+- U5 Qin Yan — home | AU: D48, D51, D69 / C128, C130, C139, O067, O071, O072, O100
 - U6 Qin Yan — home | AU: D48, D51 / C128, C130, O067, O071
 - U7 Qin Yan — home | AU: D49, D50 / C128, C129, O068, O069
 ### Discoveries
