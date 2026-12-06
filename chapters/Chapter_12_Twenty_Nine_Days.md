@@ -202,9 +202,9 @@ A flash of surprise crossed Huang Long's eyes. He looked Qin Nan over again, fro
 
 Qin Nan nodded calmly. His hostility toward Huang Long was gone. Huang Long had been used by Lin Zixiao to press him down, but some things, once done, must be answered for. Huang Long had lowered his head of his own accord. That raised him a good deal in Qin Nan's eyes. At the very least, this Huang Long was no man to bully others on the strength of his power.
 
-Then Huang Long turned his bronze-bell eyes on Qin Yan.
+Then Huang Long turned his bronze-bell eyes on Qin Yan. He had fought his way to level ten himself, and a level eight in twenty-nine days was something he wanted to understand.
 
-"And you. Twenty-nine days to level eight. What's your soul?"
+"Twenty-nine days to level eight. What's your soul?"
 
 "Yellow eighth rank," said Qin Yan.
 
@@ -226,7 +226,11 @@ Somewhere in the crowd, someone choked a laugh back down.
 
 Lin Zixiao's face went from dark to white, and from white to dark. His plan had failed, and it had failed in front of everyone. He snorted coldly.
 
-"Body Tempering level five, man and saber as one at great success, so what? He's still trash. For trash like him, one move from me is enough." His narrow eyes went to Qin Yan. "And you. Level eight in a month. Your little city must have poured a mountain of pills into you, and every level of it is floating. A level piled up out of pills is hollow. One move for you as well."
+"Body Tempering level five, man and saber as one at great success, so what? He's still trash. For trash like him, one move from me is enough."
+
+He did not say a word to Qin Yan. It was Qin Yan's twenty-nine days that had just made his three months the longer road, in front of the whole plaza, and a Yellow ninth rank could not say that aloud. He said something else, to the crowd.
+
+"Level eight in a month? Some little city poured a mountain of pills into him, and every level of it is floating. A level piled up out of pills is hollow."
 
 The new disciples around them nodded slightly at that. Lin Zixiao was not Huang Long's match, but he was at level eight himself, and his soul was a Yellow ninth rank. Pills could explain a great deal. Most of them had eaten pills themselves.
 
@@ -234,7 +238,7 @@ Lin Zixiao had it wrong twice. The pills had been far fewer than a mountain. And
 
 Qin Yan did not explain it to him.
 
-"Then bring your one move to the tournament, senior brother," he said. "A level eight with a Yellow ninth rank, against a level eight with a Yellow eighth rank. The whole plaza will see which of us is hollow."
+"Then find out at the tournament, senior brother," he said. "A level eight with a Yellow ninth rank, against a level eight with a Yellow eighth rank. The whole plaza will see which of us is hollow."
 
 "Lin Zixiao, this is the white jade plaza. It is not a place for trading insults."
 

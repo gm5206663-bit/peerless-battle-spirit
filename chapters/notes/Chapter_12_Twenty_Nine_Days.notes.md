@@ -104,7 +104,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "A wave of bloody air rushed across the jade" · novel ch.39 text (the blood-river aura; C134)
 - "the same small city" · novel ch.1 text (Linshui, a small city of the Luohe Kingdom)
 - "fresh from a small city" · novel ch.1 text (Linshui, a small city)
-- "Your little city" · novel ch.1 text (Linshui, a small city)
+- "Some little city" · novel ch.1 text (Linshui, a small city)
 - "Lin Zixiao's face went from dark to white, and from white to dark" · reaction
 - "nobody came within ten paces of him" · novel ch.40 text (Huang Long cultivates alone, no one near him; C134)
 - "The old man" · novel ch.40 text (the elder, an old man; C134)
@@ -127,7 +127,7 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Twenty-Nine Days · canon: "only twenty days since my martial soul awakened" · now: "Since my martial soul awakened, it has been only twenty-nine days."
 - Twenty-Nine Days · canon: the crowd's reckoning ends at Qin Nan · now: "Then one of them stopped in the middle of working it out."
 - Twenty-Nine Days · canon: Huang Long takes his word back and sits down · now: "You want somebody beaten, beat him yourself. Don't push him at me."
-- Twenty-Nine Days · canon: Lin Zixiao's "one move" is for Qin Nan · now: "A level piled up out of pills is hollow. One move for you as well."
+- Twenty-Nine Days · canon: Lin Zixiao's "one move" is for Qin Nan · now: "Some little city poured a mountain of pills into him, and every level of it is floating."
 - Twenty-Nine Days · kept · Xiao Qingxue's "trash too", her killing intent and "wait for me" stand in canon words, given to Lin Zixiao and Qin Nan; nothing Qin Yan did makes them false
 - Twenty-Nine Days · canon: after Lin Zixiao leaves, Qin Nan stands with Xiao Qingxue and no one remarks on either · now: "Number one: you attract trouble like a magnet."
 - Qingxue · canon: Xiao Qingxue's offer goes to Qin Nan alone · now: "Don't take Lin Zixiao's threat to heart," she said to the two of them in a low voice.
@@ -176,7 +176,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46). Each
 
 - The Jade Flute · cause: "It came in one line, and the line ended at Xiao Qingxue and the two youths beside her." · stakes: "Nine yellow lights. This man's martial soul had reached the Yellow ninth rank!" · answer: "Senior brother Lin, are you his friend, or the boy who carries his words?" · inference: "So the not-seeing was for show, and there was more coming after it." · account: "A man does not aim killing intent at people he has not noticed."
 - Huang Long · cause: "Huang Long's cultivation was two levels above his." · stakes: "Fight a Yellow ninth rank genius at level eight, or one at level ten?" · answer: "Lin Zixiao stood at his own level." · inference: "Either way, the plaza would stop looking at Lin Zixiao." · account: "One rank of soul was a great gap, but it was one gap, and it could be measured."
-- Twenty-Nine Days · cause: "Lin Zixiao said it himself, just now." · stakes: "Lin Zixiao took three months to reach level eight. With a Yellow ninth rank martial soul!" · answer: "Then bring your one move to the tournament, senior brother," · inference: "A level eight like that, with a soul that lost nothing, was not hollow at all." · account: "No one of these things alone would have done it. All of them together had."
+- Twenty-Nine Days · cause: "Lin Zixiao said it himself, just now." · stakes: "Lin Zixiao took three months to reach level eight. With a Yellow ninth rank martial soul!" · answer: "Then find out at the tournament, senior brother," · inference: "A level eight like that, with a soul that lost nothing, was not hollow at all." · account: "No one of these things alone would have done it. All of them together had."
 - Qingxue · cause: "This started because of me." · stakes: "Then the bet is half lost before the tournament even begins." · answer: "Let him wait for us at the tournament." · inference: "He had thought of what she stood to lose before he thought of himself." · account: "Against an ordinary level eight with a Yellow eighth rank soul, he would win, and he knew it."
 - The Elder Descends · cause: "Within these ten days, anyone who dares to fight privately" · stakes: "For ten days, Lin Zixiao could not lay a finger on either of them." · answer: "Qin Yan met the look and held it until Lin Zixiao turned away." · inference: "In ten days, the elder would see it for himself." · account: "Everything between them had been put off to one morning."
 

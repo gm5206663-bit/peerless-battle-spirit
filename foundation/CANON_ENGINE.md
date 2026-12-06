@@ -94,6 +94,8 @@ His words stand (message 6): **playful, bold, ruthless when angered and pushed, 
 | Adaptive | the narrator explains what he read and how he changed method (L5, L8) | a paragraph of quiet technique analysis with no outcome stated |
 | Extremely loyal | the tie named with its reason (L7): *"Qin Li had shouted that the Qin live and die together; for that, his arm would be paid for"* | a look, a nudge, a "Collected." left for the reader to decode |
 
+
+**No turn, no copy (rule 81, M-60, message 92).** A canon person says his canon line to Qin Nan. He does not then turn with "And you." and say a copy of it to Qin Yan, and the narration never calls Qin Yan "the other purple", "a second name" or the second of anything Qin Nan has. Each canon person meets Qin Yan from his own logic: what Qin Yan is *to him* (an old grudge, a rank above or below his own, a sister's secret, a talent an old man likes), and in his own words. If he has no reason of his own to speak to Qin Yan, he does not speak to him; Qin Yan enters by his own deed. Held by `tools/voice_check.py` (TURN) and by eye for "too", "as well" and "both of you" appendix lines.
 ---
 
 ## 4 · Designs in the engine

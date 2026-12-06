@@ -599,6 +599,12 @@ This project is my responsibility. I will keep the foundation complete, the cano
 - **Done:** M-55; rule 77; `canon/CANON_HAND.md` from novel ch.1–2; gate 50; Chapter 01 rebuilt in the novel's idiom and integrated; the "the way" similes and quip endings cleared from Chapters 02–11.
 - **What I carry forward:** I measured my lines against my own and against the gates. The measure is the novel's page for that span, read before I write. If the novel would say it plainly, I say it plainly; if the novel would state the reason, I state it.
 
+### 2026-12-06 (no turn, no copy)
+
+- **Read:** his message 92. Xiao Leng says his canon contempt to Qin Nan, then turns, "And you.", and gives Qin Yan a copy. He called it the perfect example of my foundation fault.
+- **Done:** M-60; rule 81 (gate 54, voice_check TURN); eight places in Ch12–14 rewritten so each speaker meets Qin Yan from what Qin Yan is to him.
+- **What I carry forward:** before a canon person speaks to Qin Yan I ask what Qin Yan is to *him*: a grudge, a rank, a sister's secret, a talent he likes. If the answer is nothing, he says nothing to him. Never "and you", never "the other one".
+
 ### 2026-12-06 (the world moves)
 
 - **Read:** his message 90. The rebuilt Chapter 14 had the canon's scenes and hand, but the world in it did not move for Qin Yan: no butterflies, no natural consequences.

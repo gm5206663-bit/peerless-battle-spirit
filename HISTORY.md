@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-06 — No turn, no copy: canon people meet Qin Yan from their own logic (Sara; message 92)
+
+- **Read:** his message 92 quoted Chapter 14's Xiao Leng lines ("His eyes moved to Qin Yan. 'And you. Level eight with a Yellow eighth rank…'") as the perfect example of a foundation fault.
+- **Audit (M-60):** grepped every chapter. The pattern was in Ch12–14: a canon line to Qin Nan, then a turn and a copy for Qin Yan (Huang Long, Lin Zixiao twice, Old Shan, Mo Li, Xiao Leng), plus "the other purple", "a second name" and the scene title "A Second Purple".
+- **Done:** each instance rewritten from its speaker's own reason (see M-60); Ch13 scene retitled "No Stake"; Xiao Leng no longer says "dead book", so Qin Nan's "that book isn't dead" is dropped with it, and Qin Nan keeps the secret in silence (O102 and S-10 updated); O095's stale "hand on the hilt" corrected to the message-90 empty hands.
+- **Guard:** rule 81 and gate 54, held by `tools/voice_check.py` TURN (and by eye for "too", "as well", "both of you").
+- **Not changed (rule 73):** every message-90 butterfly except the line that depended on the removed taunt; the canon lines to Qin Nan stay in canon words.
+
+---
+
 ## 2026-12-06 — Chapter 14: the world moves because he exists (Sara; message 90)
 
 - **Read:** his message 90: the rebuilt chapter lacks butterfly effects, natural consequences and the rest.

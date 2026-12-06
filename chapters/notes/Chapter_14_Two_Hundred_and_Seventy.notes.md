@@ -40,7 +40,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U2 · fact=C138 · "On the fourth day, the War God Soul rose behind Qin Nan by itself, its head lifted as if it were looking up at the sky."
 - U2 · fact=C138 · "Man and saber as one, at perfection!"
 - U2 · fact=C138 · "Call me brother Yang."
-- U3 · fact=O094 · "On the thirty-first day the news reached Mo Li's courtyard that two new disciples had lit purple on the Blue Sea Crescent Stone on the twenty-ninth."
+- U3 · fact=O094 · "On the thirty-first day the news reached Mo Li's courtyard that the steward's son had lit purple on the Blue Sea Crescent Stone on the twenty-ninth."
 - U3 · fact=O089 · "Qin Yan had lit blue with his bare hand, and purple with his martial soul."
 - U3 · fact=O094 · "Kneel here, knock your head a hundred times to Lin Zixiao, and I'll forget the plaza."
 - U3 · fact=O094 · "So Mo Li pressed as hard as a man could press without striking"
@@ -57,7 +57,7 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U4 · fact=C138 · "Qin Nan is my brother."
 - U4 · fact=C138 · "and we'll meet in the Life-and-Death Hall!"
 - U4 · fact=O095 · "At the tournament I'll take it from you, with the two teeth."
-- U4 · fact=O095 · "So you're the other purple,"
+- U4 · fact=O095 · "So you're the one they talk about on the steps,"
 - U4 · fact=C138 · "as if he were weighing whether to warn Qin Nan of something about Xiao Qingxue"
 - U4 · fact=C138 · "Gong Yang is one of the top ten among the inner disciples. His martial soul is a Yellow tenth rank."
 - U4 · fact=O095 · "It's a body method, and I had none."
@@ -87,8 +87,8 @@ Each line: the unit (scene), the fact row, and the exact words in that scene tha
 - U9 · fact=C138 · "Qin Nan swept him once with the War God's Eyes and saw at once that his cultivation was at Body Tempering level seven."
 - U9 · fact=C138 · "An Earth Escape Bead. Crush it, and it carries you a li away in an instant."
 - U9 · fact=C138 · "Your level is five. Your martial soul is a Yellow eighth rank. Apart from a talent for martial skills, where are you Lin Zixiao's equal?"
-- U9 · fact=O098 · "You lit purple on the stone, and then you threw it away on a dead book."
-- U9 · fact=O102 · "But that book isn't dead, brother Xiao."
+- U9 · fact=O098 · "My sister has a bet with Mo Li, and she won't tell me, her own brother, what it is,"
+- U9 · fact=O098 · "She only told me to win."
 - U9 · fact=C138 · "A wise man knows the times."
 - U9 · fact=C138 · "As senior sister commands,"
 - U10 · fact=O098 · "On the night of the thirty-eighth day, in number twenty, Qin Yan lit Golden Bones."
@@ -105,7 +105,8 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "His face was nothing special" · novel ch.46 text (a plain-faced youth; C138)
 - "the black-robed old man" · novel ch.45 text (the black-robed old man; C137) and manhua ch58 p9 (V-053)
 - "A saber can be smooth" · novel ch.47 text (C138)
-- "two new disciples had lit purple" · novel ch.44 text (purple; C137, O089)
+- "the steward's son had lit purple" · novel ch.44 text (purple; C137, O089)
+- "He lit purple on the stone!" · novel ch.44 text (purple; O089)
 - "had lit blue with his bare hand" · novel ch.43 text (blue; O089)
 - "his Yellow ninth rank soul had carried it to blue" · novel ch.43 text (Lin Zixiao cyan then blue with his soul; C137)
 - "on the Blue Sea Crescent Stone" · novel ch.42 text (the Blue Sea Crescent Stone; C137)
@@ -136,7 +137,6 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "his jade flute" · novel ch.39 text (the jade flute soul; C134) and manhua ch54 p8
 - "the red ribbon in his high ponytail" · V-007 (Qin Nan, manhua arc-1 costume: high ponytail tied with a red ribbon)
 - "tall and broad for sixteen, sun-browned" · V-017 (Qin Yan: tall and broad for sixteen, sun-browned)
-- "the other purple" · novel ch.44 text (purple; O089)
 - "the Purple Dragon Red Fang Token" · novel ch.45 text (C137)
 - "a long cyan dress, its hem drifting like smoke" · novel ch.48 text (a cyan long dress, the hem like smoke; C138)
 - "a Yellow tenth rank" · novel ch.48 text (Gong Yang's Yellow tenth rank; C138), a canon grade
@@ -166,9 +166,7 @@ Every look in the chapter and where it comes from (rule 52, M-20: "describe what
 - "a jet-black bead, perfectly round" · novel ch.50 text (the bead pitch-black and perfectly round; C138)
 - "There was a noble air on him" · novel ch.50 text (Xiao Qingxue sees a noble air on Qin Nan; C138)
 - "Your martial soul is a Yellow eighth rank" · novel ch.50 text (Xiao Leng's words; C138), a canon grade
-- "Level eight with a Yellow eighth rank" · novel ch.50 text (Xiao Leng's measure; O098), a canon grade
-- "You lit purple on the stone" · novel ch.44 text (purple; O089)
-- "his hand lit cyan, and mine lit blue" · novel ch.43 text (cyan and blue; C137, O089)
+- "A level eight with a Yellow eighth rank" · novel ch.50 text (Xiao Leng at level seven; C138), a canon grade
 - "proud since he was small" · novel ch.50 text (Xiao Qingxue on her brother; C138), not a look
 - "her face went a little red" · reaction
 - "a Yellow eighth rank soul" · foundation/MARTIAL_SOUL.md
@@ -180,7 +178,7 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - The Third Floor · kept · floor three, Jiang Liu's notes, Gong Yang, the token, his friend calculation, Flying Sky and "born martial fanatic" stand in canon words; Qin Yan's red token stops at floor two, so nothing he did reaches this floor
 - Saber Intent at Perfection · kept · the self-critique, the saber intent, Gong Yang's level eight, the month, the closing, the two wrong theories, the soul looking at the sky, perfection, Bai Heng and "brother Yang" stand in canon words
 - Saber Intent at Perfection · canon: the heart's saber is Qin Nan's thought alone · now: "He thought of Qin Yan, who had made a saber skill of his own at sixteen."
-- Two Men at the Door · canon: Mo Li and Lin Zixiao wait for Qin Nan alone · now: "There was a second name in their talk now."
+- Two Men at the Door · canon: Mo Li and Lin Zixiao wait for Qin Nan alone · now: "Each of them also had a score of his own with the steward's son, Qin Yan."
 - Two Men at the Door · canon: no one comes out of the hall before Qin Nan · now: "That evening, when Qin Yan came down the steps of the Technique Hall, the two of them were standing at the bottom."
 - Two Men at the Door · canon: no one stands in Mo Li's pressure · now: "Nine steps. He walked down all nine and stood on the paving in front of Mo Li"
 - Two Men at the Door · canon: the keeper protects one youth, unseen · now: "But on both evenings Old Shan's wooden chair stood at the foot of the steps"
@@ -190,7 +188,7 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Brother Yang · canon: Qin Nan's grudge with Mo Li is his own · now: "All of it was because of Qin Nan."
 - Brother Yang · canon: Gong Yang knows nothing of the first floor's last case · now: "I read its first page when I was new, and put it back."
 - Brother Yang · canon: Mo Li leaves with no word after him · now: "At the tournament I'll take it from you, with the two teeth."
-- Brother Yang · canon: Gong Yang meets one new disciple · now: "So you're the other purple,"
+- Brother Yang · canon: Gong Yang meets one new disciple · now: "So you're the one they talk about on the steps,"
 - Brother Yang · canon: Xiao Qingxue has one youth to push · now: "Why didn't you send for me?"
 - Mo Li's Scheme · canon: two hundred and seventy against one · now: "Two hundred and seventy against two."
 - Mo Li's Scheme · canon: one price · now: "For Qin Yan, three times that."
@@ -202,8 +200,8 @@ Scene by scene: the canon premise each scene inherits, and what the butterflies 
 - Golden Skin · canon: no new disciple tempers his body in these days · now: "Golden Skin was complete!"
 - Golden Skin · canon: the rations last until the tournament · now: "By the thirty-sixth day, two thirds of them were gone."
 - Xiao Leng · kept · blue, the black youth at level seven, the noble air, the bead, "unless you don't count me as a friend", Xiao Leng's contempt for Qin Nan, "a wise man knows the times", the blush and "as senior sister commands" stand in canon words
-- Xiao Leng · canon: Xiao Leng's contempt is for one youth · now: "You lit purple on the stone, and then you threw it away on a dead book."
-- Xiao Leng · canon: Qin Nan only bows his head to the contempt · now: "But that book isn't dead, brother Xiao."
+- Xiao Leng · canon: Xiao Leng's contempt is for one youth · now: "My sister has a bet with Mo Li, and she won't tell me, her own brother, what it is,"
+- Xiao Leng · canon: Xiao Leng looks down on everyone he meets · now: "There was nothing in that for a proud man to look down on, and his face grew colder for it."
 - Golden Bones · canon: the night before the tournament holds only Qin Nan · now: "On the night of the thirty-eighth day, in number twenty, Qin Yan lit Golden Bones."
 
 ## Integration
@@ -212,13 +210,13 @@ How each scene is born from a world that has always held Qin Yan, not canon with
 
 - The Third Floor · premise: "Then his eyes fell on the token at Qin Nan's waist, and his face changed completely." · logic: "Gong Yang was glad to make a friend of him." · interplay: "Junior brother Qin Nan." · ripple: "When he comes out, I'll make a friend of him,"
 - Saber Intent at Perfection · premise: "Whoever made this was a genius," · logic: "The keeper simply did not want anyone disturbing the youth who carried a Supreme Elder's token." · interplay: "Call me brother Yang." · ripple: "The third floor of the Technique Hall was closed for repairs, and would not open for ten days."
-- Two Men at the Door · premise: "There was a second name in their talk now." · logic: "So Mo Li pressed as hard as a man could press without striking, and waited for the knees to bend." · interplay: "Senior brother, I don't kneel," · ripple: "So on the morning of the thirty-fourth, Qin Yan sat on the bottom step from dawn."
-- Brother Yang · premise: "Qin Yan stood up from the step and put his shoulder half in front of Qin Nan, his hands empty" · logic: "He meant it as a hint: this has nothing to do with you, so stay out of it." · interplay: "Qin Yan added the three evenings at this door, which Qin Nan had not known." · ripple: "So you're the other purple,"
-- Mo Li's Scheme · premise: "And not only for Qin Nan," · logic: "One genius at level seven could not hold that, or two." · interplay: "A Yellow ninth rank, told not to fight a Yellow eighth rank alone!" · ripple: "Two hundred and seventy against two."
+- Two Men at the Door · premise: "Each of them also had a score of his own with the steward's son, Qin Yan." · logic: "So Mo Li pressed as hard as a man could press without striking, and waited for the knees to bend." · interplay: "Senior brother, I don't kneel," · ripple: "So on the morning of the thirty-fourth, Qin Yan sat on the bottom step from dawn."
+- Brother Yang · premise: "Qin Yan stood up from the step and put his shoulder half in front of Qin Nan, his hands empty" · logic: "He meant it as a hint: this has nothing to do with you, so stay out of it." · interplay: "Qin Yan added the three evenings at this door, which Qin Nan had not known." · ripple: "So you're the one they talk about on the steps,"
+- Mo Li's Scheme · premise: "The steward's son goes on the same terms," · logic: "One genius at level seven could not hold that, or two." · interplay: "A Yellow ninth rank, told not to fight a Yellow eighth rank alone!" · ripple: "Two hundred and seventy against two."
 - Numbers Nineteen and Twenty · premise: "Qin Nan, you're number nineteen. Qin Yan, twenty." · logic: "For eight years, at dawn in the Qin yard, Qin Yan had won every exchange of words between them and lost every exchange of sabers." · interplay: "and you'll still be explaining number two to senior sister" · ripple: "Qin Yan went into number twenty and closed the door."
 - The War God's Eyes · premise: "Last time I got fifty Innate Pills from Bai Heng." · logic: "One Innate Pill was worth at least a hundred Body Tempering Pills." · interplay: "Qin Nan sat on the cushion, and the War God Soul rose behind him." · ripple: "a round array under the courtyard, turning without stop"
 - Golden Skin · premise: "In number twenty, where no aura could get out, Qin Yan released his martial soul." · logic: "The palms had held Old Notch every dawn for eight years" · interplay: "Four nights of Golden Skin in him were four nights in it." · ripple: "Level nine was more than half a level off, and the tournament was a day and a night away."
-- Xiao Leng · premise: "The young master had found something in number nineteen." · logic: "A tournament isn't won on talent or on a stone. It's won on cultivation." · interplay: "Brother Xiao, count it properly." · ripple: "Qin Yan bowed to her once, and followed him."
+- Xiao Leng · premise: "The young master had found something in number nineteen." · logic: "A tournament isn't won on talent. It's won on cultivation." · interplay: "She didn't tell me either, brother Xiao," · ripple: "Qin Yan bowed to her once, and followed him."
 - Golden Bones · premise: "The method went from skin and flesh to sinew and bone, in the order the book gave." · logic: "That would take days, and there were none left." · interplay: "Lin Zixiao would be on that ground, and two hundred and seventy men bought by Mo Li" · ripple: "let the fire burn in his bones, and did not stop until dawn."
 
 ## Soul
@@ -239,7 +237,7 @@ His own words (message 6, O010): playful, bold, ruthless when angered and pushed
 
 - playful · "and you'll still be explaining number two to senior sister"
 - bold · "Senior brother, I don't kneel,"
-- bold · "Brother Xiao, count it properly."
+- bold · "She didn't tell me either, brother Xiao,"
 - ruthless · push=Mo Li presses him to kneel to Lin Zixiao, waits three days at the door, and calls the young master garbage in front of him · "You came into the sect owing me two teeth. Now your senior brother has called the young master garbage in front of me. A Martial King is out of my reach, and you are his man. At the tournament I'll take it from you, with the two teeth."
 - loyal · "So on the morning of the thirty-fourth, Qin Yan sat on the bottom step from dawn."
 - loyal · "Qin Yan stood up from the step and put his shoulder half in front of Qin Nan, his hands empty"
@@ -261,7 +259,7 @@ Every scene built on `foundation/CANON_ENGINE.md` (rule 71, gate 46, M-46). Each
 - Numbers Nineteen and Twenty · cause: "It's a body method, young master." · stakes: "Break it, and the method stops." · answer: "Until it's complete, young master. Not for life," · inference: "This time Qin Yan had handed him the words himself." · account: "He had read the condition at the end of the volume, and weighed it, before he took the book down."
 - The War God's Eyes · cause: "He swallowed one." · stakes: "That was four thousand Body Tempering Pills." · answer: "He gritted his teeth and swallowed the last ten." · inference: "And would each part give him a power of its own?" · account: "Now, after fifty Innate Pills, it had eye sockets, and he had the War God's Eyes."
 - Golden Skin · cause: "The palms had held Old Notch every dawn for eight years" · stakes: "But the ninth level needed more than five days of half" · answer: "He drew Old Notch, laid its edge on his left forearm" · inference: "Before the thirtieth it would have opened him to the bone!" · account: "There was more than one reason."
-- Xiao Leng · cause: "Which new disciple doesn't know the name Qin Nan?" · stakes: "Level eight with a Yellow eighth rank. Lin Zixiao is level eight with a ninth." · answer: "If the tournament puts him in front of me, you can count the rest yourself." · inference: "A level five on a tournament ground full of level sevens needed a way out more than anyone." · account: "On the stone his hand lit cyan, and mine lit blue."
+- Xiao Leng · cause: "Which new disciple doesn't know the name Qin Nan?" · stakes: "A level eight with a Yellow eighth rank stood a whole level above Xiao Leng's own seven, with a soul of the same rank." · answer: "She only told me to win." · inference: "But I can guess who she put it on." · account: "A level five on a tournament ground full of level sevens needed a way out more than anyone."
 - Golden Bones · cause: "The golden energy went deeper this time." · stakes: "The tournament began at dawn." · answer: "did not stop until dawn" · inference: "One night would not make the bones anything yet." · account: "He would walk onto it at level eight, with a Yellow eighth rank soul, Prairie Fire Saber at high grade"
 
 ## Retired lines
@@ -281,7 +279,7 @@ Lines the message 89 rebuild dropped, each with its reason (gate 47, rule 73). E
 - "He wasn't hiding from you, senior brother," · why: message 89; a Qin Yan line laid into Mo Li's canon demand is cut; canon's own scene is rendered in full
 - "You called the young master garbage twice, in front of me. I counted." · why: message 89; the counted "garbage twice" is cut; canon Mo Li says garbage once
 - "He came into the sect owing me two teeth. Now he owes for your word as well. At the tournament I'll collect all of it from him on the same day." · why: message 89; said now to Lin Zixiao's back, not as a speech to Mo Li
-- "The other purple," · why: message 89; now "So you're the other purple,"
+- "The other purple," · why: message 89; now "So you're the one they talk about on the steps,"
 - "Because it's a body method, and I lacked one," · why: message 89; now "It's a body method, and I had none."
 - "Against two men," · why: message 89; the re-priced plan keeps Mo Li's canon words and adds one count
 - "A man who says on a Martial King's back that he'll collect a debt has counted something we haven't." · why: message 89; cut as invented clutter in Mo Li's canon scene
@@ -298,7 +296,7 @@ Lines the message 89 rebuild dropped, each with its reason (gate 47, rule 73). E
 - **Mo Li's plan (O096).** Canon words in full; one added count after the door: the level eight is to be held and swarmed, not duelled.
 - **Room twenty and the tease (O087, O097).** Message 84 approved the scene. The condition is said once; Qin Nan turns Qin Yan's Ch12 "two things" back on him; one reply.
 - **Golden Skin complete (O097).** Night 37, one night later than counted, because the palms and soles were thickened by eight years of Old Notch and Mountain-Bearing Step. Nothing golden shown; a white line under an iron saber; the causes listed (rule 76).
-- **Xiao Leng (O098).** His canon contempt for Qin Nan stands, then a second for Qin Yan from the sect's news; Qin Yan answers with the stone's count. The bead stays Qin Nan's.
+- **Xiao Leng (O098; message 92, M-60).** His canon contempt for Qin Nan stands in canon words. He does not copy it onto Qin Yan: a level eight of his own soul rank stands above him, so he has nothing to look down on. His own grievance is his sister's bet, which she will not tell her brother, and he guesses who carries it; Qin Yan answers plainly that she told him only to win. The bead stays Qin Nan's.
 - **Held for Chapter 15.** The plaza (novel ch.51–52), the rules, Lin Zixiao's call, the elder's ruling, the island.
 - **Length.** About 7,100 words: canon's five chapters rendered, not summarised.
 
@@ -312,11 +310,11 @@ Lines the message 89 rebuild dropped, each with its reason (gate 47, rule 73). E
 - Wounds: none
 ### Butterflies shown
 - B65 two purples in one day (D63) and the red token's floors (O093) -> Mo Li and Lin Zixiao, waiting at the door for Qin Nan, catch Qin Yan first; the pressure walked through; the wait on day 34 [D66]
-- B66 the door (D66) and Lin Zixiao's two teeth (D62) -> Mo Li's "garbage" put on Lin Zixiao's debt; Gong Yang meets the other purple [D66]
+- B66 the door (D66) and Lin Zixiao's two teeth (D62) -> Mo Li's "garbage" put on Lin Zixiao's debt; Gong Yang meets the youth of the nine steps [D66]
 - B67 a level eight who walked through Martial King pressure (D66) -> two hundred and seventy priced for two; nobody alone [D67]
-- B68 the golden-body choice (D64, D65) -> room twenty, the tease, Golden Skin complete, Golden Bones lit; Xiao Leng's second contempt [D67, D68]
+- B68 the golden-body choice (D64, D65) -> room twenty, the tease, Golden Skin complete, Golden Bones lit; Xiao Leng finds nothing to scorn in a level eight of his own rank [D67, D68]
 - B69 the saber realm (D69) and the golden body (D68) -> what Qin Yan carries onto the tournament ground at dawn [D68, D69]
-- B70 Qin Yan's own saber skill (O048) and the golden body (D68) -> Qin Nan thinks of him on floor three, sees room twenty through the War God's Eyes, and speaks for the book to Xiao Leng [D70]
+- B70 Qin Yan's own saber skill (O048) and the golden body (D68) -> Qin Nan thinks of him on floor three and sees room twenty through the War God's Eyes, and keeps it to himself [D70]
 - B71 the nine steps (D66) and the red token (O093) -> Old Shan tells Qin Yan of the closing and sits at the foot of the steps; Gong Yang reads the body method; Xiao Qingxue hears of the three evenings; Huang Long left out of the net [D66, D67]
 ### Wires
 SPENT: none | ALIVE: W-GOLDEN-BODY, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED: none
@@ -338,6 +336,6 @@ SPENT: none | ALIVE: W-GOLDEN-BODY, W-SEVEN-RAYS, W-TALLY-38, W-EIGHTH | RESTED:
 - O096 Mo Li's price on two: KNOWN by Mo Li and Lin Zixiao (and the geniuses he recruits); not by Qin Yan
 - O097 Golden Skin complete: KNOWN by Qin Yan alone; the pure-yang condition: KNOWN by Qin Yan, Old Shan and now Qin Nan
 - C138 the War God's Eyes: KNOWN by Qin Nan alone; Qin Yan sees only that the young master found something
-- O102 Qin Nan has seen Qin Yan refining through the wall: KNOWN by Qin Nan alone; Qin Yan hears only "that book isn't dead"
+- O102 Qin Nan has seen Qin Yan refining through the wall: KNOWN by Qin Nan alone; he says nothing of it
 - S-09 and the Talent: kept; no one learns of the gift
 SPECTATOR TEST: PASS

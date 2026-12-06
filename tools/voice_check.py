@@ -261,6 +261,23 @@ CANON_TERM = re.compile(r"(?:(?:a|the)\s+)?(?:yellow|mystic|earth|heaven)\s+(?:"
                         r"|(?:the\s+)?(?:" + _RANKW + r")\s+levels?\s+of\s+body\s+tempering"
                         r"|body\s+tempering\s+level\s+(?:" + _RANKW + r")")
 
+# TURN (rule 81, M-60, message 92): a canon character finishes his line to Qin Nan and turns with
+#        "And you." to give Qin Yan a copy of it; or Qin Yan is named as "the other"/"a second" of
+#        something Qin Nan has. Every reaction to Qin Yan comes from that character's own logic about
+#        what Qin Yan is to him, never as an appendix to Qin Nan's canon beat.
+TURN_RX = [
+    (re.compile(r'"And you[.,!]'), 'a speaker turns with "And you." to hand Qin Yan a copy of a line'),
+    (re.compile(r"(?:eyes|gaze)\s+(?:moved|went|turned)\s+(?:to|on)\s+Qin Yan\.\s*\"", re.I), "a turn to Qin Yan straight into a matching line"),
+    (re.compile(r"\b(?:the other|a second|the second) (?:purple|name|level eight)\b", re.I), "Qin Yan named as the second of something Qin Nan has"),
+]
+
+
+def turn_gate(rep, ch):
+    for rx, why in TURN_RX:
+        for m in rx.finditer(ch.prose):
+            rep.bad(f"{ch.name}: TURN '{m.group(0)}' — {why} (rule 81, M-60)")
+
+
 def integration_gate(rep, ch, start, done=()):
     if ch.num not in done and (not start or ch.num < start):
         return
@@ -378,6 +395,7 @@ def run():
         butterfly_gate(rep, ch, cfg.get("butterfly_pass_from"))
         engine_gate(rep, ch, cfg.get("engine_from"), set(cfg.get("engine_done", [])))
         integration_gate(rep, ch, cfg.get("integration_from"), set(cfg.get("integration_done", [])))
+        turn_gate(rep, ch)
         keep_gate(rep, ch)
         hand_gate(rep, ch)
         if not lo <= w <= hi * 1.4:

@@ -1252,3 +1252,27 @@ He quoted the close of my message-78 reply:
 **Read as:** the message 89 rebuild of Chapter 14 swung too far into canon copied word for word: Qin Yan's being in this world does not change enough. The butterfly effects (what canon characters naturally do differently because Qin Yan exists and has done what he has done), natural consequences, and everything else (his personality, relationships, reputation, growth, the world's reactions) are missing. Sara audits Chapter 14 for every place the world would naturally move because of him, and rebuilds those places, keeping canon's detail and style (message 89) and every earlier correction (rule 73), without piling on (message 89).
 
 **Done (message 90):** Chapter 14 audited scene by scene against every active butterfly (D54, D58, D60, D66–D69) and rebuilt where the world would move: Old Shan's word and chair (O101), the sect talk of the nine steps, the empty-hands shoulder, Qin Nan's grudge for Qin Yan, Gong Yang's partial reading, Xiao Qingxue's question, Mo Li's price and Huang Long left out, Qin Nan's thought on floor three, room twenty through the War God's Eyes and 'that book isn't dead' (D70, O102, S-10), the rations. M-59; rule 80 (RULES row 53, by eye).
+
+---
+
+## Message 91
+
+> Next chapter
+
+**Read as:** write Chapter 15, the next span of canon after Chapter 14 (novel ch.51 onward: the Myriad Phenomena Tournament begins), in the canon hand (rule 77, 79), with every butterfly carried forward and the world moving because Qin Yan exists (rule 80), every earlier correction kept (rule 73).
+
+**Status (message 91):** stopped by the user before Chapter 15 was written; novel ch.51–57 read; nothing drafted.
+
+---
+
+## Message 92
+
+> Count on me?" Xiao Leng gave him a cold glance. "Which new disciple doesn't know the name Qin Nan? I don't know where you found the nerve to offend Lin Zixiao. Your level is five. Your martial soul is a Yellow eighth rank. Apart from a talent for martial skills, where are you Lin Zixiao's equal?"
+>
+> "Xiao Leng!" Xiao Qingxue's face changed. "Apologise to him!"
+>
+> "Apologise? I'm only telling the truth." His eyes moved to Qin Yan. "And you. Level eight with a Yellow eighth rank. Lin Zixiao is level eight with a ninth. You lit purple on the stone, and then you threw it away on a dead book. Everyone knows. What are you counting on?"
+>
+> This perfect example of your fault, your foundation problems and mistakes, you can see difference complete
+
+**Status (message 92):** M-60 and rule 81 (gate 54, voice_check TURN). The turn-and-copy is gone from eight places in Ch12–14; each speaker now meets Qin Yan from his own logic. The Ch13 scene "A Second Purple" is retitled "No Stake". Chapter 15 is still owed.

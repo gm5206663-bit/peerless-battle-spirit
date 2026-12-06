@@ -21,7 +21,7 @@ Chapter 14 was written on rule 75 (integration) and rule 77 (the canon hand). Qi
 | "What a big mouth"; "who are you"; "this is senior brother Gong Yang"; "garbage"; the Life-and-Death Hall | retained | novel Ch.48 | read | C138; donghua 128:19–130:00 |
 | (new) Qin Yan puts "garbage" on Lin Zixiao's debt | altered | — | — | O095 |
 | Gong Yang's hesitation over Xiao Qingxue | retained | novel Ch.48 | read | C138 |
-| (new) Gong Yang meets "the other purple" | altered | — | — | O095 |
+| (new) Gong Yang meets the youth of the nine steps | altered | — | — | O095 |
 | Xiao Qingxue: top ten, Yellow tenth rank; five days, level six | retained | novel Ch.48 | read | C138; donghua 130:00 says "top three" (not followed) |
 | (new) Xiao Qingxue asks why the purple went to a dead book | altered | — | — | O095 |
 | Mo Li's plan: unite the geniuses; at least 270 of 300 | altered | novel Ch.48 | read | O096: priced for two youths |

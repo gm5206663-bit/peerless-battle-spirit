@@ -124,11 +124,11 @@ Lin Zixiao needed no explaining. Qin Nan had slapped his face in front of everyo
 
 Mo Li was different. Lin Zixiao was the genius he had found, so Lin Zixiao was his man. If a level five ant could treat his man that way, wasn't that a slap on Mo Li's face? And on the white jade plaza he had already wanted Qin Nan dead.
 
-There was a second name in their talk now. On the thirty-first day the news reached Mo Li's courtyard that two new disciples had lit purple on the Blue Sea Crescent Stone on the twenty-ninth. One was Qin Nan. The other was the steward's son, Qin Yan.
+Each of them also had a score of his own with the steward's son, Qin Yan. On the thirty-first day the news reached Mo Li's courtyard that the steward's son had lit purple on the Blue Sea Crescent Stone on the twenty-ninth.
 
 Lin Zixiao had left the first floor with his face burning before Qin Yan ever touched the stone. Now he heard the numbers. Qin Yan had lit blue with his bare hand, and purple with his martial soul. Lin Zixiao's own hand had lit only cyan, and his Yellow ninth rank soul had carried it to blue. A steward's son with a Yellow eighth rank had beaten him both times!
 
-Mo Li remembered the steward's son too. On the white jade plaza that level eight had put his hand on his saber in front of a Martial King, and then called Mo Li the lingering ghost to his face, in front of the whole plaza.
+Mo Li's score was older. On the white jade plaza that level eight had put his hand on his saber in front of a Martial King, and then called Mo Li the lingering ghost to his face, in front of the whole plaza.
 
 The Technique Hall had one door. Whoever went in came out of it.
 
@@ -156,7 +156,7 @@ It was the pressure of a Martial King. This one was aimed at Qin Yan alone. He f
 
 "Who's the level eight? What did he do to Mo Li?"
 
-"He's the other purple. The steward's son from Linshui!"
+"He lit purple on the stone! The steward's son from Linshui!"
 
 It was not all of Mo Li's strength. Qin Yan understood why. The elder had said that anyone who fought in these ten days would be expelled. A pressure that broke a disciple's bones was a blow. And the old keeper of this hall had looked at both purples. So Mo Li pressed as hard as a man could press without striking, and waited for the knees to bend.
 
@@ -188,7 +188,7 @@ By the next morning every new disciple in the sect had heard it. A level eight h
 
 On the thirty-second and the thirty-third days, Qin Yan came out of the same door, and the two of them were there both evenings. But on both evenings Old Shan's wooden chair stood at the foot of the steps, and the old man sat in it with his eyes half closed. He said nothing to anyone. He did not need to. Mo Li was the Third Elder's son, but the Technique Hall was the old man's, and every disciple in the sect came to it sooner or later. Mo Li did not press again.
 
-He could not warn the young master. Floor three was closed to him, and Old Shan had said so. Nor would he run to Xiao Qingxue. On the plaza he had told her himself that if senior sister settled their quarrels, Mo Li would tell the whole sect her two pieces could not stand without her. So he counted. Xiao Qingxue had given the young master five days from the twenty-ninth. On the thirty-fourth she would come to this door. The young master would come down to meet her.
+He could not warn the young master. Floor three was closed to him, and Old Shan had said so. Nor would he run to Xiao Qingxue. On the plaza he had told her himself that if senior sister settled their quarrels, Mo Li would tell the whole sect her two pieces could not stand without her. So he worked it out. Xiao Qingxue had given the young master five days from the twenty-ninth. On the thirty-fourth she would come to this door. The young master would come down to meet her.
 
 So on the morning of the thirty-fourth, Qin Yan sat on the bottom step from dawn.
 
@@ -260,7 +260,7 @@ Gong Yang waved it away. "Between us, no thanks. We're friends." He looked at Qi
 
 "Brother Yang, this is Qin Yan," Qin Nan said. "We came up from Linshui together."
 
-"So you're the other purple," Gong Yang said. "They say on the steps that you came down those nine steps with Mo Li pressing on you. Today I saw it with my own eyes. A level eight can't do that."
+"So you're the one they talk about on the steps," Gong Yang said. "Nine steps with Mo Li pressing on you. Today I saw it with my own eyes. A level eight can't do that."
 
 "On my feet, senior brother. One step at a time."
 
@@ -332,15 +332,15 @@ Lin Zixiao held his breath. "But why would those geniuses help us?"
 
 "Two hundred and seventy," Lin Zixiao breathed.
 
-"And not only for Qin Nan," Mo Li said. "For the steward's son too."
+"The steward's son goes on the same terms," Mo Li said. "He called me a lingering ghost in front of the whole plaza."
 
-He had counted that at the door. The level five would die easily. Any genius at level seven who met him could take him. The level eight was another matter. He had walked down nine steps under Mo Li's own pressure. One genius at level seven could not hold that, or two.
+He had seen it at the door. The level five would die easily. Any genius at level seven who met him could take him. The level eight was another matter. He had walked down nine steps under Mo Li's own pressure. One genius at level seven could not hold that, or two.
 
 "For Qin Nan, the price is one thing. For Qin Yan, three times that. Whoever meets the level eight is to send word and hold him, and wait for more. Nobody is to fight him alone." Mo Li looked at Lin Zixiao. "Not even you. Reach the ninth level before the tournament. Even then, don't fight him alone."
 
 "He threatened me in front of the hall door, senior brother!"
 
-"And walked through my pressure in front of the same door. Count that too." Mo Li's voice was cold. "And leave Huang Long out. On the plaza he told you to beat the steward's son yourself. A level ten who says that won't sell himself for my price. Two hundred and seventy is enough without him."
+"And walked through my pressure in front of the same door. Remember that too." Mo Li's voice was cold. "And leave Huang Long out. On the plaza he told you to beat the steward's son yourself. A level ten who says that won't sell himself for my price. Two hundred and seventy is enough without him."
 
 Lin Zixiao's face went white and red by turns. A Yellow ninth rank, told not to fight a Yellow eighth rank alone! But then he thought of the number, and the excitement came back into his eyes.
 
@@ -496,19 +496,21 @@ Qin Nan understood a little, and cupped his fists. "I am Qin Nan. I'll count on 
 
 "Xiao Leng!" Xiao Qingxue's face changed. "Apologise to him!"
 
-"Apologise? I'm only telling the truth." His eyes moved to Qin Yan. "And you. Level eight with a Yellow eighth rank. Lin Zixiao is level eight with a ninth. You lit purple on the stone, and then you threw it away on a dead book. Everyone knows. What are you counting on?"
+"Apologise? I'm only telling the truth."
 
-Qin Nan said lightly, "It's true. I can't compare with Lin Zixiao." Then he went on in the same light voice. "But that book isn't dead, brother Xiao."
+Qin Nan said lightly, "It's true. I can't compare with Lin Zixiao."
 
-Xiao Leng's eyes narrowed. "How would you know?"
+Xiao Leng looked at him with contempt. "A tournament isn't won on talent. It's won on cultivation. My advice to you is to bow your head to Lin Zixiao before it begins. A wise man knows the times." He paused. "That's all I'll say."
 
-Qin Nan only smiled. He could not say that he had watched it burn in Qin Yan for three nights, through a wall.
+He turned to go, and only then did his eyes rest on Qin Yan. He had not said a word to him. A level eight with a Yellow eighth rank stood a whole level above Xiao Leng's own seven, with a soul of the same rank. There was nothing in that for a proud man to look down on, and his face grew colder for it.
 
-Qin Yan glanced at the young master, and then answered for himself. "Brother Xiao, count it properly. Lin Zixiao and I are both level eight. On the stone his hand lit cyan, and mine lit blue. If the tournament puts him in front of me, you can count the rest yourself."
+"My sister has a bet with Mo Li, and she won't tell me, her own brother, what it is," he said. "But I can guess who she put it on. A level five, and his steward's son."
 
-Xiao Leng looked at him with contempt. "A tournament isn't won on talent or on a stone. It's won on cultivation. My advice to both of you is to bow your heads to Lin Zixiao before it begins. A wise man knows the times." He paused. "That's all I'll say."
+"Xiao Leng!"
 
-His toe touched the ground, and he was gone.
+"She didn't tell me either, brother Xiao," Qin Yan said. "She only told me to win."
+
+Xiao Leng's lips pressed tight. His toe touched the ground, and he was gone.
 
 Xiao Qingxue's face was dark. "Don't take it to heart. He's been proud since he was small."
 

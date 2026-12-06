@@ -126,9 +126,13 @@ Lin Zixiao came round the end of the shelf with more than ten new disciples behi
 
 Lin Zixiao's eyes went cold. If the Technique Hall had allowed fighting, he would have killed this trash on the spot.
 
-"Why in such a hurry? Afraid? On the plaza you were so arrogant. Without Xiao Qingxue, you show what you are. A heap of trash." His narrow eyes moved to Qin Yan. "And you. A servant's boy, with levels floated up on pills. Without her, you're less than he is."
+"Why in such a hurry? Afraid? On the plaza you were so arrogant. Without Xiao Qingxue, you show what you are. A heap of trash."
 
-The steward's son. He had said it again, after Qin Yan's warning on the plaza, in front of more than ten disciples.
+Then he smiled thinly at Qin Yan. On the plaza this steward's son had threatened to knock out his teeth over a word about his father, in front of everyone. Lin Zixiao had not forgotten it. In the Technique Hall no one could fight. Here he could say what he liked.
+
+"The steward's son. Does your father keep the accounts for the pills that floated you up to level eight?"
+
+His father again. Lin Zixiao had put Qin Shou's name in his mouth again, after Qin Yan's warning on the plaza, in front of more than ten disciples.
 
 "That's the second time, senior brother," Qin Yan said. "On the plaza I promised you teeth for it. At the tournament I'll take two."
 
@@ -296,11 +300,11 @@ Then the floor broke into noise.
 
 Qin Nan listened to it with a calm face. These were the same people who had laughed at his red light. When a man showed himself strong, they flattered him. When he showed himself weak, they mocked him. He had long since stopped minding them.
 
-## A Second Purple
+## No Stake
 
-Old Shan's eyes went to the level eight.
+Old Shan's eyes went to the level eight. When the whole floor laughed, this youth alone had said it was still climbing. An old man who liked a high talent wanted to see what such a youth would light himself.
 
-"And you. The stone's out already. Do you want to try it? No stake."
+"The stone's out already. Do you want to try it? No stake."
 
 Qin Yan thought about it for the space of a breath. With no stake, the stone cost him nothing, and it would tell him something true about himself. He had nothing in it to hide.
 
