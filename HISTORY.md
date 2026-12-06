@@ -4,6 +4,16 @@
 
 ---
 
+## 2026-12-06 — Chapter 14: the world moves because he exists (Sara; message 90)
+
+- **Read:** his message 90: the rebuilt chapter lacks butterfly effects, natural consequences and the rest.
+- **Audit (M-59):** the message-89 rebuild rendered novel ch.46–50 as if Qin Yan's earlier acts had not happened; checked scene by scene against D54, D58, D60, D66–D69 and every actor's own logic.
+- **Done:** Old Shan tells Qin Yan the closing is for his young master and sits at the foot of the steps on days 32–33 (O101); the nine steps become sect talk; Qin Yan takes the pressure with empty hands (a drawn saber is a fight); Qin Nan sets the three evenings beside Mo Li's name; Gong Yang reads pure yang as the cause and is only partly right; Xiao Qingxue asks why he did not send for her; Mo Li prices the nine steps and leaves Huang Long out (D58); Qin Nan thinks of Qin Yan's own saber on floor three, watches room twenty through the War God's Eyes for three nights, and tells Xiao Leng 'that book isn't dead' (D70, O102, S-10); the rations two thirds gone.
+- **Guard:** rule 80 and gate 53 (by eye): list every D-row and public fact before a canon span, and ask each canon actor what he now does differently.
+- **Not changed (rule 73):** the canon scenes and their order and details (rule 79), the purple (O089), the red token (O093), the tease (O087), Golden Skin night 37 (O097), Golden Bones (O098), the saber realm (D69), no pills, no romance in Arc 1, nothing golden shown.
+
+---
+
 ## 2026-12-05 — Chapter 14 rebuilt in the novel's hand (Sara; message 89)
 
 - **Read:** his message 89: "The stone said purple…" is nonsense; too many mistakes; the writing style is too bad; canon style and canon things missing; too many things.

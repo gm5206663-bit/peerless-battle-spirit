@@ -6,7 +6,7 @@
 
 **Message 88 (corrections, Ch04–Ch14).** D69 man and saber as one for Qin Yan: first formed on Qin Hong's spear and in Elder Ying's yard, great success with saber intent on the road (O099, O100).
 
-**Chapter 14 (message 87).** D66 the door and the debt; D67 two hundred and seventy against two and Xiao Leng's second contempt; D68 room twenty and the golden body (rows below; O094–O098). D40 echoed. Rebuilt in message 89 against novel ch.46–50: the invented crowd-news scene, the Linshui stories as sect news and Qin Hong's spear at the door were cut (M-58), so D21, D24, D34 and D42 are no longer echoed here.
+**Chapter 14 (message 87).** D66 the door and the debt; D67 two hundred and seventy against two and Xiao Leng's second contempt; D68 room twenty and the golden body (rows below; O094–O098). D40 echoed. Rebuilt in message 89 against novel ch.46–50: the invented crowd-news scene, the Linshui stories as sect news and Qin Hong's spear at the door were cut (M-58), so D21, D24, D34 and D42 are no longer echoed here. Message 90: the message-89 rebuild had rendered the canon scenes as if Qin Yan's earlier acts had not happened (M-59). Now carried forward: D66 (Old Shan's chair, the sect talk, Xiao Qingxue's question, Qin Nan's grudge on Qin Yan's account), D67 (Mo Li prices the nine steps; Huang Long left out by D58), D68 (rations, Gong Yang's partial reading), D70 new (Qin Nan sees room twenty through the War God's Eyes).
 
 **Chapter 13 (message 85).** D62 the hall and the second insult; D63 the second purple and the red token (USER message 86); D64 the choice from floor one; D65 the hall days (rows below; O088–O093). D37 and D39 echoed (the crowd that laughed too early at Linshui; the pain met as Bai Heng's pressure was met).
 
@@ -114,6 +114,7 @@ The ledger in `foundation/ADAPTATION_LOG.md` types each divergence: current (a s
 | Two hundred and seventy against two | Ch14 / D67 | current | open | Ch14 | Mo Li's net is priced for both youths, three times for Qin Yan, send word and hold, nobody alone; Xiao Leng's contempt for both is owed its answer |
 | Room twenty | Ch14 / D68 | current | open | Ch14 | Golden Skin complete (a white line under an iron saber, seen by nobody yet); Golden Bones lit; level eight at the tournament; Qin Nan knows the condition |
 | Man and saber as one | Ch04–Ch10 / D69 | current | open | Ch14 | first formed since day 17 (Elder Ying knows), great success with saber intent since day 27 (Xiao Qingxue, Bai Heng and Qin Nan saw it); the sect has not yet seen it in a fight; the tournament will |
+| Through the wall | Ch14 / D70 | current | open | Ch14 | Qin Nan has watched Qin Yan's refining for three nights through the War God's Eyes and cannot say so; Old Shan watches the steps; Mo Li's net prices the nine steps and leaves Huang Long out; Gong Yang thinks pure yang carried him |
 
 ## §C · Absorbed
 
